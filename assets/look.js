@@ -540,10 +540,10 @@ sec.querySelectorAll('.wg-g').forEach(function(g){var f=on?g.querySelector('.wg-
 sec.querySelectorAll('.wg-ls:not(.wg-dn)').forEach(function(d){var any=!!d.querySelector('li:not([hidden])');d.open=on&&any;d.classList.toggle('wg-off',on&&!any)});
 if(m)ls.forEach(function(x){var got=on?x.n.filter(function(t){return wgm(q,t[0]+' '+t[1]+' '+(t[2]||'MERGED'))}):[];got.forEach(function(t){add(t[0])});x.q=on;fill(x,got,on);x.d.open=on&&got.length>0;x.d.classList.toggle('wg-off',on&&!got.length)});
 out.textContent=on?(n?n+(n==1?' task found.':' tasks found.'):m?'No task matches.':'No open task matches.')+(src&&!m?' Show merged tasks searches the finished ones too.':''):'';
-var f=on&&n?first():null;go.hidden=!f;go.wgE=f;if(f)go.textContent=(n==1?'Go to ':'Go to the first, ')+f.querySelector('b').textContent}
+marks();var f=on&&n?first():null;go.hidden=!f;go.wgE=f;if(f)go.textContent=(n==1?'Go to ':'Go to the first, ')+f.querySelector('b').textContent}
 // found is not yet seen: a hit can be 20 rows down, or in a group a phone keeps closed. The button (or Enter) goes to it
 function first(){var b=mg()?'.wg-mb':'.wg-ob';return sec.querySelector(b+' .wg-t.wg-hit')||sec.querySelector('.wg-ls li.wg-hit')||sec.querySelector('.wg-next li.wg-hit,.wg-ss.wg-hit')}
-function show(e){var g=e.closest('.wg-g'),o;if(g){if(!g.offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true}
+function show(e){var g=e.closest('.wg-g'),o;if(g){if(g.classList.contains('fit')){g.wgFull=true;refit()}if(!g.offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true}
 o=g.querySelector('.wg-o');if(o&&!o.checked&&!g.querySelector('.wg-sc').offsetParent)o.checked=true;g.wgTo=e;g.wgA=0;aim(g)}
 if(!e.matches('a[href]'))e.tabIndex=-1;e.focus({preventScroll:true});e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'})}
 // T-13341 (friesevan #503 c8085606138): Show merged reads the merged view once (home_graph.merged_json) and draws it: every
@@ -587,7 +587,7 @@ function tail(j){var f=document.createDocumentFragment(),h=el(f,'h3','wg-h','Fin
 el(f,'p','wg-note','The graph has no arrow to or from these, so they have no row to stand in. Some do name another task, or are named by one, that gets no arrow here, such as an open task outside the app. They are listed by the larger task their line says they are part of, or by number.');el(f,'a','wg-tl','Back to the switch').href='#wg-tl';
 j.l.forEach(function(x){rest(f,x)});ml.appendChild(f);
 done=num(j.n)+' finished tasks, '+num(j.m)+' of them named in the title of a commit on main: '+num(j.k)+' stand in the graph and '+num(j.n-j.k)+' with no arrow are in the lists below it.'}
-function flip(){var on=mer.checked&&!!done;sec.classList.toggle('mg',on);say.textContent=on?done:'';if(!mer.checked||done){run();return}
+function flip(){var on=mer.checked&&!!done;sec.classList.toggle('mg',on);say.textContent=on?done:'';if(!mer.checked||done){refit();run();return}
 say.textContent='Loading the merged tasks.';if(busy)return;busy=1;
 fetch(src).then(function(r){if(!r.ok)throw 0;return r.json()}).then(put).then(function(){busy=0;flip()},function(){busy=0;mb.textContent=ml.textContent='';mt=[];ls=[];mer.checked=false;sec.classList.remove('mg');say.textContent='The merged tasks could not be loaded. Turn the switch on to try again.'})}
 if(inp&&mer&&out){inp.parentNode.hidden=false;inp.addEventListener('input',function(){clearTimeout(wait);if(mg())wait=setTimeout(run,120);else run()});
@@ -597,6 +597,43 @@ inp.addEventListener('keydown',function(e){if(e.key!='Enter')return;e.preventDef
 sec.addEventListener('click',function(e){var a=e.target.closest('.wg-tl'),h=a&&sec.querySelector(a.hash),n=0;if(!h||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();
 if(location.hash!=a.hash)history.pushState(null,'',a.hash);h.focus({preventScroll:true});(function at(){h.scrollIntoView({block:h.id=='wg-mh'?'start':'center',behavior:'instant'});if(n++<4)requestAnimationFrame(at)})()});
 sec.querySelectorAll('.wg-ob .wg-g').forEach(watch);
+// T-13341 (JeremyFries, 12-28: "Can the cells be resized to fit on the desktop on a single screen, or provide an option for
+// this?"): Fit to screen draws each group wider than the column as one picture of all of it, as wide as the window and no
+// taller: a card is a box in its state's color, with its number and title while they fit. Pointing at a box (or the arrow
+// keys) names it; a click (or Enter) goes to its card at full size. A phone has its own small picture (thumb), so no switch
+var fz=sec.querySelector('#wg-z'),ob=sec.querySelector('.wg-ob'),PH=window.matchMedia?matchMedia('(max-width:719px)'):{matches:false};
+function refit(){var p=mg()?mb:ob;if(!fz||!p||!p.clientWidth)return;var r=p.getBoundingClientRect(),v=document.documentElement.clientWidth,k=[r.width,r.left,v,innerHeight].join();
+p.querySelectorAll('.wg-g').forEach(function(g){var c=g.querySelector('.wg-cv'),w=c?parseFloat(c.style.width):0,can=fz.checked&&!PH.matches&&w>r.width,on=can&&!g.wgFull,b=g.wgB;
+if(can&&!b){b=g.wgB=el(g.querySelector('h3'),'button','wg-fb');b.type='button';b.addEventListener('click',function(){g.wgFull=!g.wgFull;g.wgA=0;refit();aim(g);g.scrollIntoView({block:'nearest',behavior:'instant'})})}
+if(b){b.hidden=!can;b.textContent=on?'Full size':'Fit to screen'}
+if(on&&g.wgK!=k){if(g.wgP)g.wgP.remove();g.wgP=whole(g,c,w,parseFloat(c.style.height),Math.min(w,v-32),r);g.wgK=k}
+g.classList.toggle('fit',on)});marks()}
+function whole(g,c,w,h,W,r){var v=document.documentElement.clientWidth,left=Math.min(Math.max((r.width-W)/2,16-r.left),v-16-W-r.left),H=Math.round(Math.min(h*.45,Math.max(260,innerHeight-140))),sx=W/w,sy=H/h,bw=Math.max(2,166*sx-Math.max(1,10*sx)),bh=94*sy,by={},rows={},ds=['',''],cur=null,
+d=el(g,'div','wg-fit'),s=sv(d,'svg',{width:W,height:H+2,'aria-hidden':'true'}),tip,ring,ys;d.style.width=W+'px';d.style.marginLeft=left+'px';d.tabIndex=0;d.setAttribute('role','group');
+d.setAttribute('aria-label',g.querySelector('.wg-sc').getAttribute('aria-label')+', drawn whole. Arrow keys go from task to task, Enter opens one at full size.');
+c.querySelectorAll('.wg-ed path:not(.h)').forEach(function(p){ds[p.getAttribute('class')=='d'?1:0]+=p.getAttribute('d')});
+ds.forEach(function(x,i){if(x)sv(s,'path',{'class':'l'+(i?' d':'')+(sx<.1?' thin':''),d:x,transform:'scale('+sx+','+sy+')','vector-effect':'non-scaling-stroke'})});
+var cs=[].map.call(c.querySelectorAll('.wg-t'),function(e){var o={e:e,x:parseFloat(e.style.left)*sx,y:parseFloat(e.style.top)*sy},k=/ s-(\w+)/.exec(e.className)[1];
+by[k]=(by[k]||'')+box(o);(rows[e.style.top]=rows[e.style.top]||[]).push(o);return o});
+function box(o){return'M'+o.x.toFixed(1)+','+(o.y+1).toFixed(1)+'h'+bw.toFixed(1)+'v'+bh.toFixed(1)+'h-'+bw.toFixed(1)+'z'}
+Object.keys(by).forEach(function(k){sv(s,'path',{'class':'q s-'+k+(sx<.1?' thin':''),d:by[k]})});
+if(bw>=29)cs.forEach(function(o){var id=o.e.querySelector('b').textContent,n=o.e.querySelector('.wg-n').textContent,m=Math.floor((bw-10)/5.6),two=bw>=90&&bh>=32,t=sv(s,'text',{x:o.x+(two?6:bw/2),y:o.y+1+(two?14:bh/2+3.5),'text-anchor':two?'start':'middle'});
+t.textContent=bw<46?id.replace('T-',''):id;if(two){t.setAttribute('class','b');sv(s,'text',{x:o.x+6,y:o.y+28}).textContent=n.length>m?n.slice(0,m-1)+'\u2026':n}});
+d.wgCs=cs;d.wgBox=box;d.wgM=sv(s,'path',{'class':'m',d:''});ring=sv(s,'path',{'class':'m',d:''});tip=el(d,'div','wg-tip');tip.setAttribute('role','status');tip.hidden=true;
+ys=Object.keys(rows).sort(function(a,b){return parseFloat(a)-parseFloat(b)}).map(function(y){return rows[y].sort(function(a,b){return a.x-b.x})});
+function near(r,x){return r.reduce(function(a,b){return Math.abs(b.x+bw/2-x)<Math.abs(a.x+bw/2-x)?b:a})}
+function pick(o){if(o==cur)return;cur=o;ring.setAttribute('d',o?box(o):'');tip.hidden=!o;d.style.cursor=o?'pointer':'';if(!o)return;tip.textContent='';
+el(tip,'b',null,o.e.querySelector('b').textContent);el(tip,'span',null,o.e.querySelector('.wg-n').textContent);el(tip,'small',null,o.e.querySelector('.wg-w').textContent);
+tip.style.left=Math.max(0,Math.min(W-tip.offsetWidth,o.x+bw/2-tip.offsetWidth/2))+'px';tip.style.top=(o.y+bh+8+tip.offsetHeight>H&&o.y>tip.offsetHeight+8?o.y-tip.offsetHeight-6:o.y+bh+8)+'px'}
+function over(e){var b=s.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,r=ys.filter(function(r){return y>=r[0].y-2&&y<=r[0].y+bh+4})[0],o=r&&near(r,x);pick(o&&Math.abs(o.x+bw/2-x)<=Math.max(6,bw/2+1)?o:null)}
+s.addEventListener('pointermove',over);s.addEventListener('pointerleave',function(){pick(null)});s.addEventListener('click',function(e){over(e);if(cur)show(cur.e)});d.addEventListener('blur',function(){pick(null)});
+d.addEventListener('keydown',function(e){var k={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key],i,r;if(e.key=='Enter'&&cur){e.preventDefault();show(cur.e)}if(!k)return;e.preventDefault();
+if(!cur){pick(ys[0][0]);return}i=ys.findIndex(function(r){return r.indexOf(cur)>=0});r=ys[i+k[0]];if(r)pick(k[0]?near(r,cur.x+bw/2):r[r.indexOf(cur)+k[1]]||cur)});return d}
+// what a search found, ringed in the pictures too
+function marks(){sec.querySelectorAll('.wg-g.fit').forEach(function(g){var d=g.wgP;d.wgM.setAttribute('d',d.wgCs.filter(function(o){return o.e.wgH}).map(d.wgBox).join(''))})}
+if(fz){fz.addEventListener('change',function(){sec.querySelectorAll('.wg-g').forEach(function(g){g.wgFull=false});refit();sec.querySelectorAll('.wg-g:not(.fit)').forEach(watch1)});
+sec.querySelector('.wg-fz').hidden=false;var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(refit,150)});refit()}
+function watch1(g){if(io&&!g.wgA)io.observe(g)}
 if(src&&mer&&say&&mb&&ml&&window.fetch){sec.querySelector('.wg-sw').hidden=false;mer.addEventListener('change',flip);if(mer.checked)flip()}
 // the merge queue, as home_graph.stations_html draws it (holder, then who waits), from the live status's fw.t
 function mins(t,at){var m=Math.max(0,Math.floor((at-t)/60));return m<1?'under 1 min':m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+(m%60)+' min':'')}

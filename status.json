@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T20:47:56.036497+00:00",
+ "at": "2026-12-29T20:51:03.876839+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -69,7 +69,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 734,
+  "runnable_count": 733,
   "blocked_count": 21
  },
  "meter": {
@@ -115,7 +115,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T20:47:00+00:00",
+  "read_at": "2026-12-29T20:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -259,7 +259,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T15:47:00-05:00",
+  "at": "2026-12-29T15:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -392,6 +392,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "In a layout with two or more pages, the small dots that show the page no longer cover the names...",
+    "at": "2026-12-29T15:49:00-05:00"
+   },
+   {
     "w": "Maren",
     "t": "A reply in Chat now shows a table as a table and a picture as a picture you can tap to see...",
     "at": "2026-12-29T15:46:00-05:00"
@@ -400,22 +405,21 @@
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since (J-20261229-1412-host-m3-210aa0),...",
     "at": "2026-12-29T15:07:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "A drawing function whose own settings can't be given by name keeps drawing with them, instead of...",
-    "at": "2026-12-29T15:04:00-05:00"
    }
   ],
   "count": {
-   "next": 734,
+   "next": 733,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 5,
+   "n": 6,
    "rows": [
+    [
+     "T-13590",
+     "Keep a layout's page dots..."
+    ],
     [
      "T-14499",
      "Show tables and pictures in Chat"
@@ -478,18 +482,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T20:47:47Z",
+  "at": "2026-12-29T20:50:41Z",
   "s": {
-   "T-13590": [
-    "mergeq",
-    "1st to merge",
-    1798574087638
+   "T-14477": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-13590": "Keep a layout's page dots off app names"
+   "T-14477": "Fill in a widget that someone sent you"
   },
   "wk": {
+   "T-14477": "Idris",
    "T-13590": "Idris",
    "T-14499": "Odalys",
    "T-14648": "Idris",
@@ -499,11 +504,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T20:47:47Z",
+  "at": "2026-12-29T20:50:41Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -512,12 +517,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 53,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5398
+    "parked": 5401
    },
    "cur": [],
    "ld": [
@@ -527,8 +532,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T20:47:19Z",
-    "ld": 1.23,
+    "at": "2026-12-29T20:50:14Z",
+    "ld": 1.36,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -544,17 +549,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T20:46:06Z",
-    "ld": 45.14,
+    "at": "2026-12-29T20:49:49Z",
+    "ld": 51.95,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     268.7,
+     270.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
+     "itsthecompany-runner",
      "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
@@ -587,15 +591,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T20:47:56+00:00"
+   "at": "2026-12-29T20:51:03+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T20:47:56+00:00"
+   "at": "2026-12-29T20:50:50+00:00"
   }
  },
  "fw": {
-  "at": 1798577270,
+  "at": 1798577394,
   "s": [
    [
     "main",
@@ -1135,35 +1139,33 @@
     "T-14499",
     1798577171,
     0
+   ],
+   [
+    "T-13590",
+    1798577342,
+    0
+   ],
+   [
+    "T-14477",
+    1798577367,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   1034,
+   1036,
    1
   ]
  },
  "ck": {
-  "at": 1798577267,
+  "at": 1798577441,
   "n": 5,
   "j": [
    [
     "T-14318",
     2,
     4,
-    1798576697
-   ],
-   [
-    "T-13590",
-    2,
-    1,
-    1798576697
-   ],
-   [
-    "T-14477",
-    2,
-    2,
     1798576697
    ],
    [
@@ -1266,10 +1268,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "3:47 PM",
+  "at": "3:51 PM",
   "why": "",
-  "at_iso": "2026-12-29T20:47:00+00:00",
+  "at_iso": "2026-12-29T20:51:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:47 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:51 PM ET</p></section>"
  }
 }

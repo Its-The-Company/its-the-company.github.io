@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:31:45.731338+00:00",
+ "at": "2026-12-29T07:34:34.082688+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,16 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 20289,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[research] T-14545 kit and tries, layers against Python",
-   "model": "opus",
-   "started": "2026-12-29T06:13:34.737Z",
-   "seconds": 4690,
+   "seconds": 20458,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +43,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 1432,
+   "seconds": 1601,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +52,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 740,
+   "seconds": 909,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[ops] T-14541 mend the proposal after its reading",
    "model": "opus",
    "started": "2026-12-29T07:24:43.789Z",
-   "seconds": 421,
+   "seconds": 590,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +70,30 @@
    "task": "[design] T-9960 page of what a launcher button does",
    "model": "opus",
    "started": "2026-12-29T07:26:08.170Z",
-   "seconds": 337,
+   "seconds": 505,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[test] T-13214 one sitting of the owed looks",
+   "model": "opus",
+   "started": "2026-12-29T07:32:53.337Z",
+   "seconds": 100,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Pernille, Odalys x3, Maren",
+ "who": "Idris, Odalys x3, Maren x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[research] T-14545 kit and tries, layers against Python",
+   "model": "opus",
+   "started": "2026-12-29T06:13:34.737Z",
+   "seconds": null,
+   "finished": "2026-12-29T07:33:56.979000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14541 second read of the faster check",
@@ -109,14 +117,6 @@
    "started": "2026-12-29T06:01:31.524Z",
    "seconds": null,
    "finished": "2026-12-29T07:07:19.548000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-9960 launcher taps on iPhone",
-   "model": "opus",
-   "started": "2026-12-28T22:19:55.553Z",
-   "seconds": null,
-   "finished": "2026-12-29T07:05:33.616000+00:00"
   }
  ],
  "queue": {
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:12:27.266542-05:00"
   },
-  "read_at": "2026-12-29T07:31:00+00:00",
+  "read_at": "2026-12-29T07:34:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -257,14 +257,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T02:24:00-05:00",
+   "at": "2026-12-29T02:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:31:00-05:00",
+  "at": "2026-12-29T02:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -290,15 +290,6 @@
    "effort": "high"
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[research] T-14545 kit and tries, layers against Python",
-   "model": "opus",
-   "since": "2026-12-29T06:13:34.737Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "running",
    "task": "[review] T-14542 second read of the documents rule",
@@ -315,6 +306,14 @@
    "since": "2026-12-29T07:26:08.170Z",
    "next": [],
    "effort": "high"
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Wrenna",
@@ -344,16 +343,6 @@
     "at": "2026-12-29T01:53:35.951Z",
     "o": "c",
     "task": "T-14206"
-   },
-   {
-    "w": "Pernille",
-    "k": "research",
-    "t": "Test layers against Python, second round",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T06:13:34.737Z",
-    "o": "c",
-    "task": "T-14545"
    },
    {
     "w": "Odalys",
@@ -394,6 +383,16 @@
     "at": "2026-12-29T07:26:08.170Z",
     "o": "c",
     "task": "T-9960"
+   },
+   {
+    "w": "Maren",
+    "k": "test",
+    "t": "Build the crayon, cut-out, sweets and silver looks",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T07:32:53.337Z",
+    "o": "c",
+    "task": "T-13214"
    }
   ],
   "src": "plan",
@@ -552,12 +551,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:31:18Z",
+  "at": "2026-12-29T07:34:34Z",
   "s": {
    "T-14019": [
     "mergeq",
     "1st to merge",
-    1798529418946
+    1798529434082
    ],
    "T-14264": [
     "mergetest",
@@ -610,7 +609,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T07:31:18Z",
+  "at": "2026-12-29T07:34:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -623,12 +622,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4601
+    "parked": 4604
    },
    "cur": [],
    "ld": [
@@ -638,12 +637,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:30:51Z",
-    "ld": 3.35,
+    "at": "2026-12-29T07:34:02Z",
+    "ld": 2.64,
     "c": 8,
     "sb": 1,
     "dk": [
-     16.0,
+     15.4,
      228.3
     ],
     "ss": [
@@ -655,33 +654,33 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T07:26:20Z",
-    "ld": 20.26,
+    "at": "2026-12-29T07:32:51Z",
+    "ld": 13.92,
     "c": 12,
     "sb": 2,
     "dk": [
-     264.5,
+     264.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-4",
+     "itsthecompany-runner-5"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 2,
+   "n": 3,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T07:22:46+00:00",
+   "counted": "2026-12-29T07:33:24+00:00",
    "by": {
     "app": {
-     "n": 1,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -696,15 +695,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T07:31:45+00:00"
+   "at": "2026-12-29T07:34:34+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:31:45+00:00"
+   "at": "2026-12-29T07:34:34+00:00"
   }
  },
  "fw": {
-  "at": 1798529399,
+  "at": 1798529655,
   "s": [
    [
     "main",
@@ -1045,17 +1044,22 @@
     "T-14328",
     1798528489,
     0
+   ],
+   [
+    "T-13518",
+    1798529651,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   236,
+   240,
    1
   ]
  },
  "ck": {
-  "at": 1798529478,
+  "at": 1798529674,
   "n": 5,
   "j": [
    [
@@ -1065,19 +1069,13 @@
     1798527504
    ],
    [
-    "T-13518",
+    "T-14019",
     2,
-    1,
-    1798528879
-   ],
-   [
-    "T-12106",
-    0,
-    null,
-    1798529191
+    4,
+    1798529564
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1157,10 +1155,10 @@
   "main": 6,
   "lanes": 5,
   "total": 11,
-  "at": "2:31 AM",
+  "at": "2:34 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:31:00+00:00",
+  "at_iso": "2026-12-29T07:34:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:34 AM ET</p></section>"
  }
 }

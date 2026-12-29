@@ -63,6 +63,11 @@ They may take 20 now. With that, both passed on the MacBook runner's iPhone 18 P
 
 Nothing is measured on the iPhone SE.
 
+**How much code shows while you type**, 12-28, the MacBook runner's iPhone 18 Pro Simulator (402 x 874), `CodeLinesUITests`, job
+J-20261228-1556-land-chk-a5ab71-1-34f0a9: 17 whole lines with the keyboard away and 10 with it up, then 9 once "Tap the
+checkmark to save your changes." shows over the code, as it does until a person's first save. One line is 22 points high. No console was
+open. The same counts on the iPhone 17e and the iPhone SE are still owed.
+
 ## The fields at risk: under the Builder's fixed preview
 
 The widget's preview, its tools and its handle stay put over the list of settings. A field in that list is moved above the

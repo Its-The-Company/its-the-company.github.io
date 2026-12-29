@@ -1259,6 +1259,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-28 5:01 PM ET** ((private)): The company investigates how to keep icons adapted from real app icons out of shared packs (his simple form: such a pack can't be shared) and whether there is a better way. Sharing a style is not decided.
 - **2026-12-28 5:23 PM ET** ((private)): For now only themes and icon packs that carry no adapted logos can be shared; each person applies the look to their own app icons themselves. Sharing the recipe for each icon (way A) and saving a pack with logos to post yourself (way B) are set aside.
 - **2026-12-28 5:29 PM ET** ((private)): Restyling an icon in code, without AI, is its own option beside Edit with AI; both are features.
+- **2026-12-28 6:50 PM ET** ((private)): Not everything has to be possible with the built-in Layers: a Python layer carries what is too complicated for them, and Edit with AI makes one, above all when Layers would overcomplicate the project or make the result worse. Every reply and update goes on the main thread (#688 now), none on #503.
 {% endraw %}
 
 </div>

@@ -49,8 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
 - 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
-- 12-27 T-8083 reread. Lesson: before asking to silence a sign, list who else speaks by it
-- 12-27 T-8083 signed. Lesson: check a picture shows what it's named for
+- 12-27 T-8083 signed. Lesson: before silencing a sign, list who else speaks by it; check a picture shows its name
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
 - 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today, and let the script measure the widget's margin
 - 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
@@ -62,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14366 Bluetooth device drawn, card ready, 17e409e12a (copy). Lesson: mark every place an untried check could change, not only the first
 - 12-28 T-14367 last ten Pages, 62 not 64 (copy). Lesson: read Apple's license too, not only its rules
 - 12-28 T-14433 icon pack sharing drawn. Lesson: before naming who catches a miss, check that they exist in 1.0
+- 12-28 T-14438 icons restyled in code. Lesson: show my first pick on the hard cases too
 {% endraw %}
 
 

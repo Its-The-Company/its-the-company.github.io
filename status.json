@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T21:20:47.833994+00:00",
+ "at": "2026-12-29T21:23:56.497877+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14570 Build 26 last walks",
    "model": "opus",
    "started": "2026-12-29T21:06:23.809Z",
-   "seconds": 864,
+   "seconds": 1052,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-13112 way back run",
    "model": "opus",
    "started": "2026-12-29T21:06:25.495Z",
-   "seconds": 862,
+   "seconds": 1051,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14609 join main",
    "model": "opus",
    "started": "2026-12-29T21:06:27.159Z",
-   "seconds": 860,
+   "seconds": 1049,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[design] T-14642 own card drawings",
    "model": "opus",
    "started": "2026-12-29T21:06:29.980Z",
-   "seconds": 857,
+   "seconds": 1046,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[ops] deep clean goes on",
    "model": "opus",
    "started": "2026-12-29T21:06:31.273Z",
-   "seconds": 856,
+   "seconds": 1045,
    "finished": null,
    "effort": "high"
   }
@@ -123,7 +123,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T21:20:00+00:00",
+  "read_at": "2026-12-29T21:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,7 +267,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T16:20:00-05:00",
+  "at": "2026-12-29T16:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -519,9 +519,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T21:20:25Z",
+  "at": "2026-12-29T21:23:56Z",
   "s": {
-   "T-14329": [
+   "T-14477": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -533,16 +533,16 @@
    ]
   },
   "nm": {
-   "T-14329": "Send a widget as a file",
+   "T-14477": "Fill in a widget that someone sent you",
    "T-14570": "Send Build 26 to internal TestFlight"
   },
   "wk": {
-   "T-14329": "Idris",
+   "T-14477": "Idris",
    "T-14570": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-29T21:20:25Z",
+  "at": "2026-12-29T21:23:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -560,7 +560,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5430
+    "parked": 5434
    },
    "cur": [],
    "ld": [
@@ -570,16 +570,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T21:20:32Z",
-    "ld": 4.52,
+    "at": "2026-12-29T21:23:57Z",
+    "ld": 4.7,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.3,
+     24.4,
      228.3
     ],
     "ss": [
-     95.5,
+     99.4,
      953.7
     ],
     "sn": [
@@ -587,16 +587,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T21:17:30Z",
-    "ld": 29.8,
+    "at": "2026-12-29T21:23:26Z",
+    "ld": 26.37,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     268.7,
+     268.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -628,15 +629,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T21:20:47+00:00"
+   "at": "2026-12-29T21:23:56+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T21:20:25+00:00"
+   "at": "2026-12-29T21:23:56+00:00"
   }
  },
  "fw": {
-  "at": 1798579152,
+  "at": 1798579417,
   "s": [
    [
     "main",
@@ -791,11 +792,11 @@
    [
     "main",
     "T-14638/Ines",
-    "review",
-    1798578400,
+    "merging",
+    1798579155,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -940,7 +941,7 @@
     1798573843,
     [],
     0,
-    2
+    1
    ],
    [
     "a",
@@ -963,7 +964,7 @@
   ],
   "mh": [
    1,
-   1798578450,
+   1798579155,
    0
   ],
   "pr": 1,
@@ -1237,20 +1238,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1065,
+   1070,
    1
   ]
  },
  "ck": {
-  "at": 1798579225,
+  "at": 1798579436,
   "n": 5,
   "j": [
-   [
-    "T-12969",
-    2,
-    3,
-    1798578344
-   ],
    [
     "T-14477",
     2,
@@ -1262,6 +1257,18 @@
     2,
     0,
     1798579050
+   ],
+   [
+    "T-14638",
+    2,
+    3,
+    1798579373
+   ],
+   [
+    "T-14264",
+    2,
+    4,
+    1798579406
    ]
   ],
   "wn": 0
@@ -1350,10 +1357,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "4:20 PM",
+  "at": "4:24 PM",
   "why": "",
-  "at_iso": "2026-12-29T21:20:00+00:00",
+  "at_iso": "2026-12-29T21:24:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:24 PM ET</p></section>"
  }
 }

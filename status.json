@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T02:28:11.533096+00:00",
+ "at": "2026-12-29T02:31:45.182063+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 14895,
+   "seconds": 15109,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 14880,
+   "seconds": 15094,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 14873,
+   "seconds": 15086,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-12045 rename keeps functions in app",
    "model": "opus",
    "started": "2026-12-29T01:15:14.229Z",
-   "seconds": 4377,
+   "seconds": 4590,
    "finished": null,
    "effort": "high"
   },
@@ -70,16 +70,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 3901,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-8763 fit typefaces to main",
-   "model": "opus",
-   "started": "2026-12-29T01:49:06.542Z",
-   "seconds": 2344,
+   "seconds": 4115,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +79,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 2075,
+   "seconds": 2289,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +88,7 @@
    "task": "[design] T-14484 Python layer settings by hand",
    "model": "opus",
    "started": "2026-12-29T02:08:01.177Z",
-   "seconds": 1210,
+   "seconds": 1424,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +97,7 @@
    "task": "[build] T-14492 Open Page works in every build",
    "model": "opus",
    "started": "2026-12-29T02:22:31.190Z",
-   "seconds": 340,
+   "seconds": 553,
    "finished": null,
    "effort": "high"
   },
@@ -115,13 +106,21 @@
    "task": "[research] T-14465 mend the Layers or Python study",
    "model": "opus",
    "started": "2026-12-29T02:27:51.670Z",
-   "seconds": 19,
+   "seconds": 233,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille x3, Maren x2",
+ "who": "Idris x4, Pernille x3, Maren x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-8763 fit typefaces to main",
+   "model": "opus",
+   "started": "2026-12-29T01:49:06.542Z",
+   "seconds": null,
+   "finished": "2026-12-29T02:29:48.607000+00:00"
+  },
   {
    "name": "wrenna",
    "task": "[review] T-14465 study's numbers and rules",
@@ -145,14 +144,6 @@
    "started": "2026-12-29T02:00:10.303Z",
    "seconds": null,
    "finished": "2026-12-29T02:13:57.109000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14395 first launcher widget",
-   "model": "opus",
-   "started": "2026-12-29T02:00:02.889Z",
-   "seconds": null,
-   "finished": "2026-12-29T02:11:58.952000+00:00"
   }
  ],
  "queue": {
@@ -204,7 +195,7 @@
    "of": 3,
    "read_at": "2026-12-28T21:12:11.192905-05:00"
   },
-  "read_at": "2026-12-29T02:28:00+00:00",
+  "read_at": "2026-12-29T02:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -214,6 +205,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-28T18:08:29-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-14472",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T21:29:13-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -287,7 +290,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T21:28:00-05:00",
+  "at": "2026-12-28T21:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -410,16 +413,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Bundle the approved custom fonts with their credits",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T01:49:06.542Z",
-    "o": "c",
-    "task": "T-8763"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Show functions as cards in a Data list",
     "m": "opus",
     "e": "high",
@@ -436,6 +429,16 @@
     "at": "2026-12-29T02:08:01.177Z",
     "o": "i",
     "task": "T-14484"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Make Open Page and controls open Amper's screens",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T02:22:31.190Z",
+    "o": "c",
+    "task": "T-14492"
    }
   ],
   "src": "plan",
@@ -595,7 +598,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T02:28:11Z",
+  "at": "2026-12-29T02:31:10Z",
   "s": {
    "T-11805": [
     "mergetest",
@@ -653,7 +656,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T02:28:11Z",
+  "at": "2026-12-29T02:31:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -671,7 +674,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4298
+    "parked": 4301
    },
    "cur": [],
    "ld": [
@@ -681,12 +684,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T02:28:22Z",
-    "ld": 6.07,
+    "at": "2026-12-29T02:31:14Z",
+    "ld": 6.25,
     "c": 8,
     "sb": 2,
     "dk": [
-     13.3,
+     13.6,
      228.3
     ],
     "ss": [
@@ -740,15 +743,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T02:28:11+00:00"
+   "at": "2026-12-29T02:31:45+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T02:28:11+00:00"
+   "at": "2026-12-29T02:31:10+00:00"
   }
  },
  "fw": {
-  "at": 1798511264,
+  "at": 1798511391,
   "s": [
    [
     "main",
@@ -896,6 +899,15 @@
    ],
    [
     "a",
+    "T-14472/Operator",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-13396",
     "building",
     0,
@@ -951,21 +963,6 @@
      "T-9933"
     ],
     0,
-    ""
-   ],
-   [
-    "T-4192",
-    [
-     "T-12846",
-     "T-12845",
-     "T-12912",
-     "T-12913",
-     "T-12914",
-     "T-12915",
-     "T-12916",
-     "T-12917"
-    ],
-    18,
     ""
    ]
   ],
@@ -1345,7 +1342,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798511291,
+  "at": 1798511470,
   "n": 5,
   "j": [
    [
@@ -1355,19 +1352,19 @@
     1798508511
    ],
    [
-    "T-12045",
-    2,
-    1,
-    1798510840
-   ],
-   [
     "T-13225",
     2,
     0,
     1798511057
+   ],
+   [
+    "T-13518",
+    0,
+    null,
+    1798511456
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1376,8 +1373,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 9:26 PM Message on GitHub",
-   "at": "2026-12-28T21:27:55-05:00"
+   "t": "Inbox \u2013 Evan's 9:28 PM Message on GitHub",
+   "at": "2026-12-28T21:30:54-05:00"
   },
   {
    "w": "Operator",
@@ -1387,6 +1384,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-28T18:08:29-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-28T21:29:12-05:00"
   },
   {
    "w": "Operator",
@@ -1417,19 +1423,19 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T02:20:55Z",
-  "seconds": 35.0
+  "sent": "2026-12-29T02:29:00Z",
+  "seconds": 110.0
  },
  "inbox": [
   {
-   "id": "c8171696809",
+   "id": "c8171747123",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "Also, the recent reports haven't..."
+   "title": "Company, 9:25 PM ET Answering Evan's..."
   }
  ],
  "trimmed": [
@@ -1447,13 +1453,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 10,
-  "lanes": 4,
+  "main": 9,
+  "lanes": 5,
   "total": 14,
-  "at": "9:28 PM",
+  "at": "9:31 PM",
   "why": "",
-  "at_iso": "2026-12-29T02:28:00+00:00",
+  "at_iso": "2026-12-29T02:31:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 9:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:31 PM ET</p></section>"
  }
 }

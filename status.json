@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T23:14:54.214694+00:00",
+ "at": "2026-12-29T23:17:59.347783+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 3241,
+   "seconds": 3426,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14206 Data view join and run",
    "model": "opus",
    "started": "2026-12-29T22:54:25.792Z",
-   "seconds": 1228,
+   "seconds": 1413,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[review] T-14726 Doubles, Pairs, World clock",
    "model": "opus",
    "started": "2026-12-29T23:09:50.116Z",
-   "seconds": 304,
+   "seconds": 489,
    "finished": null,
    "effort": "high"
   }
@@ -129,21 +129,8 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T23:14:00+00:00",
-  "running": [
-   {
-    "lane": "b",
-    "task": "T-13548",
-    "w": "Idris",
-    "k": "build",
-    "t": "Build the new Gallery as one owned piece",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T11:31:08-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   }
-  ]
+  "read_at": "2026-12-29T23:18:00+00:00",
+  "running": []
  },
  "api_credits": [
   {
@@ -179,7 +166,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T18:14:00-05:00",
+  "at": "2026-12-29T18:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -426,7 +413,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T23:14:54Z",
+  "at": "2026-12-29T23:17:42Z",
   "s": {
    "T-14643": [
     "mergetest",
@@ -446,7 +433,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T23:14:54Z",
+  "at": "2026-12-29T23:17:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -455,7 +442,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 13
+    "parked": 14
    },
    "m": {
     "checking": null,
@@ -464,7 +451,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 406
+    "parked": 256
    },
    "cur": [],
    "ld": [
@@ -474,32 +461,35 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T23:14:33Z",
-    "ld": 1.69,
+    "at": "2026-12-29T23:17:44Z",
+    "ld": 9.0,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     25.6,
+     25.5,
      228.3
     ],
     "ss": [
-     467.7,
+     470.6,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone SE (3rd generation)"
+    ]
    },
    "macbook": {
-    "at": "2026-12-29T23:14:06Z",
-    "ld": 25.88,
+    "at": "2026-12-29T23:14:47Z",
+    "ld": 27.4,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     264.5,
+     263.9,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -530,15 +520,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T23:14:54+00:00"
+   "at": "2026-12-29T23:17:59+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T23:14:40+00:00"
+   "at": "2026-12-29T23:17:42+00:00"
   }
  },
  "fw": {
-  "at": 1798586057,
+  "at": 1798586182,
   "s": [
    [
     "main",
@@ -1042,12 +1032,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1180,
+   1182,
    1
   ]
  },
  "ck": {
-  "at": 1798586094,
+  "at": 1798586262,
   "n": 5,
   "j": [
    [
@@ -1064,18 +1054,12 @@
    ],
    [
     "T-14206",
-    0,
-    null,
-    1798585863
-   ],
-   [
-    "T-14643",
-    0,
-    null,
-    1798586058
+    2,
+    3,
+    1798586046
    ]
   ],
-  "wn": 2
+  "wn": 0
  },
  "operators": [
   {
@@ -1086,15 +1070,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-29T15:59:11-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-29T11:31:08-05:00"
   }
  ],
  "reply": {
@@ -1116,12 +1091,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 1,
-  "total": 4,
-  "at": "6:14 PM",
+  "lanes": 0,
+  "total": 3,
+  "at": "6:18 PM",
   "why": "",
-  "at_iso": "2026-12-29T23:14:00+00:00",
+  "at_iso": "2026-12-29T23:18:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:14 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:18 PM ET</p></section>"
  }
 }

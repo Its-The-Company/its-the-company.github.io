@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T04:21:04.307830+00:00",
+ "at": "2026-12-29T04:23:49.683117+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 21668,
+   "seconds": 21834,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 8848,
+   "seconds": 9013,
    "finished": null,
    "effort": "high"
   },
@@ -52,16 +52,7 @@
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 5704,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-14492 mend Open Page after its reading",
-   "model": "opus",
-   "started": "2026-12-29T03:39:13.601Z",
-   "seconds": 2510,
+   "seconds": 5869,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[build] T-14036 words and new Gallery page",
    "model": "opus",
    "started": "2026-12-29T04:10:24.290Z",
-   "seconds": 640,
+   "seconds": 805,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +70,21 @@
    "task": "[build] T-13225 last mends of study widgets",
    "model": "opus",
    "started": "2026-12-29T04:15:15.870Z",
-   "seconds": 348,
+   "seconds": 513,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Maren, Pernille",
+ "who": "Idris x3, Maren, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-14492 mend Open Page after its reading",
+   "model": "opus",
+   "started": "2026-12-29T03:39:13.601Z",
+   "seconds": null,
+   "finished": "2026-12-29T04:23:27.827000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-14474 icon looks on real icons",
@@ -109,14 +108,6 @@
    "started": "2026-12-29T03:59:20.204Z",
    "seconds": null,
    "finished": "2026-12-29T04:11:37.766000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14036 read the Add widget steps",
-   "model": "opus",
-   "started": "2026-12-29T03:59:28.122Z",
-   "seconds": null,
-   "finished": "2026-12-29T04:04:46.056000+00:00"
   }
  ],
  "queue": {
@@ -168,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-28T22:36:07.631611-05:00"
   },
-  "read_at": "2026-12-29T04:21:00+00:00",
+  "read_at": "2026-12-29T04:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -286,7 +277,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T23:21:00-05:00",
+  "at": "2026-12-28T23:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -385,16 +376,6 @@
     "at": "2026-12-29T02:45:59.922Z",
     "o": "c",
     "task": "T-14499"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Make Open Page and controls open Amper's screens",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T03:39:13.601Z",
-    "o": "c",
-    "task": "T-14492"
    },
    {
     "w": "Idris",
@@ -574,17 +555,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T04:21:04Z",
+  "at": "2026-12-29T04:23:49Z",
   "s": {
    "T-14019": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
+   "T-14474": [
+    "merging",
+    "Mac tests at the main gate",
+    1798518229683
+   ],
    "T-14498": [
     "merging",
     "Mac tests at the main gate",
-    1798517344307
+    1798517329683
    ],
    "T-9960": [
     "testing",
@@ -606,6 +592,7 @@
   },
   "nm": {
    "T-14019": "Put Dice's Roll button where it is drawn",
+   "T-14474": "Try the icon looks on real app icons",
    "T-14498": "Show every new picture and graph in reports",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13894": "Make every widget possible in the Builder",
@@ -613,11 +600,11 @@
   },
   "wk": {
    "T-14019": "Pernille",
+   "T-14474": "Maren",
    "T-14498": "Odalys",
    "T-9960": "Idris",
    "T-13894": "Idris",
    "T-13225": "Pernille",
-   "T-14474": "Maren",
    "T-14473": "Operator",
    "T-14465": "Pernille",
    "T-8763": "Idris",
@@ -632,7 +619,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T04:21:04Z",
+  "at": "2026-12-29T04:23:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -650,7 +637,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4411
+    "parked": 4414
    },
    "cur": [],
    "ld": [
@@ -660,12 +647,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T04:20:37Z",
-    "ld": 4.96,
+    "at": "2026-12-29T04:23:54Z",
+    "ld": 4.51,
     "c": 8,
     "sb": 2,
     "dk": [
-     13.4,
+     13.3,
      228.3
     ],
     "ss": [
@@ -719,15 +706,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T04:21:04+00:00"
+   "at": "2026-12-29T04:23:49+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T04:21:04+00:00"
+   "at": "2026-12-29T04:23:49+00:00"
   }
  },
  "fw": {
-  "at": 1798517943,
+  "at": 1798518203,
   "s": [
    [
     "main",
@@ -1321,13 +1308,13 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   45,
+   49,
    1
   ],
   "mn": 76
  },
  "ck": {
-  "at": 1798518064,
+  "at": 1798518229,
   "n": 5,
   "j": [
    [
@@ -1435,13 +1422,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 6,
-  "total": 12,
-  "at": "11:21 PM",
+  "total": 11,
+  "at": "11:24 PM",
   "why": "",
-  "at_iso": "2026-12-29T04:21:00+00:00",
+  "at_iso": "2026-12-29T04:24:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:24 PM ET</p></section>"
  }
 }

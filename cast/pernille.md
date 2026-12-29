@@ -38,10 +38,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14036 the Add sheet names the settings — read 12-28 at 2f27620042, FIT, recorded; next: the merge, then ShowcaseGet's line.
+- T-14492 Open Page and a control open Amper — read again 12-28 at e8221d4094, FIT, recorded; next: the first Xcode compile, the seen proof, the merge.
 - T-14395 "Your launcher" read — 12-28 at d4c36c2203, FIT for main, not yet for testers; next: the page's words, taps on a phone.
 - T-14206 functions as cards in a Data list — read 12-28 at 113d3e7b7f, not fit yet; next: Idris's mend, a short second read, the record.
 - T-12045 one-size settings renamed and shared — mended 12-28, 09d1a07283; next: a short second read, T-13225 on main, one old test out, the merge.
-- T-13225 real data in the study's widgets — batch 2 mended and seen 12-28, c73599a493, 19 of 25 read something real; next: a short second read, the merge.
+- T-13225 real data in the study's widgets — batch 2 mended again 12-28, 99b52cab6b, Maren's musts in; next: a short read, the merge, pictures of the new words.
 - T-12845 matplotlib for iPhone, the try — 12-28, no build, 17 to 33 hours (estimate); next: the Investors' answer.
 - T-14360 iOS asked after the lock — read 12-28 at 2a5afd305b, FIT, recorded; next: the merge (first to compile the join), an iPhone.
 - T-14135 an Image's picture from the data — joined with maps 12-28, 2d7061e833; next: a second read, Maren's look, the merge, an iPhone.

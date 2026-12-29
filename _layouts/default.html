@@ -751,12 +751,18 @@ summary.cv-sec{display:list-item;cursor:pointer;min-height:44px}
 .tag.ny-tag-decide{background:var(--accent);color:var(--accent-ink);border-color:transparent;font-weight:700}
 .tag.ny-tag-ask{background:var(--amber-bg);color:var(--amber-fg);border-color:transparent}
 .ny-count{font-size:var(--fs-2);background:var(--soft-2);border-radius:var(--r-pill);padding:0 var(--s2);vertical-align:middle}.ny-more{margin-top:var(--s3)}
-/* Report evidence images (friesevan, #41 c6442141233, 2026-10-27): screenshots up to 4,976 px wide drew at full size.
-   A paragraph of images is a wrapping row of thumbnails; app.js links each to the full-size file. */
+/* Report pictures (friesevan, #41 c6442141233 and #688 c8171696809): image lines in a row are cards that wrap, each with
+   its caption, opening full size (pages.thumbs). Upright pictures go three across, two on a phone. A wide one
+   fills the place of two, or half a row where all are wide, and the whole row on a phone; a later card fills a gap (dense). */
 .report-main img{max-width:100%;height:auto}
-.report-main p:has(>img,>a.thumb){display:flex;flex-wrap:wrap;gap:var(--s2);align-items:flex-start;max-width:none}
-.report-main p>img,.report-main p>a.thumb>img{display:block;max-height:180px;width:auto;border:1px solid var(--line);border-radius:var(--r-s);background:var(--soft)}
-.report-main p>a.thumb{display:block;cursor:zoom-in}.report-main p>a.thumb:hover>img{border-color:var(--accent)}
+.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:dense;gap:var(--s4) var(--s3);align-items:start;max-width:760px;margin:var(--s4) 0}
+.shot{grid-column:span 2;margin:0;min-width:0}.shot.wide{grid-column:span 4}
+@media (min-width:641px){.shots:not(:has(>.shot:not(.wide)))>.shot{grid-column:span 3}.shots>.shot.wide:only-child{grid-column:1/-1}}
+.shot .thumb{display:block;cursor:zoom-in;border-radius:var(--r-s)}
+.shot img{display:block;width:100%;max-height:560px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:var(--r-s);background:var(--soft)}
+.shot .thumb:hover img{border-color:var(--accent)}
+.shot figcaption{margin-top:var(--s1);font-size:var(--fs-0);line-height:1.4;color:var(--muted);overflow-wrap:break-word}
+@media (max-width:640px){.shot{grid-column:span 3}.shot.wide{grid-column:1/-1}}
 /* T-0640: the Chat page scrolls as a page. Nothing here traps a wheel or touch scroll; the dock's own scrollers hand over at their ends. */
 html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
 .cv-jump[hidden]{display:none}

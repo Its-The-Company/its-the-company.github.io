@@ -45,25 +45,27 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
 - 12-26 T-13572 front to Stage. Lesson: read each caption against its picture
 - 12-26 T-13573 how a maker publishes (copy). Lesson: hold a screen against the agreed words and decisions.md too
-- 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
-- 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
+- 12-26 T-13574 pages, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
+- 12-27 Builder on one page. Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
 - 12-27 T-8083 signed. Lesson: before silencing a sign, list who else speaks by it; check a picture shows its name
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
 - 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today
-- 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
+- 12-27 T-13208 thirty looks. Lesson: a cut letter may be the drawing tool's
 - 12-28 T-14140 map read twice (copy). Lesson: measure a default color in every theme; draw the better version before asking for it
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
-- 12-28 T-12928 whole widget's rows read, one must. Lesson: for a way-back button, check in the code where it goes back to before naming it
+- 12-28 T-12928 whole widget's rows. Lesson: check in the code where a way-back button goes before naming it
 - 12-28 T-14114 QR card's lines kept. Lesson: before rewording for sameness, count it against the test's limit
 - 12-28 T-14353 three lines, 163895fc48 (copy). Lesson: say it with the word on the button (New chat), not the code's (session)
-- 12-28 T-14366 Bluetooth device drawn, card ready, 17e409e12a (copy). Lesson: mark every place an untried check could change, not only the first
+- 12-28 T-14366 Bluetooth device drawn, 17e409e12a. Lesson: mark every place an untried check could change
 - 12-28 T-14367 last ten Pages, 62 not 64 (copy). Lesson: read Apple's license too, not only its rules
 - 12-28 T-14433 icon pack sharing drawn. Lesson: before naming who catches a miss, check that they exist in 1.0
 - 12-28 T-14465 thirteen pairs judged. Lesson: a pair is fair only if both sides draw the same design; check a chart's hour names against its bars
 - 12-28 T-14438 icons restyled in code. Lesson: show my first pick on the hard cases too
 - 12-28 T-14395 launcher's words. Lesson: try a step's sentence on every button and size that can show it
 - 12-28 T-14484 Python layer's settings, plan (copy). Lesson: read the working copy's log before writing "nobody is on it"
+- 12-28 T-14499 Chat tables, pictures (copy). Lesson: try a click in a real browser; a stub said yes
+- 12-28 T-14036, T-13225, T-14206 words read. Lesson: try a failure's sentence on every error sent to it
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T12:01:47.476997+00:00",
+ "at": "2026-12-29T12:04:59.345737+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 12414,
+   "seconds": 12606,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14609 run a function before refusing it",
    "model": "opus",
    "started": "2026-12-29T11:38:14.415Z",
-   "seconds": 1413,
+   "seconds": 1604,
    "finished": null
   },
   {
@@ -51,7 +51,7 @@
    "task": "[review] T-14346 second reading, mends only",
    "model": "opus",
    "started": "2026-12-29T11:58:08.888Z",
-   "seconds": 218,
+   "seconds": 410,
    "finished": null,
    "effort": "high"
   }
@@ -94,7 +94,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 710,
+  "runnable_count": 709,
   "blocked_count": 21
  },
  "meter": {
@@ -140,7 +140,7 @@
    "of": 3,
    "read_at": "2026-12-29T06:18:28.610857-05:00"
   },
-  "read_at": "2026-12-29T12:02:00+00:00",
+  "read_at": "2026-12-29T12:05:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -236,7 +236,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T07:02:00-05:00",
+  "at": "2026-12-29T07:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -400,6 +400,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Main's full test run has a result again (bf71a8685: red).",
+    "at": "2026-12-29T07:04:00-05:00"
+   },
+   {
     "w": "Pernille+maren",
     "t": "We know when Claude should use built-in layers and when Python: both work equally often, Python...",
     "at": "2026-12-29T06:26:00-05:00"
@@ -408,15 +413,10 @@
     "w": "Odalys",
     "t": "Work finished on Jeremy's laptop shows up on its issue by itself, and the Investors' answers...",
     "at": "2026-12-29T06:21:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The sessions list on the home page now shows only what each account is really working on, and...",
-    "at": "2026-12-29T05:53:00-05:00"
    }
   ],
   "count": {
-   "next": 710,
+   "next": 709,
    "wait": 0,
    "blocked": 21,
    "you": 13
@@ -490,9 +490,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T12:01:47Z",
+  "at": "2026-12-29T12:04:59Z",
   "s": {
-   "T-12106": [
+   "T-14570": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -500,17 +500,12 @@
    "T-14542": [
     "merging",
     "Mac tests at the main gate",
-    1798543067476
-   ],
-   "T-14570": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    1798543079345
    ],
    "T-13101": [
     "testq",
     "1st for a Simulator",
-    1798545347476
+    1798545299345
    ],
    "T-12839": [
     "merged",
@@ -532,18 +527,16 @@
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check",
-   "T-14542": "Find why each change needs more test runs",
    "T-14570": "Send Build 26 to internal TestFlight",
+   "T-14542": "Find why each change needs more test runs",
    "T-13101": "Plain names for data fields in the Builder's menus",
    "T-12839": "Phone check looks at its own widget only",
    "T-13638": "Switch on testing waiting app changes in groups",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-12106": "Odalys",
-   "T-14542": "Pernille",
    "T-14570": "Idris",
+   "T-14542": "Pernille",
    "T-13101": "Idris",
    "T-12839": "Idris",
    "T-13638": "Pernille",
@@ -563,7 +556,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T12:01:47Z",
+  "at": "2026-12-29T12:04:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -581,7 +574,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4872
+    "parked": 4875
    },
    "cur": [],
    "ld": [
@@ -591,8 +584,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T12:01:02Z",
-    "ld": 3.43,
+    "at": "2026-12-29T12:05:05Z",
+    "ld": 3.86,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -608,17 +601,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T11:54:42Z",
-    "ld": 5.45,
+    "at": "2026-12-29T12:03:37Z",
+    "ld": 11.79,
     "c": 12,
     "sb": 2,
     "dk": [
-     277.7,
+     279.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -649,15 +642,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T12:01:47+00:00"
+   "at": "2026-12-29T12:04:59+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T12:01:47+00:00"
+   "at": "2026-12-29T12:04:59+00:00"
   }
  },
  "fw": {
-  "at": 1798545595,
+  "at": 1798545874,
   "s": [
    [
     "main",
@@ -892,15 +885,6 @@
    ],
    [
     "a",
-    "T-14604/Operator",
-    "building",
-    1798545510,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-14561/Operator",
     "building",
     1798537083,
@@ -1120,12 +1104,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   506,
+   511,
    1
   ]
  },
  "ck": {
-  "at": 1798545707,
+  "at": 1798545899,
   "n": 5,
   "j": [
    [
@@ -1144,7 +1128,7 @@
     "T-14570",
     1,
     null,
-    1798543592
+    1798543542
    ]
   ],
   "wn": 0
@@ -1218,10 +1202,10 @@
   "main": 3,
   "lanes": 5,
   "total": 8,
-  "at": "7:02 AM",
+  "at": "7:05 AM",
   "why": "",
-  "at_iso": "2026-12-29T12:02:00+00:00",
+  "at_iso": "2026-12-29T12:05:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:02 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:05 AM ET</p></section>"
  }
 }

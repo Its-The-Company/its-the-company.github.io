@@ -38,12 +38,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-12839 the phone check read — 12-29 at 9f49889a65, NOT FIT; next: Idris's mend, a short second read.
+- T-14346 say each thing once — 12-29, 74e07685e5; next: the page after T-9934, a second read, the merge.
 - T-14545 built-in layers or Python, round two — 12-29, the kit works, four requests tried; next: the word on the rest.
 - T-14542 why merges fell — 12-29, a peak of helpers ended; documents rule mended; next: a short second read, the merge.
 - T-14036 the Add sheet names the settings — read again 12-29 at cdb3bed537, FIT, recorded; next: the merge, a look at the new Gallery's sheet.
-- T-14492 Open Page and a control open Amper — read again 12-28 at e8221d4094, FIT, recorded; next: the first Xcode compile, the seen proof, the merge.
+- T-14492 Open Page and a control open Amper — 12-28 at e8221d4094, FIT, recorded; next: first compile, seen proof, merge.
 - T-14395 "Your launcher" read — 12-28 at d4c36c2203, FIT for main, not yet for testers; next: the page's words, taps on a phone.
-- T-14206 functions as cards in a Data list — read 12-28 at 113d3e7b7f, not fit yet; next: Idris's mend, a short second read, the record.
+- T-14206 functions as cards in a Data list — 12-29 at 3e931d4d0f, FIT, recorded; next: the merge, three Lows.
 - T-12045 one-size settings renamed and shared — mended 12-28, 09d1a07283; next: a short second read, T-13225 on main, one old test out, the merge.
 - T-13225 real data in the study's widgets — batch 2 mended again 12-28, 99b52cab6b, Maren's musts in; next: a short read, the merge, pictures of the new words.
 - T-12845 matplotlib for iPhone, the try — 12-28, no build, 17 to 33 hours (estimate); next: the Investors' answer.

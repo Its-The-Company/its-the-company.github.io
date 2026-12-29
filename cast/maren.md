@@ -38,10 +38,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-25 T-13135 thirty looks. Lesson: check a drawn chart against its numbers; before "no task", read the task's board notes too
-- 12-25 T-10509 report on three <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> tests. Lesson: count what the tool charges for before blaming the app
-- 12-26 Home drawn, card ready (coord/home-drawings). Lesson: look at a sheet at the width it's shown
-- 12-25 T-12237 project row's three problem lines. Lesson: check in the code that what a draft says can still happen
 - 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
 - 12-26 T-13572 front to Stage. Lesson: read each caption against its picture
 - 12-26 T-13573 how a maker publishes (copy). Lesson: hold a screen against the agreed words and decisions.md too
@@ -67,6 +63,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14499 Chat tables, pictures (copy). Lesson: try a click in a real browser; a stub said yes
 - 12-28 T-14036, T-13225, T-14206 words read. Lesson: try a failure's sentence on every error sent to it
 - 12-29 T-9960 launcher test page, cb9d71fea2 (copy). Lesson: check that a try I ask of a person can be done as written
+- 12-29 T-13713 site wording ask, follow-up T-14587. Lesson: read the live page; lines nobody asked about can be out of date too
+- 12-29 T-13214 and five more looks (copy). Lesson: count a run's pictures against the cap of 120 before asking for it
 {% endraw %}
 
 

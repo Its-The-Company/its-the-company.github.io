@@ -38,8 +38,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-26 HOME-1, HOME-2 words. Lesson: when a thing can be gone, read the default row too, not only the chosen one
-- 12-26 T-13572 front to Stage. Lesson: read each caption against its picture
 - 12-26 T-13573 how a maker publishes (copy). Lesson: hold a screen against the agreed words and decisions.md too
 - 12-26 T-13574 pages, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
 - 12-27 Builder on one page. Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
@@ -68,6 +66,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-29 T-14545. Lesson: after a memory cut, copy noted scores by program
 - 12-29 T-14639 92 cards. Lesson: check a layout takes drawings before naming it
 - 12-29 T-14642 own cards (copy). Lesson: a check can write files; read git status after
+- 12-29 T-14664 one place for the AI (copy). Lesson: read the code for what the keyboard hides before promising "stays in view"
 {% endraw %}
 
 

@@ -37,6 +37,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13112 the way back to the setting — read 12-29 at 59f150c968, FIT, recorded; next: Maren's words, the merge.
+- T-14726 premades fit every iPhone — 12-29, Doubles mended, a test lists the rest; next: Simulator look, the merge.
 - T-14609 the study's four faults — joined with main 12-29, 92e7aa716f, its app run green before that; next: a read of the join, the merge.
 - T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
 - T-13207 seven looks mended — 12-29, f3c5c4b226; next: the other host tests, the picture run, Maren's look.

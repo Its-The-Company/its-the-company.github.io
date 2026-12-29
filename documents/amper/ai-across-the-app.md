@@ -2,7 +2,7 @@
 layout: "default"
 title: "How the AI works across the app (T-12669)"
 section: "documents"
-description: "The one rule for Undo and Build. A change to a piece you have happens at once, with Undo (Evan&#x27;s ruling of 12-05). Pieces that are added to a layout are shown first and wait for Build (Evan&#x27;s yes on #524, question 9)\u2026"
+description: "Amended 2026-12-29 (T-14664): one place for the AI, the rule for its button and its chat on every screen, and how to ask from a chosen layer. Evan asked for it on #688) at 10:25 AM ET. None of that part is built except\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/ai-across-the-app.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/ai-across-the-app.md</code></span></div><h1>How the AI works across the app (T-12669)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
@@ -14,8 +14,12 @@ description: "The one rule for Undo and Build. A change to a piece you have happ
 Maren, 2026-12-24, with Idris (the code and the screens), Pernille (what Claude is told, and what went wrong) and Wrenna
 (other apps). Evan asked for this on #633) at 12:12 PM and
 12:18 AM ET, and answered our two questions at 8:47 AM; his answers are in the plan now, and in his words
-[at the end](#what-the-investors-decided). **Nothing here is built. It is a plan and drawings.** "Guess" marks what nobody has
-tried or measured.
+[at the end](#what-the-investors-decided). This began as a plan with nothing built; some steps have
+been built since, and `documents/app/ai-edit.md` says which. "Guess" marks what nobody has tried or measured.
+
+**Amended 2026-12-29 (T-14664):** [one place for the AI](#one-place-for-the-ai-t-14664), the rule for its button and its chat on
+every screen, and how to ask from a chosen layer. Evan asked for it on
+#688) at 10:25 AM ET. None of that part is built except where it says so.
 
 ## The answer in ten lines
 
@@ -44,7 +48,7 @@ Read in the code on 12-24. Not watched in the running app.
 | **The app's chat** (Projects, Gallery, Settings) | Make, rename and file projects; search the Gallery; change a setting, after asking | It can't make or change a widget. It says to open the project and ask again there: about 8 taps, and you type it twice. No + for pictures |
 | **A project's chat** (its page, the Builder, a Page, the code editor) | Change that project's files at once, with Undo; take pictures and files | It sees no other project and no Gallery. Pictures come from Files, not Photos |
 | **Settings, "Edit with AI (your own key)"** | A third, older form for one project | Not saved. It never shows Claude's questions |
-| **A layout** | Nothing | A chat is written on a branch (T-8659) and not merged |
+| **A layout** | Nothing on 12-24. Since then its chat opens under the page (T-12698) | A chat was written on a branch (T-8659) |
 | **An icon set** | Nothing | Icon sets aren't built. The plan has six shapes, and none is a flower |
 
 </div>
@@ -58,6 +62,135 @@ Four things matter most for this plan:
 - **It can't open most Gallery designs.** 11 of our 18 are over its limit of 32 KB a file.
 - **An empty chat is a white page.** No screen says where a key comes from, or what a request cost in money.
 
+## One place for the AI (T-14664)
+
+> **Tap the sparkles at the top right, and the same chat opens: under your work on iPhone, beside it on iPad.**
+
+
+
+This is how a widget in the Builder works today, taken to every other screen. It adds no screen. It takes away the full-screen
+chat, the iPad's chat window in the middle, the wand, and a second way in from the editor's More menu.
+
+### The details
+
+- **The button.** The sparkles are the first of the buttons at the top right: left of +, More, Run or Done. They are outlined
+  while the chat is closed and filled while it is open. Tapping them again closes the chat.
+- **iPhone.** The chat takes about the lower half. Your screen stays above it and still works. The handle gives either one
+  more room. The tabs at the bottom go while the chat is open.
+- **iPad.** The chat takes the right side. The tabs at the top and the button don't move. In a window under 760 points wide, the
+  width at which the Builder goes to one column today, the chat opens under your work, as on an iPhone.
+- **One top line in every chat.** Left: the way back ("Layers" or "Code" in the Builder, "Close" elsewhere). Middle: "Edit with AI"
+  and what the chat is about. Right: the list of chats, and More.
+- **Offers inside a feature may stay** (Fix with AI, Make one with AI, Describe Your Home Screen, Ask Edit with AI) if they open that
+  same chat, in that same place, with your words or the subject filled in. Nothing is sent until you tap Send.
+- **One symbol.** The sparkles mean the AI and nothing else does. The row for your key in Settings gets a key.
+- **One exception: a Page or a game shown full screen has no button,** because you are using it and it needs the whole screen.
+  Done takes you back to a screen that has the sparkles.
+- Sheets, history, sharing and a run's page need no sparkles of their own. The rule says where the AI is when a screen has it.
+
+### Every place today
+
+Read in the code at `1f548383c3`, 2026-12-29; paths are under `pywidget/ios/App/`. Not watched in the running app. **Of 15
+places, 1 keeps the rule and 14 break it.** Three of the 14 (6, 8 and 15) are already right on iPhone and wrong only on iPad.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Every place today, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
+
+| | Place | In the code | Where the button is, and what it opens | Verdict |
+|---|---|---|---|---|
+| 1 | Projects | `Projects/ProjectsView.swift:104`, `:134` | Sparkles, left of + and More. A full sheet | Breaks: the sheet |
+| 2 | A project's page | `Projects/ProjectsView.swift:986`, `:1038` | Sparkles, left of More. A sheet | Breaks: the sheet |
+| 3 | Gallery | `Projects/AppShell.swift:421`, `Gallery/GalleryView.swift:488` | Sparkles alone. A sheet | Breaks: the sheet |
+| 4 | Settings | `Projects/AppShell.swift:429` | Sparkles alone. A sheet | Breaks: the sheet |
+| 5 | Layouts | `Layouts/LayoutsTab.swift:450`, `:400` | Sparkles, left of +. A sheet | Breaks: the sheet |
+| 6 | One layout | `Layouts/HomeScreenRow.swift:391`, `Layouts/LayoutEditorView.swift:145` | Sparkles. The chat opens under the page | Right on iPhone. On iPad it is under, not beside; its top line differs |
+| 7 | The Builder, a widget | `Builder/BuilderScreen.swift:1719`, `AIEdit/AIEditOverBuilder.swift` | Sparkles. Under the widget, or at the right on iPad | **Keeps it.** A widget the Builder isn't editing still has its chat below on iPad |
+| 8 | The Builder, a Page or a script | `Builder/BuilderScriptPart.swift:493`, `:395` | Sparkles. The chat opens under the drawing | Right on iPhone. Under on iPad too |
+| 9 | The code editor | `PyWidgetApp.swift:2951`, `:2970`, `:3004` | Sparkles after Run and Clear, and a wand row in More. A sheet | Breaks: order, second way in, wand, sheet |
+| 10 | A Page, full screen | `Pages/ProjectPage.swift:399`, `:417` | A wand beside Done. A sheet | Breaks: the button goes (the exception) |
+| 11 | Fix with AI on a project's page | `Projects/ProjectSetup.swift:586` | Beside the error. A sheet, words filled in | Breaks: the sheet |
+| 12 | Fix with AI on a run's page | `WidgetActivityView.swift:760` | Beside the error. A sheet; from the Builder, already in its panel | Breaks: the sheet |
+| 13 | Make one with AI, in a Gallery search that finds nothing | `Gallery/GalleryFront.swift:292`, `Gallery/GalleryView.swift:946` | Under the words. A sheet, words filled in | Breaks: the sheet |
+| 14 | The new Gallery front, in test builds | `Gallery/Showcase/ShowcaseSentenceAnswer.swift:138`, `Gallery/Showcase/ShowcaseTab.swift:89` | An offer in the search's answer opens a sheet. No sparkles on the front | Breaks: no button, and the sheet |
+| 15 | Describe Your Home Screen, on an empty layout | `Layouts/LayoutEditorView.swift:185` | A big button. The chat opens under the page | As 6 |
+
+</div>
+
+
+The wand is also in Settings on "Edit with AI: Key and Model" (`AIEdit/AIEditAccess.swift:106`) and on the screen for buying
+(`Store/ProPaywallView.swift:673`). Neither opens the chat, so they aren't counted.
+
+
+
+### Every planned place
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Every planned place, scrolls sideways" style="--tw:937px" markdown="1">
+
+| Planned | Where it is drawn | Verdict |
+|---|---|---|
+| Your own Gallery card | [`own-cards/README.md`](own-cards-readme.html) (T-14642) | Keeps it: the Builder's sparkles, with "Gallery Card" named in the message |
+| A Python layer's settings | `python-layer-settings/` and [its plan](../company/python-layer-settings.html) (T-14484) | "Change with AI…" becomes the row "Ask Edit with AI…". "Ask AI for Settings…" and "Fix with AI…" stay as offers, with sparkles and no Pro tag |
+| Changing a function | [python-switch.md](python-switch.html) | The same: right as offers if they open this chat with the function named. The wand and the Pro tag go |
+| Themes for a screen | [screen-themes.md](screen-themes.html) | "Make with AI" opens the layout's chat with words filled in |
+| Steering a look | [steer-a-look.md](steer-a-look.html) | Keeps it: no button of its own |
+| Icons | [icon-sets.md](icon-sets.html) | Keeps it: the chat of the project |
+| Change with AI after Get in the Gallery | question 1 below (T-12695) | Keeps it: an offer that opens the copy's chat |
+| The other layout steps | the table of steps below | Keep it: all in the layout's chat |
+
+</div>
+
+
+"Pro" is never drawn beside any of these (an Investor, 12-16).
+
+### Asking from a layer
+
+The Builder keeps the simple settings, and what is complicated goes to Python or to Edit with AI (Evan and Jeremy, #688). So
+the way from a layer to the chat matters most. Today the chat is told only which widget's file is open (`Builder/BuilderScreen.swift:520`), so
+a person has to describe the layer in words.
+
+
+
+- **What you have chosen goes along.** With a layer chosen, the chat's message box names it: "Text: Water today". The × takes it out, and
+  you ask about the whole widget. Tapping another layer above puts that one in. The message you sent keeps the name above it.
+- **Every layer's settings have the row "Ask Edit with AI…",** just above Advanced Options, a Python layer's too. The sparkles
+  at the top do the same with a layer chosen. The row is there because that is where people look when no setting fits.
+- **A button's list of actions has the same row,** "For anything that isn't in this list". It takes the place of the sentence that shows
+  `def name(state, args)` when a project has no functions (`Builder/BuilderButtonFunctions.swift`, shown by `Builder/BuilderPalette.swift:382` and
+  `Builder/BuilderControl.swift:430`). When a project has functions, they are listed first and the row is last. A tap closes the list
+  and opens the chat with "When this is tapped, " begun.
+- **When layers aren't enough,** Claude says why in a sentence and offers one Python layer, with Add and Not Now. Today it isn't allowed
+  to and stops. That change is T-13680 and T-14430; only its place in the chat is drawn here.
+
+**Not built:** the name in the message, both rows, and Claude's Python layer. **Built:** the chat's place in the Builder.
+On a small iPhone the row's room comes from the plan for a shorter layer page, so whether both fit without scrolling is a guess.
+
+### Screen by screen
+
+Each has a dark twin (`…-dark.png`). Made by `ai-across-the-app/one-place/shoot.py` from `sheets.js`, `place.js` and `place.css`; every
+picture is drawn in code.
+
+
+
+
+
+
+
+
+
+
+
+### What it replaces, and what nobody has tried
+
+- **It replaces two drawings the Investors approved on December 11:** the app's chat as a full sheet (frame 12 of
+  [builder-code-and-parts.md](builder-code-and-parts.html)) and the iPad's window with the list of chats beside the chat (frame 23). The list of chats
+  stays, behind its button. The post on #688 asks if that is all right.
+- **Opening something from the app's chat.** A project the chat makes opens above it, and the chat becomes that project's own, as it does
+  today inside the sheet. If you open a project from the list yourself, the app's chat closes and is kept.
+- **The keyboard on an iPhone, not tried by the rule.** In the Builder today the widget folds to one line while the keys are up, and comes back when they
+  go (`AIEdit/AIEditOverBuilder.swift:269`). On the other screens only a little would stay in view. The first build tries this on a small iPhone before
+  any other screen follows. The frames that show words being typed are drawn without the keyboard, except frame 4 of `code-light.png`.
+
 ## How it all connects
 
 
@@ -69,7 +202,7 @@ back the last change, yours or the AI's; Undo All in the chat takes back everyth
 **Every way a request can start**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: How it all connects, scrolls sideways" style="--tw:640px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: How it all connects, scrolls sideways" style="--tw:640px" markdown="1">
 
 | You start from | What happens |
 |---|---|
@@ -124,7 +257,7 @@ Current, the big button of frame 8 is Make Current. The drawings leave out the p
 ### 1. Several new widgets from one prompt
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 1. Several new widgets from one prompt, scrolls sideways" style="--tw:865px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 1. Several new widgets from one prompt, scrolls sideways" style="--tw:865px" markdown="1">
 
 | Question | Options and what each costs | Pick |
 |---|---|---|
@@ -152,7 +285,7 @@ Current, the big button of frame 8 is Make Current. The drawings leave out the p
 ### 2. Yours, the Gallery's or a new one
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2. Yours, the Gallery&#x27;s or a new one, scrolls sideways" data-n="3" style="--tw:662px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 2. Yours, the Gallery&#x27;s or a new one, scrolls sideways" data-n="3" style="--tw:662px" markdown="1">
 
 | Options | Cost | |
 |---|---|---|
@@ -178,7 +311,7 @@ app with a clear pattern for "library or new", so this one is ours to test.
 ### 3. Icons
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 3. Icons, scrolls sideways" data-n="3" style="--tw:692px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 3. Icons, scrolls sideways" data-n="3" style="--tw:692px" markdown="1">
 
 | Options | Cost | |
 |---|---|---|
@@ -203,7 +336,7 @@ app with a clear pattern for "library or new", so this one is ours to test.
 ### 4. The three kinds of chat
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 4. The three kinds of chat, scrolls sideways" data-n="3" style="--tw:692px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 4. The three kinds of chat, scrolls sideways" data-n="3" style="--tw:692px" markdown="1">
 
 | Options | Cost | |
 |---|---|---|
@@ -215,7 +348,7 @@ app with a clear pattern for "library or new", so this one is ours to test.
 
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 4. The three kinds of chat, scrolls sideways" style="--tw:741px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 4. The three kinds of chat, scrolls sideways" style="--tw:741px" markdown="1">
 
 | Chat | May change | Hands on |
 |---|---|---|
@@ -237,10 +370,11 @@ app with a clear pattern for "library or new", so this one is ours to test.
 
 ### 5. The AI button
 
-Always the same symbol, at the top right, left of +. The head of the chat says what it works on.
+Always the same symbol, at the top right, left of +. The head of the chat says what it works on. Where the chat opens on each screen, and
+what breaks that today, is in [One place for the AI](#one-place-for-the-ai-t-14664).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 5. The AI button, scrolls sideways" style="--tw:888px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 5. The AI button, scrolls sideways" style="--tw:888px" markdown="1">
 
 | Screen | What it opens | What an empty chat offers |
 |---|---|---|
@@ -273,7 +407,7 @@ never opens by itself. In Settings the older form goes, and its row opens the ke
 
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6. No key, or no idea what to type, scrolls sideways" style="--tw:846px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 6. No key, or no idea what to type, scrolls sideways" style="--tw:846px" markdown="1">
 
 | Question | Options and cost | Pick |
 |---|---|---|
@@ -290,7 +424,7 @@ Investors are thinking of moving themes into a setting in a widget's Setup. That
 **What it costs, at Anthropic's list prices.** All estimates:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 6. No key, or no idea what to type, scrolls sideways" style="--tw:590px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 6. No key, or no idea what to type, scrolls sideways" style="--tw:590px" markdown="1">
 
 | Request | Sonnet 5.5 | Opus 5.5 |
 |---|---|---|
@@ -313,7 +447,7 @@ ran on Opus 5.5; the Sonnet column is the same work at Sonnet's price. The other
 
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 7. From a Screen Time picture, scrolls sideways" data-n="3" style="--tw:641px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 7. From a Screen Time picture, scrolls sideways" data-n="3" style="--tw:641px" markdown="1">
 
 | Options | Cost | |
 |---|---|---|
@@ -338,7 +472,7 @@ clash with main, three of them the layout screen that step 2 of home-layouts-fin
 its screen part is made fresh on the new page.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 12: What this changes, scrolls sideways" style="--tw:640px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: What this changes, scrolls sideways" style="--tw:640px" markdown="1">
 
 | Line | Verdict |
 |---|---|
@@ -378,7 +512,7 @@ when this was written; T-12691 to T-12704 came after.
 (T-12351, and HL 1). The others share the chat's files, with each other and with work already open, so they go in one after another.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 13: The order to build in, scrolls sideways" data-n="1" style="--tw:508px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: The order to build in, scrolls sideways" data-n="1" style="--tw:508px" markdown="1">
 
 | Step | What | Line |
 |---|---|---|
@@ -404,7 +538,7 @@ when this was written; T-12691 to T-12704 came after.
 **These wait for others.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: The order to build in, scrolls sideways" data-n="1" style="--tw:814px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: The order to build in, scrolls sideways" data-n="1" style="--tw:814px" markdown="1">
 
 | Step | What | Line | Waits for |
 |---|---|---|---|

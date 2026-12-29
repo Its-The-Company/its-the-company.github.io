@@ -63,6 +63,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-28 T-14366 Bluetooth: read the SDK headers first; ask when the app learns what a rule needs.
 - 2026-12-28 T-14423 icon permission: read Apple's page early; say what each address is for; check the owner first.
 - 2026-12-29 T-14638 accounts read: look for a step behind each verb on a drawing; read the plan's "not checked" list first.
+- 2026-12-29 Report 129: a trim can turn a plan into a claim; reread for "is" against "will be".
 - 2026-12-28 T-14480 icon packs: search for how a story ended; one example isn't the rule; whose terms are these?
 {% endraw %}
 

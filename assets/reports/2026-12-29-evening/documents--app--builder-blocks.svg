@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="656" viewBox="0 0 960 656" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_blocks_svg.py (Pernille, T-6658, 2026-12-01). No generated image. -->
+<title id="t">The Builder's design file: one writer, one strict reading in two languages</title>
+<desc id="d">Left, the only way a design file is written: the Builder edit in Swift holds the design and sends it to a compile run; the compile run in Python makes the canonical bytes; ProjectStore writes those bytes, after reading them strictly, into blocks/today.blocks.json in one replace. Middle, the file. Right, the five gates every reading goes through, in order: the bytes (at most 256 KB, no byte order mark, UTF-8); nesting (at most 40 levels, counted before the parse); the parse (valid JSON, no key twice, no lone surrogate); the document (schema, version, catalog, output, no unknown field); the blocks (catalog names, unique ids, typed settings and styles, at most 400 blocks and 12 levels). A file that fails any gate is refused with one message naming the block. Python and Swift read it by the same gates and are held equal by one table of 128 documents. Below, the catalog: catalog.py, exported to catalog.json, bundled into the app for Swift, with a digest the Swift tests check. And the builder entry in pywidget.json: on, show_files, designs, files with each fingerprint, and pending; one the app can't read turns the Builder off and never refuses the project.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect width="960" height="656" fill="#ffffff"/>
+<text x="30" y="40" class="big">The Builder's design file: one writer, one strict reading</text>
+<text x="30" y="66" class="e">WRITTEN ONLY FROM A COMPILE RUN</text>
+<text x="470" y="66" class="e">READ BY FIVE GATES, IN PYTHON AND IN SWIFT, IN THIS ORDER</text>
+<rect x="30" y="96" width="240" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="122" class="h">Builder edit (Swift)</text>
+<text x="44" y="146" class="s">holds the design while you</text>
+<text x="44" y="164" class="s">edit; never writes the file</text>
+<line x1="150" y1="190" x2="150" y2="224" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="226" width="240" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="252" class="h">Compile run (Python)</text>
+<text x="44" y="276" class="s">pywidget_builder.encode: sorted</text>
+<text x="44" y="294" class="s">keys, 2-space indent, UTF-8</text>
+<line x1="150" y1="320" x2="150" y2="354" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="356" width="240" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="382" class="h">ProjectStore.writeDesign</text>
+<text x="44" y="406" class="s">takes only a run's bytes; reads</text>
+<text x="44" y="424" class="s">them strictly first; one replace</text>
+<rect x="300" y="356" width="140" height="92" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="370" y="386" class="m" text-anchor="middle">blocks/</text>
+<text x="370" y="404" class="m" text-anchor="middle">today.blocks.json</text>
+<text x="370" y="428" class="s" text-anchor="middle">data, never code</text>
+<line x1="272" y1="402" x2="298" y2="402" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="470" y="80" width="460" height="54" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="484" y="102" class="h">1  The bytes</text>
+<text x="484" y="122" class="s">256 KB at most; no byte order mark; UTF-8, decoded before any parse</text>
+<line x1="700" y1="135" x2="700" y2="141" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="470" y="142" width="460" height="54" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="484" y="164" class="h">2  Nesting</text>
+<text x="484" y="184" class="s">at most 40 levels of { and [, counted before the parse</text>
+<line x1="700" y1="197" x2="700" y2="203" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="470" y="204" width="460" height="54" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="484" y="226" class="h">3  The parse</text>
+<text x="484" y="246" class="s">valid JSON; no key twice in one object; no lone surrogate</text>
+<line x1="700" y1="259" x2="700" y2="265" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="470" y="266" width="460" height="54" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="484" y="288" class="h">4  The document</text>
+<text x="484" y="308" class="s">schema, version, catalog, output; no field it doesn't know</text>
+<line x1="700" y1="321" x2="700" y2="327" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="470" y="328" width="460" height="54" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="484" y="350" class="h">5  The blocks</text>
+<text x="484" y="370" class="s">catalog names, unique lower-case ids, typed settings and styles;</text>
+<text x="484" y="400" class="s">400 blocks, 12 levels; a refresh button sits in a corner</text>
+<path d="M442 402 H455 V107 H468" fill="none" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="470" y="426" class="g">Every gate passed: the design reads.</text>
+<text x="470" y="446" class="r">Any gate failed: refused, with one message naming the block</text>
+<text x="470" y="464" class="s">(“The block ‘Weather icon’ has a setting the Builder can't use.”).</text>
+<text x="30" y="492" class="e">SHARED BY BOTH READERS</text>
+<rect x="30" y="504" width="430" height="132" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="530" class="h">The catalog: one row per block</text>
+<text x="44" y="552" class="s">catalog.py (Python) → catalog.json, bundled for Swift;</text>
+<text x="44" y="569" class="s">a test fails when the export and the table differ,</text>
+<text x="44" y="586" class="s">and when the bundled copy's digest changes. Rows now:</text>
+<text x="44" y="603" class="s">Layers, Row, Column, Space, Divider, Text, Value,</text>
+<text x="44" y="620" class="s">Symbol, Gauge, Progress, Refresh button.</text>
+<rect x="490" y="504" width="440" height="132" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="504" y="530" class="h">pywidget.json “builder”</text>
+<text x="504" y="552" class="s">on, show_files, designs (a widget → its design file),</text>
+<text x="504" y="569" class="s">files (each Builder file's SHA-256; a view's compiler</text>
+<text x="504" y="586" class="s">and Python), pending (a save not yet finished).</text>
+<text x="504" y="603" class="s">One the app can't read turns the Builder off;</text>
+<text x="504" y="620" class="s">it never stops the project from opening.</text>
+</svg>

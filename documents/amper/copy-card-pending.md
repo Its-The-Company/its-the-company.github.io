@@ -64,14 +64,21 @@ File: `pywidget/widgets/premade/catalog.json` (`caption`, `uses`, `empty_line`);
 - **Fixed (T-1147):** the five uses lines read "while PyWidget is open", "in PyWidget", "gives PyWidget", "inside PyWidget"; catalog.json regenerated, host tests green on both interpreters. *T-4671:* until today this table still showed the five old lines with "the app"; it now shows catalog.json's text, read 2026-11-17, which is what s9.11 lists.
 - **Changed since (T-12387, 2026-12-23):** the table above is the wording as approved. The Uses lines of sun, steps, distance and github now say all their code reads and sends, in the same voice; today's words are in `draw_gallery.py` ABOUT and s9.11.
 
-## 2. Gallery, rest of s9.11: approved 2026-11-16, except six add steps
+## 2. Gallery, rest of s9.11: approved 2026-11-16, and its six add steps 2026-12-27
 
 File: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s9.11, `python3 pywidget/docs/design/ide/draw_gallery.py --strings` (60 ids today; 56 when this card was written). Screen: Gallery tiles, add sheet, detail sheet.
 
 - **Approved 2026-11-16 (47 ids, the 12 `about.*` rows of section 1 among them):** labels `title`, `mode.*`, `sec.*`, `chip.*`, `src`, `st.retry`, `st.sample`, `st.allow.*`, `st.settings`, `fam.*`, `d.done`, `d.what`, `d.uses`, `add.t`; sentences `cap.free` "Live preview on your data."; `st.loading` "Running preview…"; `st.failed` "The preview didn't run."; `st.perm.motion`, `st.perm.loc`; `st.off.loc`, `st.off.motion` (read "PyWidget", T-1147); `st.offline` "You're offline. This shows sample data."; `st.empty`; `st.closed` "Premades can't be added right now."; `add.foot` "iOS adds widgets from the Home Screen and Lock Screen; PyWidget can't place one."
 - Class W, not this card's: `pro:e.*` (5 ids), approved with the Pro screen (approved.md item 4).
 - Added since (T-11824), words settled by Maren 2026-12-26, both in the shape of `st.empty`: `st.nosteps` "This device can't count steps, so this shows sample data.", Steps' line on a device that can't count steps; `st.noask` "iOS didn't ask about Motion & Fitness, so this shows sample data.", Steps' line when iOS ended the ask with an error and no answer, beside `st.retry`.
-- Not cleared: `add.home1..3`, `add.lock1..3`. All six are held until the Investors approve them; see the end.
+- **Approved 2026-12-27:** `add.home1..3`, `add.lock1..3`, with the name "Your widget" in them. an Investor, 11:40 AM ET, on #462: "Approve new name and the steps, although we should also add steps for Settings that can be added in Edit Widget (should match those from Setup)" ((private) `log/rulings.md` 2026-12-27 11:40 AM). The words as they stand today are in `GalleryStrings` (`GalleryView.swift`).
+- Added since (T-14036), the steps he asked for, ours in the approved voice. The names in braces are the widget's own settings, read from its Setup and never typed here:
+  - `add.home4` "To change its settings, touch and hold the widget, then tap Edit Widget."
+  - `add.lock4` "To change its settings, touch and hold the Lock Screen, tap Customize, then tap the widget." Not seen on a screen yet: no widget in the Gallery has a Lock Screen size first, and the test's Lock Screen never opened Customize.
+  - `add.set` "Tap a Setting row, then choose. You can change {settings}."
+  - `add.type` "Tap a Setting row, then choose, or type in the search field and tap what appears. You can change {settings}." In place of `add.set` when one of the settings is a text, a time or a place.
+  - `add.setup` "To change {settings}, open the widget’s Setup in Amper."
+- Changed since (T-14036, Maren, 2026-12-28): the add sheet's title, `add.t` "Put {name} on the Home Screen", is gone, because iOS cut it. The title is `home`, "Put It on the Home Screen", the words of the button that opens the sheet, and over the Lock Screen's steps `add.t.lock`, "Put It on the Lock Screen", which has not been seen on a screen yet either.
 
 ## 3. Activity, s5.12: approved 2026-11-16 (sample 2)
 
@@ -359,7 +366,7 @@ The card's "Failing" tag keeps its own rule and stays while the last run failed,
 
 ## Held (not cleared, not breaking)
 
-- `add.home1`, `add.home2`, `add.home3`, `add.lock1`, `add.lock2`, `add.lock3` (Gallery add sheet). Ines ruled on 11-23 (ops/board_notes/T-5708.md) that the six count as the Home Screen setup walkthrough #141 did not approve, so they stay held until the Investors approve them (Commandment 4, creative identity). Request drafted, not yet posted: ops/requests/t5708-add-steps-card.md.
+- **Cleared 2026-12-27** (#462, section 2): `add.home1`, `add.home2`, `add.home3`, `add.lock1`, `add.lock2`, `add.lock3` (Gallery add sheet). What follows is how they stood until then. Ines ruled on 11-23 (ops/board_notes/T-5708.md) that the six count as the Home Screen setup walkthrough #141 did not approve, so they stay held until the Investors approve them (Commandment 4, creative identity). Request drafted, not yet posted: ops/requests/t5708-add-steps-card.md.
   Checked against iOS's own add flow on the iPhone 17e Simulator (T-5708, Maren, 12-03; screenshots in `ops/evidence/T-5708/`). What it showed: touch and hold an empty part of the Home Screen, and the top-left button, read by VoiceOver as Edit, is drawn as an icon; it opens Add Widget, Customize, Edit Wallpaper and Edit Pages. Search finds PyWidget, and its page opens on Python location widget (only the person's own widgets that use location, never a Gallery item), with Python widget a swipe away. A placed widget's touch and hold has Edit Widget, which opens a Widget row that lists the choices. On the Lock Screen, touch and hold shows Customize, which opens the Lock Screen editor directly, with no choice between Lock Screen and Home Screen; the empty widget area reads Add Widgets; PyWidget's page opens on Python location widget too; tapping the placed widget opens the same Widget row.
   Corrected inside the voice: `add.home1` "Touch and hold the Home Screen, tap Edit at the top left, then Add Widget." (was "..., tap Edit, then Add Widget."); `add.home2` "Search for PyWidget, swipe to Python widget, then tap Add Widget." (was "Search for PyWidget and add the widget.", which adds the location widget, where no Gallery item can be chosen); `add.lock2` "Tap Add Widgets, choose PyWidget, swipe to Python widget, then tap a size." (was "Tap the widget area and choose PyWidget."). `add.home3`, `add.lock1` and `add.lock3` match what iOS shows and are unchanged.
 - `home-setup.md`, all 55 ids (section 6).
@@ -374,7 +381,7 @@ Approved with the Pro screen on 2026-10-28 (item 4), so not cleared or blocked h
 2. Whether to send the voice once (section 1 and 3 as samples) rather than 200+ strings. *Done: #141, approved 2026-11-16.*
 3. Holding home-setup.md until the hand run. *Still held; #141 did not approve the walkthrough.*
 4. The "app" fixes in sections 1 and 2 before the card goes. *Done in T-1147.*
-5. *New (T-4671):* the three readings under "How the rule was read", the held add steps, and the approved Pro words above.
+5. *New (T-4671):* the three readings under "How the rule was read", the held add steps, and the approved Pro words above. *The add steps: answered by #462, approved 2026-12-27.*
 {% endraw %}
 
 </div>

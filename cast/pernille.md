@@ -38,7 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14036 the Add sheet names the settings — read 12-28 at 2f27620042, FIT, recorded; next: the merge, then ShowcaseGet's line.
+- T-14036 the Add sheet names the settings — read again 12-29 at cdb3bed537, FIT, recorded; next: the merge, a look at the new Gallery's sheet.
 - T-14492 Open Page and a control open Amper — read again 12-28 at e8221d4094, FIT, recorded; next: the first Xcode compile, the seen proof, the merge.
 - T-14395 "Your launcher" read — 12-28 at d4c36c2203, FIT for main, not yet for testers; next: the page's words, taps on a phone.
 - T-14206 functions as cards in a Data list — read 12-28 at 113d3e7b7f, not fit yet; next: Idris's mend, a short second read, the record.

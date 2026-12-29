@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T13:24:12.397154+00:00",
+ "at": "2026-12-29T13:26:28.148160+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,22 +34,30 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 17359,
+   "seconds": 17494,
    "finished": null,
    "effort": "high"
   },
+  {
+   "name": "pernille",
+   "task": "[build] T-14609 mend Idris's findings",
+   "model": "opus",
+   "started": "2026-12-29T13:26:00.337Z",
+   "seconds": 27,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-14609 and T-14346 second readings",
    "model": "opus",
    "started": "2026-12-29T13:12:07.519Z",
-   "seconds": 724,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T13:25:19.833000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14609 run a function before refusing it",
@@ -73,14 +81,6 @@
    "started": "2026-12-29T12:14:41.316Z",
    "seconds": null,
    "finished": "2026-12-29T12:19:14.561000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14346 second reading, mends only",
-   "model": "opus",
-   "started": "2026-12-29T11:58:08.888Z",
-   "seconds": null,
-   "finished": "2026-12-29T12:12:42.406000+00:00"
   }
  ],
  "queue": {
@@ -132,7 +132,7 @@
    "of": 3,
    "read_at": "2026-12-29T07:47:58.095356-05:00"
   },
-  "read_at": "2026-12-29T13:24:00+00:00",
+  "read_at": "2026-12-29T13:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -229,7 +229,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T08:24:00-05:00",
+  "at": "2026-12-29T08:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -256,11 +256,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-14609 mend Idris's findings",
+   "model": "opus",
+   "since": "2026-12-29T13:26:00.337Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
@@ -308,12 +309,12 @@
     "task": "T-12839"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Pernille",
+    "k": "build",
     "t": "Run a function once before refusing it",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-29T13:12:07.519Z",
+    "at": "2026-12-29T13:26:00.337Z",
     "o": "c",
     "task": "T-14609"
    }
@@ -474,12 +475,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T13:24:12Z",
+  "at": "2026-12-29T13:26:04Z",
   "s": {
    "T-14561": [
     "mergeq",
     "1st to merge",
-    1798549452397
+    1798549444061
    ],
    "T-14570": [
     "mergetest",
@@ -489,7 +490,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798547532397
+    1798547524061
    ],
    "T-12839": [
     "merged",
@@ -532,7 +533,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T13:24:12Z",
+  "at": "2026-12-29T13:26:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -545,12 +546,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 20,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2748
+    "parked": 2750
    },
    "cur": [],
    "ld": [
@@ -560,12 +561,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T13:23:38Z",
-    "ld": 3.79,
+    "at": "2026-12-29T13:26:11Z",
+    "ld": 3.32,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.0,
+     16.8,
      228.3
     ],
     "ss": [
@@ -616,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T13:24:12+00:00"
+   "at": "2026-12-29T13:26:28+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T13:24:12+00:00"
+   "at": "2026-12-29T13:26:04+00:00"
   }
  },
  "fw": {
-  "at": 1798550632,
+  "at": 1798550758,
   "s": [
    [
     "main",
@@ -1082,12 +1083,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   590,
+   592,
    1
   ]
  },
  "ck": {
-  "at": 1798550652,
+  "at": 1798550764,
   "n": 5,
   "j": [
    [
@@ -1171,10 +1172,10 @@
   "main": 2,
   "lanes": 4,
   "total": 6,
-  "at": "8:24 AM",
+  "at": "8:26 AM",
   "why": "",
-  "at_iso": "2026-12-29T13:24:00+00:00",
+  "at_iso": "2026-12-29T13:26:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:24 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:26 AM ET</p></section>"
  }
 }

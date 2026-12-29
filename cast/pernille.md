@@ -37,7 +37,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14609 the study's four faults — 12-29, 4d0f568e0e, three built; next: a second read, the MacBook run, the merge.
+- T-14609 the study's four faults — 12-29, 95ff75cde2, three built; next: a second read, the MacBook run, the merge.
 - T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
 - T-13207 seven looks mended — 12-29, f3c5c4b226; next: the other host tests, the picture run, Maren's look.
 - T-12839 the phone check read — third read 12-29 at 62918d12fd, FIT, recorded; next: the merge, the phone run.

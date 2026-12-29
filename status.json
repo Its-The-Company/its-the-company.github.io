@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-29T22:31:51.624187+00:00",
+ "at": "2026-12-29T22:34:58.987048+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-29T15:59:11-05:00",
+  "kind": "evening",
+  "started": "2026-12-29T17:32:13-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -18,68 +18,17 @@
  },
  "workers": [
   {
-   "name": "idris",
-   "task": "[test] T-13112 way back run",
+   "name": "wrenna",
+   "task": "[report] evening",
    "model": "opus",
-   "started": "2026-12-29T21:06:25.495Z",
-   "seconds": 5126,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14726 Doubles fits every iPhone",
-   "model": "opus",
-   "started": "2026-12-29T22:16:59.300Z",
-   "seconds": 892,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-14728 one frame for AI chats",
-   "model": "opus",
-   "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 658,
+   "started": "2026-12-29T22:32:32.756Z",
+   "seconds": 146,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Pernille",
- "recent": [
-  {
-   "name": "maren",
-   "task": "[design] T-14718 short Add list, simpler buttons",
-   "model": "opus",
-   "started": "2026-12-29T22:10:48.639Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:22:41.313000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-14664 one place for the AI",
-   "model": "opus",
-   "started": "2026-12-29T21:53:23.141Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:16:38.066000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[fix] T-14726 Doubles fits every iPhone",
-   "model": "opus",
-   "started": "2026-12-29T22:15:55.982Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:15:56.027Z"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] deep clean goes on",
-   "model": "opus",
-   "started": "2026-12-29T21:06:31.273Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:14:31.168000+00:00"
-  }
- ],
+ "who": "Wrenna",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -129,7 +78,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T22:31:00+00:00",
+  "read_at": "2026-12-29T22:35:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -179,7 +128,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T17:31:00-05:00",
+  "at": "2026-12-29T17:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -189,34 +138,29 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
-  "at": "2026-12-29T15:58:48.371090-05:00"
- },
+ "pool": null,
  "lanes": [
   {
-   "name": "Idris",
+   "name": "Wrenna",
    "state": "running",
-   "task": "[test] T-13112 way back run",
+   "task": "[report] evening",
    "model": "opus",
-   "since": "2026-12-29T21:06:25.495Z",
+   "since": "2026-12-29T22:32:32.756Z",
    "next": [],
    "effort": "high"
+  },
+  {
+   "name": "Idris",
+   "state": "next",
+   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-14726 Doubles fits every iPhone",
-   "model": "opus",
-   "since": "2026-12-29T22:16:59.300Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Wrenna",
    "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
    "model": null,
    "since": null,
    "next": []
@@ -249,37 +193,15 @@
  "tasks": {
   "run": [
    {
-    "w": "Idris",
-    "k": "test",
-    "t": "Make a Python function from a layer's setting",
+    "w": "Wrenna",
+    "k": "report",
+    "t": "Evening",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-29T21:06:25.495Z",
-    "o": "c",
-    "task": "T-13112"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Fit the Doubles game on smaller iPhones",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T22:16:59.300Z",
-    "o": "c",
-    "task": "T-14726"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Give every AI chat one shared frame",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T22:20:52.799Z",
-    "o": "c",
-    "task": "T-14728"
+    "at": "2026-12-29T22:32:32.756Z",
+    "o": "i"
    }
   ],
-  "src": "plan",
   "open": [
    {
     "k": "build",
@@ -367,25 +289,8 @@
    "you": 31
   },
   "fin": {
-   "n": 4,
-   "rows": [
-    [
-     "T-14664",
-     "Give the AI one place across..."
-    ],
-    [
-     "T-14718",
-     "Draw a short Add list and..."
-    ],
-    [
-     "T-14642",
-     "Draw how people design their..."
-    ],
-    [
-     "T-14638",
-     "Plan user accounts and the..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -427,7 +332,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T22:31:37Z",
+  "at": "2026-12-29T22:34:58Z",
   "s": {
    "T-13112": [
     "mergetest",
@@ -446,15 +351,11 @@
   },
   "wk": {
    "T-13112": "Idris",
-   "T-14570": "Idris",
-   "T-14664": "Maren",
-   "T-14718": "Maren",
-   "T-14642": "Maren",
-   "T-14638": "Ines"
+   "T-14570": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-29T22:31:37Z",
+  "at": "2026-12-29T22:34:58Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -472,7 +373,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 362
+    "parked": 366
    },
    "cur": [],
    "ld": [
@@ -482,12 +383,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T22:31:13Z",
-    "ld": 1.55,
+    "at": "2026-12-29T22:34:33Z",
+    "ld": 1.47,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.3,
+     23.8,
      228.3
     ],
     "ss": [
@@ -499,17 +400,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T22:29:31Z",
-    "ld": 22.54,
+    "at": "2026-12-29T22:33:05Z",
+    "ld": 13.59,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     264.5,
+     264.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -541,15 +441,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T22:31:51+00:00"
+   "at": "2026-12-29T22:34:58+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T22:31:37+00:00"
+   "at": "2026-12-29T22:34:58+00:00"
   }
  },
  "fw": {
-  "at": 1798583451,
+  "at": 1798583575,
   "s": [
    [
     "main",
@@ -712,15 +612,6 @@
    ],
    [
     "main",
-    "T-14718/Maren",
-    "merging",
-    1798583301,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-14726/Pernille",
     "building",
     1798582468,
@@ -749,7 +640,7 @@
   ],
   "mh": [
    1,
-   1798583419,
+   1798583490,
    0
   ],
   "pr": 1,
@@ -1053,12 +944,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1137,
+   1139,
    1
   ]
  },
  "ck": {
-  "at": 1798583497,
+  "at": 1798583698,
   "n": 5,
   "j": [
    [
@@ -1069,22 +960,25 @@
    ],
    [
     "T-14643",
+    2,
     0,
-    null,
-    1798583470
+    1798583494
+   ],
+   [
+    "T-14643",
+    2,
+    1,
+    1798583585
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-29T16:56:54-05:00"
+   "a": "Main",
+   "t": "Evening report",
+   "at": "2026-12-29T17:32:13-05:00"
   },
   {
    "w": "Operator",
@@ -1104,9 +998,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1114,13 +1006,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 1,
   "lanes": 1,
-  "total": 4,
-  "at": "5:31 PM",
+  "total": 2,
+  "at": "5:35 PM",
   "why": "",
-  "at_iso": "2026-12-29T22:31:00+00:00",
-  "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:31 PM ET</p></section>"
+  "at_iso": "2026-12-29T22:35:00+00:00",
+  "started": "5:32 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:32 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:35 PM ET</p></section>"
  }
 }

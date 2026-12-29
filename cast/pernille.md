@@ -33,21 +33,21 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open
 
-- Older entries (2026-10-25 8:12 PM to 2026-10-27 T-0391: bridge contract v1-v4, DSL v1, stdlib manifest, OPS-4/5, installer) are in archive.md; so are the reviews of 11-12/13 and 12-11 to 12-13.
-
+- Entries before 10-28 and the reviews of 11-12/13 and 12-11 to 12-13 are in archive.md.
 
 ## Lessons
 
+- T-14609 the study's four faults — 12-29, 4d0f568e0e, three built; next: a second read, the MacBook run, the merge.
 - T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
 - T-13207 seven looks mended — 12-29, f3c5c4b226; next: the other host tests, the picture run, Maren's look.
 - T-12839 the phone check read — third read 12-29 at 62918d12fd, FIT, recorded; next: the merge, the phone run.
-- T-14346 say each thing once — 12-29, 74e07685e5; next: the page after T-9934, a second read, the merge.
+- T-14346 say each thing once — mended again 12-29, df5c59f677; next: a short read, the page after T-9934, the MacBook run, the merge.
 - T-14545 built-in layers or Python, round two — 12-29, finished and handed back; next: Evan's word on the rule and the mends.
 - T-14542 why merges fell — 12-29, a peak of helpers ended; documents rule mended; next: a short second read, the merge.
 - T-14036 the Add sheet names the settings — read again 12-29 at cdb3bed537, FIT, recorded; next: the merge, a look at the new Gallery's sheet.
 - T-14492 Open Page and a control open Amper — 12-28 at e8221d4094, FIT, recorded; next: first compile, seen proof, merge.
 - T-14395 "Your launcher" read — 12-28 at d4c36c2203, FIT for main, not yet for testers; next: the page's words, taps on a phone.
-- T-14206 functions as cards in a Data list — 12-29 at 3e931d4d0f, FIT, recorded; next: the merge, three Lows.
+- T-14206 functions as cards in a Data list — 12-29 at b1cb729bfb, FIT; next: faults4, the chevron, the record at the new head, the merge.
 - T-12045 one-size settings renamed and shared — mended 12-28, 09d1a07283; next: a short second read, T-13225 on main, one old test out, the merge.
 - T-13225 real data in the study's widgets — batch 2 mended again 12-28, 99b52cab6b, Maren's musts in; next: a short read, the merge, pictures of the new words.
 - T-12845 matplotlib for iPhone, the try — 12-28, no build, 17 to 33 hours (estimate); next: the Investors' answer.

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T11:08:11.138744+00:00",
+ "at": "2026-12-29T11:12:20.238612+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 12574,
+   "seconds": 12823,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 9197,
+   "seconds": 9446,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-13112 the way back to Opacity",
    "model": "opus",
    "started": "2026-12-29T10:15:49.673Z",
-   "seconds": 3141,
+   "seconds": 3390,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] The style looks' mends",
    "model": "opus",
    "started": "2026-12-29T10:15:51.086Z",
-   "seconds": 3140,
+   "seconds": 3389,
    "finished": null,
    "effort": "high"
   }
@@ -150,7 +150,7 @@
    "of": 3,
    "read_at": "2026-12-29T05:26:41.285531-05:00"
   },
-  "read_at": "2026-12-29T11:09:00+00:00",
+  "read_at": "2026-12-29T11:12:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -185,17 +185,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-29T04:51:22-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a5",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T02:16:49-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -247,7 +236,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T06:09:00-05:00",
+  "at": "2026-12-29T06:12:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -512,178 +501,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T11:08:11Z",
+  "at": "2026-12-29T11:11:35Z",
   "s": {
+   "T-14570": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-14542": [
     "merging",
-    "",
-    1798537691138
+    "Mac tests at the main gate",
+    1798537655108
    ],
-   "T-14570": [
-    "testing",
-    "",
-    null
-   ],
-   "T-12106": [
-    "testing",
-    "",
-    null
-   ],
-   "T-0304": [
-    "testq",
-    "",
-    1793064911138
-   ],
-   "T-1201": [
-    "testq",
-    "",
-    1793754911138
-   ],
-   "T-1927": [
-    "testq",
-    "",
-    1793778071138
-   ],
-   "T-1851": [
-    "testq",
-    "",
-    1793780591138
-   ],
-   "T-2020": [
-    "testq",
-    "",
-    1793781731138
-   ],
-   "T-2039": [
-    "testq",
-    "",
-    1793790431138
-   ],
-   "T-2176": [
-    "testq",
-    "",
-    1793818931138
-   ],
-   "T-2221": [
-    "testq",
-    "",
-    1793831531138
-   ],
-   "T-2211": [
-    "testq",
-    "",
-    1793832071138
-   ],
-   "T-2228": [
-    "testq",
-    "",
-    1793834591138
-   ],
-   "T-2417": [
-    "testq",
-    "",
-    1793853671138
-   ],
-   "T-2266": [
-    "testq",
-    "",
-    1793861531138
-   ],
-   "T-2585": [
-    "testq",
-    "",
-    1793874611138
-   ],
-   "T-2041": [
-    "testq",
-    "",
-    1793874851138
-   ],
-   "T-2605": [
-    "testq",
-    "",
-    1793883851138
-   ],
-   "T-2603": [
-    "testq",
-    "",
-    1793885411138
-   ],
-   "T-2625": [
-    "testq",
-    "",
-    1793887331138
-   ],
-   "T-2626": [
-    "testq",
-    "",
-    1793893931138
-   ],
-   "T-2028": [
-    "testq",
-    "",
-    1793893991138
-   ],
-   "T-2456": [
-    "testq",
-    "",
-    1793903711138
-   ],
-   "T-1440": [
-    "testq",
-    "",
-    1793904551138
+   "T-12839": [
+    "merged",
+    "on main 6:10 AM ET",
+    1798542658000,
+    ""
    ]
   },
   "nm": {
-   "T-14542": "Find why each change needs...",
-   "T-14570": "Send Build 26 to internal...",
-   "T-12106": "Merge app changes after a...",
-   "T-0304": "Odalys + Pernille, P0,...",
-   "T-1201": "The Investors' MacBook ran...",
-   "T-1927": "The app's notification test...",
-   "T-1851": "When several Python widgets...",
-   "T-2020": "Two app checks that had gone...",
-   "T-2039": "The stop test that failed...",
-   "T-2176": "Run the extension tests...",
-   "T-2221": "The MacBook test runner now...",
-   "T-2211": "Run the extension tests...",
-   "T-2228": "Stop a stuck widget run...",
-   "T-2417": "The two tests that blocked...",
-   "T-2266": "Run the stuck-signal tests...",
-   "T-2585": "Check the prompt alert fix...",
-   "T-2041": "Fix a test that passes when...",
-   "T-2605": "Finish the prompt alert test...",
-   "T-2603": "A withdrawn prompt alert...",
-   "T-2625": "A widget safety test still...",
-   "T-2626": "The premade check fails on...",
-   "T-2028": "A device-module test now...",
-   "T-2456": "Last checks before the first...",
-   "T-1440": "Add a refresh control and..."
+   "T-14570": "Send Build 26 to internal TestFlight",
+   "T-14542": "Find why each change needs more test runs",
+   "T-12839": "Phone check looks at its own widget only"
   },
   "wk": {
-   "T-14542": "Pernille",
    "T-14570": "Idris",
-   "T-12106": "Odalys",
-   "T-0304": "Odalys",
-   "T-1201": "Odalys",
-   "T-1927": "Idris",
-   "T-1851": "Idris",
-   "T-2176": "Idris",
-   "T-2221": "Odalys",
-   "T-2211": "Idris",
-   "T-2228": "Idris",
-   "T-2417": "Idris",
-   "T-2266": "Idris",
-   "T-2585": "Pernille",
-   "T-2041": "Idris",
-   "T-2605": "Pernille",
-   "T-2603": "Idris",
-   "T-2625": "Idris",
-   "T-2626": "Idris",
-   "T-2028": "Idris",
-   "T-2456": "Idris",
-   "T-1440": "Idris",
+   "T-14542": "Pernille",
+   "T-12839": "Idris",
    "T-13587": "Odalys",
    "T-14042": "Idris",
    "T-13210": "Pernille",
@@ -699,7 +544,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T11:08:11Z",
+  "at": "2026-12-29T11:11:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -717,7 +562,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4720
+    "parked": 4724
    },
    "cur": [],
    "ld": [
@@ -727,16 +572,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T11:08:24Z",
-    "ld": 6.9,
+    "at": "2026-12-29T11:11:51Z",
+    "ld": 7.85,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.7,
+     12.0,
      228.3
     ],
     "ss": [
-     22.9,
+     22.7,
      953.7
     ],
     "sn": [
@@ -744,16 +589,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T11:06:49Z",
-    "ld": 34.56,
+    "at": "2026-12-29T11:11:25Z",
+    "ld": 27.54,
     "c": 12,
     "sb": 2,
     "dk": [
-     285.4,
+     284.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -785,15 +630,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T11:08:11+00:00"
+   "at": "2026-12-29T11:12:20+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T11:08:11+00:00"
+   "at": "2026-12-29T11:12:20+00:00"
   }
  },
  "fw": {
-  "at": 1798542403,
+  "at": 1798542687,
   "s": [
    [
     "main",
@@ -964,7 +809,7 @@
     1798533068,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -982,7 +827,7 @@
     1798541782,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1217,17 +1062,22 @@
     "T-13518",
     1798542365,
     0
+   ],
+   [
+    "T-12839",
+    1798542687,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   453,
+   457,
    1
   ]
  },
  "ck": {
-  "at": 1798542491,
+  "at": 1798542695,
   "n": 5,
   "j": [
    [
@@ -1243,16 +1093,16 @@
     1798542409
    ],
    [
-    "T-12839",
+    "T-14477",
     2,
     0,
-    1798542311
+    1798542685
    ],
    [
-    "T-14477",
+    "T-12106",
     0,
     null,
-    1798542270
+    1798542682
    ]
   ],
   "wn": 1
@@ -1287,15 +1137,6 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-29T02:16:49-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1324,12 +1165,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 5,
-  "total": 9,
-  "at": "6:09 AM",
+  "lanes": 4,
+  "total": 8,
+  "at": "6:12 AM",
   "why": "",
-  "at_iso": "2026-12-29T11:09:00+00:00",
+  "at_iso": "2026-12-29T11:12:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:12 AM ET</p></section>"
  }
 }

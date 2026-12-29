@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T11:18:53.311486+00:00",
+ "at": "2026-12-29T11:21:54.663301+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 13216,
+   "seconds": 13397,
    "finished": null,
    "effort": "high"
   },
@@ -43,16 +43,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 9840,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-13112 the way back to Opacity",
-   "model": "opus",
-   "started": "2026-12-29T10:15:49.673Z",
-   "seconds": 3783,
+   "seconds": 10021,
    "finished": null,
    "effort": "high"
   },
@@ -61,13 +52,21 @@
    "task": "[build] The style looks' mends",
    "model": "opus",
    "started": "2026-12-29T10:15:51.086Z",
-   "seconds": 3782,
+   "seconds": 3963,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x2, Idris x2",
+ "who": "Pernille x2, Idris",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-13112 the way back to Opacity",
+   "model": "opus",
+   "started": "2026-12-29T10:15:49.673Z",
+   "seconds": null,
+   "finished": "2026-12-29T11:19:10.856000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-14545 Maren scores the blind pictures",
@@ -91,20 +90,12 @@
    "started": "2026-12-29T10:15:41.468Z",
    "seconds": null,
    "finished": "2026-12-29T10:42:24.932000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-13518's mend for the preview sandbox",
-   "model": "opus",
-   "started": "2026-12-29T10:34:51.624Z",
-   "seconds": null,
-   "finished": "2026-12-29T10:41:16.490000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 706,
+  "runnable_count": 705,
   "blocked_count": 21
  },
  "meter": {
@@ -150,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-29T06:06:41.421013-05:00"
   },
-  "read_at": "2026-12-29T11:19:00+00:00",
+  "read_at": "2026-12-29T11:22:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -224,7 +215,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T06:19:00-05:00",
+  "at": "2026-12-29T06:22:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -314,16 +305,6 @@
     "task": "T-12839"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Make a Python function from a layer's setting",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T10:15:49.673Z",
-    "o": "c",
-    "task": "T-13112"
-   },
-   {
     "w": "Pernille",
     "k": "build",
     "t": "The style looks' mends",
@@ -400,6 +381,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "Work finished on Jeremy's laptop shows up on its issue by itself, and the Investors' answers...",
+    "at": "2026-12-29T06:21:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "The sessions list on the home page now shows only what each account is really working on, and...",
     "at": "2026-12-29T05:53:00-05:00"
    },
@@ -407,22 +393,21 @@
     "w": "Idris+pernille+maren",
     "t": "Ready-made widgets can come with a drawn background, one for light and one for dark.",
     "at": "2026-12-29T05:06:00-05:00"
-   },
-   {
-    "w": "Pernille+idris+maren",
-    "t": "Four ready-made looks drawn as scenes were judged beside their drawings, and three of the four...",
-    "at": "2026-12-29T05:06:00-05:00"
    }
   ],
   "count": {
-   "next": 706,
+   "next": 705,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 35,
+   "n": 36,
    "rows": [
+    [
+     "T-13715",
+     "Post the laptop's finished..."
+    ],
     [
      "T-13587",
      "Show only sessions that are..."
@@ -442,10 +427,6 @@
     [
      "T-14327",
      "Write a layers widget's code..."
-    ],
-    [
-     "T-12115",
-     "Free a task's files once it..."
     ]
    ]
   }
@@ -489,14 +470,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T11:18:53Z",
+  "at": "2026-12-29T11:21:54Z",
   "s": {
-   "T-13715": [
-    "mergeq",
-    "1st to merge",
-    1798543073311
-   ],
-   "T-13518": [
+   "T-14477": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -504,7 +480,7 @@
    "T-14542": [
     "merging",
     "Mac tests at the main gate",
-    1798543073311
+    1798543074663
    ],
    "T-14570": [
     "testing",
@@ -519,18 +495,17 @@
    ]
   },
   "nm": {
-   "T-13715": "Post the laptop's finished work on its issue",
-   "T-13518": "Ask before a received project reaches others",
+   "T-14477": "Fill in a widget that someone sent you",
    "T-14542": "Find why each change needs more test runs",
    "T-14570": "Send Build 26 to internal TestFlight",
    "T-12839": "Phone check looks at its own widget only"
   },
   "wk": {
-   "T-13715": "Odalys",
-   "T-13518": "Pernille",
+   "T-14477": "Idris",
    "T-14542": "Pernille",
    "T-14570": "Idris",
    "T-12839": "Idris",
+   "T-13715": "Odalys",
    "T-13587": "Odalys",
    "T-14042": "Idris",
    "T-13210": "Pernille",
@@ -541,16 +516,15 @@
    "T-14019": "Pernille",
    "T-9996": "Idris",
    "T-14553": "Operator",
-   "T-5708": "Maren",
-   "T-13344": "Odalys"
+   "T-5708": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-29T11:18:53Z",
+  "at": "2026-12-29T11:21:54Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -559,12 +533,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4731
+    "parked": 4734
    },
    "cur": [],
    "ld": [
@@ -574,12 +548,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T11:18:25Z",
-    "ld": 6.86,
+    "at": "2026-12-29T11:21:19Z",
+    "ld": 5.24,
     "c": 8,
     "sb": 1,
     "dk": [
-     17.7,
+     17.8,
      228.3
     ],
     "ss": [
@@ -591,18 +565,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T11:15:16Z",
-    "ld": 43.86,
+    "at": "2026-12-29T11:19:00Z",
+    "ld": 56.88,
     "c": 12,
     "sb": 3,
     "dk": [
-     282.8,
+     280.2,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -633,15 +607,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T11:18:53+00:00"
+   "at": "2026-12-29T11:21:54+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T11:18:53+00:00"
+   "at": "2026-12-29T11:21:54+00:00"
   }
  },
  "fw": {
-  "at": 1798543077,
+  "at": 1798543198,
   "s": [
    [
     "main",
@@ -835,8 +809,8 @@
    [
     "main",
     "T-13112/Idris",
-    "building",
-    1798539291,
+    "held",
+    1798543189,
     [],
     0,
     0
@@ -889,7 +863,7 @@
   ],
   "mh": [
    1,
-   1798541782,
+   1798543189,
    0
   ],
   "pr": 1,
@@ -1057,12 +1031,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   464,
+   466,
    1
   ]
  },
  "ck": {
-  "at": 1798543133,
+  "at": 1798543314,
   "n": 5,
   "j": [
    [
@@ -1122,13 +1096,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 3,
-  "total": 7,
-  "at": "6:19 AM",
+  "total": 6,
+  "at": "6:22 AM",
   "why": "",
-  "at_iso": "2026-12-29T11:19:00+00:00",
+  "at_iso": "2026-12-29T11:22:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:19 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:22 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T14:06:55.979189+00:00",
+ "at": "2026-12-29T14:09:54.129180+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,12 +34,30 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 19922,
+   "seconds": 20100,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14639 sheet of all 92 premade cards",
+   "model": "opus",
+   "started": "2026-12-29T14:07:10.028Z",
+   "seconds": 164,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-14638 accounts and admin role",
+   "model": "opus",
+   "started": "2026-12-29T14:07:13.073Z",
+   "seconds": 161,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris",
+ "who": "Idris, Maren, Ines",
  "recent": [
   {
    "name": "idris",
@@ -123,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-29T08:31:12.950827-05:00"
   },
-  "read_at": "2026-12-29T14:06:00+00:00",
+  "read_at": "2026-12-29T14:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +245,7 @@
   }
  ],
  "disk": {
-  "free_gb": 14,
+  "free_gb": 12,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -236,14 +254,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T09:00:00-05:00",
+   "at": "2026-12-29T09:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T09:06:00-05:00",
+  "at": "2026-12-29T09:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -269,6 +287,24 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-14639 sheet of all 92 premade cards",
+   "model": "opus",
+   "since": "2026-12-29T14:07:10.028Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] T-14638 accounts and admin role",
+   "model": "opus",
+   "since": "2026-12-29T14:07:13.073Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
@@ -285,25 +321,9 @@
    "next": []
   },
   {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P2, from T-0457 (old questions item 14): one...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, from T-11922: tools/heavy_slot.py gives the...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -320,6 +340,26 @@
     "at": "2026-12-29T08:34:53.306Z",
     "o": "c",
     "task": "T-12839"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Draw every premade's Gallery card on one sheet",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T14:07:10.028Z",
+    "o": "c",
+    "task": "T-14639"
+   },
+   {
+    "w": "Ines",
+    "k": "plan",
+    "t": "Plan user accounts and the Investors' admin role",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T14:07:13.073Z",
+    "o": "c",
+    "task": "T-14638"
    }
   ],
   "src": "plan",
@@ -478,7 +518,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T14:06:30Z",
+  "at": "2026-12-29T14:09:54Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -488,7 +528,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798547490127
+    1798547514129
    ],
    "T-8655": [
     "testing",
@@ -498,7 +538,7 @@
    "T-14570": [
     "testq",
     "1st for a Simulator",
-    1798552830127
+    1798552854129
    ],
    "T-12839": [
     "merged",
@@ -551,7 +591,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T14:06:30Z",
+  "at": "2026-12-29T14:09:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -569,7 +609,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4802
+    "parked": 4805
    },
    "cur": [],
    "ld": [
@@ -579,12 +619,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T14:06:05Z",
-    "ld": 9.51,
+    "at": "2026-12-29T14:09:28Z",
+    "ld": 6.45,
     "c": 8,
     "sb": 1,
     "dk": [
-     12.9,
+     12.1,
      228.3
     ],
     "ss": [
@@ -596,18 +636,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T13:55:26Z",
-    "ld": 5.2,
+    "at": "2026-12-29T14:06:38Z",
+    "ld": 2.12,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     275.4,
+     277.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -638,15 +677,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T14:06:55+00:00"
+   "at": "2026-12-29T14:09:54+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T14:06:55+00:00"
+   "at": "2026-12-29T14:09:54+00:00"
   }
  },
  "fw": {
-  "at": 1798553099,
+  "at": 1798553354,
   "s": [
    [
     "main",
@@ -879,13 +918,31 @@
     0
    ],
    [
+    "main",
+    "T-14638/Ines",
+    "building",
+    1798553132,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-14639/Maren",
+    "building",
+    1798553155,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-14263/Idris",
     "building",
     1798548813,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -944,7 +1001,7 @@
   ],
   "mh": [
    1,
-   1798551907,
+   1798553155,
    0
   ],
   "pr": 1,
@@ -1122,12 +1179,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   631,
+   635,
    1
   ]
  },
  "ck": {
-  "at": 1798553190,
+  "at": 1798553394,
   "n": 5,
   "j": [
    [
@@ -1229,13 +1286,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 3,
   "lanes": 6,
-  "total": 7,
-  "at": "9:06 AM",
+  "total": 9,
+  "at": "9:10 AM",
   "why": "",
-  "at_iso": "2026-12-29T14:06:00+00:00",
+  "at_iso": "2026-12-29T14:10:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:10 AM ET</p></section>"
  }
 }

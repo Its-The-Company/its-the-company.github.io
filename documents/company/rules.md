@@ -1284,6 +1284,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-29 9:47 AM ET** ((private)): Evan wants the workers' pages, portraits and names off the public site. Jeremy asked on December 26 (#661) to keep the characters, so by the more-cautious rule they stay up until Jeremy agrees on #708; past reports stay as they were written.
 - **2026-12-29 10:22 AM ET** ((private)): No more premades' cards are drawn by hand for now. First comes the way for people to make their own card, by hand or with AI, neither required; Evan sees its drawings before it is built.
 - **2026-12-29 10:25 AM ET** ((private)): Everywhere the app uses AI, the AI session opens from one consistent place and uses the one built-in interface of Edit with AI. No feature gets an AI screen or chat of its own.
+- **2026-12-29 3:24 PM ET** ((private)): Build 26 goes out without the large-text check, and accessibility settings (large text, VoiceOver and the like) are neither built for nor checked until closer to launch; text fitting at normal sizes stays ordinary work (2026-12-10 7:27 PM)
 {% endraw %}
 
 </div>

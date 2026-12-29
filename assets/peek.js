@@ -15,17 +15,22 @@ open = obj = null;
 function size(n) { return n < 1024 ? n + ' B' : n < 1048576 ? Math.round(n / 1024) + ' KB' : (n / 1048576).toFixed(1) + ' MB'; }
 function peek(f) {
 close();
-var name = dec(f.path.split('/').pop()), ext = name.indexOf('.') < 0 ? '' : name.split('.').pop().toLowerCase();
+var name = f.words || dec(f.path.split('/').pop()), ext = name.indexOf('.') < 0 ? '' : name.split('.').pop().toLowerCase();
 var s = open = el('div', 'sheet peek'), back = D.activeElement, top = mk(s, 'div', 'acts');
 s.setAttribute('role', 'dialog'); s.setAttribute('aria-modal', 'true'); s.setAttribute('aria-label', name);
-mk(top, 'b', 'peek-name', dec(f.path)).title = dec(f.ref);
-var gh = mk(top, 'a', 'btn', 'Open on GitHub'); gh.href = f.url; gh.rel = 'noopener'; gh.target = '_blank';
+mk(top, 'b', 'peek-name', f.words || dec(f.path)).title = dec(f.ref || '');
+var gh = mk(top, 'a', 'btn', f.ref ? 'Open on GitHub' : 'Open in a new tab'); gh.href = f.url; gh.rel = 'noopener'; gh.target = '_blank';
 var x = mk(top, 'button', 'btn', 'Close'); x.type = 'button';
 var box = mk(s, 'div', 'peek-in'), wait = mk(box, 'p', 'muted', 'Loading...');
 function shut() { close(); if (back && back.focus) back.focus(); }
 x.onclick = shut; s.onkeydown = (e) => { if (e.key === 'Escape') shut(); };
 D.body.appendChild(s); x.focus();
 function mine() { return open === s; }
+function image(u) {
+var i = mk(box, 'img'), z = mk(top, 'button', 'btn', 'Full size'); z.type = 'button'; i.alt = name; i.src = u;
+z.onclick = i.onclick = () => { z.textContent = i.classList.toggle('full') ? 'Fit' : 'Full size'; };
+}
+if (f.src) { wait.remove(); return image(f.src); }
 var h = S.hdrs(); if (!f.dir) h.Accept = 'application/vnd.github.raw';
 fetch(S.API + '/repos/' + f.repo + '/contents/' + f.path + '?ref=' + f.ref, { headers: h, cache: 'no-store' }).then(S.checkAuth).then((r) => {
 if (!r.ok) throw new Error(S.said(r) + (r.status === 404 ? ' (no such file at this version, or the token cannot read it)' : ''));
@@ -42,7 +47,7 @@ a.onclick = (ev) => { ev.preventDefault(); peek({ repo: f.repo, ref: f.ref, path
 });
 return;
 }
-if (IMG[ext]) { var i = mk(box, 'img'); i.alt = name; i.src = obj = URL.createObjectURL(new Blob([b], { type: IMG[ext] })); return; }
+if (IMG[ext]) return image(obj = URL.createObjectURL(new Blob([b], { type: IMG[ext] })));
 if (TEXT.test(ext) && b.size <= 4 * CAP) {
 return b.text().then((t) => {
 if (!mine()) return;

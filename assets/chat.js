@@ -61,35 +61,11 @@ if (p && !/^(@[\w-]+[\s,]*)+$/.test(p)) return p.slice(0, 200);
 }
 return '';
 }
-var TOK = /(\*\*[^*\n]+\*\*|https?:\/\/[^\s<>()"']*[^\s<>()"'.,;:!?]|\B#\d+\b)/;
-function inline(box, s) {
-s.split(TOK).forEach((p, k) => {
-if (!(k % 2)) { if (p) put(box, txt(p)); return; }
-if (p.slice(0, 2) === '**') return mk(box, 'b', null, p.slice(2, -2));
-var a = mk(box, 'a', null, /\/research\/inbound\/\d+\/[^/]+$/.test(p) ? p.split('/').pop().replace(/^\d{8}T\d{6}(-\d)?-/, '') : p), t = p.charAt(0) === '#';
-a.href = t ? '#t=' + p.slice(1) : p; if (!t) { a.rel = 'noopener'; a.target = '_blank'; }
-});
-}
-function md(text, box) {
-var para = null, list = null, ltag = '', li = null, at = null, gap = 0, m;
-strip(text).split('\n').forEach((ln) => {
-if (!ln.trim()) { para = null; gap = 1; return; }
-if ((m = /^\s*([-*+]|(\d{1,3})[.)])\s+(.*)$/.exec(ln))) {
-var tag = m[2] ? 'ol' : 'ul';
-if (!list || ltag !== tag) { para = null; list = mk(box, tag); ltag = tag; if (m[2] && +m[2] !== 1) list.start = +m[2]; }
-gap = 0;
-return inline(at = li = mk(list, 'li'), m[3]);
-}
-if (li && /^\s{2,}\S/.test(ln)) { if (gap) at = mk(li, 'p'); inline(at, (gap ? '' : ' ') + ln.trim()); gap = 0; return; }
-list = li = null;
-if (para) mk(para, 'br'); else para = mk(box, 'p');
-inline(para, ln);
-});
-}
 function splitQuote(b) {
 var t = strip(b), m = /^On [^\n]{4,200}(?:\n[^\n]{0,200})?wrote:\s*$/m.exec(t);
 return m && m.index ? [t.slice(0, m.index), t.slice(m.index)] : [t, ''];
 }
+var md = S.md || ((t, box) => { mk(box, 'p', null, strip(t)); });
 function repoLink(href, repo) {
 var m = /^https?:\/\/(?:github\.com\/([^/]+\/[^/]+)\/(blob|tree|raw)|raw\.githubusercontent\.com\/([^/]+\/[^/]+))\/([^/?#]+)\/([^?#]+)/.exec(href || '');
 if (!m || !repo || (m[1] || m[3]).toLowerCase() !== repo.toLowerCase() || /(^|\/)(\.|%2e){1,2}(\/|$)/i.test(m[5])) return null;
@@ -102,8 +78,10 @@ var repo = root.getAttribute('data-repo'), RI = '/repos/' + repo + '/issues', co
 function D(k) { return root.getAttribute('data-' + k) || ''; }
 var etags = {}, cache = {}, names = [], issues = [], extra = {}, comments = [], threads = {}, lastDraw = null;
 if (D('queue')) (document.head || root).appendChild(Object.assign(el('script'), { src: D('queue') }));
-on(root, 'click', (e) => {
-var a = e.target.closest && e.target.closest('a'), f = a && D('peek') && repoLink(a.href, repo);
+S.repo = repo; S.repoLink = (u) => repoLink(u, repo);
+var col = el('div', 'cv-col');
+on(col, 'click', (e) => {
+var a = e.target.closest && e.target.closest('a'), f = a && D('peek') && (a.pic || repoLink(a.href, repo));
 if (!f || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
 stop(e); f.url = a.href; f.repo = repo;
 if (S.peek) return S.peek(f);
@@ -117,7 +95,6 @@ var Q = (s) => document.querySelector ? document.querySelector(s) : null;
 var main = byId('main'), stripEl = byId('strip'), links = Q('main > .links'), aside = Q('main > .aside'), tog = Q('.now-toggle');
 var homeRow = Q('nav.hometabs');
 [byId('composer'), byId('urgent'), aside, tog, homeRow].forEach((x) => { if (x) x.hidden = true; });
-var col = el('div', 'cv-col');
 if (main) { main.insertBefore(col, stripEl || main.firstChild); main.className = 'cv-desk'; }
 else put(root, col);
 if (stripEl) put(col, stripEl);

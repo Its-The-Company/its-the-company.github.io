@@ -460,7 +460,7 @@ ul.q{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}
 .sheet fieldset{border:0;margin:0 0 var(--s3);padding:0}.sheet legend{font-weight:700}
 /* T-2608: the repo file viewer (peek.js), a sheet with a scrolling body */
 .peek{z-index:20;display:flex;flex-direction:column;gap:var(--s3);max-height:85vh;background:var(--bg);color:var(--ink)}.peek .acts{align-items:center}
-.peek-name{flex:1 1 100%;font-size:var(--fs-0);overflow-wrap:anywhere}.peek-in{overflow:auto;min-height:0}.peek-in img{display:block;max-width:100%;height:auto;margin:0 auto}
+.peek-name{flex:1 1 100%;font-size:var(--fs-0);overflow-wrap:anywhere}.peek-in{overflow:auto;min-height:0}.peek-in img{display:block;max-width:100%;height:auto;margin:0 auto;cursor:zoom-in}.peek-in img.full{max-width:none;margin:0;cursor:zoom-out}
 .peek-in pre{margin:0;padding:var(--s2);border-radius:var(--r-s);background:var(--soft-2);font:var(--fs-0)/1.45 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
 @media (min-width:880px){.peek{inset:6vh auto auto 50%;width:min(860px,92vw);margin-left:calc(min(860px,92vw)/-2)}}
 .opts{display:flex;flex-wrap:wrap;gap:var(--s1)}
@@ -520,7 +520,7 @@ nav.subtabs.hometabs .num{font-weight:400}
 .cv-head.cv-bare,html .cv-head.cv-bare{margin:0;padding:0;border-bottom:0;background:none}
 .btn[aria-disabled=true]{opacity:.6;cursor:default}
 /* The pinned question: shown only when the latest Investor message has scrolled above the head. */
-.cv-pin{display:flex;gap:var(--s2);align-items:baseline;width:100%;margin:0;padding:6px var(--s3);border:0;border-left:3px solid var(--accent);
+.cv-pin{display:flex;gap:var(--s2);align-items:baseline;width:100%;min-width:0;margin:0;padding:6px var(--s3);border:0;border-left:3px solid var(--accent);
   background:var(--accent-soft);color:var(--ink);font:inherit;font-size:var(--fs-0);text-align:left;cursor:pointer}
 .cv-pin b{flex:none}.cv-pin span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
@@ -577,7 +577,18 @@ nav.subtabs.hometabs .num{font-weight:400}
 .cv-rpx:hover,.cv-rpx:focus-visible{color:var(--ink)}
 .cv-body p,.cv-body ul,.cv-body ol{margin:0 0 var(--s2)}.cv-body>:last-child{margin-bottom:0}
 .cv-body ul,.cv-body ol{padding-left:1.25em}
-.cv-body b.cv-h{display:block;margin:var(--s2) 0 var(--s1)}
+.cv-body .cv-h{display:block;margin:var(--s2) 0 var(--s1);font-size:var(--fs-1);font-weight:700}.cv-body .cv-h:first-child{margin-top:0}
+/* T-14499: a table in a bubble scrolls sideways in its own box (.tbl above), with the bubble's color under its edge shades. */
+.cv-body{min-width:0}
+.cv-body .tbl{--page:var(--co-bg);margin:0 0 var(--s2);line-height:1.4}.cv-body .tbl :is(th,td){border-color:var(--line);overflow-wrap:break-word}
+.cv-inv .cv-body .tbl{--page:var(--accent);--sh:var(--inv-code)}.cv-inv .cv-body .tbl :is(th,td){border-color:color-mix(in srgb,currentColor 35%,transparent)}
+.cv-body .cv-r{text-align:right;font-variant-numeric:tabular-nums}.cv-body .cv-c{text-align:center}
+/* T-14499: pictures side by side, in frames whose height is set before they arrive, so the thread does not move. */
+.cv-pics{--h:min(320px,60vw);display:flex;gap:var(--s2);height:var(--h);max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+td .cv-pics{--h:min(200px,40vw)}
+.cv-pic{flex:none;display:grid;place-items:center;box-sizing:border-box;min-width:min(9rem,100%);max-width:100%;border-radius:var(--r-s);background:var(--soft-2);font-size:var(--fs-0);text-align:center;overflow:hidden}
+.cv-pic:not(.cv-on){width:12rem;padding:var(--s2)}.cv-pic.cv-on{min-width:0;cursor:zoom-in}.cv-inv .cv-pic{background:var(--inv-code)}
+.cv-pic img{display:block;max-width:100%;max-height:var(--h);width:auto;height:auto}.cv-pic:focus-visible{outline-offset:-2px}
 .cv-body code{font-size:var(--fs-0);padding:0 3px;border-radius:4px;background:var(--soft-2)}
 .cv-inv .cv-body code{background:var(--inv-code)}
 .cv-body pre{margin:0 0 var(--s2);padding:var(--s2);border-radius:var(--r-s);background:var(--soft-2);overflow-x:auto;font:var(--fs-0)/1.45 var(--mono);white-space:pre}

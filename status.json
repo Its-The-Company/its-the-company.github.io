@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T17:29:29.521299+00:00",
+ "at": "2026-12-29T17:32:58.564984+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -44,7 +44,7 @@
    "task": "[ops] Deep clean of three drives",
    "model": "opus",
    "started": "2026-12-29T17:04:11.325Z",
-   "seconds": 1518,
+   "seconds": 1727,
    "finished": null,
    "effort": "high"
   },
@@ -53,7 +53,7 @@
    "task": "[plan] Mend the accounts plan T-14638",
    "model": "opus",
    "started": "2026-12-29T17:12:44.398Z",
-   "seconds": 1005,
+   "seconds": 1214,
    "finished": null,
    "effort": "high"
   }
@@ -118,7 +118,7 @@
    "of": 3,
    "read_at": "2026-12-29T12:15:21.711363-05:00"
   },
-  "read_at": "2026-12-29T17:29:00+00:00",
+  "read_at": "2026-12-29T17:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -179,6 +179,30 @@
     "src": "plan-a"
    },
    {
+    "lane": "a5",
+    "task": "T-12969",
+    "w": "Idris",
+    "k": "build",
+    "t": "Name an event's calendar and see past two weeks",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T12:32:28-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a5",
+    "task": "T-12096",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Keep a refresh's fresh data when a tap overtakes it",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T12:32:28-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
     "lane": "b",
     "task": "T-13548",
     "w": "Idris",
@@ -226,7 +250,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T12:29:00-05:00",
+  "at": "2026-12-29T12:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -451,7 +475,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T17:29:29Z",
+  "at": "2026-12-29T17:32:58Z",
   "s": {
    "T-11892": [
     "mergetest",
@@ -461,7 +485,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798563449521
+    1798563418564
    ],
    "T-14570": [
     "testing",
@@ -490,7 +514,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T17:29:29Z",
+  "at": "2026-12-29T17:32:58Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -508,7 +532,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5102
+    "parked": 5105
    },
    "cur": [],
    "ld": [
@@ -518,8 +542,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T17:29:35Z",
-    "ld": 6.81,
+    "at": "2026-12-29T17:32:27Z",
+    "ld": 6.77,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -527,7 +551,7 @@
      228.3
     ],
     "ss": [
-     52.7,
+     54.6,
      953.7
     ],
     "sn": []
@@ -550,16 +574,16 @@
  },
  "hc": {
   "wait": {
-   "n": 4,
+   "n": 3,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T17:19:21+00:00",
+   "counted": "2026-12-29T17:29:39+00:00",
    "by": {
     "app": {
-     "n": 3,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -574,15 +598,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T17:29:29+00:00"
+   "at": "2026-12-29T17:32:58+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T17:29:29+00:00"
+   "at": "2026-12-29T17:32:58+00:00"
   }
  },
  "fw": {
-  "at": 1798565265,
+  "at": 1798565517,
   "s": [
    [
     "main",
@@ -1069,12 +1093,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   834,
+   838,
    1
   ]
  },
  "ck": {
-  "at": 1798565369,
+  "at": 1798565578,
   "n": 5,
   "j": [
    [
@@ -1082,12 +1106,6 @@
     2,
     0,
     1798562289
-   ],
-   [
-    "T-14329",
-    2,
-    4,
-    1798564706
    ],
    [
     "T-14643",
@@ -1146,6 +1164,15 @@
   },
   {
    "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-29T12:32:27-05:00"
+  },
+  {
+   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1172,12 +1199,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "12:29 PM",
+  "lanes": 6,
+  "total": 8,
+  "at": "12:33 PM",
   "why": "",
-  "at_iso": "2026-12-29T17:29:00+00:00",
+  "at_iso": "2026-12-29T17:33:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:33 PM ET</p></section>"
  }
 }

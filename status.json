@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:34:34.082688+00:00",
+ "at": "2026-12-29T07:37:30.929109+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 20458,
+   "seconds": 20634,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 1601,
+   "seconds": 1777,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 909,
+   "seconds": 1086,
    "finished": null,
    "effort": "high"
   },
@@ -61,16 +61,7 @@
    "task": "[ops] T-14541 mend the proposal after its reading",
    "model": "opus",
    "started": "2026-12-29T07:24:43.789Z",
-   "seconds": 590,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-9960 page of what a launcher button does",
-   "model": "opus",
-   "started": "2026-12-29T07:26:08.170Z",
-   "seconds": 505,
+   "seconds": 767,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +70,21 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 100,
+   "seconds": 277,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Odalys x3, Maren x2",
+ "who": "Idris, Odalys x3, Maren",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[design] T-9960 page of what a launcher button does",
+   "model": "opus",
+   "started": "2026-12-29T07:26:08.170Z",
+   "seconds": null,
+   "finished": "2026-12-29T07:35:24.201000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[research] T-14545 kit and tries, layers against Python",
@@ -109,14 +108,6 @@
    "started": "2026-12-29T06:01:15.634Z",
    "seconds": null,
    "finished": "2026-12-29T07:17:38.575000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[ops] T-14542 why each change needs more runs",
-   "model": "opus",
-   "started": "2026-12-29T06:01:31.524Z",
-   "seconds": null,
-   "finished": "2026-12-29T07:07:19.548000+00:00"
   }
  ],
  "queue": {
@@ -168,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:12:27.266542-05:00"
   },
-  "read_at": "2026-12-29T07:34:00+00:00",
+  "read_at": "2026-12-29T07:37:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -264,7 +255,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:34:00-05:00",
+  "at": "2026-12-29T02:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -301,9 +292,9 @@
   {
    "name": "Maren",
    "state": "running",
-   "task": "[design] T-9960 page of what a launcher button does",
+   "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
-   "since": "2026-12-29T07:26:08.170Z",
+   "since": "2026-12-29T07:32:53.337Z",
    "next": [],
    "effort": "high"
   },
@@ -373,16 +364,6 @@
     "at": "2026-12-29T07:24:43.789Z",
     "o": "c",
     "task": "T-14541"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
-    "t": "Run the launcher phone test on the test iPhone",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T07:26:08.170Z",
-    "o": "c",
-    "task": "T-9960"
    },
    {
     "w": "Maren",
@@ -551,12 +532,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:34:34Z",
+  "at": "2026-12-29T07:37:30Z",
   "s": {
    "T-14019": [
     "mergeq",
     "1st to merge",
-    1798529434082
+    1798529430929
    ],
    "T-14264": [
     "mergetest",
@@ -609,7 +590,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T07:34:34Z",
+  "at": "2026-12-29T07:37:30Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -622,12 +603,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4,
+    "inline": 7,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4604
+    "parked": 4607
    },
    "cur": [],
    "ld": [
@@ -637,12 +618,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:34:02Z",
-    "ld": 2.64,
+    "at": "2026-12-29T07:37:03Z",
+    "ld": 3.38,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.4,
+     15.3,
      228.3
     ],
     "ss": [
@@ -695,15 +676,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T07:34:34+00:00"
+   "at": "2026-12-29T07:37:30+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:34:34+00:00"
+   "at": "2026-12-29T07:37:30+00:00"
   }
  },
  "fw": {
-  "at": 1798529655,
+  "at": 1798529776,
   "s": [
    [
     "main",
@@ -889,7 +870,7 @@
     "a",
     "T-14533/Operator",
     "building",
-    0,
+    1798523678,
     [],
     0,
     0
@@ -898,12 +879,12 @@
     "a",
     "T-13638",
     "building",
-    0,
+    1798520732,
     [
      [
       "T-14556",
       1,
-      0,
+      1798520732,
       1,
       0
      ]
@@ -915,7 +896,7 @@
     "a",
     "T-12115/Odalys",
     "building",
-    0,
+    1798523676,
     [],
     0,
     0
@@ -924,7 +905,7 @@
     "a",
     "T-13894",
     "building",
-    0,
+    1798528609,
     [],
     0,
     0
@@ -933,7 +914,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    0,
+    1798505341,
     [],
     0,
     0
@@ -1054,12 +1035,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   240,
+   242,
    1
   ]
  },
  "ck": {
-  "at": 1798529674,
+  "at": 1798529850,
   "n": 5,
   "j": [
    [
@@ -1152,13 +1133,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 5,
-  "total": 11,
-  "at": "2:34 AM",
+  "total": 10,
+  "at": "2:37 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:34:00+00:00",
+  "at_iso": "2026-12-29T07:37:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:34 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:37 AM ET</p></section>"
  }
 }

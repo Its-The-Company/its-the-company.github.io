@@ -80,6 +80,8 @@ Everything above is the laptop's own report, as it came on `laptop/setup-check` 
 
 **What stays as it is:** the laptop has an SSH key and no `gh`. We treat a comment from Jeremy's account as an Investor's word. The key can move code but can't post comments, so nothing Claude does there can be mistaken for him.
 
+**How its work reaches the issue, and the answers come back (T-13715, 2026-12-29):** the laptop pushes a `post.md`, the company posts it on the issue, and the Investors' comments there go to the branch `company/laptop-answers`, which the laptop can fetch with the same key. The lines to paste into a laptop session are in `ops/prompts/laptop.md`; the tool is `tools/laptop_post.py`.
+
 **First investigation:** posted on #503 on 12-24 at 11:25 AM ET) (T-12789), and replaced by a better prompt at 11:39 AM). It starts by running the sample `rm -rf log` past the check, and stops if the result isn't 2.
 {% endraw %}
 

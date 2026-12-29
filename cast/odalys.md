@@ -35,6 +35,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Site chat plan facts: measured floors behind #24
 - Deep clean 12-23: what the sweeps miss, what may not go
 - Short test runs: check the fakes came along; a MacBook red: rebuild its sandbox copy, look in <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/ first
+- Laptop posts: T-13715; a new loop job needs the loop restarted
 - Archive: dated task notes and older lessons (nothing deleted).
 
 ## Open (2026-11-17)

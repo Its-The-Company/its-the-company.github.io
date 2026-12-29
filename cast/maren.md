@@ -65,6 +65,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-29 T-9960 launcher test page, cb9d71fea2 (copy). Lesson: check that a try I ask of a person can be done as written
 - 12-29 T-13713 site wording ask, follow-up T-14587. Lesson: read the live page; lines nobody asked about can be out of date too
 - 12-29 T-13214 and five more looks (copy). Lesson: count a run's pictures against the cap of 120 before asking for it
+- 12-29 T-14545. Lesson: after a memory cut, copy noted scores by program
 {% endraw %}
 
 

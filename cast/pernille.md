@@ -38,9 +38,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-12839 the phone check read — 12-29 at 9f49889a65, NOT FIT; next: Idris's mend, a short second read.
+- T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
+- T-13207 seven looks mended — 12-29, f3c5c4b226; next: the other host tests, the picture run, Maren's look.
+- T-12839 the phone check read — third read 12-29 at 62918d12fd, FIT, recorded; next: the merge, the phone run.
 - T-14346 say each thing once — 12-29, 74e07685e5; next: the page after T-9934, a second read, the merge.
-- T-14545 built-in layers or Python, round two — 12-29, the kit works, four requests tried; next: the word on the rest.
+- T-14545 built-in layers or Python, round two — 12-29, finished and handed back; next: Evan's word on the rule and the mends.
 - T-14542 why merges fell — 12-29, a peak of helpers ended; documents rule mended; next: a short second read, the merge.
 - T-14036 the Add sheet names the settings — read again 12-29 at cdb3bed537, FIT, recorded; next: the merge, a look at the new Gallery's sheet.
 - T-14492 Open Page and a control open Amper — 12-28 at e8221d4094, FIT, recorded; next: first compile, seen proof, merge.

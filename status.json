@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T02:34:54.386395+00:00",
+ "at": "2026-12-29T02:38:03.029527+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 15298,
+   "seconds": 15487,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 15283,
+   "seconds": 15472,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 15275,
+   "seconds": 15464,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-12045 rename keeps functions in app",
    "model": "opus",
    "started": "2026-12-29T01:15:14.229Z",
-   "seconds": 4780,
+   "seconds": 4968,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 4304,
+   "seconds": 4493,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 2478,
+   "seconds": 2667,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[build] T-14492 Open Page works in every build",
    "model": "opus",
    "started": "2026-12-29T02:22:31.190Z",
-   "seconds": 743,
+   "seconds": 931,
    "finished": null,
    "effort": "high"
   },
@@ -97,12 +97,21 @@
    "task": "[research] T-14465 mend the Layers or Python study",
    "model": "opus",
    "started": "2026-12-29T02:27:51.670Z",
-   "seconds": 422,
+   "seconds": 611,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[review] T-8763 re-record after the fit",
+   "model": "opus",
+   "started": "2026-12-29T02:35:12.829Z",
+   "seconds": 170,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Pernille x3, Maren",
+ "who": "Idris x4, Pernille x3, Maren, Odalys",
  "recent": [
   {
    "name": "maren",
@@ -140,7 +149,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 694,
+  "runnable_count": 696,
   "blocked_count": 20
  },
  "meter": {
@@ -184,9 +193,9 @@
    "pct": 51.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-28T21:16:51.311641-05:00"
+   "read_at": "2026-12-28T21:24:00.480448-05:00"
   },
-  "read_at": "2026-12-29T02:35:00+00:00",
+  "read_at": "2026-12-29T02:38:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -270,7 +279,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T21:35:00-05:00",
+  "at": "2026-12-28T21:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -315,11 +324,12 @@
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-8763 re-record after the fit",
+   "model": "opus",
+   "since": "2026-12-29T02:35:12.829Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
@@ -504,7 +514,7 @@
    }
   ],
   "count": {
-   "next": 694,
+   "next": 696,
    "wait": 0,
    "blocked": 20,
    "you": 12
@@ -578,17 +588,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T02:34:22Z",
+  "at": "2026-12-29T02:38:03Z",
   "s": {
    "T-12794": [
     "mergeq",
     "1st to merge",
-    1798511662016
+    1798511763029
    ],
    "T-11805": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-14484": [
+    "merging",
+    "Mac tests at the main gate",
+    1798511763029
    ],
    "T-9960": [
     "testing",
@@ -611,6 +626,7 @@
   "nm": {
    "T-12794": "Build new ready-made data and richer Lists",
    "T-11805": "Show Follows lines for colours, choices and switches",
+   "T-14484": "Draw a Python layer's own settings",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13894": "Make every widget possible in the Builder",
    "T-13225": "Give the study's information widgets real data"
@@ -618,6 +634,7 @@
   "wk": {
    "T-12794": "Idris",
    "T-11805": "Idris",
+   "T-14484": "Maren",
    "T-9960": "Idris",
    "T-13894": "Idris",
    "T-13225": "Pernille",
@@ -635,7 +652,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T02:34:22Z",
+  "at": "2026-12-29T02:38:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -648,12 +665,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4317
+    "parked": 4321
    },
    "cur": [],
    "ld": [
@@ -663,12 +680,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T02:34:35Z",
-    "ld": 7.31,
+    "at": "2026-12-29T02:37:30Z",
+    "ld": 6.61,
     "c": 8,
     "sb": 2,
     "dk": [
-     13.6,
+     14.5,
      228.3
     ],
     "ss": [
@@ -681,16 +698,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T02:31:24Z",
-    "ld": 18.35,
+    "at": "2026-12-29T02:37:00Z",
+    "ld": 15.85,
     "c": 12,
     "sb": 2,
     "dk": [
-     270.8,
+     272.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -722,15 +739,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T02:34:54+00:00"
+   "at": "2026-12-29T02:38:03+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T02:34:22+00:00"
+   "at": "2026-12-29T02:37:55+00:00"
   }
  },
  "fw": {
-  "at": 1798511548,
+  "at": 1798511817,
   "s": [
    [
     "main",
@@ -775,7 +792,7 @@
     1798485574,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -802,7 +819,7 @@
     1798497633,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -838,7 +855,7 @@
     1798508501,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -868,10 +885,19 @@
     0
    ],
    [
-    "a",
-    "T-12794",
+    "main",
+    "T-14498/Odalys",
     "building",
+    1798511784,
+    [],
     0,
+    0
+   ],
+   [
+    "main",
+    "T-14499/Maren",
+    "building",
+    1798511812,
     [],
     0,
     0
@@ -915,7 +941,7 @@
   ],
   "mh": [
    1,
-   1798510534,
+   1798511812,
    0
   ],
   "pr": 1,
@@ -930,16 +956,6 @@
     [
      "T-7274",
      "T-12790"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4477",
-    [
-     "T-7996",
-     "T-7909",
-     "T-9933"
     ],
     0,
     ""
@@ -1321,7 +1337,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798511662,
+  "at": 1798511883,
   "n": 5,
   "j": [
    [
@@ -1331,16 +1347,16 @@
     1798508511
    ],
    [
-    "T-13225",
-    2,
-    0,
-    1798511057
-   ],
-   [
     "T-13518",
     2,
     1,
     1798511484
+   ],
+   [
+    "T-14206",
+    2,
+    0,
+    1798511820
    ]
   ],
   "wn": 0
@@ -1411,13 +1427,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
+  "main": 9,
   "lanes": 4,
-  "total": 12,
-  "at": "9:35 PM",
+  "total": 13,
+  "at": "9:38 PM",
   "why": "",
-  "at_iso": "2026-12-29T02:35:00+00:00",
+  "at_iso": "2026-12-29T02:38:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 9:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 9:38 PM ET</p></section>"
  }
 }

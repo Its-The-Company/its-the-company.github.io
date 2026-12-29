@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-29T10:29:53.713735+00:00",
+ "at": "2026-12-29T10:33:35.291422+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-28T17:13:30-05:00",
+  "kind": "morning",
+  "started": "2026-12-29T05:31:46-05:00",
   "coord": {
    "active": true,
    "started": 1798378686,
@@ -31,94 +31,16 @@
  "workers": [
   {
    "name": "pernille",
-   "task": "[research] T-14545 round two, batch 2",
+   "task": "[report] morning",
    "model": "opus",
-   "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 10276,
+   "started": "2026-12-29T10:32:34.506Z",
+   "seconds": 60,
    "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[release] T-12839 phone check, first Release build",
-   "model": "opus",
-   "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 6900,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-14206 last small round",
-   "model": "opus",
-   "started": "2026-12-29T10:15:41.468Z",
-   "seconds": 852,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-13112 the way back to Opacity",
-   "model": "opus",
-   "started": "2026-12-29T10:15:49.673Z",
-   "seconds": 844,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] The style looks' mends",
-   "model": "opus",
-   "started": "2026-12-29T10:15:51.086Z",
-   "seconds": 842,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12839 changed lines, second reading",
-   "model": "opus",
-   "started": "2026-12-29T10:26:24.805Z",
-   "seconds": 208,
-   "finished": null,
-   "effort": "high"
+   "effort": "medium"
   }
  ],
- "who": "Pernille x3, Idris x3",
- "recent": [
-  {
-   "name": "odalys",
-   "task": "[tools] T-11916 four small runner mends",
-   "model": "opus",
-   "started": "2026-12-29T09:25:02.720Z",
-   "seconds": null,
-   "finished": "2026-12-29T10:14:41.994000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14346 shorter Edit with AI instructions",
-   "model": "opus",
-   "started": "2026-12-29T09:11:42.602Z",
-   "seconds": null,
-   "finished": "2026-12-29T10:06:08.326000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-14206 look at the Data cards' pictures",
-   "model": "opus",
-   "started": "2026-12-29T09:51:33.609Z",
-   "seconds": null,
-   "finished": "2026-12-29T10:00:10.717000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[test] T-13214 one sitting of the owed looks",
-   "model": "opus",
-   "started": "2026-12-29T07:32:53.337Z",
-   "seconds": null,
-   "finished": "2026-12-29T09:58:42.418000+00:00"
-  }
- ],
+ "who": "Pernille",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -168,7 +90,7 @@
    "of": 3,
    "read_at": "2026-12-29T04:55:21.042481-05:00"
   },
-  "read_at": "2026-12-29T10:30:00+00:00",
+  "read_at": "2026-12-29T10:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -276,7 +198,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T05:30:00-05:00",
+  "at": "2026-12-29T05:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -286,29 +208,24 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
-  "at": "2026-12-28T17:13:10.559251-05:00"
- },
+ "pool": null,
  "lanes": [
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[research] T-14545 round two, batch 2",
+   "task": "[report] morning",
    "model": "opus",
-   "since": "2026-12-29T07:38:36.782Z",
+   "since": "2026-12-29T10:32:34.506Z",
    "next": [],
-   "effort": "high"
+   "effort": "medium"
   },
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[release] T-12839 phone check, first Release build",
-   "model": "opus",
-   "since": "2026-12-29T08:34:53.306Z",
-   "next": [],
-   "effort": "high"
+   "state": "next",
+   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Wrenna",
@@ -347,65 +264,14 @@
   "run": [
    {
     "w": "Pernille",
-    "k": "research",
-    "t": "Test layers against Python, second round",
+    "k": "report",
+    "t": "Morning",
     "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T07:38:36.782Z",
-    "o": "c",
-    "task": "T-14545"
-   },
-   {
-    "w": "Idris",
-    "k": "release",
-    "t": "Phone check looks at its own widget only",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T08:34:53.306Z",
-    "o": "c",
-    "task": "T-12839"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Show functions as cards in a Data list",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T10:15:41.468Z",
-    "o": "c",
-    "task": "T-14206"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Make a Python function from a layer's setting",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T10:15:49.673Z",
-    "o": "c",
-    "task": "T-13112"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "The style looks' mends",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T10:15:51.086Z",
-    "o": "c"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Phone check looks at its own widget only",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T10:26:24.805Z",
-    "o": "c",
-    "task": "T-12839"
+    "e": "medium",
+    "at": "2026-12-29T10:32:34.506Z",
+    "o": "i"
    }
   ],
-  "src": "plan",
   "open": [
    {
     "k": "build",
@@ -493,33 +359,8 @@
    "you": 13
   },
   "fin": {
-   "n": 34,
-   "rows": [
-    [
-     "T-14042",
-     "Let a Gallery widget bring..."
-    ],
-    [
-     "T-13210",
-     "Build the big number, day,..."
-    ],
-    [
-     "T-13713",
-     "Take the AI-run text off our..."
-    ],
-    [
-     "T-14327",
-     "Write a layers widget's code..."
-    ],
-    [
-     "T-12115",
-     "Free a task's files once it..."
-    ],
-    [
-     "T-9960",
-     "Run the launcher phone test..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -561,12 +402,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T10:29:53Z",
+  "at": "2026-12-29T10:33:35Z",
   "s": {
    "T-13587": [
     "mergeq",
     "1st to merge",
-    1798537793713
+    1798537775291
    ],
    "T-11892": [
     "mergetest",
@@ -576,7 +417,7 @@
    "T-14542": [
     "merging",
     "Mac tests at the main gate",
-    1798537673713
+    1798537655291
    ],
    "T-14570": [
     "testing",
@@ -586,7 +427,7 @@
    "T-12731": [
     "testq",
     "1st for a Simulator",
-    1798539233713
+    1798539215291
    ],
    "T-13894": [
     "merged",
@@ -609,23 +450,11 @@
    "T-14542": "Pernille",
    "T-14570": "Idris",
    "T-12731": "Idris",
-   "T-13894": "Idris",
-   "T-14042": "Idris",
-   "T-13210": "Pernille",
-   "T-13713": "Maren",
-   "T-14327": "Pernille",
-   "T-12115": "Odalys",
-   "T-9960": "Idris",
-   "T-14019": "Pernille",
-   "T-9996": "Idris",
-   "T-14553": "Operator",
-   "T-5708": "Maren",
-   "T-13344": "Odalys",
-   "T-13672": "Ines"
+   "T-13894": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-29T10:29:53Z",
+  "at": "2026-12-29T10:33:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -638,12 +467,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 40,
+    "inline": 44,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4780
+    "parked": 4783
    },
    "cur": [],
    "ld": [
@@ -653,8 +482,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T10:30:19Z",
-    "ld": 4.44,
+    "at": "2026-12-29T10:33:53Z",
+    "ld": 4.55,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -711,15 +540,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T10:29:53+00:00"
+   "at": "2026-12-29T10:33:35+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T10:29:53+00:00"
+   "at": "2026-12-29T10:33:35+00:00"
   }
  },
  "fw": {
-  "at": 1798540123,
+  "at": 1798540287,
   "s": [
    [
     "main",
@@ -1138,12 +967,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   415,
+   417,
    1
   ]
  },
  "ck": {
-  "at": 1798540193,
+  "at": 1798540415,
   "n": 5,
   "j": [
    [
@@ -1164,12 +993,9 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-29T01:26:37-05:00"
+   "a": "Main",
+   "t": "Morning report",
+   "at": "2026-12-29T05:31:46-05:00"
   },
   {
    "w": "Operator",
@@ -1234,24 +1060,21 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 1,
   "lanes": 6,
-  "total": 12,
-  "at": "5:30 AM",
+  "total": 7,
+  "at": "5:34 AM",
   "why": "",
-  "at_iso": "2026-12-29T10:30:00+00:00",
-  "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:30 AM ET</p></section>"
+  "at_iso": "2026-12-29T10:34:00+00:00",
+  "started": "5:31 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:34 AM ET</p></section>"
  }
 }

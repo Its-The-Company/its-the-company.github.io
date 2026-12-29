@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T11:55:41.821049+00:00",
+ "at": "2026-12-29T11:58:57.133465+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 12048,
+   "seconds": 12243,
    "finished": null,
    "effort": "high"
   },
@@ -43,20 +43,29 @@
    "task": "[build] T-14609 run a function before refusing it",
    "model": "opus",
    "started": "2026-12-29T11:38:14.415Z",
-   "seconds": 1047,
+   "seconds": 1242,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[review] T-14346 second reading, mends only",
+   "model": "opus",
+   "started": "2026-12-29T11:58:08.888Z",
+   "seconds": 48,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
   {
    "name": "pernille",
    "task": "[build] T-14346's mends and the study's sentences",
    "model": "opus",
    "started": "2026-12-29T11:42:50.719Z",
-   "seconds": 771,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T11:57:54.464000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14346's shorter instructions",
@@ -80,14 +89,6 @@
    "started": "2026-12-29T10:15:51.086Z",
    "seconds": null,
    "finished": "2026-12-29T11:28:46.043000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[research] T-14545 round two, batch 2",
-   "model": "opus",
-   "started": "2026-12-29T07:38:36.782Z",
-   "seconds": null,
-   "finished": "2026-12-29T11:24:06.407000+00:00"
   }
  ],
  "queue": {
@@ -139,8 +140,20 @@
    "of": 3,
    "read_at": "2026-12-29T06:18:28.610857-05:00"
   },
-  "read_at": "2026-12-29T11:55:00+00:00",
+  "read_at": "2026-12-29T11:59:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-14604",
+    "w": "Operator",
+    "k": "ops",
+    "t": "Start the laptop watcher and tell Jeremy",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T06:58:30-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-14561",
@@ -235,7 +248,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T06:55:00-05:00",
+  "at": "2026-12-29T06:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -323,11 +336,12 @@
     "task": "T-14609"
    },
    {
-    "w": "Pernille",
-    "k": "build",
+    "w": "Idris",
+    "k": "review",
     "t": "Say each thing once to Edit with AI",
     "m": "opus",
-    "at": "2026-12-29T11:42:50.719Z",
+    "e": "high",
+    "at": "2026-12-29T11:58:08.888Z",
     "o": "c",
     "task": "T-14346"
    }
@@ -488,7 +502,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T11:55:41Z",
+  "at": "2026-12-29T11:58:26Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -498,7 +512,7 @@
    "T-14542": [
     "merging",
     "Mac tests at the main gate",
-    1798543061821
+    1798543106781
    ],
    "T-14570": [
     "testing",
@@ -508,7 +522,7 @@
    "T-13101": [
     "testq",
     "1st for a Simulator",
-    1798545281821
+    1798545266781
    ],
    "T-12839": [
     "merged",
@@ -561,7 +575,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T11:55:41Z",
+  "at": "2026-12-29T11:58:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -579,7 +593,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4866
+    "parked": 4868
    },
    "cur": [],
    "ld": [
@@ -589,12 +603,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T11:55:20Z",
-    "ld": 4.78,
+    "at": "2026-12-29T11:58:30Z",
+    "ld": 3.82,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.9,
+     20.0,
      228.3
     ],
     "ss": [
@@ -647,15 +661,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T11:55:41+00:00"
+   "at": "2026-12-29T11:58:57+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T11:55:41+00:00"
+   "at": "2026-12-29T11:58:57+00:00"
   }
  },
  "fw": {
-  "at": 1798545221,
+  "at": 1798545474,
   "s": [
    [
     "main",
@@ -1109,12 +1123,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   500,
+   504,
    1
   ]
  },
  "ck": {
-  "at": 1798545341,
+  "at": 1798545506,
   "n": 5,
   "j": [
    [
@@ -1133,6 +1147,15 @@
   "wn": 0
  },
  "operators": [
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-29T06:58:30-05:00"
+  },
   {
    "w": "Operator",
    "a": "Evan's Account",
@@ -1199,12 +1222,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "6:55 AM",
+  "lanes": 6,
+  "total": 9,
+  "at": "6:59 AM",
   "why": "",
-  "at_iso": "2026-12-29T11:55:00+00:00",
+  "at_iso": "2026-12-29T11:59:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:55 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:59 AM ET</p></section>"
  }
 }

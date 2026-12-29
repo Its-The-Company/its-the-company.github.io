@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T20:23:17.786342+00:00",
+ "at": "2026-12-29T20:26:22.768945+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -115,7 +115,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:42:09.245916-05:00"
   },
-  "read_at": "2026-12-29T20:23:00+00:00",
+  "read_at": "2026-12-29T20:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -259,7 +259,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T15:23:00-05:00",
+  "at": "2026-12-29T15:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -474,12 +474,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T20:23:09Z",
+  "at": "2026-12-29T20:26:12Z",
   "s": {
    "T-13590": [
     "mergeq",
     "1st to merge",
-    1798574049111
+    1798574052971
    ],
    "T-12969": [
     "mergetest",
@@ -501,7 +501,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T20:23:09Z",
+  "at": "2026-12-29T20:26:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -510,16 +510,16 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 8
+    "parked": 7
    },
    "m": {
     "checking": null,
-    "inline": 29,
+    "inline": 32,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5275
+    "parked": 5376
    },
    "cur": [],
    "ld": [
@@ -529,12 +529,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T20:22:39Z",
-    "ld": 1.77,
+    "at": "2026-12-29T20:26:14Z",
+    "ld": 1.66,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.9,
+     23.4,
      228.3
     ],
     "ss": [
@@ -586,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T20:23:17+00:00"
+   "at": "2026-12-29T20:26:22+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T20:23:17+00:00"
+   "at": "2026-12-29T20:26:22+00:00"
   }
  },
  "fw": {
-  "at": 1798575791,
+  "at": 1798575917,
   "s": [
    [
     "main",
@@ -824,6 +824,13 @@
     [
      [
       "T-14695",
+      1,
+      1798569431,
+      1,
+      0
+     ],
+     [
+      "T-13708",
       1,
       1798569431,
       1,
@@ -1121,12 +1128,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1009,
+   1011,
    1
   ]
  },
  "ck": {
-  "at": 1798575789,
+  "at": 1798575972,
   "n": 5,
   "j": [
    [
@@ -1178,8 +1185,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-29T14:59:20-05:00"
+   "t": "Inbox \u2013 Evan's 3:25 PM Message on GitHub",
+   "at": "2026-12-29T15:25:57-05:00"
   },
   {
    "w": "Operator",
@@ -1215,7 +1222,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 2 tasks",
-   "at": "2026-12-29T14:50:42-05:00"
+   "at": "2026-12-29T15:25:46-05:00"
   },
   {
    "w": "Operator",
@@ -1228,15 +1235,27 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T19:03:04Z",
-  "seconds": 179.0
+  "sent": "2026-12-29T20:24:46Z",
+  "seconds": 57.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8198819660",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "We should delete substantially more..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1247,10 +1266,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "3:23 PM",
+  "at": "3:26 PM",
   "why": "",
-  "at_iso": "2026-12-29T20:23:00+00:00",
+  "at_iso": "2026-12-29T20:26:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:26 PM ET</p></section>"
  }
 }

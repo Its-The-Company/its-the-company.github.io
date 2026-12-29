@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T08:11:29.920675+00:00",
+ "at": "2026-12-29T08:14:40.811130+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 22673,
+   "seconds": 22864,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 3816,
+   "seconds": 4007,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 3125,
+   "seconds": 3315,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 2316,
+   "seconds": 2507,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 1973,
+   "seconds": 2164,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[release] T-14570 prepare Build 26",
    "model": "opus",
    "started": "2026-12-29T07:56:54.449Z",
-   "seconds": 875,
+   "seconds": 1066,
    "finished": null,
    "effort": "high"
   }
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:51:10.002207-05:00"
   },
-  "read_at": "2026-12-29T08:11:00+00:00",
+  "read_at": "2026-12-29T08:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -255,7 +255,7 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -264,14 +264,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T03:05:00-05:00",
+   "at": "2026-12-29T03:13:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T03:11:00-05:00",
+  "at": "2026-12-29T03:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -559,12 +559,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T08:10:49Z",
+  "at": "2026-12-29T08:14:40Z",
   "s": {
    "T-14019": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-14499": [
+    "merging",
+    "Mac tests at the main gate",
+    1798532080811
    ],
    "T-12731": [
     "testing",
@@ -586,12 +591,14 @@
   },
   "nm": {
    "T-14019": "Put Dice's Roll button where it is drawn",
+   "T-14499": "Show tables and pictures in Chat",
    "T-12731": "Make Dice really tumble on the Home Screen",
    "T-13894": "Make every widget possible in the Builder",
    "T-14542": "Find why each change needs more test runs"
   },
   "wk": {
    "T-14019": "Pernille",
+   "T-14499": "Odalys",
    "T-12731": "Idris",
    "T-13894": "Idris",
    "T-14542": "Pernille",
@@ -609,7 +616,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T08:10:49Z",
+  "at": "2026-12-29T08:14:40Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -627,7 +634,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4641
+    "parked": 4645
    },
    "cur": [],
    "ld": [
@@ -637,12 +644,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T08:11:03Z",
-    "ld": 4.35,
+    "at": "2026-12-29T08:14:44Z",
+    "ld": 4.99,
     "c": 8,
     "sb": 1,
     "dk": [
-     12.2,
+     14.3,
      228.3
     ],
     "ss": [
@@ -697,15 +704,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T08:11:29+00:00"
+   "at": "2026-12-29T08:14:40+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T08:11:29+00:00"
+   "at": "2026-12-29T08:14:40+00:00"
   }
  },
  "fw": {
-  "at": 1798531798,
+  "at": 1798532074,
   "s": [
    [
     "main",
@@ -1075,12 +1082,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   276,
+   281,
    1
   ]
  },
  "ck": {
-  "at": 1798531849,
+  "at": 1798532080,
   "n": 5,
   "j": [
    [
@@ -1179,10 +1186,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "3:11 AM",
+  "at": "3:14 AM",
   "why": "",
-  "at_iso": "2026-12-29T08:11:00+00:00",
+  "at_iso": "2026-12-29T08:14:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:11 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:14 AM ET</p></section>"
  }
 }

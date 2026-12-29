@@ -543,7 +543,7 @@ out.textContent=on?(n?n+(n==1?' task found.':' tasks found.'):m?'No task matches
 marks();var f=on&&n?first():null;go.hidden=!f;go.wgE=f;if(f)go.textContent=(n==1?'Go to ':'Go to the first, ')+f.querySelector('b').textContent}
 // found is not yet seen: a hit can be 20 rows down, or in a group a phone keeps closed. The button (or Enter) goes to it
 function first(){var b=mg()?'.wg-mb':'.wg-ob';return sec.querySelector(b+' .wg-t.wg-hit')||sec.querySelector('.wg-ls li.wg-hit')||sec.querySelector('.wg-next li.wg-hit,.wg-ss.wg-hit')}
-function show(e){var g=e.closest('.wg-g'),o;if(g){if(g.classList.contains('fit')){g.wgFull=true;refit()}if(!g.offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true}
+function show(e){restore(1);var g=e.closest('.wg-g'),o=e.closest('details');if(o)o.open=true;if(g){if(g.classList.contains('fit')){g.wgFull=true;refit()}if(!g.offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true}
 o=g.querySelector('.wg-o');if(o&&!o.checked&&!g.querySelector('.wg-sc').offsetParent)o.checked=true;g.wgTo=e;g.wgA=0;aim(g)}
 if(!e.matches('a[href]'))e.tabIndex=-1;e.focus({preventScroll:true});e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'})}
 // T-13341 (friesevan #503 c8085606138): Show merged reads the merged view once (home_graph.merged_json) and draws it: every
@@ -563,18 +563,19 @@ function at(t){return[+(12+t[2]/166*sx).toFixed(1),+(12+t[3]*sy).toFixed(1)]}
 [g.e,g.d].forEach(function(e){for(i=0;i<e.length;i+=2){a=at(g.n[e[i]]);b=at(g.n[e[i+1]]);l+='M'+a+'L'+b}});sv(s,'path',{'class':'l',d:l});
 g.n.forEach(function(t){var c=at(t),k=t[4]?t[4].s:'merged';by[k]=(by[k]||'')+'M'+(c[0]-q/2).toFixed(1)+','+(c[1]-q/2).toFixed(1)+'h'+q.toFixed(1)+'v'+q.toFixed(1)+'h-'+q.toFixed(1)+'z'});
 Object.keys(by).forEach(function(k){sv(s,'path',{'class':'q s-'+k,d:by[k]})})}
-function card(p,t){var o=t[4]||0,e=el(p,o?'a':'span','wg-t s-'+(o?o.s:'merged')),l,i,k;e.style.left=t[2]+'px';e.style.top=t[3]*120+'px';if(o)e.href=sec.getAttribute('data-app')+'#tg-'+t[0];
-l=el(e,'span','wg-l');el(l,'b',null,t[0]);if(o&&o.p!=null)el(l,'i','wg-p p'+o.p,'P'+o.p);if(o&&o.a)el(l,'span','wg-s wg-a-'+o.a,o.l);
+function card(p,t){var o=t[4]||0,e=el(p,'span','wg-t s-'+(o?o.s:'merged')+(o&&o.m?' pt':'')),l,i,k;e.setAttribute('role','button');e.style.left=t[2]+'px';e.style.top=t[3]*120+'px';
+l=el(e,'span','wg-l');el(l,'b',null,t[0]);if(o&&o.p!=null)el(l,'i','wg-p p'+o.p,'P'+o.p);if(o&&o.m)el(l,'i','wg-pt','Part merged');if(o&&o.a)el(l,'span','wg-s wg-a-'+o.a,o.l);
 el(e,'span','wg-n',t[1]);el(e,'span','wg-w',o?o.w:t[4]===0?'FINISHED':'MERGED');k=o?{building:1,review:2,merging:3}[o.s]:0;
 if(k){l=el(e,'span','wg-lad');l.setAttribute('aria-hidden','true');for(i=0;i<3;i++)el(l,'i',i<k?'on':'')}mt.push(e)}
-function draw(p,g,i,small,q){var wide=g.w>322,h=(g.r-1)*120+94,s=el(p,'section','wg-g c-'+g.c+(wide?' wide':'')),t=el(s,'h3'),o,l,c,v,heads='';
+function draw(p,g,i,small,q){var wide=g.w>322,h=(g.r-1)*120+94,s=el(p,'section','wg-g c-'+g.c+(wide?' wide':'')),t=el(s,'h3'),o,l,c,v;
 s.style.containIntrinsicSize='auto '+g.w+'px auto '+(small&&wide?170:h+24)+'px';el(t,'b',null,g.b);t.appendChild(document.createTextNode(' '));el(t,'span',null,g.t);
 if(wide){o=el(s,'input','wg-o');o.type='checkbox';o.id='wg-o-m'+i;l=el(s,'label','wg-op');l.htmlFor=o.id;thumb(l,g);el(l,'span',null,g.s);el(l,'b')}
 c=el(s,'div','wg-sc');c.tabIndex=0;c.setAttribute('role','group');c.setAttribute('aria-label',g.b.charAt(0)+g.b.slice(1).toLowerCase()+': '+g.t);
 c=el(c,'div','wg-cv');c.style.width=g.w+'px';c.style.height=h+'px';v=sv(c,'svg',{'class':'wg-ed',width:g.w,height:h,'aria-hidden':'true'});
-[['',g.e],['d',g.d]].forEach(function(k){var d='',j,a,b,x,y,X,Y,m;for(j=0;j<k[1].length;j+=2){a=g.n[k[1][j]];b=g.n[k[1][j+1]];x=a[2]+78;y=a[3]*120+94;X=b[2]+78;Y=b[3]*120;m=Math.max(12,(Y-y)/2);
-d+='M'+x+','+y+'C'+x+','+(y+m)+' '+X+','+(Y-m)+' '+X+','+(Y-1);heads+='M'+X+','+(Y-1)+'l-3.5,-7h7zM'+(x-3)+','+y+'a3,3 0 1,0 6,0a3,3 0 1,0 -6,0'}if(d)sv(v,'path',{'class':k[0],d:d})});
-if(heads)sv(v,'path',{'class':'h',d:heads});g.n.forEach(function(t){q.push(function(){card(c,t)})});watch(s)}
+s.wgD=[g.e,g.d];wires(v,g.n,s.wgD);g.n.forEach(function(t){q.push(function(){card(c,t)})});watch(s)}
+// the arrows between cards n ([.., .., left px, row]): solid ones, then dashed, two card numbers each
+function wires(v,n,es){var heads='';es.forEach(function(k,z){var d='',j,a,b,x,y,X,Y,m;for(j=0;j<k.length;j+=2){a=n[k[j]];b=n[k[j+1]];x=a[2]+78;y=a[3]*120+94;X=b[2]+78;Y=b[3]*120;m=Math.max(12,(Y-y)/2);
+d+='M'+x+','+y+'C'+x+','+(y+m)+' '+X+','+(Y-m)+' '+X+','+(Y-1);heads+='M'+X+','+(Y-1)+'l-3.5,-7h7zM'+(x-3)+','+y+'a3,3 0 1,0 6,0a3,3 0 1,0 -6,0'}if(d)sv(v,'path',{'class':z?'d':'',d:d})});if(heads)sv(v,'path',{'class':'h',d:heads})}
 // a list's rows are made when it is opened, or by a search (the first SHOW of its matches)
 function fill(x,ts,q){x.u.textContent='';if(!ts.length)return;(q?ts.slice(0,SHOW):ts).forEach(function(t){var l=el(x.u,'li',q?'wg-hit':'');el(l,'b',null,t[0]);el(l,'span',null,t[1]);el(l,'em','s-merged',t[2]||'MERGED')});
 if(q&&ts.length>SHOW)el(x.u,'li',null,num(ts.length-SHOW)+' more match; add a word to narrow the search.')}
@@ -587,7 +588,7 @@ function tail(j){var f=document.createDocumentFragment(),h=el(f,'h3','wg-h','Fin
 el(f,'p','wg-note','The graph has no arrow to or from these, so they have no row to stand in. Some do name another task, or are named by one, that gets no arrow here, such as an open task outside the app. They are listed by the larger task their line says they are part of, or by number.');el(f,'a','wg-tl','Back to the switch').href='#wg-tl';
 j.l.forEach(function(x){rest(f,x)});ml.appendChild(f);
 done=num(j.n)+' finished tasks, '+num(j.m)+' of them named in the title of a commit on main: '+num(j.k)+' stand in the graph and '+num(j.n-j.k)+' with no arrow are in the lists below it.'}
-function flip(){var on=mer.checked&&!!done;sec.classList.toggle('mg',on);say.textContent=on?done:'';if(!mer.checked||done){refit();run();return}
+function flip(){restore(1);var on=mer.checked&&!!done;sec.classList.toggle('mg',on);say.textContent=on?done:'';if(!mer.checked||done){refit();run();return}
 say.textContent='Loading the merged tasks.';if(busy)return;busy=1;
 fetch(src).then(function(r){if(!r.ok)throw 0;return r.json()}).then(put).then(function(){busy=0;flip()},function(){busy=0;mb.textContent=ml.textContent='';mt=[];ls=[];mer.checked=false;sec.classList.remove('mg');say.textContent='The merged tasks could not be loaded. Turn the switch on to try again.'})}
 if(inp&&mer&&out){inp.parentNode.hidden=false;inp.addEventListener('input',function(){clearTimeout(wait);if(mg())wait=setTimeout(run,120);else run()});
@@ -598,39 +599,79 @@ sec.addEventListener('click',function(e){var a=e.target.closest('.wg-tl'),h=a&&s
 if(location.hash!=a.hash)history.pushState(null,'',a.hash);h.focus({preventScroll:true});(function at(){h.scrollIntoView({block:h.id=='wg-mh'?'start':'center',behavior:'instant'});if(n++<4)requestAnimationFrame(at)})()});
 sec.querySelectorAll('.wg-ob .wg-g').forEach(watch);
 // T-13341 (JeremyFries, 12-28: "Can the cells be resized to fit on the desktop on a single screen, or provide an option for
-// this?"): Fit to screen draws each group wider than the column as one picture of all of it, as wide as the window and no
+// this?"): Fit to screen draws each group wider than the column or taller than the window as one picture of all of it, as wide as the window and no
 // taller: a card is a box in its state's color, with its number and title while they fit. Pointing at a box (or the arrow
-// keys) names it; a click (or Enter) goes to its card at full size. A phone has its own small picture (thumb), so no switch
+// keys) names it; a click (or Enter) isolates its chain (isolate). A phone has its own small picture (thumb), so no switch
 var fz=sec.querySelector('#wg-z'),ob=sec.querySelector('.wg-ob'),PH=window.matchMedia?matchMedia('(max-width:719px)'):{matches:false};
 function refit(){var p=mg()?mb:ob;if(!fz||!p||!p.clientWidth)return;var r=p.getBoundingClientRect(),v=document.documentElement.clientWidth,k=[r.width,r.left,v,innerHeight].join();
-p.querySelectorAll('.wg-g').forEach(function(g){var c=g.querySelector('.wg-cv'),w=c?parseFloat(c.style.width):0,can=fz.checked&&!PH.matches&&w>r.width,on=can&&!g.wgFull,b=g.wgB;
+p.querySelectorAll('.wg-g').forEach(function(g){var c=g.querySelector('.wg-cv'),w=c?parseFloat(c.style.width):0,H=c?parseFloat(c.style.height):0,can=fz.checked&&!PH.matches&&(w>r.width||H>innerHeight-90),on=can&&!g.wgFull,b=g.wgB;
 if(can&&!b){b=g.wgB=el(g.querySelector('h3'),'button','wg-fb');b.type='button';b.addEventListener('click',function(){g.wgFull=!g.wgFull;g.wgA=0;refit();aim(g);g.scrollIntoView({block:'nearest',behavior:'instant'})})}
 if(b){b.hidden=!can;b.textContent=on?'Full size':'Fit to screen'}
-if(on&&g.wgK!=k){if(g.wgP)g.wgP.remove();g.wgP=whole(g,c,w,parseFloat(c.style.height),Math.min(w,v-32),r);g.wgK=k}
+if(on&&g.wgK!=k){if(g.wgP)g.wgP.remove();g.wgP=whole(g,c,w,H,Math.min(w,r.width>v*.85?r.width:v-32),r);g.wgK=k}
 g.classList.toggle('fit',on)});marks()}
-function whole(g,c,w,h,W,r){var v=document.documentElement.clientWidth,left=Math.min(Math.max((r.width-W)/2,16-r.left),v-16-W-r.left),H=Math.round(Math.min(h*.45,Math.max(260,innerHeight-140))),sx=W/w,sy=H/h,bw=Math.max(2,166*sx-Math.max(1,10*sx)),bh=94*sy,by={},rows={},ds=['',''],cur=null,
+function whole(g,c,w,h,W,r){var v=document.documentElement.clientWidth,left=Math.min(Math.max((r.width-W)/2,16-r.left),v-16-W-r.left),H=Math.round(Math.min(W/w<.6?h*.45:h,Math.max(260,innerHeight-140))),sx=W/w,sy=H/h,bw=Math.max(2,166*sx-Math.max(1,10*sx)),bh=94*sy,by={},rows={},ds=['',''],cur=null,
 d=el(g,'div','wg-fit'),s=sv(d,'svg',{width:W,height:H+2,'aria-hidden':'true'}),tip,ring,ys;d.style.width=W+'px';d.style.marginLeft=left+'px';d.tabIndex=0;d.setAttribute('role','group');
-d.setAttribute('aria-label',g.querySelector('.wg-sc').getAttribute('aria-label')+', drawn whole. Arrow keys go from task to task, Enter opens one at full size.');
+d.setAttribute('aria-label',g.querySelector('.wg-sc').getAttribute('aria-label')+', drawn whole. Arrow keys go from task to task, Enter shows one with only what is upstream and downstream of it.');
 c.querySelectorAll('.wg-ed path:not(.h)').forEach(function(p){ds[p.getAttribute('class')=='d'?1:0]+=p.getAttribute('d')});
 ds.forEach(function(x,i){if(x)sv(s,'path',{'class':'l'+(i?' d':'')+(sx<.1?' thin':''),d:x,transform:'scale('+sx+','+sy+')','vector-effect':'non-scaling-stroke'})});
 var cs=[].map.call(c.querySelectorAll('.wg-t'),function(e){var o={e:e,x:parseFloat(e.style.left)*sx,y:parseFloat(e.style.top)*sy},k=/ s-(\w+)/.exec(e.className)[1];
 by[k]=(by[k]||'')+box(o);(rows[e.style.top]=rows[e.style.top]||[]).push(o);return o});
 function box(o){return'M'+o.x.toFixed(1)+','+(o.y+1).toFixed(1)+'h'+bw.toFixed(1)+'v'+bh.toFixed(1)+'h-'+bw.toFixed(1)+'z'}
-Object.keys(by).forEach(function(k){sv(s,'path',{'class':'q s-'+k+(sx<.1?' thin':''),d:by[k]})});
+Object.keys(by).forEach(function(k){sv(s,'path',{'class':'q s-'+k+(bw<29?' sm':'')+(sx<.1?' thin':''),d:by[k]})});
+sv(s,'path',{'class':'pt',d:cs.map(function(o){return/ pt\b/.test(o.e.className)?'M'+o.x.toFixed(1)+','+(o.y+1+bh*.78).toFixed(1)+'h'+bw.toFixed(1)+'v'+(bh*.22).toFixed(1)+'h-'+bw.toFixed(1)+'z':''}).join('')});
 if(bw>=29)cs.forEach(function(o){var id=o.e.querySelector('b').textContent,n=o.e.querySelector('.wg-n').textContent,m=Math.floor((bw-10)/5.6),two=bw>=90&&bh>=32,t=sv(s,'text',{x:o.x+(two?6:bw/2),y:o.y+1+(two?14:bh/2+3.5),'text-anchor':two?'start':'middle'});
-t.textContent=bw<46?id.replace('T-',''):id;if(two){t.setAttribute('class','b');sv(s,'text',{x:o.x+6,y:o.y+28}).textContent=n.length>m?n.slice(0,m-1)+'\u2026':n}});
+var mg=/ s-merged/.test(o.e.className)?' in':'';t.setAttribute('class',(two?'b':'')+mg);t.textContent=bw<46?id.replace('T-',''):bw>=90&&!two?(id+' '+n).slice(0,m)+((id+' '+n).length>m?'\u2026':''):id;if(two){sv(s,'text',{x:o.x+6,y:o.y+28,'class':mg}).textContent=n.length>m?n.slice(0,m-1)+'\u2026':n;if(bh>=56){var w=o.e.querySelector('.wg-w').textContent,q=Math.floor((bw-10)/6.6);sv(s,'text',{x:o.x+6,y:o.y+46,'class':'b'+mg}).textContent=w.length>q?w.slice(0,q-1)+'\u2026':w}}});
 d.wgCs=cs;d.wgBox=box;d.wgM=sv(s,'path',{'class':'m',d:''});ring=sv(s,'path',{'class':'m',d:''});tip=el(d,'div','wg-tip');tip.setAttribute('role','status');tip.hidden=true;
 ys=Object.keys(rows).sort(function(a,b){return parseFloat(a)-parseFloat(b)}).map(function(y){return rows[y].sort(function(a,b){return a.x-b.x})});
+// an isolated task's own box is ringed, and its buttons stand beside it: it is alone in its row
+if(g.wgMe){var o=cs.filter(function(o){return o.e==g.wgMe})[0],tb=g.wgT.cloneNode(true);sv(s,'path',{'class':'me',d:box(o)});d.appendChild(tb);[].forEach.call(tb.children,function(a,i){a.addEventListener('click',function(){g.wgT.children[i].click()})});
+requestAnimationFrame(function(){var tw=tb.offsetWidth,x=o.x+bw+10;tb.style.left=(x+tw>W?Math.max(0,o.x-tw-10):x)+'px';tb.style.top=Math.max(0,o.y+1+bh/2-tb.offsetHeight/2)+'px'})}
 function near(r,x){return r.reduce(function(a,b){return Math.abs(b.x+bw/2-x)<Math.abs(a.x+bw/2-x)?b:a})}
 function pick(o){if(o==cur)return;cur=o;ring.setAttribute('d',o?box(o):'');tip.hidden=!o;d.style.cursor=o?'pointer':'';if(!o)return;tip.textContent='';
-el(tip,'b',null,o.e.querySelector('b').textContent);el(tip,'span',null,o.e.querySelector('.wg-n').textContent);el(tip,'small',null,o.e.querySelector('.wg-w').textContent);
+el(tip,'b',null,o.e.querySelector('b').textContent);el(tip,'span',null,o.e.querySelector('.wg-n').textContent);el(tip,'small',null,o.e.querySelector('.wg-w').textContent+(/ pt\b/.test(o.e.className)?' \u00b7 PART MERGED':''));
 tip.style.left=Math.max(0,Math.min(W-tip.offsetWidth,o.x+bw/2-tip.offsetWidth/2))+'px';tip.style.top=(o.y+bh+8+tip.offsetHeight>H&&o.y>tip.offsetHeight+8?o.y-tip.offsetHeight-6:o.y+bh+8)+'px'}
 function over(e){var b=s.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,r=ys.filter(function(r){return y>=r[0].y-2&&y<=r[0].y+bh+4})[0],o=r&&near(r,x);pick(o&&Math.abs(o.x+bw/2-x)<=Math.max(6,bw/2+1)?o:null)}
-s.addEventListener('pointermove',over);s.addEventListener('pointerleave',function(){pick(null)});s.addEventListener('click',function(e){over(e);if(cur)show(cur.e)});d.addEventListener('blur',function(){pick(null)});
-d.addEventListener('keydown',function(e){var k={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key],i,r;if(e.key=='Enter'&&cur){e.preventDefault();show(cur.e)}if(!k)return;e.preventDefault();
+s.addEventListener('pointermove',over);s.addEventListener('pointerleave',function(){pick(null)});s.addEventListener('click',function(e){over(e);if(cur){e.wgOn=1;pickCard(cur.e)}});d.addEventListener('blur',function(){pick(null)});
+d.addEventListener('keydown',function(e){var k={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key],i,r;if((e.key=='Enter'||e.key==' ')&&cur&&e.target==d){e.preventDefault();pickCard(cur.e);return}if(!k)return;e.preventDefault();
 if(!cur){pick(ys[0][0]);return}i=ys.findIndex(function(r){return r.indexOf(cur)>=0});r=ys[i+k[0]];if(r)pick(k[0]?near(r,cur.x+bw/2):r[r.indexOf(cur)+k[1]]||cur)});return d}
 // what a search found, ringed in the pictures too
 function marks(){sec.querySelectorAll('.wg-g.fit').forEach(function(g){var d=g.wgP;d.wgM.setAttribute('d',d.wgCs.filter(function(o){return o.e.wgH}).map(d.wgBox).join(''))})}
+// JeremyFries, 12-28: "Clicking on a task in a graph should isolate everything upstream and downstream of it, and clicking off
+// should restore the full graph. Buttons on a selected task should also allow you to show only upstream or only downstream."
+// A click (or Enter) on a card or on a box of a fitted picture draws its group again with that task's own chain alone: all it
+// waits on or came from, above it, and all that waits on it, below. A click on nothing, Escape or the button brings it all back
+var iso=null;
+function wired(g){if(g.wgN)return g.wgN;var c=g.querySelector('.wg-cv'),e=g.wgD||[(c.getAttribute('data-e')||'').split(',').filter(Boolean).map(Number),[]],n={e:e,c:[].slice.call(c.querySelectorAll('.wg-t')),up:{},dn:{}};
+e.forEach(function(k){for(var i=0;i<k.length;i+=2){(n.up[k[i+1]]=n.up[k[i+1]]||[]).push(k[i]);(n.dn[k[i]]=n.dn[k[i]]||[]).push(k[i+1])}});return g.wgN=n}
+function reach(by,i){var got={},todo=[i],x;got[i]=1;while(todo.length){x=todo.pop();(by[x]||[]).forEach(function(k){if(!got[k]){got[k]=1;todo.push(k)}})}delete got[i];return Object.keys(got).map(Number)}
+// places for one row, each as near the column it wants as it can be with every card a column from the next (home_graph.spread)
+function spread(w){var b=[],o=[];w.forEach(function(x,i){b.push([x-i,1]);while(b.length>1&&b[b.length-2][0]/b[b.length-2][1]>=b[b.length-1][0]/b[b.length-1][1]){var l=b.pop();b[b.length-1][0]+=l[0];b[b.length-1][1]+=l[1]}});
+b.forEach(function(k){for(var j=0;j<k[1];j++)o.push(k[0]/k[1]+o.length)});return o}
+function pickCard(c){var g=c.closest('.wg-g');if(!g)return;if(iso&&g==iso.box)isolate(iso.g,c.wgI,'');else{if(iso)restore(1);isolate(g,wired(g).c.indexOf(c),'')}}
+function isolate(g,i,way){if(i<0)return;var n=wired(g),up=reach(n.up,i),dn=reach(n.dn,i),show=[i].concat(way=='down'?[]:up,way=='up'?[]:dn),rows={},x={},at={},p=g.parentNode,min=0,wd=0,box,h,c,v,s,b,t,hw;
+if(!iso){iso={y:window.pageYOffset,x:g.querySelector('.wg-sc').scrollLeft};}else iso.box.remove();
+show.forEach(function(k){var y=parseFloat(n.c[k].style.top);(rows[y]=rows[y]||[]).push(k)});var ys=Object.keys(rows).map(Number).sort(function(a,b){return a-b}),me=ys.indexOf(parseFloat(n.c[i].style.top));x[i]=0;
+function place(r,by){var w={};rows[ys[r]].forEach(function(k){var m=(by[k]||[]).filter(function(q){return x[q]!=null});w[k]=m.length?m.reduce(function(a,q){return a+x[q]},0)/m.length:0});
+rows[ys[r]].sort(function(a,b){return w[a]-w[b]||parseFloat(n.c[a].style.left)-parseFloat(n.c[b].style.left)});spread(rows[ys[r]].map(function(k){return w[k]})).forEach(function(q,j){x[rows[ys[r]][j]]=q})}
+for(v=me-1;v>=0;v--)place(v,n.dn);for(v=me+1;v<ys.length;v++)place(v,n.up);
+show.forEach(function(k){min=Math.min(min,x[k])});ys.forEach(function(y,r){rows[y].forEach(function(k){at[k]=[0,0,Math.round((x[k]-min)*166),r];wd=Math.max(wd,at[k][2]+156)})});wd=Math.max(wd,at[i][2]+156+186);hw=(ys.length-1)*120+94;
+box=document.createElement('section');box.className='wg-g wg-iso c-hand c-held c-files';h=el(box,'h3');t=n.c[i];el(h,'b',null,t.querySelector('b').textContent);h.appendChild(document.createTextNode(' '));
+el(h,'span',null,t.querySelector('.wg-n').textContent+' \u00b7 '+num(up.length)+' upstream \u00b7 '+num(dn.length)+' downstream');b=el(h,'button','wg-fb wg-all','Show the full graph');b.type='button';b.addEventListener('click',function(){restore()});
+s=el(box,'div','wg-sc');s.tabIndex=0;s.setAttribute('role','group');s.setAttribute('aria-label',t.querySelector('b').textContent+(way=='up'?' and what is upstream of it':way=='down'?' and what is downstream of it':', what is upstream and what is downstream of it'));
+c=el(s,'div','wg-cv');c.style.width=wd+'px';c.style.height=hw+'px';v=sv(c,'svg',{'class':'wg-ed',width:wd,height:hw,'aria-hidden':'true'});
+wires(v,at,n.e.map(function(k){for(var o=[],j=0;j<k.length;j+=2)if(at[k[j]]&&at[k[j+1]])o.push(k[j],k[j+1]);return o}));
+show.forEach(function(k){var e=n.c[k].cloneNode(true);e.classList.remove('wg-hit');e.style.left=at[k][2]+'px';e.style.top=at[k][3]*120+'px';e.wgI=k;if(k==i){e.classList.add('wg-me');e.setAttribute('aria-current','true');box.wgMe=e}c.appendChild(e)});
+b=el(c,'div','wg-tools');b.style.left=at[i][2]+166+'px';b.style.top=at[i][3]*120+'px';b.setAttribute('role','group');b.setAttribute('aria-label','Show');box.wgT=b;
+[['up','\u2191 Only upstream',up.length],['down','\u2193 Only downstream',dn.length]].forEach(function(k){var a=el(b,'button',null,k[1]+' ('+num(k[2])+')');a.type='button';a.disabled=!k[2];a.setAttribute('aria-pressed',way==k[0]);
+a.addEventListener('click',function(){isolate(g,i,way==k[0]?'':k[0]);var f=iso.box.wgT.querySelectorAll('button')[k[0]=='up'?0:1];f.focus({preventScroll:true})})});
+iso.g=g;iso.box=box;p.insertBefore(box,p.firstChild);p.classList.add('isod');box.wgA=1;refit();
+s.scrollLeft=at[i][2]+171-s.clientWidth/2;var f=box.classList.contains('fit')?box.wgP:box.wgMe;if(f==box.wgMe)f.tabIndex=0;f.focus({preventScroll:true});
+v=box.getBoundingClientRect();if(v.height<innerHeight-90)box.scrollIntoView({block:'nearest',behavior:'instant'});else box.wgT.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'})}
+function restore(still){if(!iso)return;var o=iso,s=o.g.querySelector('.wg-sc');iso=null;o.box.remove();o.g.parentNode.classList.remove('isod');refit();if(still)return;s.scrollLeft=o.x;window.scrollTo({top:o.y,behavior:'instant'})}
+document.addEventListener('click',function(e){if(e.wgOn)return;var c=e.target.closest&&e.target.closest('.wg-cv .wg-t');if(c&&sec.contains(c)){pickCard(c);return}
+if(iso&&e.target.closest&&!e.target.closest('button,a,input,label,summary,select,textarea,.wg-tools'))restore()});
+document.addEventListener('keydown',function(e){if(e.key=='Escape'&&iso){restore();return}if((e.key=='Enter'||e.key==' ')&&e.target.matches&&e.target.matches('.wg-cv .wg-t')&&sec.contains(e.target)){e.preventDefault();pickCard(e.target)}});
+sec.querySelectorAll('[name=wg-f]').forEach(function(f){f.addEventListener('change',function(){restore(1)})});if(inp)inp.addEventListener('input',function(){restore(1)});
 if(fz){fz.addEventListener('change',function(){sec.querySelectorAll('.wg-g').forEach(function(g){g.wgFull=false});refit();sec.querySelectorAll('.wg-g:not(.fit)').forEach(watch1)});
 sec.querySelector('.wg-fz').hidden=false;var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(refit,150)});refit()}
 function watch1(g){if(io&&!g.wgA)io.observe(g)}
@@ -654,4 +695,7 @@ while(kb.childNodes.length>1)kb.removeChild(kb.lastChild);var ul=el(kb,'ul','wg-
 for(i=0;i<(k.n|0);i++){li=el(ul,'li');el(li,'b',null,'Slot '+i);if(by.hasOwnProperty(i)){li.className='used';el(li,'span',null,by[i][0]);el(li,'small',null,mins(by[i][3],k.at))}else el(li,'small',null,'Free')}
 var wn=Math.max(k.wn|0,wt.length);el(kb,'p',null,'Mac mini: '+(mi.length?mi.join(', '):'free')+(wn?' · '+wn+' waiting for a machine'+(wt.length?': '+wt.slice(0,4).join(', '):''):''))}
 if(S&&S.onStatus){S.onStatus.push(queue);S.onStatus.push(checks);if(S.status&&S.status()){queue(S.status());checks(S.status())}}
-window.wgMatch=wgm});
+window.wgMatch=wgm;
+// a link to a section that starts closed (Efficiency's to Themes) opens it
+function unfold(){var h=location.hash,e=h.length>1&&document.getElementById(h.slice(1)),d=e&&e.querySelector('.lk-fold');if(d&&d.parentNode==e)d.open=true}
+window.addEventListener('hashchange',unfold);unfold()});

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T21:52:10.219487+00:00",
+ "at": "2026-12-29T21:55:11.912121+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14570 Build 26 last walks",
    "model": "opus",
    "started": "2026-12-29T21:06:23.809Z",
-   "seconds": 2746,
+   "seconds": 2928,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-13112 way back run",
    "model": "opus",
    "started": "2026-12-29T21:06:25.495Z",
-   "seconds": 2744,
+   "seconds": 2926,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[ops] deep clean goes on",
    "model": "opus",
    "started": "2026-12-29T21:06:31.273Z",
-   "seconds": 2738,
+   "seconds": 2920,
    "finished": null,
    "effort": "high"
   },
@@ -49,12 +49,39 @@
    "task": "[design] T-14642 card plan small mends",
    "model": "opus",
    "started": "2026-12-29T21:48:09.339Z",
-   "seconds": 240,
+   "seconds": 422,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[research] Builder complexity, a designer's reading",
+   "model": "opus",
+   "started": "2026-12-29T21:52:57.843Z",
+   "seconds": 134,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[research] Builder gaps, speed and quality from the code",
+   "model": "opus",
+   "started": "2026-12-29T21:53:07.179Z",
+   "seconds": 124,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14664 one place for the AI",
+   "model": "opus",
+   "started": "2026-12-29T21:53:23.141Z",
+   "seconds": 108,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Odalys, Maren",
+ "who": "Idris x2, Odalys, Maren x3, Pernille",
  "recent": [
   {
    "name": "ines",
@@ -92,8 +119,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 734,
-  "blocked_count": 21
+  "runnable_count": 730,
+  "blocked_count": 25
  },
  "meter": {
   "weekly": {
@@ -138,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T21:52:00+00:00",
+  "read_at": "2026-12-29T21:55:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -176,19 +203,19 @@
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 174
+   "free_gb": 232
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T16:46:00-05:00",
+   "at": "2026-12-29T16:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T16:52:00-05:00",
+  "at": "2026-12-29T16:55:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -233,11 +260,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[research] Builder gaps, speed and quality from the code",
+   "model": "opus",
+   "since": "2026-12-29T21:53:07.179Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
@@ -296,6 +324,34 @@
     "at": "2026-12-29T21:48:09.339Z",
     "o": "c",
     "task": "T-14642"
+   },
+   {
+    "w": "Maren",
+    "k": "research",
+    "t": "Builder complexity, a designer's reading",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:52:57.843Z",
+    "o": "i"
+   },
+   {
+    "w": "Pernille",
+    "k": "research",
+    "t": "Builder gaps, speed and quality from the code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:53:07.179Z",
+    "o": "i"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Give the AI one place across the app",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:53:23.141Z",
+    "o": "i",
+    "task": "T-14664"
    }
   ],
   "src": "plan",
@@ -380,10 +436,10 @@
    }
   ],
   "count": {
-   "next": 734,
+   "next": 730,
    "wait": 0,
-   "blocked": 21,
-   "you": 13
+   "blocked": 25,
+   "you": 17
   },
   "fin": {
    "n": 1,
@@ -434,7 +490,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T21:52:01Z",
+  "at": "2026-12-29T21:55:03Z",
   "s": {
    "T-14329": [
     "mergetest",
@@ -458,7 +514,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T21:52:01Z",
+  "at": "2026-12-29T21:55:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -476,7 +532,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 171
+    "parked": 174
    },
    "cur": [],
    "ld": [
@@ -486,8 +542,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T21:51:41Z",
-    "ld": 2.05,
+    "at": "2026-12-29T21:55:04Z",
+    "ld": 1.59,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -495,7 +551,7 @@
      228.3
     ],
     "ss": [
-     214.6,
+     256.9,
      953.7
     ],
     "sn": [
@@ -546,15 +602,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T21:52:10+00:00"
+   "at": "2026-12-29T21:55:11+00:00"
   },
   "bl": {
-   "n": 21,
-   "at": "2026-12-29T21:51:55+00:00"
+   "n": 25,
+   "at": "2026-12-29T21:55:11+00:00"
   }
  },
  "fw": {
-  "at": 1798581102,
+  "at": 1798581228,
   "s": [
    [
     "main",
@@ -1051,12 +1107,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1098,
+   1100,
    1
   ]
  },
  "ck": {
-  "at": 1798581121,
+  "at": 1798581303,
   "n": 5,
   "j": [
    [
@@ -1099,8 +1155,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-29T16:52:03-05:00"
+   "t": "Inbox \u2013 Evan's 4:54 PM Message on GitHub",
+   "at": "2026-12-29T16:54:32-05:00"
   },
   {
    "w": "Operator",
@@ -1116,13 +1172,35 @@
   "sent": "2026-12-29T21:50:32Z",
   "seconds": 89.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8201102634",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Agreeing with Jeremy's point! For..."
+  },
+  {
+   "id": "c8201128978",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Company, 4:46 PM ET Evan, nearly:..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1130,13 +1208,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 7,
   "lanes": 1,
-  "total": 5,
-  "at": "4:52 PM",
+  "total": 8,
+  "at": "4:55 PM",
   "why": "",
-  "at_iso": "2026-12-29T21:52:00+00:00",
+  "at_iso": "2026-12-29T21:55:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:55 PM ET</p></section>"
  }
 }

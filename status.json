@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T06:49:18.828625+00:00",
+ "at": "2026-12-29T06:53:07.968508+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 30563,
+   "seconds": 30792,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 17742,
+   "seconds": 17972,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[ops] T-14541 make the slow command check fast",
    "model": "opus",
    "started": "2026-12-29T06:01:15.634Z",
-   "seconds": 2883,
+   "seconds": 3112,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[ops] T-14542 why each change needs more runs",
    "model": "opus",
    "started": "2026-12-29T06:01:31.524Z",
-   "seconds": 2867,
+   "seconds": 3096,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[research] T-14545 kit and tries, layers against Python",
    "model": "opus",
    "started": "2026-12-29T06:13:34.737Z",
-   "seconds": 2144,
+   "seconds": 2373,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[plan] Sort the 83 part-merged tasks",
    "model": "opus",
    "started": "2026-12-29T06:28:57.098Z",
-   "seconds": 1221,
+   "seconds": 1450,
    "finished": null,
    "effort": "high"
   }
@@ -127,22 +127,22 @@
  },
  "meter": {
   "weekly": {
-   "pct": 52.0,
+   "pct": 53.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-29T01:12:23.142879-05:00",
+   "read_at": "2026-12-29T01:51:48.599358-05:00",
    "source": "usage",
-   "left": 48.0,
+   "left": 47.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-29T01:12:23.142879-05:00",
+   "read_at": "2026-12-29T01:51:48.599358-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-29T01:12:23.142879-05:00"
+  "read_at": "2026-12-29T01:51:48.599358-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -159,16 +159,16 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 59.26,
+  "week_pct": 60.4,
   "usage_pct": 53.3,
   "work_pct": 100.0,
   "all": {
-   "pct": 53.3,
+   "pct": 53.7,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-29T00:43:32.904733-05:00"
   },
-  "read_at": "2026-12-29T06:50:00+00:00",
+  "read_at": "2026-12-29T06:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -260,7 +260,7 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -269,14 +269,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T01:41:00-05:00",
+   "at": "2026-12-29T01:51:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T01:50:00-05:00",
+  "at": "2026-12-29T01:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -564,21 +564,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T06:49:18Z",
+  "at": "2026-12-29T06:53:07Z",
   "s": {
-   "T-14484": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-14553": [
     "merging",
     "Mac tests at the main gate",
-    1798526658828
+    1798526647968
    ],
    "T-9960": [
     "testing",
     "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-5262": [
+    "testing",
+    "MacBook \u00b7 test",
     null
    ],
    "T-14542": [
@@ -595,16 +595,16 @@
    ]
   },
   "nm": {
-   "T-14484": "Draw a Python layer's own settings",
    "T-14553": "Mark only tasks with app code as part merged",
    "T-9960": "Run the launcher phone test on the test iPhone",
+   "T-5262": "Trim step 9, merge checks agree on every run",
    "T-14542": "Find why each change needs more test runs",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-14484": "Maren",
    "T-14553": "Operator",
    "T-9960": "Idris",
+   "T-5262": "Odalys",
    "T-14542": "Pernille",
    "T-13894": "Idris",
    "T-14036": "Idris",
@@ -622,7 +622,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T06:49:18Z",
+  "at": "2026-12-29T06:53:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -640,7 +640,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4559
+    "parked": 4563
    },
    "cur": [],
    "ld": [
@@ -650,12 +650,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T06:49:41Z",
-    "ld": 6.28,
+    "at": "2026-12-29T06:53:26Z",
+    "ld": 4.84,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.4,
+     14.3,
      228.3
     ],
     "ss": [
@@ -667,18 +667,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T06:46:29Z",
-    "ld": 21.41,
+    "at": "2026-12-29T06:53:09Z",
+    "ld": 27.33,
     "c": 12,
     "sb": 3,
     "dk": [
-     260.3,
+     264.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-4",
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -691,7 +691,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T06:41:31+00:00",
+   "counted": "2026-12-29T06:51:46+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -709,15 +709,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T06:49:18+00:00"
+   "at": "2026-12-29T06:53:07+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T06:49:18+00:00"
+   "at": "2026-12-29T06:53:07+00:00"
   }
  },
  "fw": {
-  "at": 1798526881,
+  "at": 1798527137,
   "s": [
    [
     "main",
@@ -1040,12 +1040,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   194,
+   198,
    1
   ]
  },
  "ck": {
-  "at": 1798526958,
+  "at": 1798527187,
   "n": 5,
   "j": [
    [
@@ -1168,10 +1168,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "1:50 AM",
+  "at": "1:53 AM",
   "why": "",
-  "at_iso": "2026-12-29T06:50:00+00:00",
+  "at_iso": "2026-12-29T06:53:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:50 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:53 AM ET</p></section>"
  }
 }

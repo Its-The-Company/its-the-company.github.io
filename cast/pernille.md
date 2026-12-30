@@ -37,6 +37,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14806 no zstd offered — 12-30, ec0773a5156, host tests only; next: a read, the merge; net.get left as is.
+- T-5663 the Builder test widget read — 12-30 at 0cde7e34cad, FIT, recorded; next: the merge, a 17e picture before the tick.
+- T-14395 step 4 not started — 12-30, no copy, claim check refused mine; a second worker sees the copy exists first.
 - T-14790 pathlib in the widget — 12-30, pathlib and fifteen more run there; next: a read, Maren's words, the merge, an iPhone.
 - T-14775, T-14776 the Builder never waits — 12-30, caff4cede50, untested; next: run1d.log, the faults, a read, the merge.
 - T-14766 two versions compared — 12-29, mended after a read, 4d506e0fd9a, Python only; next: a short read, Maren's words, the merge.

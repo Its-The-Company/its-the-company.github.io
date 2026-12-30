@@ -5,7 +5,7 @@ section: "documents"
 description: "Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (ruling of 12-19 5:45 PM in log/rulings.md): &quot;It is important to introduce automated testing and self-improvement as a part of this design process\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/ux-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 67 · Sun Dec 27</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 70 · Wed Dec 30</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -92,8 +92,8 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
 - **A tester's notes.** After each action it is asked for one `note` (on 12-25 it wrote 15 to 20 a run, some for several
   actions): what it did, what the screen then showed, which words or buttons were unclear, what it expected instead. We don't ask for its thinking (#651). It may give up, as a person
   would, after a time limit or when it says it is stuck.
-- **Limits.** At most 60 actions or 20 minutes a run. A `wait` counts as an action: 27, 9 and 18 of the 60, 37 and 58
-  used on 12-25. No run took over 6 minutes. The run ends with the tester's verdict (done, gave up, unsure) and
+- **Limits.** At most 60 actions or 20 minutes a run. A `wait` is not an action (T-13243): on 12-25 it was, and took 27,
+  9 and 18 of the 60, 37 and 58 used. Only the time limit ends waiting. No run of 12-25 took over 6 minutes. The run ends with the tester's verdict (done, gave up, unsure) and
   a short "what would have helped".
 
 ## 4. The driver and the run
@@ -276,8 +276,10 @@ own sessions, not investors/billing.json).
    to end".
    **Faults of the tool seen in these runs** (none mended on 12-25): the picture after typing had no keyboard in
    all seven typing steps, and in six of them the next picture has it; after the seventh, another screen opened (T-13244).
-   A run starts on whatever the last one left (T-13242). Two steps took 64 s each, cause not known, and are not called
-   slow, and waits use up the 60 actions (T-13243).
+   A run starts on whatever the last one left (T-13242). Two steps took 64 s each and were not called slow, and waits used up
+   the 60 actions: since 12-30 a wait is free, and run.json lists every step over 15 s in slow_steps, with the part spent
+   inside the action itself, and the tester's tokens (T-13243). Why those two took 64 s is still not known: the time was
+   inside the tap, where XCTest waits up to a minute for the app to be idle, so the app may have been busy.
    AI goals (`--ai`)
    check the key first and again after the tester, hand it to the app through the runner, stop when Anthropic refuses it
    and prepare one request for a new one (section 7), all of it tested against a made-up Anthropic and a made-up phone

@@ -2,7 +2,7 @@
 layout: "default"
 title: "Components: what they are, and saving your own"
 section: "documents"
-description: "Maren, T-14494, December 30, 2026. A design, not built. Evan asked for the definition and the saving on December 28 and 30."
+description: "Each one you add is its own. Changing it changes nothing else. To change the saved Flower, you save it again under the same name; the button says Replace, and the ones you&#x27;ve used stay as they are. Two widgets can then\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/python-components.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 70 · Wed Dec 30</span><span><code>ops/plans/python-components.md</code></span></div><h1>Components: what they are, and saving your own</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div></div>
@@ -11,15 +11,24 @@ description: "Maren, T-14494, December 30, 2026. A design, not built. Evan asked
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, T-14494, December 30, 2026. A design, not built. Evan asked for the definition and the saving on December 28 and 30.
+Maren, T-14494 and T-7110, December 30, 2026. A design, not built. Evan asked for the definition and the saving on December 28 and 30. On December 30 Jeremy asked for one name to mean one Component (#725), so **that is now the version to decide on**. Answer A, which we recommended before, stays in part 9 as the simpler one.
 
-**In short.** You can save any layer, any group or any Python layer as a Component, and add it in every project. What you add is yours to change and changes nothing else. One question for the Investors is at the end; four of the seven steps can start before the answer.
+**In short.** You can save any layer, any group or any Python layer as a Component, and add it in every project. A Component works the same way in every widget that has it. When you change one that other widgets use, Amper asks once, as you save: change it in all of them, or save yours as a new Component with its own name. Each widget keeps its own settings, such as a color, a goal or a word. There are no marks on layers and no new setting. It's about 43 hours of work against 20 for A (GUESS). It takes the place of answer B on the card, linked copies.
 
-Pictures, in light and dark: the Components page, saving your own, changing a saved one, renaming and deleting. The dark ones sit beside them (`page-dark.png` and so on).
+**Pictures,** in this order, each in light and dark (`ask-dark.png` and so on):
+
+1. The question, when you change one that other widgets use
+2. Keeping it only here, under a new name
+3. Projects, with the badge
+4. Getting the old one back later
+5. Edit, rename and delete, from Add
+6. Saving your own
+7. The Components page
+8. Answer A, the simpler one
 
 ## 1. What a Component is
 
-**A Component is a part already put together for one job, from one or more layers (a Python layer counts): you add it in one tap, then change it like any layer.**
+**A Component is a part already put together for one job, from one or more layers (a Python layer counts): you add it in one tap, then set it like any layer.**
 
 The test, in order:
 
@@ -52,6 +61,8 @@ How many layers it has doesn't matter. Whether it's *worth building in* is Evan'
 
 The test disagrees with today's app twice, at Pattern and QR Code.
 
+**Ready-made ones** (Chart, Board and so on) are a starting point. What you add is ordinary layers of that widget's own, as today, and never brings the question. Only the ones you saved are "one name, one Component".
+
 ## 2. What a saved one carries
 
 
@@ -70,54 +81,151 @@ The test disagrees with today's app twice, at Pattern and QR Code.
 
 **Not carried:** what you've counted or saved, what the data last said, permissions, and the keys and passwords Amper keeps. A password typed into the code itself does travel, because it's part of the code.
 
-**Is a used copy its own, or does it follow? Its own.**
+### What each widget keeps for itself
 
-- **Why.** What you add is ordinary layers from then on, so every setting works as it does today. There are no "linked" marks and no question of which copy changed. The design file needs nothing new.
-- **What it costs.** If you used it in five places and want all five changed, you change five, or add the new one again. And if we build following copies later, those already added can't be found and won't follow.
-- **The other way** is what we have half built, switched off: copies that change together after you tap Update (T-11845, T-11846, T-11847, T-9995). It's right for someone with the same header in ten widgets, but a copy can then be in four states, and settings carry "this copy only" marks.
+Everything else belongs to the Component and is the same everywhere.
 
-**When it's added,** each of these has one answer:
 
-- **Python code:** every copy gets a file of its own (`petals.py`, then `petals_2.py`). Otherwise changing one copy with AI would change the other. The cost is more files in the project.
-- **Data code:** shared if the project has the same file, word for word; otherwise added under a free name.
-- **Pictures:** the same rule as data code.
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: What each widget keeps for itself, scrolls sideways" style="--tw:846px" markdown="1">
+
+| | Each widget's own | The Component's |
+|---|---|---|
+| A Python layer | The settings its code names (Petals, Goal, Shape, Word, Show the Count) | Its code |
+| A group of built-in layers | The words, the data it shows, its colors, its picture | Which layers, their order and kinds, sizes, spacing, corners, what a tap does |
+| Both | Its place and size in the widget, and what it has counted | Its name |
+
+</div>
+
+
+**This list is the weakest part of the design.** For a Python layer it's clear, because the code says what the settings are. For a group we chose it. Someone who makes a heading bigger in one widget will be asked about the others, and someone who makes it red won't. We think that's the right line, but only use will show.
+
+When a change goes everywhere, a setting the new one no longer has is dropped, and a new setting starts at the value it was saved with. Undo brings dropped ones back.
+
+### When it's added
+
+- **Python code:** one file in the project, however many times you use it (`petals.py`). If the project has another file with that name, it gets a free one.
+- **Data code and pictures:** shared if the project has the same file, word for word; otherwise added under a free name.
 - **A saved value the widget already has,** such as Count: the new one becomes Count 2, so two counters never become one. Python code that reads a saved value by name can't be renamed safely. It uses the widget's own, and Amper says so once: "Flower uses this widget's Glasses."
 - **Undo** takes back the layers and the files together.
 
-**What feeds a copy.** Built-in layers let you pick their data on the panel, as today. A Python layer reads its data by name, so an added Flower counts Glasses, which comes along and starts at zero. To make it show the widget's Cups instead, you change its code, by hand or with Edit with AI. Picking it on the panel is "Follow a value" in [the Python layer's settings](python-layer-settings.html), left for later there.
+**What feeds it.** Built-in layers let you pick their data on the panel, as today. A Python layer reads its data by name, so an added Flower counts Glasses, which comes along and starts at zero. To make it show the widget's Cups instead, you'd change its code, and that makes it another Component. Picking it on the panel is "Follow a value" in [the Python layer's settings](python-layer-settings.html), left for later there. It matters more in this version than in A.
 
-**What can't be saved in the first version,** each said in a sentence where Save Component… would be: the whole widget (duplicate it instead), one layer inside a List's row or a Board's cell, a Python layer whose file is a widget itself, and one whose file uses other files of the project ("Its Python uses helper.py too. Put both in one file first.").
+**What can't be saved in the first version,** each said in a sentence where Save Component… would be: the whole widget (duplicate it instead), one layer inside a List's row or a Board's cell, something that has another saved Component inside it, a Python layer whose file is a widget itself, and one whose file uses other files of the project ("Its Python uses helper.py too. Put both in one file first.").
 
 ## 3. Saving your own
 
-1. **From where:** the last row of any layer's panel, and the menu when you hold a layer in Layers: **Save Component…** It's the same for a single layer, a group (Row, Column, Layers) and a Python layer.
-2. **The sheet:** its picture, which Amper draws from the part itself; its name; and what comes with it. Then Save. The name you gave the layer is filled in. A layer you never named gets a free one ("Text 2"), so Amper never offers to replace something by accident.
-3. **Which settings show:** all of them, and there's nothing to choose. A Python layer shows the settings its code names. In a group you tap a part and change it, as today. Hiding some would add a setting for everybody.
-4. **Change it:** change any copy, then Save Component… again under the same name. The button then says **Replace**, and a line says the old one can't be brought back. Under another name it's a new one. No separate editor.
-5. **Rename and delete:** the "…" on its row in Add. A new name shows in Add; layers you've added keep theirs. A name that's taken can't be chosen. Delete asks first, as there's no Undo: "Copies you've added stay as they are."
-6. **In another project:** it's simply there. The saved ones belong to you, not to a project.
-7. **The Gallery, later:** a saved Component is one file that holds everything it needs, with room for its maker, credits and a version. So it can go through the same sending and review as a widget, where the check for passwords belongs.
+1. **From where:** the last row of any layer's panel, and the menu when you hold a layer in Layers: **Save Component…** It's the same for a single layer, a group (Row, Column, Layers) and a Python layer. On one you've already saved, the row says **Save as New Component…**
+2. **The sheet:** its picture, which Amper draws from the part itself; its name; and what comes with it. Then Save. The name you gave the layer is filled in. A layer you never named gets a free one ("Text 2").
+3. **A name you already have can't be used.** "You already have a Flower. Choose another name." There's no Replace anywhere.
+4. **Which settings show:** all of them, and there's nothing to choose. A Python layer shows the settings its code names. In a group you tap a part and change it, as today.
+5. **In another project:** it's simply there. The saved ones belong to you, not to a project.
+6. **The Gallery, later:** a saved Component is one file that holds everything it needs, with room for its maker, credits and a version. So it can go through the same sending and review as a widget, where the check for passwords belongs.
 
-**Words that go.** "Make Component…", "Use it again, and change every copy at once", "Used in 4 places" and "They no longer change together" belong to copies that follow. Save Component… takes the place of Make Component…; the app never shows both.
+## 4. Changing one that other widgets use
 
-## 4. The Components page
+### When Amper asks
+
+**As you save:** at the check mark, or at Save when you leave with unsaved changes. Not at the first edit, for three reasons:
+
+- You may be trying something and undo it a moment later.
+- At the first edit there's nothing to show yet. At the save Amper can draw every widget as it is and as it would be.
+- Both answers keep all of your work, so hearing it late costs nothing.
+
+**It never asks** when you change a widget's own settings (part 2), when no other widget has that Component, or when you rename it. If only this widget has it, the saved Component simply changes too. If you changed two Components, there are two questions, one after the other.
+
+### The question
+
+> **Save Flower**
+> **3 other widgets use Flower too.** Change it in all of them, or save this one under its own name.
+>
+> Tea · On Home Screen
+> Morning · Has it twice
+> Weekend
+>
+> Each one keeps its own color, goal and word.
+>
+> **Change in All 4 Widgets** · **Save as New Component…** · Cancel
+
+- Every other widget has a row with a small picture of it now and new, in its own color and with its own numbers. A tap shows the whole widget larger, and what it keeps.
+- **Change in All** is all or nothing. If one of the projects is busy (Edit with AI is working in it, or it's open in another window on an iPad), the button is off and says which, and Save as New Component still works. If the new one can't be drawn in one of the widgets, its row says so, and the button is off too.
+- Widgets on the Home Screen are sent the new one at once.
+- **Save as New Component…** asks for a name, with a free one filled in. This widget's layer takes the new name. No other widget changes.
+- **Cancel** goes back to the Builder. Nothing is lost, and the other widgets stay as they are.
+
+**What this needs underneath.** Today a change in the Builder is written into the project's files as you make it, and Throw Away Changes puts them back. Two widgets of one project share the Component's file, so the second would change before you've answered. So while you're changing a Component, its new code is kept apart, for this widget only, until you answer (step 9f). If the app closes before that, or a tap on the Home Screen ends the editing, Amper asks the next time you open the widget. In the Builder's chat, "Changes apply as made." would mislead here, so the first picture leaves it out.
+
+### Cases we looked at
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Cases we looked at, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Case | What happens |
+|---|---|
+| The same one twice in a widget | They're always the same. Both change together, and both take the new name |
+| You rearrange, add or remove layers inside it, or drag one out | That's a change to the Component, so the question comes as you save |
+| You ungroup it | It's taken apart in this widget only: ordinary layers, no question. The Component and the other widgets stay |
+| You delete it from a widget | It's gone there and nowhere else |
+| Its Python, by hand or with Edit with AI | Changed only from the Builder, so there's always a save where the question fits. Elsewhere in the project the file is read only, like the files the Builder makes today |
+| Its Python, changed in the Files app | Amper notices the next time a widget with it is opened in the Builder, and asks the same question. Until then that one project has a different one |
+| You duplicate a project | The copy counts as another widget that uses it |
+| A widget from the Gallery or a shared file | Its parts arrive as ordinary layers, so a name can't clash with yours |
+| A Component from the Gallery, later | The same as yours: nothing new. Different, with a name you have: it gets a free name ("Flower 2") |
+
+</div>
+
+
+## 5. Getting the old one back
+
+- **Right after:** one Undo takes all the widgets back, and their badges go. It stays possible until one of them is changed again.
+- **Later, in History:** the change is in the History of every project it reached, as "Flower changed, from Water". Go Back asks the same question when that version has an older Flower: **Put Back in All 4 Widgets**, or **Save as New Component…** to have the old one in that project only.
+- **What to know:** History belongs to a project, not to one widget. Going back returns that project's other files to the same moment too, and the other projects get only the old Flower.
+- A project that keeps no History today still keeps none: one that came from someone else, or a very large one.
+
+## 6. The badge in Projects
+
+**What it is:** a small blue circle with the Components icon at the top right corner of each widget's picture that changed without being opened, and one line on the card: "Flower changed". The widget where you made the change has none.
+
+- **Color:** blue (`#1B6AD6` in light, `#5AA9FF` in dark). Red already means Failing, and iOS uses a blue dot for an app that was just updated. The icon and the words say it too.
+- **Beside what's there:** a picture has one mark in that corner. Failing comes first, then this, then the clock.
+- **Compact:** the badge is on the small picture, and the line under the name says "Flower changed". A folder shows nothing.
+- **A tap** opens the widget as always. A note says "Flower changed here when you changed it in Water, 5 minutes ago", with **Show History**.
+- **It goes** when that widget is opened. I'd also let it go by itself after a week, so it never becomes a chore.
+- The projects keep their places under Last updated, since you didn't work on them.
+
+**Does it help? A little.** You've just seen every one of those widgets, now and new, before you said yes. So mostly the badge repeats what you know. It's useful days later ("why does Tea look different?") or when the list was long. It's cheap and it's quiet, so I'd keep it: no number, nothing on the app's icon. But the cards already carry Failing, a clock and page marks, and this is the first other color among them. It's the last step, so it can be dropped without touching the rest.
+
+## 7. Add's list, and Edit with AI
 
 It's the Components part of Add's Layers tab, where it is today:
 
-- **Yours** first, newest first, each with its own small picture.
+- **Yours** first, newest first, each with its own small picture and how many widgets have it.
 - **Ready-made** next, with the line "Add one, then change it like any layer." under it: Board, Chart, Progress bar, Ring gauge, Flipbook, Die, Online game, Leaderboard, QR Code.
 - **Patterns** last, as one row that opens every figure (T-14546).
 - **Search** finds yours by name along with everything else.
 - With none saved, it looks as it does today: no Yours, no Ready-made heading.
 
+**The three dots on one of yours:**
+
+- **Edit…** opens it by itself in the Builder, with sample numbers. Saving asks the same question, about every widget that has it. Saved as new, it's only added to the list.
+- **Rename…** The new name shows in every widget, except on a layer you named yourself. Nothing looks different, so there's no question and no badge. A name you already have can't be chosen.
+- **Delete…** asks first: "It's in 4 widgets. They keep theirs, but one change won't reach them all any more. This can't be undone." Each becomes an ordinary layer of its widget.
+
 Today Components comes after three other groups, so reaching Yours takes a scroll or a search. The shorter list (T-14719) is the place to mend that; if the Investors choose it, these groups go under More in the same order.
 
-## 5. Python layers to offer ready-made
+**Edit with AI:**
 
-Four, from the 13 widgets we made both ways (T-14465). The code exists, but each still reads sample data and has no settings.
+- **Sees** a short list, only when a request needs it: each Component's name, what it's for, its settings and its data. Yours and ours alike.
+- **May** add one, set its settings, and change it. Changing it is like changing it by hand: the question comes as you save, and you answer it, not the AI.
+- **Saves only when asked** ("save this as a Component"), and asks for another name if you have that one.
+- **Never** renames or deletes one, and doesn't suggest saving.
+- Opens from its one place, as now.
+
+Today the app refuses any Python layer the AI adds. So AI can't add a Component with Python in it until T-13680 is done.
+
+**Ready-made Python layers.** Four, from the 13 widgets we made both ways (T-14465). The code exists, but each still reads sample data and has no settings. Evan said ready-made ones can come later, if they prove useful, so saving comes first.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 5. Python layers to offer ready-made, scrolls sideways" style="--tw:1279px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 7. Add&#x27;s list, and Edit with AI, scrolls sideways" style="--tw:1279px" markdown="1">
 
 | Name | Built-in layers draw it? | Why offer it | Data | Settings |
 |---|---|---|---|---|
@@ -129,69 +237,78 @@ Four, from the 13 widgets we made both ways (T-14465). The code exists, but each
 </div>
 
 
-Counts and sizes are for the whole test widget.
+Counts and sizes are for the whole test widget. **Left out:** Rain radar (no ready-made radar data); a breathing flower, a clock face and battery rings (built-in layers do as well, or nearly); a tappable grid and map outlines (Board and Shape's Map exist).
 
-**Left out:** Rain radar (no ready-made radar data); a breathing flower, a clock face and battery rings (built-in layers do as well, or nearly); a tappable grid and map outlines (Board and Shape's Map exist).
+## 8. Build steps
 
-Evan said ready-made ones can come later, if they prove useful. So saving comes first.
-
-## 6. Edit with AI
-
-- **Sees** a short list, only when a request needs it: each Component's name, what it's for, its settings and its data. Yours and ours alike.
-- **May** add one, set its settings, and change that copy afterward. Its Python file is its own, so nothing else changes.
-- **Saves only when asked** ("save this as a Component"). If the name is taken it asks before replacing.
-- **Never** renames or deletes one, and doesn't suggest saving.
-- Opens from its one place, as now.
-
-Today the app refuses any Python layer the AI adds. So AI can't add a Component with Python in it until T-13680 is done.
-
-## 7. Build steps
-
-Hours are my guesses of agent work, tests and one review included, waiting for test runs not. For scale, from git, first landing to last: linked components' logic (T-11776) 3 hours, a Python layer reading its settings (T-9950) 5, one Builder panel (T-12664) 2.5.
+**Every number here is a GUESS,** in hours of agent work with tests and one review, without the waiting for test runs. For scale, from git, first landing to last: linked components' logic (T-11776) 3 hours, a Python layer reading its settings (T-9950) 5, one Builder panel (T-12664) 2.5.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 7. Build steps, scrolls sideways" data-n="1" style="--tw:1064px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8. Build steps, scrolls sideways" data-n="1 4 5" style="--tw:805px" markdown="1">
 
-| # | Step | Main files | Waits for | Hours |
+| # | Step | Waits for | A | This version |
 |---|---|---|---|---|
-| 1 | **The Component's file:** make one from a layer, put it into another project, the rules of part 2 | new Python file beside `linked.py`, using its `make` and `place` without the link; the phone reaches it through the same `components` run | Nothing | 4 |
-| 2 | **Your Components on the phone:** kept outside projects; adding copies the files in, one Undo | new Swift store like `HomeScreenLayoutStore.swift`; `BuilderReadyData.swift` | The file's shape, first thing in step 1 | 3 |
-| 3 | **Save Component…:** both menus, the sheet, Replace | new Swift file; `BuilderLayerRow.swift` | 1, 2 | 3 |
-| 4 | **The Components page:** Patterns' one row, QR Code, then Yours and Search | `BuilderAddComponents.swift`, `BuilderAddPopover.swift`, `BuilderAddSearch.swift` | Patterns and QR Code: nothing. Yours: 2 | 3 |
-| 5 | **Rename and delete** | new small Swift file; words from `BuilderLinkedPanel.swift` | 2, 4 | 1.5 |
-| 6 | **Edit with AI:** the list, adding, saving when asked | `AIEditInstructions.swift`, `AIEditPythonLayer.swift`, a new tool | 1, 2, 3; T-13680 for Python ones | 3 |
-| 7 | **A look on the iPhone 17e,** light and dark, and `builder-blocks.md` | docs | 3 to 6 | 2 |
-| | **Needed for "finished"** | | | **19.5** |
-| 8 | Four ready-made Python layers, one session each | `ready.py`, a code file each | T-14650; 1 | 6 |
-| 9 | Copies that follow, only if chosen | the half-built parts | The question below | Not sized |
+| 1 | **The Component's file:** make one from a layer, put it into another project, the rules of part 2. *New here:* each layer keeps the Component's name in the design file from the start, and a project has one file for it, not one for each copy | Nothing | 4 | 5 |
+| 2 | **Your Components on the phone:** kept outside projects; adding copies the files in, one Undo. *The same* | 1 | 3 | 3 |
+| 3 | **Save Component…:** both menus and the sheet. *New here:* no Replace; Save as New Component… | 1, 2 | 3 | 3 |
+| 4 | **The Components page:** Patterns' one row, QR Code, then Yours and Search. *New here:* "In 4 widgets" | Patterns and QR Code: nothing. Yours: 2, 9a | 3 | 3 |
+| 5 | **Rename and delete.** *New here:* a new name goes to every widget, and Delete takes the name off them | 2, 4, 9d | 1.5 | 2.5 |
+| 6 | **Edit with AI:** the list, adding, saving when asked. *The same* | 3; T-13680 for Python ones | 3 | 3 |
+| 7 | **A look on the iPhone 17e,** light and dark, and `builder-blocks.md`. *New here:* more to look at | All the others | 2 | 3 |
+| 9a | Find every widget that has a Component, in all projects | 1 | | 1.5 |
+| 9b | Tell a widget's own settings from a change to the Component | 1 | | 2 |
+| 9c | The question: now and new for each widget, the larger view, a busy project | 3, 9a, 9b, 9f | | 4 |
+| 9d | Change in all: several projects, all or nothing, with Undo, a line in each History, and the Home Screen | 2, 9a | | 4 |
+| 9e | Go Back in History asks too | 9c, 9d | | 2 |
+| 9f | Its new code is kept apart until you answer, and the file is read only outside the Builder | 1 | | 3 |
+| 9g | Edit… from Add's list. *Can come later* | 4, 9c, 9d | | 2 |
+| 9h | The badge, and its blue in every theme. *Can come later, or not at all* | 9d | | 2 |
+| | **Total** | | **19.5** | **43** |
+| 8 | Four ready-made Python layers, one session each. Not needed for "finished" | T-14650; 1 | 6 | 6 |
 
 </div>
 
 
-**Side by side:** steps 1 and 4's first half can start now. Then 2, with 4's second half and 3 after it. Step 5 can run beside 6. The longest chain is 1, 2, 3, 6, 7: 15 hours. Neither number includes T-13680, which has its own line; without it, step 6 works for Components that have no Python. The four parts of step 8 can all run at once, except for their lines in `ready.py`.
+**About twice A.** Without Edit… and the badge it's 39. **Side by side,** the longest chain is 1, 2, 3, 9c, then 9e or 9g, then 7: 20 hours, against 15 for A. Neither includes T-13680, which has its own line.
 
-**"Finished" needs steps 1 to 7,** since Evan named the definition and the saving. Steps 8 and 9 can come after, and so can sending a Component to the Gallery.
+**What the half-built linked copies give us** ([the design](../amper/linked-components.html), `linked.py` and the `BuilderLinked` files, switched off). From reading the code, not from trying it:
+
+- **Can be used:** making a part from layers and putting one in; the name a layer keeps in the design file, which both readers already accept; changing several widgets with their own settings kept, all or nothing, with one Undo; sending them to the Home Screen; rename and delete.
+- **Is missing:** all of that works **inside one project only**. Finding widgets in other projects, writing to several projects at once, a line in each History, and a place for Components outside projects are new. That's most of 9a and 9d.
+- **Goes away:** Update, the four states a copy could be in, and the marks on each setting. So do the words "Make Component…", "Use it again, and change every copy at once" and "They no longer change together".
 
 **On the board:**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 7. Build steps, scrolls sideways" style="--tw:624px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 8. Build steps, scrolls sideways" style="--tw:640px" markdown="1">
 
 | Line | What changes |
 |---|---|
 | T-7110, your own library in any project | Becomes steps 1 and 2. It no longer waits for T-9995 |
-| T-11845, linked copies in Layers and Add | Replaced by steps 3 to 5, which reuse its Add section and questions |
+| T-9995, link a component so every copy updates | Becomes 9a, 9b and 9d |
+| T-11845, linked copies in Layers and Add | Becomes steps 3, 4 (Yours and Search), 5 and 7, without Replace |
+| T-11846, edit a component and list what changes | Becomes 9c and 9g |
+| T-11847, mark the settings that are one copy's own | Not needed: there are no marks |
+| T-13395, follow a renamed Python file inside components | Still needed, for a Component's own file |
 | T-14546, Pattern to Components | Is the first half of step 4. Add QR Code's row to it |
-| T-10001, AI builds with Components | Step 6 is its Components part |
-| T-11846, T-11847, T-9995, T-13395 | Wait for the answer below. With "its own" they leave "finished" |
+| T-14833, Edit with AI adds and saves Components | Step 6. A taken name is refused, not replaced |
+| T-14834, four ready-made Python Components | Step 8, unchanged |
 | T-13680, T-14650 | Unchanged; steps 6 and 8 wait for them |
+| New lines | 9e, 9f and 9h |
 
 </div>
 
 
+## 9. Answer A, the simpler one
+
+**Each one you add is its own.** Changing it changes nothing else. To change the saved Flower, you save it again under the same name; the button says Replace, and the ones you've used stay as they are. Two widgets can then each have a "Flower" that looks different. Every copy has its own Python file.
+
+- **For it:** half the work, never a question about other widgets, and nothing on your Home Screen changes because of something you did elsewhere.
+- **Against it:** to change five, you change five. And it can't be turned into the other version later without asking about every Flower that has gone its own way.
+
 ## Not checked
 
-Nothing was run in the app or on an iPhone. Free or Pro: I found no decision about saving Components. I drew it as free; a Pro layer inside one stays Pro, as in any widget. "Nearly the same either way" comes from reading `linked.py`, not from trying it. Fonts a person added weren't looked at. How large a saved Component may be is set in step 1, by measuring. The settings in part 5 are proposals.
+Nothing was run in the app or on an iPhone. Not tried: the name in the design file for a Component kept outside projects; how long the small pictures take when twenty widgets have it; a layer with different settings at each widget size. The blue was measured for contrast only in the plain light and dark theme (white on it 5.15 to 1, black on the dark one 7.97). Free or Pro: I found no decision about saving Components. I drew it as free; a Pro layer inside one stays Pro, as in any widget. Fonts a person added weren't looked at. How large a saved Component may be is set in step 1, by measuring.
 {% endraw %}
 
 </div>

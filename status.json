@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T03:26:32.821755+00:00",
+ "at": "2026-12-30T03:29:49.663128+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13207 four mends and 24-hour phones",
    "model": "opus",
    "started": "2026-12-30T01:44:08.000Z",
-   "seconds": 6144,
+   "seconds": 6341,
    "finished": null,
    "effort": "high"
   },
@@ -31,16 +31,7 @@
    "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
    "started": "2026-12-30T00:47:09.754Z",
-   "seconds": 9563,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-14708 daily sweep reaches the big folders",
-   "model": "opus",
-   "started": "2026-12-30T02:23:44.924Z",
-   "seconds": 3767,
+   "seconds": 9759,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +40,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 2189,
+   "seconds": 2386,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +49,7 @@
    "task": "[build] T-14766 compare two versions of an item",
    "model": "opus",
    "started": "2026-12-30T03:04:43.761Z",
-   "seconds": 1309,
+   "seconds": 1505,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[tools] T-14665 mend the reader's Medium and Lows",
    "model": "opus",
    "started": "2026-12-30T03:09:07.301Z",
-   "seconds": 1045,
+   "seconds": 1242,
    "finished": null,
    "effort": "high"
   },
@@ -76,13 +67,21 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 568,
+   "seconds": 765,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x3, Idris, Odalys x2, Maren",
+ "who": "Pernille x3, Idris, Maren, Odalys",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[tools] T-14708 daily sweep reaches the big folders",
+   "model": "opus",
+   "started": "2026-12-30T02:23:44.924Z",
+   "seconds": null,
+   "finished": "2026-12-30T03:28:36.896000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14207 change a function by asking",
@@ -106,14 +105,6 @@
    "started": "2026-12-30T00:39:35.154Z",
    "seconds": null,
    "finished": "2026-12-30T03:11:09.872000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14744 last mend and record",
-   "model": "opus",
-   "started": "2026-12-30T03:08:33.918Z",
-   "seconds": null,
-   "finished": "2026-12-30T03:09:52.527000+00:00"
   }
  ],
  "queue": {
@@ -165,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-29T22:14:36.385169-05:00"
   },
-  "read_at": "2026-12-30T03:26:00+00:00",
+  "read_at": "2026-12-30T03:30:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -273,7 +264,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T22:26:00-05:00",
+  "at": "2026-12-29T22:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -308,20 +299,20 @@
    "effort": "high"
   },
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[tools] T-14708 daily sweep reaches the big folders",
-   "model": "opus",
-   "since": "2026-12-30T02:23:44.924Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "since": "2026-12-30T02:50:03.466Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[tools] T-14665 mend the reader's Medium and Lows",
+   "model": "opus",
+   "since": "2026-12-30T03:09:07.301Z",
    "next": [],
    "effort": "high"
   },
@@ -363,16 +354,6 @@
     "at": "2026-12-30T01:44:08.000Z",
     "o": "c",
     "task": "T-13207"
-   },
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Clear much more space on all three drives",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T02:23:44.924Z",
-    "o": "i",
-    "task": "T-14708"
    },
    {
     "w": "Maren",
@@ -571,19 +552,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T03:26:32Z",
+  "at": "2026-12-30T03:29:31Z",
   "s": {
    "T-14728": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-12794": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-14728": "Give every AI chat one shared frame"
+   "T-14728": "Give every AI chat one shared frame",
+   "T-12794": "Build new ready-made data and richer Lists"
   },
   "wk": {
    "T-14728": "Idris",
+   "T-12794": "Idris",
    "T-12350": "Pernille",
    "T-14632": "Maren",
    "T-11916": "Odalys",
@@ -599,7 +587,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T03:26:32Z",
+  "at": "2026-12-30T03:29:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -617,7 +605,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 505
+    "parked": 508
    },
    "cur": [],
    "ld": [
@@ -627,8 +615,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T03:26:07Z",
-    "ld": 3.7,
+    "at": "2026-12-30T03:28:57Z",
+    "ld": 4.66,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -636,7 +624,7 @@
      228.3
     ],
     "ss": [
-     522.4,
+     522.0,
      953.7
     ],
     "sn": [
@@ -644,12 +632,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T03:23:20Z",
-    "ld": 49.27,
+    "at": "2026-12-30T03:26:38Z",
+    "ld": 35.19,
     "c": 12,
     "sb": 2,
     "dk": [
-     258.4,
+     258.0,
      926.4
     ],
     "sn": [
@@ -667,7 +655,7 @@
    "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-30T03:18:27+00:00",
+   "counted": "2026-12-30T03:28:55+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -685,15 +673,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T03:26:32+00:00"
+   "at": "2026-12-30T03:29:49+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T03:26:32+00:00"
+   "at": "2026-12-30T03:29:31+00:00"
   }
  },
  "fw": {
-  "at": 1798601154,
+  "at": 1798601283,
   "s": [
    [
     "main",
@@ -789,7 +777,7 @@
     1798596422,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -902,7 +890,7 @@
   ],
   "mh": [
    1,
-   1798601060,
+   1798601161,
    0
   ],
   "pr": 1,
@@ -1261,20 +1249,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1432,
+   1434,
    1
   ]
  },
  "ck": {
-  "at": 1798601192,
+  "at": 1798601371,
   "n": 5,
   "j": [
-   [
-    "T-14728",
-    2,
-    0,
-    1798600078
-   ],
    [
     "T-13207",
     2,
@@ -1289,9 +1271,9 @@
    ],
    [
     "T-14643",
-    0,
-    null,
-    1798600611
+    2,
+    3,
+    1798601198
    ],
    [
     "T-14492",
@@ -1300,7 +1282,7 @@
     1798600843
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1309,8 +1291,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:21 PM Message on GitHub",
-   "at": "2026-12-29T22:22:06-05:00"
+   "t": "Work session",
+   "at": "2026-12-29T22:27:57-05:00"
   },
   {
    "w": "Operator",
@@ -1368,19 +1350,19 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-30T03:16:49Z",
-  "seconds": 66.0
+  "sent": "2026-12-30T03:21:47Z",
+  "seconds": 85.0
  },
  "inbox": [
   {
-   "id": "c8208506444",
+   "id": "c8208608686",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "Update on the request to remove..."
+   "title": "You no longer need to give automated..."
   }
  ],
  "trimmed": [
@@ -1398,13 +1380,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 6,
-  "total": 13,
-  "at": "10:26 PM",
+  "total": 12,
+  "at": "10:30 PM",
   "why": "",
-  "at_iso": "2026-12-30T03:26:00+00:00",
+  "at_iso": "2026-12-30T03:30:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:26 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:30 PM ET</p></section>"
  }
 }

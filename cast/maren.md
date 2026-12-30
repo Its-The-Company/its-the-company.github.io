@@ -44,15 +44,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
 - 12-27 T-8083 signed. Lesson: before silencing a sign, list who else speaks by it; check a picture shows its name
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
-- 12-27 T-13894 nine mends. Lesson: draw a "Now" row from the app's code
+- 12-27 T-13894 Lesson: draw a "Now" row from the app's code
 - 12-27 T-13208 thirty looks. Lesson: a cut letter may be the drawing tool's
 - 12-28 T-14140 map (copy). Lesson: measure a default color in every theme
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
 - 12-28 T-12928 whole widget's rows. Lesson: check in the code where a way-back button goes before naming it
-- 12-28 T-14114, T-14353, T-14366 Lesson: count words against the test's limit; the button's word; mark what an untried check could change
+- 12-28 T-14114 Lesson: count words against the test's limit
 - 12-28 T-14367 last ten Pages (copy). Lesson: read Apple's license too, not only its rules
 - 12-28 T-14433 icon pack sharing drawn. Lesson: before naming who catches a miss, check that they exist in 1.0
-- 12-28 T-14465 thirteen pairs judged. Lesson: a pair is fair only if both sides draw the same design
+- 12-28 T-14465 Lesson: a pair is fair only if both sides draw the same design
 - 12-28 T-14438 icons restyled in code. Lesson: show my first pick on the hard cases too
 - 12-28 T-14484 Python layer's settings, plan (copy). Lesson: read the working copy's log before writing "nobody is on it"
 - 12-28 T-14499 Chat tables. Lesson: try a click in a real browser; a stub said yes
@@ -68,6 +68,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-29 T-14744, T-13207 looks. Lesson: draw a list with its most rows; measure each size, 24-hour too
 - 12-29 T-14632 new versions (copy). Lesson: whose is it, then which; name where each yes and no is kept
 - 12-29 T-14207 look. Lesson: a label goes where the screen rests; a new line must hold in every state
+- 12-30 five looks. Lesson: a reused sentence can name a button that isn't there; read a branch's file list
 {% endraw %}
 
 

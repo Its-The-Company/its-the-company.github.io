@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T21:27:47.704096+00:00",
+ "at": "2026-12-30T21:30:49.687622+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -28,19 +28,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "",
    "task": "[test] T-12794 last four pictures and finishing",
    "model": "sonnet",
    "started": "2026-12-30T18:09:11.808Z",
-   "seconds": 11915,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-30T21:29:57.343000+00:00"
+  },
   {
    "name": "",
    "task": "[build] T-14775 speed: pictures and pages",
@@ -64,20 +62,12 @@
    "started": "2026-12-30T18:35:40.913Z",
    "seconds": null,
    "finished": "2026-12-30T21:11:45.012000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-12526 and T-12283, words clear the button",
-   "model": "sonnet",
-   "started": "2026-12-30T17:00:44.259Z",
-   "seconds": null,
-   "finished": "2026-12-30T19:58:39.749000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 766,
+  "runnable_count": 767,
   "blocked_count": 35
  },
  "meter": {
@@ -123,7 +113,7 @@
    "of": 3,
    "read_at": "2026-12-30T15:56:02.364861-05:00"
   },
-  "read_at": "2026-12-30T21:27:00+00:00",
+  "read_at": "2026-12-30T21:30:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -249,7 +239,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T16:27:00-05:00",
+  "at": "2026-12-30T16:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -266,17 +256,7 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [
-   {
-    "k": "test",
-    "t": "Build new ready-made data and richer Lists",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-30T18:09:11.808Z",
-    "o": "c",
-    "task": "T-12794"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -355,7 +335,7 @@
    }
   ],
   "count": {
-   "next": 766,
+   "next": 767,
    "wait": 0,
    "blocked": 35,
    "you": 28
@@ -429,7 +409,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T21:27:34Z",
+  "at": "2026-12-30T21:30:49Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -440,21 +420,15 @@
     "merged",
     "on main 2:14 PM ET",
     1798658083000
-   ],
-   "T-12794": [
-    "merged",
-    "on main 7:42 AM ET",
-    1798634551000
    ]
   },
   "nm": {
    "T-12106": "Merge app changes after a quick check",
-   "T-13894": "Make every widget possible in the Builder",
-   "T-12794": "Build new ready-made data and richer Lists"
+   "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-30T21:27:34Z",
+  "at": "2026-12-30T21:30:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -472,7 +446,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1738
+    "parked": 1742
    },
    "cur": [],
    "ld": [
@@ -482,8 +456,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T21:27:39Z",
-    "ld": 2.73,
+    "at": "2026-12-30T21:30:32Z",
+    "ld": 2.19,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -541,15 +515,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T21:27:47+00:00"
+   "at": "2026-12-30T21:30:49+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-30T21:27:34+00:00"
+   "at": "2026-12-30T21:30:40+00:00"
   }
  },
  "fw": {
-  "at": 1798666061,
+  "at": 1798666183,
   "s": [
    [
     "main",
@@ -1076,12 +1050,12 @@
   "x": [
    "held",
    "T-12045",
-   2514,
+   2516,
    1
   ]
  },
  "ck": {
-  "at": 1798666054,
+  "at": 1798666249,
   "n": 5,
   "j": [
    [
@@ -1095,9 +1069,15 @@
     2,
     3,
     1798665814
+   ],
+   [
+    "T-12889",
+    0,
+    null,
+    1798666229
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1183,13 +1163,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "4:27 PM",
+  "total": 6,
+  "at": "4:30 PM",
   "why": "",
-  "at_iso": "2026-12-30T21:27:00+00:00",
+  "at_iso": "2026-12-30T21:30:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:27 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:30 PM ET</p></section>"
  }
 }

@@ -5,7 +5,7 @@ section: "documents"
 description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795, part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877. Parts 9\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/heavy-wave-1224.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Five heavy sessions on Evan's account, from December 24</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 70 · Wed Dec 30</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Five heavy sessions on Evan's account, from December 24</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -74,27 +74,26 @@ T-6737, T-9934, T-9946, T-12698, T-12891.
 - Until the six plans are on main, read them with `git show personal/a21:<path>`. Never edit their files: a merge of them
   is running.
 
-## Part 1. The chain that holds up 40 tasks (T-12796)
+## Part 1. Stopped: the chain behind the Follows rule (T-12796)
 
-Forty open Builder tasks wait on T-11473. The longest chain on the board, 11 tasks, starts with it. T-12796 is the line
-this session takes; T-11473 waits on it so that no other session takes the same work. T-12796's own files are all new.
-T-11473's files are being changed by the charts work (T-12346) now: prepare its step in the new files and in your own
-copy, and join it as soon as the charts are on main. In this order:
+**Changed 2026-12-30** on Evan's words (#688, 1:08 and 1:15 PM ET: use Python where possible instead of complicated
+pseudocode; nobody works on this further until the plan is changed). What happens to each piece:
 
-1. **T-11473**, the Follows rule in the file and both readers. Alone in the first merge, as early as it can go: it frees
-   T-11474, T-11476 and T-11839 for everybody.
-2. At the same time as 1, in new files that nothing else changes: **T-11840 and T-11841** (`linked.py` and its tests), and
-   the new Swift files of **T-11843, T-11845 and T-11846**.
-3. Second merge: **T-11474** (a follow's range, the Ring gauge) with **T-11839** (both readers carry a copy's tag), T-11840
-   and T-11841.
-4. Third: **T-11842, T-11843, T-11844**, and **T-11475** (the Follows row in the settings).
-5. Fourth: **T-11845, T-11846, T-11848, T-11850**.
-6. Then, if the session still has room: T-11847 (it also needs T-9994, which isn't in this part), T-11476, T-9995, T-7110.
 
-Read each task's own line and its notes on the board first: they hold the "Done when". Designs:
-pywidget/docs/design/atomic-layers.md (section 7 for the steps, section 9 for what changed) and
-pywidget/docs/design/linked-components.md. A line that waits on T-11473 is this session's; nobody else is dealt it before
-T-11473 is done. After that, claim a line (`tools/personal_claims.py claim`) before going on with it.
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Part 1. Stopped: the chain behind the Follows rule (T-12796), scrolls sideways" style="--tw:640px" markdown="1">
+
+| Piece | Now |
+|---|---|
+| A setting that follows a value, as it is in the app today | Stays, so widgets that use it keep working. Nothing is added to it |
+| Lines that turn a value into a color, a choice, a symbol or a switch (T-11805) | Already in the app and in Build 26, behind Follow Data… (#664). Nothing more is built on them. Whether they come out of the Builder, since a Python function or layer can decide the same, is a question for the Investors on #688 |
+| Components (T-7110, T-9995, T-11845, T-11846) | Not part of this any more. They follow ops/plans/python-components.md, answers C and D (#725) |
+| Marks on the settings that are one copy's own (T-11847) | Not built: answer C has no marks |
+
+</div>
+
+
+Nothing waits for this part. T-13375 and T-13378 (Home) and T-13057 (a color that keeps its role) waited for it only
+because they change some of the same files; no work on those files is coming from here now.
 
 ## Part 2. New things to build with, from the Layers plan (T-12794)
 
@@ -272,7 +271,7 @@ holds. Some lines of parts 11 to 15 wait on their leading line only so that no o
 that holds the leading line may claim and build them. A real wait still holds: build the line it waits on first.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Parts 11 to 20, added on December 25: ten whole features for the week&#x27;s end, scrolls sideways" style="--tw:808px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Parts 11 to 20, added on December 25: ten whole features for the week&#x27;s end, scrolls sideways" style="--tw:808px" markdown="1">
 
 | Part | Leads | Best for | When it can start |
 |---|---|---|---|

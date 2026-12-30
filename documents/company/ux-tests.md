@@ -264,7 +264,8 @@ own sessions, not investors/billing.json).
   still paces them. When Anthropic refuses a request for credit or for the key itself, tools/ux_run.py stops every AI
   goal at once (the other goals go on), records why, and opens one request issue (tools/request_card.py, Kind:
   creative, real money) asking the Investors to add a new key in the same Keychain item; the AI goals start again
-  when a run sees the key accepted, and the issue is closed with that run named.
+  when a run sees the key accepted, and the issue is closed with that run named. After the app's own billing message they
+  start again only once that issue is closed ("No credit" below).
 - **The guard.** rules/hooks/security-guard.py refuses every session's Keychain read, rightly. T-10508 proposes
   through the applier (Investor-owned: rules/) the narrowest exception: tools/ux_run.py alone may read this one item,
   only to hand it to the driver, never printing it. Evan approved exactly that in advance ("approve", Mac mini
@@ -287,10 +288,10 @@ own sessions, not investors/billing.json).
   build number and names the ruling that gives them: an entry in log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span>, with T-12697 or "AI
   goals" in its Affects line and no later entry about the AI goals or their key. Otherwise it is held (exit 5) before the
   key is asked for, however many ordinary runs the build has left; the hold on all runs applies as well. Each kind uses up
-  its own count alone. Now: ten on Build 25, from Evan's answer on #633 (12-24, 8:47 AM ET), and none on Build 26. His
-  answer names no build; Build 25 is the company's choice, as these ten come before the next build.
-  **What the tool can't see:** what a ruling says, how many requests a run sends, and what they cost. Evan approved ten
-  requests and about $10, so whoever runs T-12697 counts the requests and stops at the first of the two.
+  its own count alone. Now (12-30): 14 on Build 26, from Evan's ruling on #688 (12-30, 9:49 AM ET), which says the
+  newcomer tests may use Edit with AI with his key and stop if it runs out of credit. For these tests it replaces the ten
+  requests and about $10 of #633 and #683: the key's own credit is the limit.
+  **What the tool can't see:** what a ruling says, how many requests a run sends, and what they cost.
 - **The two checks** (T-11993). Before: refused means the goal is not run. After: refused means the run has no verdict and
   is kept as a fault of ours, because credit that ran out on the way looks like a broken app; the AI goals stop as above.
   No answer after the run is only recorded. Both go through tools/terms_guard.py, as every request of ours to an outside
@@ -326,9 +327,11 @@ own sessions, not investors/billing.json).
     each written as a plain number and a port. Any other form is refused before anything is sent.
   - *What the tester can see: the last four characters.* The app's key screen shows them for a saved key, as it does for
     everyone. They are taken out of the run's texts (the steps, the notes, the tester's last words, run.json), after a scan
-    for the whole key. **They can still be in a screenshot**, which is committed with the evidence, and the texts miss them
-    when the tester writes them another way, with spaces between them for instance. They also go to Anthropic in the
-    tester's session, as every screenshot does. **Evan is told this before the first AI goal runs.**
+    for the whole key. **They can still be in a screenshot**, and the texts miss them when the tester writes them another
+    way, with spaces between them for instance. So a picture of the app's key page never goes to git: the evidence folder
+    is ignored (ops/evidence/ux), and whoever commits from it looks at each picture first and leaves that one out. The
+    pictures also go to Anthropic in the tester's session, as every screenshot does. **Evan is told this before the first
+    AI goal runs.**
   - *Not proven yet.* **No key has been handed over on a phone**, and a Simulator run of it has not been tried either. It
     compiles for the Simulator (12-24, 9:43 AM ET, and with the review's fixes 10:35 AM; exit 0). The first build's log shows Xcode signing the runner app itself, not
     only the test bundle, with this target's entitlements file, and it filled in our team's prefix. But a Simulator build
@@ -343,7 +346,32 @@ own sessions, not investors/billing.json).
 - **No key in any picture or record.** The key field is masked; the run script takes no screenshot of the key step,
   and before a run's evidence is kept it scans every note and the app's log for the key (and for "sk-ant-") and drops
   the run if it appears. The evidence is committed only after that scan.
-- **Pro.** Edit with AI needs Pro; the run uses a development build's test switch for Pro, never a purchase.
+- **Pro** (T-14947, 12-30). Edit with AI needs Pro; a run turns on the tester build's own switch, never a purchase. The
+  tester build is the app built for Debug, which compiles in Settings > Developer mode > Unlock Pro. Before the key, the
+  phone runner opens the app, turns it on and closes the app again. Goals without --ai run on a Release build, which has
+  no such switch: pywidget/ios/scripts/check_tester_pro.py fails a Release build that holds it (its one opening,
+  PW_INTERNAL_TESTFLIGHT, is upload.sh's and is not set for these tests). tools/ux_run.py refuses (exit 2) an AI goal on
+  a build without the switch, and any other goal on a build with it. **Not yet tried on a phone.** A tester on the
+  Debug build also sees the rest of Developer mode, and it is slower than Release, so its times don't compare.
+- **Running an AI goal** (T-14947). The goals are in **ops/ux_goals.json**: 18 reruns of 12-30's night and seven AI goals
+  ("ai": true). `--run` is a goal's id; `--goal` is its "goal" with the file's "closing" appended. Both builds come from
+  one clean copy (pywidget/ios/Vendor copied in, then `xcodegen`), into a scratch folder F, with the team id of the phone
+  builds, and `tools/xc_run.sh <task> --here --out F/<log> --` before each (never --device: see "The build for the
+  phone"):
+  - runner: `-scheme UXDriver -destination generic/platform=iOS -derivedDataPath F/dd ... build-for-testing`
+  - plain app: `-scheme PyWidget -configuration Release ... -derivedDataPath F/dd-app build`
+  - tester app: the same with `-configuration Debug -derivedDataPath F/dd-ai`
+
+  Then, from the main folder: `python3 tools/ux_run.py run --run r1-ai-1-make --persona new --ai --goal "..." --app
+  F/dd-ai/Build/Products/Debug-iphoneos/PyWidget.app --bundle app.pywidget --commit <sha> --xctestrun
+  F/dd/Build/Products/<the .xctestrun> --max-actions 90`. It needs a go of its own ("A go of its own" above).
+- **No credit** (T-14947). Only the tests that use the key stop; the others go on. One request issue is made ready for
+  the Operator to post (ops/requests/ux-ai-key-N-card.md). The tool learns it two ways. Anthropic refuses the one-token
+  check (claude-sonnet-5-6, the app's standard model): before a run, it is not started (exit 6); after one, it has no
+  verdict (exit 1). Or the app shows its billing message during an AI goal: that goal has no verdict and the exit is 7.
+  One token can be answered where an edit is refused, so after the second kind the AI goals stay stopped, with no question
+  asked, until the request is closed. **After a "no" to it, run no AI goal**: closing the issue <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> the tool's stop, and
+  keeping to the no is the Operator's job.
 
 ## 8. Limits
 
@@ -397,9 +425,10 @@ own sessions, not investors/billing.json).
    inside the action itself, and the tester's tokens (T-13243). Why those two took 64 s is still not known: the time was
    inside the tap, where XCTest waits up to a minute for the app to be idle, so the app may have been busy.
    AI goals (`--ai`)
-   check the key first and again after the tester, hand it to the app through the runner, stop when Anthropic refuses it
-   and prepare one request for a new one (section 7), all of it tested against a made-up Anthropic and a made-up phone
-   (tests/ux_key_test.py). Since 12-27 the tool can read the real key too (T-11993). No AI goal has run yet: each needs an
+   check the key first and again after the tester, turn Pro on in the tester build and hand the key to the app through the
+   runner, stop when Anthropic refuses it or the app shows its billing message, and prepare one request for a new one
+   (section 7), all of it tested against a made-up Anthropic and a made-up phone (tests/ux_key_test.py,
+   tests/ux_run_test.py). Since 12-27 the tool can read the real key too (T-11993). No AI goal has run yet: each needs an
    Investor's go, and the first one is also the first try of that read (section 7).
    **The tool holds an AI goal by itself** (T-13962, 12-27) until ops/ux_runs.json gives AI goals a count of their own on that
    build, with the ruling behind it; ordinary runs left on the build don't start one (section 7).

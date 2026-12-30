@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'self'; form-action 'self' https://github.com">
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
@@ -9,8 +10,6 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}">
 <meta property="og:description" content="{{ page.description | default: site.description }}">
-{% feed_meta %}
-{% if site.extra_feeds %}<link rel="alternate" type="application/atom+xml" title="{{ site.title }}: product updates" href="{{ '/feed/updates.xml' | absolute_url }}">{% endif %}
 <style>
 /* site.css: the v2 visual system, option B "Panel" (ops/plans/site-v2.md section 9) with Igniem's three required
    changes: the text strip on top under 880 px (tiles only in the desktop column), a shorter phone page, and the
@@ -850,20 +849,33 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
   .cv-dock>.cv-rpl{grid-area:rpl;margin:0}
 }
 /* T-3670: Chat's files (attach.js). The list sits under the box: a small picture for an image, the name and size, Remove;
-   a page-wide drag of a file outlines the box. On a phone, Attach is a round + left of the text box, as in Messages,
-   so the To row keeps its room. */
+   a page-wide drag of a file outlines the box. On a phone, Attach is a round +. */
 .cv-files{list-style:none;margin:var(--s2) 0 0;padding:0;font-size:var(--fs-0)}.cv-files:empty{display:none}
 .cv-files li{display:flex;align-items:center;gap:var(--s2);margin-top:var(--s1);min-width:0}
 .cv-files li>span{flex:1;min-width:0;overflow-wrap:anywhere}.cv-files img{width:32px;height:32px;object-fit:cover;border-radius:var(--r-s)}
 .cv-files .cv-note{color:var(--muted)}
 .cv-dock.cv-drop{outline:2px dashed var(--accent);outline-offset:-4px}
+/* T-14945 (JeremyFries, 12-30: "the box for typing text in Chat on mobile should fill up more of the horizontal space. + and
+   send (the up arrow) can be moved above"): in Chat on a phone the text box has a row of its own, the full width; + and Send
+   sit at the two ends of the row above it, with "To", Plan mode and Hide between them. At 359 px and under, and for a thread's
+   "To" line (cv-thr, a number and a title) at any phone width, "To" takes a row of its own. */
 @media (max-width:879px){
   .cv-dock:has(>textarea):has(.cv-att){grid-template-columns:auto minmax(0,1fr) auto auto auto;
-    grid-template-areas:"grip grip grip grip grip" "to to pmb hide hide" "att ta ta ta send" "files files files files files" "hint hint hint hint hint" "out out out out out"}
-  .cv-dock .cv-att{grid-area:att;align-self:end;justify-content:center;width:40px;height:40px;padding:0;font-size:0}
+    grid-template-areas:"grip grip grip grip grip" "att to pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock .cv-att{grid-area:att;align-self:center;justify-content:center;width:40px;height:40px;padding:0;font-size:0}
   .cv-dock .cv-att::before{content:"+";font-size:24px;font-weight:400;line-height:1}.cv-dock>.cv-files{grid-area:files;margin:0}
+  .cv-dock:has(.cv-att) .cv-tools .cv-send{align-self:center}
+  .cv-dock:has(.cv-att)>.cv-to{flex-wrap:wrap;align-content:center;column-gap:var(--s1);row-gap:0;max-height:40px;overflow:hidden;line-height:1.25}
+  .cv-dock:has(.cv-att)>.cv-to b{min-width:0;max-width:100%}.cv-dock:has(.cv-att)>.cv-to .cv-pm{display:none}
 }
-@media (max-width:879px){.cv-dock.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to pmb hide hide" "rpl rpl rpl rpl rpl" "att ta ta ta send" "files files files files files" "hint hint hint hint hint" "out out out out out"}}
+@media (max-width:879px){.cv-dock.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "att to pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock.cv-thr:has(.cv-att)>.cv-to{flex-wrap:nowrap}
+  .cv-dock.cv-thr:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock.cv-thr.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+}
+@media (max-width:359px){.cv-dock:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock:has(.cv-att)>.cv-to{flex-wrap:nowrap}}
 .iq-fold{justify-self:center;margin:var(--s1) 0}
 .cv-log.iq-f>.cv-msg:not(:last-child),.cv-log.iq-f>.cv-day:not(:nth-last-child(2)){display:none}
 {% endraw %}
@@ -895,7 +907,7 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
 <main id="main"{% if page.url == "/" %} class="home"{% endif %}{% if page.section == "reports" %} class="ix"{% endif %}>
 {{ content }}
 </main>
-<footer><span>{{ site.title }}</span>{% if page.url == "/" %}<a href="{{ '/connect.html' | relative_url }}#setup">Investor setup</a>{% endif %}<a href="{{ '/privacy.html' | relative_url }}">Privacy</a><a href="{{ '/support.html' | relative_url }}">Support</a><a href="{{ '/press.html' | relative_url }}">Press kit</a><a href="{{ '/subscribe.html' | relative_url }}">Subscribe (RSS)</a></footer>
+<footer><span>{{ site.title }}</span>{% if page.url == "/" %}<a href="{{ '/connect.html' | relative_url }}#setup">Investor setup</a>{% endif %}<a href="{{ '/privacy.html' | relative_url }}">Privacy</a><a href="{{ '/support.html' | relative_url }}">Support</a><a href="{{ '/press.html' | relative_url }}">Press kit</a></footer>
 <script src="{{ '/assets/app.js' | relative_url }}"></script>
 <script src="{{ '/assets/bell.js' | relative_url }}"></script>
 <script src="{{ '/assets/swipe.js' | relative_url }}"></script>

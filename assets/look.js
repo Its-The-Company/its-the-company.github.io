@@ -691,6 +691,16 @@ for(i=0;i<(k.n|0);i++){li=el(ul,'li');el(li,'b',null,'Slot '+i);if(by.hasOwnProp
 var wn=Math.max(k.wn|0,wt.length);el(kb,'p',null,'Mac mini: '+(mi.length?mi.join(', '):'free')+(wn?' · '+wn+' waiting for a machine'+(wt.length?': '+wt.slice(0,4).join(', '):''):''))}
 if(S&&S.onStatus){S.onStatus.push(queue);S.onStatus.push(checks);if(S.status&&S.status()){queue(S.status());checks(S.status())}}
 window.wgMatch=wgm;
+// T-14945: the header opens and closes the block. The choice is kept on this device (localStorage, company.worknow);
+// a link to the block, or to anything in it, opens it without changing the choice. A graph closed at load has no width,
+// so it is fitted again when it opens.
+var tog=sec.querySelector('.wg-tog'),all=sec.querySelector('#wg-fold'),now=sec.querySelector('.wg-now'),WK='company.worknow';
+if(tog&&all&&now){var fold=function(open){tog.setAttribute('aria-expanded',open?'true':'false');all.hidden=!open;now.hidden=open;if(open&&typeof refit=='function')refit()};
+var linked=function(){var h=location.hash.slice(1),e=h&&document.getElementById(h);if(e&&sec.contains(e)&&all.hidden){fold(true);e.scrollIntoView()}};
+var kept=null;try{kept=localStorage.getItem(WK)}catch(e){}
+if(kept=='closed')fold(false);
+tog.addEventListener('click',function(){var open=all.hidden;fold(open);try{localStorage.setItem(WK,open?'open':'closed')}catch(e){}});
+window.addEventListener('hashchange',linked);linked()}
 // a link to a section that starts closed (Efficiency's to Themes) opens it
 function unfold(){var h=location.hash,e=h.length>1&&document.getElementById(h.slice(1)),d=e&&e.querySelector('.lk-fold');if(d&&d.parentNode==e)d.open=true}
 window.addEventListener('hashchange',unfold);unfold()});

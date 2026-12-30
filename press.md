@@ -3,7 +3,7 @@ layout: "default"
 title: "Press kit"
 section: "about"
 ---
-<div class="subtabs" role="navigation" aria-label="About Igniem"><a href="{{ '/about.html' | relative_url }}">About</a><a href="{{ '/privacy.html' | relative_url }}">Privacy</a><a href="{{ '/support.html' | relative_url }}">Support</a><a href="{{ '/press.html' | relative_url }}" aria-current="page">Press kit</a><a href="{{ '/subscribe.html' | relative_url }}">Subscribe</a></div>
+<div class="subtabs" role="navigation" aria-label="About Igniem"><a href="{{ '/about.html' | relative_url }}">About</a><a href="{{ '/privacy.html' | relative_url }}">Privacy</a><a href="{{ '/support.html' | relative_url }}">Support</a><a href="{{ '/press.html' | relative_url }}" aria-current="page">Press kit</a></div>
 
 {% raw %}
 # Press kit

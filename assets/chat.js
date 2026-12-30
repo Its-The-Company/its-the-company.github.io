@@ -309,7 +309,7 @@ function toText() { var n = target(), i = issue(n); return isMain(n) ? 'Chat' : 
 var F = S.attach && S.attach(dock, { say: (k, t, ms) => C.state(k, t, ms), dis: () => C.dis(), ok: () => composerOn && !S.rejected(),
 open: () => { if (!C.open) { C.open = true; drawDock(); } } });
 var C = S.compose(dock, { key: draftKey, keep: () => cur !== null, open: isDesk, ph: 'Handled as if typed into Claude Code.',
-tools: [pmb].concat(F ? F.tools : []), after: [hint].concat(F ? F.after : []), cls: () => (pOn() ? ' cv-plan' : '') + (RB.on(target()) ? ' cv-rep' : ''), on: () => composerOn, send: () => { doSend(); },
+tools: [pmb].concat(F ? F.tools : []), after: [hint].concat(F ? F.after : []), cls: () => (pOn() ? ' cv-plan' : '') + (RB.on(target()) ? ' cv-rep' : '') + (isMain(target()) ? '' : ' cv-thr'), on: () => composerOn, send: () => { doSend(); },
 drawn: (o) => { if (main) main.className = 'cv-desk' + (o ? ' cv-open' : ''); },
 bar: () => isMain(target()) ? 'Message the company...' : 'Reply to ' + toText() + '...',
 to: (to) => {

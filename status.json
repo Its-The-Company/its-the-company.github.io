@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T03:02:16.931763+00:00",
+ "at": "2026-12-30T03:05:24.777491+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14207 change a function by asking Claude",
    "model": "opus",
    "started": "2026-12-30T00:39:35.154Z",
-   "seconds": 8561,
+   "seconds": 8749,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-13207 four mends and 24-hour phones",
    "model": "opus",
    "started": "2026-12-30T01:44:08.000Z",
-   "seconds": 4688,
+   "seconds": 4876,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
    "started": "2026-12-30T00:47:09.754Z",
-   "seconds": 8107,
+   "seconds": 8295,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[tools] T-14708 daily sweep reaches the big folders",
    "model": "opus",
    "started": "2026-12-30T02:23:44.924Z",
-   "seconds": 2312,
+   "seconds": 2499,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[review] T-14665 the MacBook runs every test it can",
    "model": "opus",
    "started": "2026-12-30T02:47:08.884Z",
-   "seconds": 908,
+   "seconds": 1095,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 733,
+   "seconds": 921,
    "finished": null,
    "effort": "high"
   },
@@ -76,12 +76,21 @@
    "task": "[review] T-14744 sixteen widgets, last commits and record",
    "model": "opus",
    "started": "2026-12-30T02:52:43.296Z",
-   "seconds": 573,
+   "seconds": 761,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14766 compare two versions of an item",
+   "model": "opus",
+   "started": "2026-12-30T03:04:43.761Z",
+   "seconds": 41,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x2, Idris x3, Odalys, Maren",
+ "who": "Pernille x3, Idris x3, Odalys, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -125,10 +134,10 @@
  "meter": {
   "weekly": {
    "pct": 69.0,
-   "resets_at": "2027-01-03T07:00:00+00:00",
+   "resets_at": "2027-01-03T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-29T21:41:30.707859-05:00",
-   "source": "usage",
+   "read_at": "2026-12-29T22:02:36.363341-05:00",
+   "source": "live",
    "left": 31.0,
    "left_words": "of your weekly allowance left"
   },
@@ -139,7 +148,7 @@
    "read_at": "2026-12-29T21:41:30.707859-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-29T21:41:30.707859-05:00"
+  "read_at": "2026-12-29T22:02:36.363341-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -165,7 +174,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-30T03:02:00+00:00",
+  "read_at": "2026-12-30T03:05:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -186,7 +195,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -195,14 +204,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T21:55:00-05:00",
+   "at": "2026-12-29T22:02:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T22:02:00-05:00",
+  "at": "2026-12-29T22:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -342,6 +351,16 @@
     "at": "2026-12-30T02:52:43.296Z",
     "o": "c",
     "task": "T-14744"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Compare two versions of a shared item",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T03:04:43.761Z",
+    "o": "c",
+    "task": "T-14766"
    }
   ],
   "src": "plan",
@@ -500,18 +519,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T03:02:08Z",
+  "at": "2026-12-30T03:05:24Z",
   "s": {
-   "T-14632": [
+   "T-12350": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
-   "T-14632": "Let makers send a new version of an item"
+   "T-12350": "Give a turned layer its turned size"
   },
   "wk": {
+   "T-12350": "Pernille",
    "T-14632": "Maren",
    "T-11916": "Odalys",
    "T-14727": "Idris",
@@ -527,7 +547,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T03:02:08Z",
+  "at": "2026-12-30T03:05:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -545,7 +565,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 481
+    "parked": 484
    },
    "cur": [],
    "ld": [
@@ -555,8 +575,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T03:01:47Z",
-    "ld": 1.04,
+    "at": "2026-12-30T03:05:26Z",
+    "ld": 1.27,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -572,17 +592,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T02:54:54Z",
-    "ld": 55.22,
+    "at": "2026-12-30T03:03:56Z",
+    "ld": 33.68,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     258.5,
+     257.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-asked"
     ]
    }
@@ -614,15 +633,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T03:02:16+00:00"
+   "at": "2026-12-30T03:05:24+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T03:02:08+00:00"
+   "at": "2026-12-30T03:05:24+00:00"
   }
  },
  "fw": {
-  "at": 1798599622,
+  "at": 1798599868,
   "s": [
    [
     "main",
@@ -672,11 +691,11 @@
    [
     "main",
     "T-14492/Idris",
-    "review",
-    1798599450,
+    "merging",
+    1798599681,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -736,7 +755,7 @@
     1798597781,
     [],
     0,
-    2
+    1
    ],
    [
     "main",
@@ -786,7 +805,7 @@
   ],
   "mh": [
    1,
-   1798599502,
+   1798599681,
    0
   ],
   "pr": 1,
@@ -1135,17 +1154,22 @@
     "T-14632",
     1798599385,
     0
+   ],
+   [
+    "T-12350",
+    1798599822,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   1406,
+   1410,
    1
   ]
  },
  "ck": {
-  "at": 1798599728,
+  "at": 1798599924,
   "n": 5,
   "j": [
    [
@@ -1165,6 +1189,12 @@
     2,
     1,
     1798599294
+   ],
+   [
+    "T-14492",
+    2,
+    3,
+    1798599836
    ]
   ],
   "wn": 1
@@ -1199,13 +1229,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 0,
-  "total": 7,
-  "at": "10:02 PM",
+  "total": 8,
+  "at": "10:05 PM",
   "why": "",
-  "at_iso": "2026-12-30T03:02:00+00:00",
+  "at_iso": "2026-12-30T03:05:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:02 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:05 PM ET</p></section>"
  }
 }

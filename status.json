@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T00:34:23.205254+00:00",
+ "at": "2026-12-30T00:37:29.363277+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 8010,
+   "seconds": 8196,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14744 fit the cut-off widgets",
    "model": "opus",
    "started": "2026-12-29T23:30:06.565Z",
-   "seconds": 3856,
+   "seconds": 4042,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14727 three small Gallery faults",
    "model": "opus",
    "started": "2026-12-29T23:30:29.240Z",
-   "seconds": 3833,
+   "seconds": 4020,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14395 launcher widget's last mends",
    "model": "opus",
    "started": "2026-12-29T23:43:23.163Z",
-   "seconds": 3060,
+   "seconds": 3246,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-12350 a turned layer's own size",
    "model": "opus",
    "started": "2026-12-29T23:43:54.272Z",
-   "seconds": 3028,
+   "seconds": 3215,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[test] T-14749 bring three test mends to main",
    "model": "opus",
    "started": "2026-12-29T23:49:53.370Z",
-   "seconds": 2669,
+   "seconds": 2855,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[build] T-13207 last small mends of the looks",
    "model": "opus",
    "started": "2026-12-30T00:16:53.592Z",
-   "seconds": 1049,
+   "seconds": 1235,
    "finished": null,
    "effort": "high"
   }
@@ -119,7 +119,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 735,
+  "runnable_count": 733,
   "blocked_count": 39
  },
  "meter": {
@@ -165,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-30T00:34:00+00:00",
+  "read_at": "2026-12-30T00:37:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -202,7 +202,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T19:34:00-05:00",
+  "at": "2026-12-29T19:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -408,30 +408,38 @@
   ],
   "done": [
    {
-    "w": "Operator",
-    "t": "Every test file that was red or not run in it has passed since...",
-    "at": "2026-12-29T18:47:00-05:00"
+    "w": "Idris+pernille+maren",
+    "t": "You can now change what a widget's data does from simple cards, without seeing code; it stays...",
+    "at": "2026-12-29T19:36:00-05:00"
    },
    {
     "w": "Idris+pernille",
-    "t": "Build 26, the first with the new Gallery, went to Apple for our own TestFlight at 5:36 PM on...",
-    "at": "2026-12-29T18:41:00-05:00"
+    "t": "From a layer's setting you can make a small Python function that fills it, edit it, and go...",
+    "at": "2026-12-29T19:36:00-05:00"
    },
    {
-    "w": "Maren",
-    "t": "The pages now say that on iPhone the work above the chat folds small while you type; one sheet...",
-    "at": "2026-12-29T17:30:00-05:00"
+    "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-29T18:47:00-05:00"
    }
   ],
   "count": {
-   "next": 735,
+   "next": 733,
    "wait": 0,
    "blocked": 39,
    "you": 31
   },
   "fin": {
-   "n": 5,
+   "n": 7,
    "rows": [
+    [
+     "T-14206",
+     "Show functions as cards in a..."
+    ],
+    [
+     "T-13112",
+     "Make a Python function from..."
+    ],
     [
      "T-14570",
      "Send Build 26 to internal..."
@@ -447,10 +455,6 @@
     [
      "T-14642",
      "Draw how people design their..."
-    ],
-    [
-     "T-14638",
-     "Plan user accounts and the..."
     ]
    ]
   }
@@ -494,26 +498,20 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T00:34:23Z",
+  "at": "2026-12-30T00:37:14Z",
   "s": {
    "T-14206": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-14728": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
    ]
   },
   "nm": {
-   "T-14206": "Show functions as cards in a Data list",
-   "T-14728": "Give every AI chat one shared frame"
+   "T-14206": "Show functions as cards in a Data list"
   },
   "wk": {
    "T-14206": "Idris",
-   "T-14728": "Idris",
+   "T-13112": "Idris",
    "T-14570": "Idris",
    "T-14664": "Maren",
    "T-14718": "Maren",
@@ -522,7 +520,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T00:34:23Z",
+  "at": "2026-12-30T00:37:14Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -540,7 +538,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 333
+    "parked": 336
    },
    "cur": [],
    "ld": [
@@ -550,21 +548,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T00:33:53Z",
-    "ld": 5.71,
+    "at": "2026-12-30T00:37:15Z",
+    "ld": 6.63,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     22.4,
+     23.1,
      228.3
     ],
     "ss": [
-     552.4,
+     552.3,
      953.7
     ],
-    "sn": [
-     "T13565 iPad"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-30T00:31:34Z",
@@ -609,15 +605,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T00:34:23+00:00"
+   "at": "2026-12-30T00:37:29+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T00:34:23+00:00"
+   "at": "2026-12-30T00:37:29+00:00"
   }
  },
  "fw": {
-  "at": 1798590803,
+  "at": 1798590934,
   "s": [
    [
     "main",
@@ -1130,20 +1126,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1259,
+   1262,
    1
   ]
  },
  "ck": {
-  "at": 1798590863,
+  "at": 1798591034,
   "n": 5,
   "j": [
-   [
-    "T-14206",
-    2,
-    4,
-    1798590109
-   ],
    [
     "T-14749",
     2,
@@ -1190,6 +1180,7 @@
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -1197,10 +1188,10 @@
   "main": 7,
   "lanes": 0,
   "total": 7,
-  "at": "7:34 PM",
+  "at": "7:37 PM",
   "why": "",
-  "at_iso": "2026-12-30T00:34:00+00:00",
+  "at_iso": "2026-12-30T00:37:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:34 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:37 PM ET</p></section>"
  }
 }

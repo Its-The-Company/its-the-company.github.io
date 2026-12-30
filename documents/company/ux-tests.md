@@ -165,6 +165,16 @@ gives up is a finding, never a red, and stops nothing from landing.
 - Two runs in a row that end with a fault of the tool stop the night; the reason goes on the board once.
 - The phone goes back clean: the app under test is deleted, which takes its widgets off the Home Screen.
 
+**Read the phone tool's log after every run** (`runner.log` in the run's folder), before anyone reads the tester's words. The
+first night blamed the app for a fault of the tool's (T-14862).
+- "Invoking UI interruption monitors for" or "Default interruption handler": the tool closed a question of the app's. The run is
+  void; `ux_run.py` counts it as a fault.
+- "error: -[UXDriver": the app or the tool stopped between the look and the tap. The answer still says "ok" and can read as a
+  dead end, so whoever reads the run says a word about it. `ux_run.py` doesn't look for this line yet.
+- A notification banner over the app: the tester can't tap it and Apple's test framework may swipe it away. The run is void.
+- Apple's test framework can wait 60 s twice in one tap, past the 90 s our tool allows an answer. That voids a run; it doesn't
+  misjudge one.
+
 **From findings to fixes.**
 1. The run's own page: tester, goal, finished or not, minutes, actions, each problem with its picture's number, the widget
    made and whether a person would keep it, and what could not be changed. Each problem is marked as the app's, Apple's or
@@ -193,8 +203,29 @@ gives up is a finding, never a red, and stops nothing from landing.
   needs a number per night instead. The ruling of 12-30 is the go for by-hand and Python runs; the number is the company's to set.
 - The goals and which of them ran move from T-14821's scratch folder into one file in `ops/`.
 
-**What a run costs.** Measured on 2026-12-30, in the record of each run (`tokens` in run.json). The first four runs took 4, 8, 11
-and 17 minutes of test and 4 to 17 minutes on the clock, with about one minute between runs.
+**What a run costs.** Measured on 2026-12-30, in the record of each run (`tokens` in run.json). 18 runs with 11 goals
+took 152 minutes of test, 167 on the clock.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: The nightly runs, scrolls sideways" style="--tw:623px" markdown="1">
+
+| Each run | Middle | Least | Most |
+|---|---|---|---|
+| Minutes of test | 8.4 | 1.6 | 17.0 |
+| Minutes on the clock, with installing and packing up | 9.2 | 2.7 | 17.5 |
+| Tokens written by the tester | 14,400 | 4,800 | 18,900 |
+| Tokens read again from the cache | 3.7 million | 0.3 million | 6.9 million |
+
+</div>
+
+
+- Started by hand one after another, the last four runs had 20 to 30 seconds between them. Eight ordinary runs take about 80
+  minutes, eight at the limit of 20 minutes about 2 hours 45. So "at most 8" fits only if the suite's kept list is done by
+  2:45, and "30 minutes left" is enough for one run at its limit.
+- The cost follows the actions, not the minutes: 38 actions in 8.6 minutes read 1.3 million tokens again, 75 actions in 7.0
+  minutes read 3.6 million.
+- **A second tester is worth the price.** Seven goals ran twice. Six ended finished, among them the cup counter, which the
+  tool's fault had stopped the first time. The habits to tick off stopped both testers.
 
 ## 6. Feedback and self-improvement
 
@@ -388,6 +419,235 @@ own sessions, not investors/billing.json).
    Home trend, Light runs, and the AI goals with Evan's key (section 7).
 
 Log of level changes: 12-19 5:4x PM, the table above (Operator, from Evan's words).
+
+## Coverage
+
+Wrenna, 12-30 (T-14824), for an Investor's ask on #688 (1:43 AM ET). A **run** is one tester trying one goal once. "n1"
+goals are the first night's eleven (12-30, T-14821); "n2" goals are new. Where this differs from sections 2 to 5, it is a
+proposal. How a night runs is in "The nightly runs".
+
+- **The full round:** 20 goals, each given to one kind of user, plus three goals also tried by a second kind: **63 runs**.
+- **Done:** 17 that count, from 18 run on night 1. **Left: 46**, about 7.7 phone hours.
+- **Nights left:** **6** at 8 runs a night, or **2** if the device tests give up the phone as on night 1. None starts by
+  itself yet.
+- **Not reachable by this tester:** feel, motion, the Lock Screen, sharing between people, buying, iPad.
+
+### After night 1 (Wed 12-30, 3:53 to 7:29 AM)
+
+18 runs of the eleven n1 goals on the SE: **15 finished, 3 gave up.** One give-up was our test tool's fault: it pressed
+Cancel in the app's own questions in n1-05's first run. It was mended that night and the goal then finished, so 17 runs
+count. The other two give-ups are both testers of the habits list (n1-02).
+
+- **Tried:** first launch and new project; making by hand; the Python editor; hand and Python together; web data in
+  Python; weather without code; changing Gallery widgets (words, colors, layout, a setting, code); putting a widget on
+  the Home Screen; a tap on it (cup counter, dice).
+- **Fails:** a list ticked off on the Home Screen (0 of 2).
+- **Not tried yet:** rings, color sets, time of day; web data without code; calendar permission; tidying projects; saving
+  to a file and back; History; Pages; Edit with AI; the person who codes on no-code goals; Settings, Shortcuts and Siri (no
+  goal); anything that happens later (the next day, a widget updating itself).
+- "Finished" is the tester's verdict, read against the pictures in night-1.md. The earthquake numbers were not checked
+  against the source. Pictures: ops/evidence/ux/2026-12-30/.
+
+### 1. Parts of the app against goals
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 1. Parts of the app against goals, scrolls sideways" style="--tw:1222px" markdown="1">
+
+| Part | Goals | Night 1 | Gap or limit |
+| --- | --- | --- | --- |
+| First launch, new project; grouping, renaming, deleting | n1-01 to 06, 08; n2-07 | launch and new project only | |
+| Making by hand: words, symbols, colors; arranging parts | n1-01, 02, 03, 08, 10 | tried | |
+| Lists; buttons and saved numbers | n1-02, 05, 09 | list fails; counter and dice work | |
+| Rings and bars; a color set; changes by time of day | n2-04, 01, 05 | no | charts, shapes, photos, maps, QR codes: **no goal** |
+| Web data, without code / in Python | n2-03 / n1-04 | Python only | |
+| Phone data and permission questions | n2-06 | no | steps: Python only. Location: the picture would show where we are |
+| Python editor: write, run, errors | n1-04, 05, 06 | tried | |
+| Hand-made widget with some Python | n1-08, 09 | tried | |
+| Gallery: find, get, add, and change what you got | n1-07 words and colors, 09 code, 10 layout, 11 setting | tried | |
+| Sizes | small: most goals; medium: n2-01 | medium and large seen once (n1-02) | large: **no goal** |
+| Home Screen: add a widget; its settings | all n1 but 06; n1-11 | tried | |
+| Changing a placed widget; History (an old version back) | n2-02 | a city setting only (n1-11) | hours or days later: can't be seen |
+| Saving to a file and bringing it back | n2-08 | no | backup of everything at once: **no goal** |
+| Pages (full screens inside the app) | n2-09 | no | |
+| Settings (the editor's too); Shortcuts and Siri | none | no | **no goal** |
+| Edit with AI | ai-1 to 3 | no | needs a go-ahead (section 3) |
+| Layouts tab (planning the Home Screen) | none | opened in passing | held by section 2; its doc says it is now built, so ask Evan |
+| Lock Screen widgets; iPad and extra large size | none | no | can't: locking ends the run; we have an iPhone SE only |
+| Shared widgets between people; buying Pro | none | no | can't: the phone has no Apple account |
+| Keys (not built), launcher widgets (off) | none | no | nothing to test yet |
+
+</div>
+
+
+### 2. Kinds of user
+
+**Scope goals by kind; don't give every goal to every kind.** A goal that asks for code, given to someone who can't code,
+mostly tells us they can't code. Every goal times three kinds times three runs is 180 runs. On December 25 the two biggest
+problems hit all three testers, but each had a different goal, so we don't yet know what the kind changes. The check:
+n1-01, 07 and 10 (no code) also run as the Python programmer. If that finds nothing new, drop it; if it does, widen it.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 2. Kinds of user, scrolls sideways" style="--tw:903px" markdown="1">
+
+| Kind of user | Tester setting today | Goals | Runs |
+| --- | --- | --- | --- |
+| Python programmer | `python` | n1-04, 05, 06, n2-09 | 10 |
+| Creative, doesn't code | `new`, or `careful` where night 1's goal says so | n1-01, 02, 03, 07, 10, 11, n2-01 to 08 | 38 |
+| A mix of hand and code | `python` | n1-08, 09 | 6 |
+| Describes it to AI | `new` with the AI switch | ai-1 to 3 | 9, separate |
+| Extra check across kinds | `python` | n1-01, 07, 10 | 9 |
+
+</div>
+
+
+The tool has no true "creative" or "mix" tester. Two one-line settings in tools/ux_run.py would help (Odalys's to add):
+"likes making things look nice, never wrote code" and "has copied bits of code, can't write it". `large-text` waits (12-29).
+
+### 3. Goals
+
+**Night 1's eleven, reused** (short form; the full words are with T-14821). "Home" means the Home Screen.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 3. Goals, scrolls sideways" style="--tw:951px" markdown="1">
+
+| Goal | In the tester's words | Done when the picture shows | Night 1, finished |
+| --- | --- | --- | --- |
+| n1-01 | "Days left until my trip on March 14, 2027, on my home screen, no code" | the right number on Home | 1 of 1 |
+| n1-02 | "Water, reading and a walk as a list I can tick off" | three items on Home, one ticked there | **0 of 2** |
+| n1-03 | "Today's weather in Lisbon with a sky picture" | real weather (not typed in) and the picture on Home | 2 of 2 |
+| n1-04 | "How many earthquakes in the past day, and where the biggest was" (Python) | both, matching the source, on Home | 2 of 2 |
+| n1-05 | "Count my cups of coffee with one touch" (Python) | 2 on Home after two touches; "tomorrow" is not tested | 1 of 1 (and the tool's fault) |
+| n1-06 | "A friend's three lines fail; mend them" | the right number of days printed | 1 of 1 |
+| n1-07 | "Something ready-made: my words, dark green, yellow letters" | all three on Home | 2 of 2 |
+| n1-08 | "Day of the year: built by hand, the number from Python" | title and right number on Home | 2 of 2 |
+| n1-09 | "Make the ready-made dice roll 1 to 20" | code says 1 to 20 and a roll over 6 on Home | 1 of 1 |
+| n1-10 | "Ready-made date: add a heart and Call Mom, date below" | that layout on Home | 1 of 1 |
+| n1-11 | "Lisbon time on my home screen, then change it to Tokyo" | Tokyo on Home | 2 of 2 |
+
+</div>
+
+
+**n1-02 is a gap in the app, not in the budget.** One tester took the ready-made habit widget, which can't tick on the
+Home Screen. The other built by hand, spent about 40 actions on one ticking row and ran out at 90. Its third run waits
+for a fix.
+
+**Nine new, for the gaps a newcomer is likeliest to hit** (other "no goal" parts wait). Most end inside the app.
+All nine pass the tool's wording check (12-30; n2-09 first named one of the app's buttons and was reworded). After night 1,
+n2-02 no longer asks for the Home Screen and n2-08 starts from a ready-made thing: a widget built by hand from nothing took
+70 to 90 actions, which left no room for their later steps.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 3. Goals, scrolls sideways" style="--tw:724px" markdown="1">
+
+| Goal | In the tester's words | Done when |
+| --- | --- | --- |
+| n2-01 | "Make a wide block, twice a small one: today's date on the left, Call Mom on the right, in colors that go together that you didn't pick one by one. No code." | medium size, both sides readable, one color set |
+| n2-02 | "Make something that says Happy Monday, no code. Then change it to say Happy Friday. Then get the Monday one back without typing it again." | the app shows Monday again |
+| n2-03 | "Show how many earthquakes there were in the past day, from (n1-04's web address). No code." | the number matches the source |
+| n2-04 | "You've read 120 of 300 pages: show a ring of how far you are, no code. Then you read 30 more." | the ring shows half |
+| n2-05 | "A square that says Good morning before noon and Good night after 8 PM. No code." | both rules set. **Needs a check by hand first** (not done): can it be made without code at all? It does not run until then |
+| n2-06 | "Show what's next on your calendar. No code." | permission answered; an event, or "none", shows |
+| n2-07 | "Get three ready-made things. Put two in a group named Morning, name the third Kitchen, then throw one away." | the group, the name and the removal show |
+| n2-08 | "Take something ready-made, save it as a file on this phone for a friend, don't send it. Delete it, then bring it back." | it is back, the same as before |
+| n2-09 | "A full screen inside the app with one big button that counts your push-ups. Write it yourself in Python." | the screen counts to 3 |
+
+</div>
+
+
+**Edit with AI, a small separate set.** ai-1 "describe flowers around today's date"; ai-2 "describe how warm Lisbon is now";
+ai-3 "ask for a ready-made widget to look calmer and say Call Mom". Evan's ten approved requests (about $10) belong to
+T-12697, so **these need a new go-ahead.** At a guessed two requests a run and about $1 a request (the approval's figure, not
+measured): about $6 for one run each, $18 for three. Ask for one each first, measure, then decide.
+
+### 4. How many runs, and how many nights
+
+**Why three runs a goal.** One run can miss a problem. If a problem hits 1 user in 2, one run misses it half the time and
+three runs 13% of the time; if it hits 1 in 3, 67% and 30%. Jakob Nielsen found that one tester hits 31% of problems on
+average, and advised at least 3 users of each kind when there are three or more kinds
+([NN/g, March 18, 2000](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/), read 12-30). He meant
+different people. Our testers are one AI model, so repeats find less than this: treat these figures as a best case.
+Night 1 still paid for its second testers: seven goals ran twice, and second testers met things the first had not (a
+weather error nobody can read; a ready-made quote whose words can't be changed).
+
+**What a run took on night 1:** 18 runs, 152 minutes of test and 167 on the clock. The middle run was just over 8 minutes of
+test and 9.2 on the clock; the longest 17.0 of test. **Plan on 10 minutes a run**, worst case 23 (the 20-minute limit and
+setup). The middle run's tester wrote 14,400 tokens and read 3.7 million again from the cache.
+
+**Actions: keep 90**, not section 3's 60 (the tool's own default is still 60, so it must be passed). 13 of the 18 runs
+used more than 60, and 10 of the 15 that finished. Finished runs used 13 to 22 actions from the first press of Home on.
+n1-03 is tight (83 and 90).
+
+**What is left:** 16 runs of the n1 goals, 18 of n2-01 to 06, 3 of n2-07 to 09 and 9 across kinds: **46 runs**.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 4. How many runs, and how many nights, scrolls sideways" data-n="2 3" style="--tw:445px" markdown="1">
+
+| What limits a night | Runs a night | Nights for 46 |
+| --- | --- | --- |
+| "The nightly runs": blind runs between the device tests (back on since 7:34 AM, 12-30) | 8 | 6 |
+| Device tests off for a whole night, as on night 1 (about 4 hours of phone) | 24 | 2 |
+
+</div>
+
+
+**Plan on 8**; 24 is the company's choice to make for one night if the findings are wanted sooner. Re-runs after fixes
+come on top.
+
+**Before night 2:** raise the run limit in ops/ux_runs.json. It allows 24 on build number 26 and 19 are used (18 runs and
+one that never began), so it would stop after five. Build the app from a clean copy: night 1's first app mixed two
+commits.
+
+**Night 2 runs, in this order** (four repeats, four new; the first five fit the limit as it stands):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 4. How many runs, and how many nights, scrolls sideways" style="--tw:547px" markdown="1">
+
+| Order | Goal | Why |
+| --- | --- | --- |
+| 1 | n1-04, third run | its console message now names what to use (mended after night 1's build; no tester has seen it) |
+| 2 to 5 | n2-07, 09, 08, 06 | tidying, Pages, saving to a file and calendar permission have had no run |
+| 6 | n1-10 | a Gallery widget's layout: one run so far |
+| 7 | n1-09 | a Gallery widget's code (hand and Python): one run so far |
+| 8 | n1-03 | the night's goal built by hand from nothing; both testers got there with little room to spare |
+
+</div>
+
+
+The other n2 goals come after: most are hand-building goals, which the simpler Builder will change.
+
+**The smaller round:** the eight core goals, n1-01, 02, 04, 05, 07, 08, 10, 11, three times each. 13 of its 24 runs are
+done, so 11 are left (one is n1-02's, after its fix).
+
+### 5. When a problem counts, when it is solved, what runs again
+
+- **Done** is judged from the final picture and the right value, not from the tester saying "done".
+- **A problem counts** as "The nightly runs" says: two testers met it, or it stopped one. A crash or lost work counts
+  after one run if the pictures or code confirm it. A fault of the test tool never counts.
+- **Fix the cause:** group problems with one cause and name one fix for it (an Investor's ask).
+- **Solved:** the board line closes as "The nightly runs" says, when one fresh tester gets through without meeting the
+  problem. We call it solved with confidence only after more: seen in 2 or 3 runs of 3, three clean runs; seen once in 3,
+  five, and even then luck could explain it 13% of the time.
+- **A goal runs again:** after a fix for it; when a change touches the screens it uses; otherwise not until the next full
+  round. When the simpler Builder lands (approved 2:11 AM, 12-30), repeat n1-01, 02, 03, 08, 10 and n2-01 to 05.
+- Each run records its commit, since main changes between nights.
+
+**The widgets made** (an Investor, 1:48 AM). The reviewer scores each from its picture: shows what was asked; the value is
+right; nothing cut off, overlapping or unreadable; the tester says they would keep it. One line on style. For Gallery
+widgets, also list each change that could not be made. The app's own looks stay out unless they stop somebody.
+
+### 6. What AI testers can't tell us
+
+- How it feels: delight, patience, boredom, trust, whether they would return or pay.
+- Motion and touch: it sees still pictures, can't pinch or hold-then-drag, and has no finger that hides things.
+- What a true beginner does: it knows iPhones and Python well, and is the same AI family that built the app.
+- How often a problem happens among real people (our counts are not rates), or what happens the next day.
+
+**Questions for a person to ask testers** (drafts; the company contacts nobody):
+
+1. After one minute, what did you think this app was for? Is there anything here you would pay for?
+2. Make something you want on your Home Screen (watch, don't help). Where did you stop, and why?
+3. Did any wait feel too long? Was anything hard to touch or drag? Do you like how your widget looks?
+4. A week later: is it still there and still right? Did you open the app again, and for what?
 {% endraw %}
 
 </div>

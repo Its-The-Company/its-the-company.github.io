@@ -37,6 +37,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14869 Habits' tap words — 12-30, d7e5e04f2c8 partial; next: the Simulator pictures, the finishing commit, the merge.
 - T-8083 the 17e's line counts read — 12-30 at 5498740e446, FIT, recorded; next: the merge, a 17e "before" count.
 - T-14807 a reason for Internal error — read again 12-30 at 3d37d6c3d8b, FIT, no record yet; next: green-tap.log green, the record, the merge.
 - T-14847 a Button opens the picked app — 12-30, partial e13777a68fe, Python green, no Swift test run; next: run, pictures, faults, finishing commit.
@@ -44,7 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5663 the Builder test widget read — 12-30 at 0cde7e34cad, FIT, recorded; next: the merge, a 17e picture before the tick.
 - T-14395 step 4 not started — 12-30, no copy, claim check refused mine; a second worker sees the copy exists first.
 - T-14790 pathlib in the widget — 12-30, pathlib and fifteen more run there; next: a read, Maren's words, the merge, an iPhone.
-- T-14775, T-14776 the Builder never waits — 12-30, caff4cede50, untested; next: run1d.log, the faults, a read, the merge.
+- T-14775, T-14776 the Builder never waits — 12-30, 87ea39854a5, times measured, mends compiled only; next: run 3 with the faults, a read, the merge.
 - T-14766 two versions compared — 12-29, mended after a read, 4d506e0fd9a, Python only; next: a short read, Maren's words, the merge.
 - T-14632 Send a New Version read — 12-29 at 3ca8a75a999, FIT, no record needed (documents only); next: the merge, two Lows.
 - T-14207 ask AI about one card — 12-30, read FIT at 16d7c42d5ff, its merge under way, not in any build; next: T-14206's `exec` line in reach.py.

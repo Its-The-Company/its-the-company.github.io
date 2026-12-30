@@ -53,10 +53,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Reading findings: a right table with wrong causes beside it; try one cause on every sentence (T-14148, T-13107)
 - T-11783 12-26: before saying "already on main", hold the live process against the line: a check that had given up its place (3 of 136) went on with a copy and queued again; every test of mine was green.
 - T-13351 review 12-26: when a wait is moved in front of the line that reads the checked head, ask whether "the copy moved" is still looked at after it. Then ask it of every `rev-parse HEAD`: is it the head checked, or the head now? The second read found three more, one in how a green is kept. A seeded case that passes proves nothing until its log shows the path was taken.
-- Measuring load: sessions first, load1 is not per core, limits that climb, MacBook timings
+- Measuring load: sessions first, load1 is not per core, limits that climb, meters that fall (T-11216), MacBook timings
 - T-13787: my new import broke a suite that copies tools by a list; no check picks it: grep tests/ for the tool's name. T-13805: my 12-22 rule and name changes left two more red for 5 days: grep the function and the old words too.
 - T-13821 12-27: a MacBook job's checkout has no .git: a test that asks the checkout's own git is red only there; `git archive` into a scratch folder shows it. My T-12010 rule change left my own inbox_gap_test red: grep the old rule's fixture too. `taskpolicy -b` shows what a slow machine turns red; run old and new side by side there, or a quieter hour passes for a mend. A red left after the mend was a real gap in merge.sh's turn line, not the test: read it before raising a limit.
-- T-11216 12-27: my tested command gave 151 points where 290 to 338 were used: free resets fell inside the window I had called clean. Look for falls in a meter, and for what a point was worth that week, before running an old command for a result.
+- <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">Blind</span> phone tests: the tool's log before the tester's words; build from a still copy (T-14821)
 - T-12784 12-26: a shell fault from Linux may not show on the Mac: bash 3.2 lets an unset `${X%/}` through under `set -u`; /bin/dash shows it. A guard change goes as a card in ops/requests/, never ops/proposals/.
 {% endraw %}
 

@@ -1021,7 +1021,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    **12.12 Strings** (from `draw_activity.py --strings`; `[appname]` is `CFBundleName`, read at run time; until T-4182 it was `CFBundleDisplayName`, which is "&" since T-10553): *2026-11-17 (T-4671):* this table is sample 2 of the approved voice (s2.2); every string is cleared, approved 2026-11-16. The DRAFT column is the script's and is out of date. *2026-12-22 (T-11356):* `note` is now the app's own sentence (`pywidget/ios/Shared/RunLog/ActivityList.swift:323-325`, T-10101 and T-11357). The old one said the runs are never sent anywhere, which stopped being true when Edit with AI could read a run. The drawn frames were not redrawn and still show the old sentence; the new one is longer, so check its lines when they are.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 26: import shared, scrolls sideways" style="--tw:954px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 26: import shared, scrolls sideways" style="--tw:989px" markdown="1">
 
    | ID | String (DRAFT) | Where | C51 |
    |---|---|---|---|
@@ -1141,6 +1141,11 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `d.tap.stopped` | iOS stopped this tap before it ran. Tap again. | TapNotRun, reason `cancelled` | DRAFT |
    | `d.tap.second` | Another change was saved while this ran, so this one was dropped. Tap again. | outcome conflict | DRAFT |
    | `d.tap.other` | [reason] | TapNotRun with any other reason: the row's own words, as written (a Control's `control: …` without its first word) | DRAFT |
+   | `d.internal.noend` | [appname] never got word of how this run ended, so it can't say what happened. Run the widget again. | error, InternalError, `internal_reason` `no_end_record` (this and the d.internal rows below: T-14807; also under the export's heading; with trigger `widget_action` the ending is "Tap again.") | DRAFT |
+   | `d.internal.unread` | The run ended, but [appname] couldn't read its result. Run the widget again. | `internal_reason` `unreadable_end_record`; trigger `widget_action`: "Tap again." | DRAFT |
+   | `d.internal.nodetail` | The run failed, but [appname] got no details about the error. Run the widget again. | `internal_reason` `error_without_details`; trigger `widget_action`: "Tap again." | DRAFT |
+   | `d.internal.fault` | Something went wrong inside [appname] during this run. Run the widget again. | `internal_reason` `internal_fault`; trigger `widget_action`: "Tap again." | DRAFT |
+   | `d.internal.unknown` | The run ended in a way this version of [appname] doesn't know. Update [appname] if there is a newer version, then run the widget again. | `internal_reason` `unknown_state`; trigger `widget_action`: "… then tap again." | DRAFT |
    | `lift.t` | Runs in [appname] for now | T-1643 card: under the strip while the widget is moved, and on the row that moved it | DRAFT |
    | `lift.b` | It ran without a problem in [appname]. If it fails in the widget again, it moves back. | T-1643 card body after an ok run in [appname] | DRAFT |
    | `lift.wait` | Once it runs without a problem here, you can try it in the widget again. | T-1643 card body before that ok run; no button | DRAFT |

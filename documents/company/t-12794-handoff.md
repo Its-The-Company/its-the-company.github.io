@@ -630,7 +630,57 @@ The faults above that Maren wanted mended are mended in code, up to fe2cac60a4, 
 - **Still owed by T-12794:** see START HERE below.
 - **Compiles on today's main:** the type check of b3281e73c0 ended about 9 PM with 0 errors in the app's module, the 8 changed unit
   test files, all 171 screen test files and the changed app files.
-- **START HERE (December 28, 8:55 PM ET). The Weather screen test now has a widget with a short name, and a fault in the screen tests'
+- **START HERE (December 30, 7:35 AM ET). Eight of the ten tests have passed on the iPhone 17e, four of them this morning. Only
+  `testThreeTestsAndOnNowLight` and `...Dark` are owed; their job is made when this branch lands. Nothing in the app or the tests changed.**
+  - **Passed on the MacBook, 6:50 to 7:02 AM, on ca35e3e0870 (main at 466005d4d36, two commits of notes on it):** job
+    J-20261230-0617-land-chk-a5ab71-1-5639c3, 4 tests, 0 failures, "ran on iPhone 17e, iOS 27.2 (made for this job)": `testDatesDark`
+    (93 s), `testDatesLight` (102 s), `testNoListAndOneTestDark` (169 s), `testNoListAndOneTestLight` (129 s). The four of December 29
+    are on 3a4c1620114, older code.
+  - **Their 18 pictures, for Maren:** `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/17e-1230/` and `LIST.md` in it. I looked at each,
+    light and dark. What they should show is there. One fault, known: the refresh button lies on the first row's time in the four
+    `which-one-test-*`, and on "Dec 24" in `written-nine-forms` (T-12526). Two small things with no board line that I found, for Maren to
+    judge: the font button is cut ("Theme (Serif in light, Ro…"), and "Thursday" stands in the middle with Left chosen.
+  - **Next: read one MacBook job's result; ask for nothing by hand while it waits** (Operator, 7:38 AM ET). It is made on main when this
+    branch lands, task T-12794, purpose "the ready-made data pictures on the iPhone 17e, the last tests": the two owed tests, and
+    `testAValueWithNoDataLight` and `...Dark` for Choose data before a scroll, on an iPhone 17e with iOS 27.2, with the result bundle. It
+    stands in the runner's line by itself, so no session has to wait for it. Look for it in `ops/jobs` and `ops/runs/macbook-jobs`. The
+    asks made this morning for the two (`mb-three-1230*.log`) ended with exit 75; nothing of them is queued.
+  - **If that job is dropped or its iPhone 17e can't be made:** ask with `tools/xc_run.sh` and the command below. Such an ask is read back
+    only from the same whole tree (`same_check` in `tools/land_xc.py`), so ask and read from one copy with no commit in between.
+  - **Then:** the pictures of those two into the same folder and list, whether `which-three-tests-3` repeats `-2`, Maren's page, the
+    finishing commit.
+  - **Choose data before a scroll: none of the ten tests shows it.** Only `BuilderValueNoDataSeenUITests/testAValueWithNoDataLight` and
+    `...Dark` check it. They passed on the iPhone 17e on December 26 at b01336e0fe, not on today's code, and haven't been asked for since.
+  - **The Mac mini wasn't used:** `only_when_down` in `ops/xc_gate.json` keeps a run the MacBook can take off it while the MacBook is up.
+  - **Job J-20261229-2327-land-chk-a5ab71-1-167fe7 gave no result:** dropped as overdue at 12:26 AM.
+- **As it was on December 30, 12:10 AM ET. Four of the ten tests have passed on the iPhone 17e, light and dark, and their 32 pictures are
+  out, looked at and listed. Weather just added in "Rain" is good. The other six have not run on this code.**
+  - **Passed on the MacBook, December 29, 11:17 AM to 11:40 PM, on 3a4c1620114:** job J-20261229-2256-land-chk-a5ab71-2-27433f, 4 tests, 0
+    failures: `testOrderAndDailyDark` (151 s), `testOrderAndDailyLight` (145 s), `testTheFourRowsDark` (142 s), `testTheFourRowsLight`
+    (158 s). It says "ran on iPhone 17e, iOS 27.2 (made for this job)". No code changed in this session.
+  - **The mended scroll loops:** each of those tests took under 3 minutes of its 15 or 20. That is on the MacBook, which was less loaded; it
+    doesn't measure the Mac mini.
+  - **Pictures and list for Maren:** `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/17e-1229/` and `LIST.md` in it. Weather just added
+    is clear of the name, of the refresh button and of "Data from MET Norway", light and dark. Faults seen, all on the board already: the
+    refresh button over the first time in `which-order-*` (T-12526), the Search field in light (T-14481), "Sky colours" (T-14488).
+  - **Next, first: the four of job J-20261229-2327-land-chk-a5ab71-1-167fe7,** `testNoListAndOneTest...` and `testDates...`, Light and Dark. It
+    was queued at 11:27 PM and had not started at 12:09 AM, with one job ahead of it. My ask ended there with exit 75; the job itself
+    stays queued. Look for its result
+    first; the same command reads it, or asks again:
+    `tools/xc_run.sh T-12794 --local --exact-model --by Idris --out <log> -- -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e'
+    -resultBundlePath "/Volumes/SANDISK SSD/company-scratch/T-12794-idris/mb-list-1229.xcresult"
+    -only-testing:PyWidgetUITests/BuilderListWhichSeenUITests/testNoListAndOneTestLight` and the same for `testNoListAndOneTestDark`,
+    `testDatesLight` and `testDatesDark`, in that order, then `test`.
+  - **Then `testThreeTestsAndOnNowLight` and `...Dark`,** not asked for yet: the same command with another log and bundle name.
+  - **Reading a wait:** the asker ends with exit 75 while the job still runs; the same command then reads the result. "failed twice:
+    ProStoreTests/testBuyGrantsFinishesAndUnlocksProPremades" in the wait's line is the runner warming the new Simulator, not a test of
+    this task: the job's own result has 4 tests and none failing.
+  - **The Mac mini:** the build of 3a4c1620114 is whole since 11:24 PM (it took 57 minutes), in
+    `~/Library/Developer/Xcode/CompanyDerivedData/ios-e64e855d/Build/Products`, for `test-without-building` from copy a2 while `pywidget/` is
+    unchanged. No screen test was asked for there: its load was 35 to 195.
+  - **The older job J-20261228-1743-xc-test** (iPhone 18 Pro, 0f53c1cb52, before the short name) passed, 2 tests. It doesn't stand for the 17e.
+  - **After the six:** their pictures into the same folder and list, Maren's page, then the finishing commit.
+- **As it was on December 28, 8:55 PM ET. The Weather screen test now has a widget with a short name, and a fault in the screen tests'
   own scroll loops is mended (63f927b27d). None of the ten tests has passed on this code yet. A new build comes first; none exists.**
   - **The test change, d35474f419, test code only:** `testTheFourRowsLight` and `testTheFourRowsDark` add Weather to a widget called
     "Rain", the usual case, and check that Weather is clear of the name and of the refresh button. The other three rows keep their long

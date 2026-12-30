@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-30T22:29:42.367660+00:00",
+ "at": "2026-12-30T22:32:51.632254+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-29T15:59:11-05:00",
+  "kind": "evening",
+  "started": "2026-12-30T17:32:00-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -16,46 +16,23 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
   {
    "name": "",
-   "task": "[build] T-14775 speed: pictures and pages",
+   "task": "[report] evening",
    "model": "opus",
-   "started": "2026-12-30T03:47:47.662Z",
-   "seconds": null,
-   "finished": "2026-12-30T22:08:16.457000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[test] T-12794 last four pictures and finishing",
-   "model": "sonnet",
-   "started": "2026-12-30T18:09:11.808Z",
-   "seconds": null,
-   "finished": "2026-12-30T21:29:57.343000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-12889 test build: a widget reads a saved key",
-   "model": "sonnet",
-   "started": "2026-12-30T18:35:31.602Z",
-   "seconds": null,
-   "finished": "2026-12-30T21:22:35.696000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-13375 every new thing its own item on Home",
-   "model": "sonnet",
-   "started": "2026-12-30T18:35:40.913Z",
-   "seconds": null,
-   "finished": "2026-12-30T21:11:45.012000+00:00"
+   "started": "2026-12-30T22:32:19.534Z",
+   "seconds": 32,
+   "finished": null,
+   "effort": "high"
   }
  ],
+ "who": "",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 765,
+  "runnable_count": 766,
   "blocked_count": 35
  },
  "meter": {
@@ -101,7 +78,7 @@
    "of": 3,
    "read_at": "2026-12-30T17:07:51.302858-05:00"
   },
-  "read_at": "2026-12-30T22:29:00+00:00",
+  "read_at": "2026-12-30T22:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -133,6 +110,28 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T17:18:43-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-11974",
+    "k": "test",
+    "t": "Check every test widget on the company iPhone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T17:31:22-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-13845",
+    "k": "fix",
+    "t": "Give Throw Away Changes a limit to its waits",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T17:31:22-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -194,7 +193,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T17:29:00-05:00",
+  "at": "2026-12-30T17:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -204,15 +203,19 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
-  "at": "2026-12-29T15:58:48.371090-05:00"
- },
+ "pool": null,
  "lanes": [],
  "tasks": {
-  "run": [],
-  "src": "plan",
+  "run": [
+   {
+    "k": "report",
+    "t": "Evening",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T22:32:19.534Z",
+    "o": "c"
+   }
+  ],
   "open": [
    {
     "k": "build",
@@ -290,39 +293,14 @@
    }
   ],
   "count": {
-   "next": 765,
+   "next": 766,
    "wait": 0,
    "blocked": 35,
    "you": 28
   },
   "fin": {
-   "n": 68,
-   "rows": [
-    [
-     "T-14776",
-     "Draw Crayon in the Builder again"
-    ],
-    [
-     "T-15016",
-     "Draw the parody apps Jeremy..."
-    ],
-    [
-     "T-12794",
-     "Build new ready-made data..."
-    ],
-    [
-     "T-14925",
-     "Fix a MacBook test job that..."
-    ],
-    [
-     "T-14957",
-     "Keep read marks the same on..."
-    ],
-    [
-     "T-14985",
-     "Keep a Gallery card's title..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -364,17 +342,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T22:29:42Z",
+  "at": "2026-12-30T22:32:51Z",
   "s": {
    "T-13395": [
     "mergeq",
     "1st to merge",
-    1798668942367
+    1798668951632
    ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-11974": [
+    "merged",
+    "on main 5:10 PM ET",
+    1798668619000
    ],
    "T-13894": [
     "merged",
@@ -385,11 +368,12 @@
   "nm": {
    "T-13395": "Follow a renamed Python file inside components too",
    "T-12106": "Merge app changes after a quick check",
+   "T-11974": "Check every test widget on the company iPhone",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-30T22:29:42Z",
+  "at": "2026-12-30T22:32:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -402,12 +386,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 14,
+    "inline": 17,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1800
+    "parked": 1804
    },
    "cur": [],
    "ld": [
@@ -417,12 +401,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T22:29:47Z",
-    "ld": 1.44,
+    "at": "2026-12-30T22:32:54Z",
+    "ld": 1.51,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.0,
+     24.1,
      228.3
     ],
     "ss": [
@@ -432,18 +416,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-30T22:27:11Z",
-    "ld": 54.1,
+    "at": "2026-12-30T22:29:48Z",
+    "ld": 55.75,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     277.5,
+     277.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-asked"
     ]
    }
@@ -475,15 +458,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T22:29:42+00:00"
+   "at": "2026-12-30T22:32:51+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-30T22:29:42+00:00"
+   "at": "2026-12-30T22:32:51+00:00"
   }
  },
  "fw": {
-  "at": 1798669698,
+  "at": 1798669948,
   "s": [
    [
     "main",
@@ -613,9 +596,18 @@
    ],
    [
     "a",
-    "T-14893",
+    "T-11974",
     "building",
-    1798658285,
+    1798669882,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-13845",
+    "building",
+    1798669882,
     [],
     0,
     0
@@ -641,7 +633,7 @@
   ],
   "mh": [
    1,
-   1798668558,
+   1798669866,
    0
   ],
   "pr": 1,
@@ -937,12 +929,12 @@
   "x": [
    "held",
    "T-12045",
-   2574,
+   2578,
    1
   ]
  },
  "ck": {
-  "at": 1798669782,
+  "at": 1798669971,
   "n": 5,
   "j": [
    [
@@ -953,9 +945,15 @@
    ],
    [
     "T-14775",
+    2,
+    3,
+    1798669788
+   ],
+   [
+    "T-14892",
     0,
     null,
-    1798669533
+    1798669799
    ]
   ],
   "wn": 1
@@ -963,12 +961,9 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Inbox \u2013 Jeremy's 5:26 PM Message on GitHub",
-   "at": "2026-12-30T17:26:48-05:00"
+   "a": "Main",
+   "t": "Evening report",
+   "at": "2026-12-30T17:32:00-05:00"
   },
   {
    "w": "Operator",
@@ -1003,6 +998,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-30T17:31:22-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T15:30:21-05:00"
   },
@@ -1017,53 +1021,28 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-30T22:08:52Z",
-  "seconds": 99.0
+  "sent": "2026-12-30T22:28:11Z",
+  "seconds": 163.0
  },
- "inbox": [
-  {
-   "id": "c8236588853",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Company, 5:10 PM ET Jeremy, my..."
-  },
-  {
-   "id": "c8236625212",
-   "state": "received",
-   "position": 2,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Why are 13375 and 12889 marked as held?"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "5:29 PM",
+  "main": 1,
+  "lanes": 6,
+  "total": 7,
+  "at": "5:32 PM",
   "why": "",
-  "at_iso": "2026-12-30T22:29:00+00:00",
-  "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:29 PM ET</p></section>"
+  "at_iso": "2026-12-30T22:32:00+00:00",
+  "started": "5:32 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:32 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:32 PM ET</p></section>"
  }
 }

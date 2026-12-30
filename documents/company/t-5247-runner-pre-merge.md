@@ -143,8 +143,9 @@ Built on main while T-5236 (runner 33: `kinds.json`, `runner.py`, `VERSION`) is 
   (a job carries none, so the runner would test the plain build); `ENABLE_DEBUG_DYLIB=NO` alone still goes, and an
   option's value (a `-destination` of `OS=...,platform=...`) is no setting.
 - **Still here with XC_LOCAL=1**: a filter the runner can't carry (its full suite would be another verdict); any
-  argument beyond the runner command's own, so a build setting (`scripts/gate_session_build.sh --test`: the runner
-  would pass without the condition) or a `-derivedDataPath`, with one exception, the land's `ENABLE_DEBUG_DYLIB=NO`,
+  argument beyond the runner command's own, so a build setting its job can't carry (since T-10489 and T-14665 it carries
+  a fixed few, and `scripts/gate_session_build.sh --test` goes to the runner with its condition) or a
+  `-derivedDataPath`, with one exception, the land's `ENABLE_DEBUG_DYLIB=NO`,
   which the land's check has ridden `xc-test` without since T-2634; the
   callers that ask the runner themselves before their XC_LOCAL=1 step or read their result here (land gate, lane
   landcheck, main gate, merge queue, park batch, land host, xc_mutants, alpha run); every kind in `decide()`'s list.

@@ -37,11 +37,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14790 pathlib in the widget — 12-30, pathlib and eight more run there; next: a read, Maren's words, the merge, an iPhone.
+- T-14790 pathlib in the widget — 12-30, pathlib and fifteen more run there; next: a read, Maren's words, the merge, an iPhone.
 - T-14775, T-14776 the Builder never waits — 12-30, caff4cede50, untested; next: run1d.log, the faults, a read, the merge.
 - T-14766 two versions compared — 12-29, mended after a read, 4d506e0fd9a, Python only; next: a short read, Maren's words, the merge.
 - T-14632 Send a New Version read — 12-29 at 3ca8a75a999, FIT, no record needed (documents only); next: the merge, two Lows.
-- T-14207 ask AI about one card — 12-30, mended after two reads, 5c760a55147, not in any build; next: run 8's result, a second read, the merge.
+- T-14207 ask AI about one card — 12-30, mended after three reads, joined, 8ca51392e0e, not in any build; next: run 10, a short read, Maren's look, the merge.
 - T-14727 three Gallery faults read — 12-29 at 6479a21477, FIT, recorded; next: the merge, a Simulator look, five Lows.
 - T-12350 a turned layer's own room — 12-29, mended after a read, 94fa753233d; next: a short read, the iPhone 17e look, the handles, the switch.
 - T-14728 one frame for the AI chats — third read 12-30 at fac8f716a57, FIT, recorded; next: the merge, an iPad look, then T-14729's list.

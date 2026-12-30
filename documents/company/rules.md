@@ -1296,6 +1296,11 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-29 10:42 PM ET** ((private)): Answer A on #721: both lists stop. The Builder features listed there under Logic and Rare looks are not built; what the Builder already has stays, and such widgets are made in Python, which Edit with AI can write.
 - **2026-12-29 10:44 PM ET** ((private)): Plan for all published widgets to be reviewed by Amper admins (the Investors) for now, images in widgets and cards included; auto-approval may come later.
 - **2026-12-29 10:47 PM ET** ((private)): The gaps in Layers can be designed and saved by users as Components; the most common ones can be built as Components in the base app later, if they are deemed useful enough.
+- **2026-12-30 12:05 AM ET** ((private)): Answer A to the question on #712 (12-29, 11:17 PM ET): for finished tasks and folders no task owns, any code that isn't in the main app is saved as a small file and kept for good, then the folder goes; other saved files, such as logs and test output, are deleted after 14 days.
+- **2026-12-30 12:06 AM ET** ((private)): Half-started tasks are finished and merged first, at top priority, until most or all are done, where that is faster or safer.
+- **2026-12-30 12:11 AM ET** ((private)): The Mac mini may read the MTA's eight subway feeds once a minute, all day, for anyone's widget, and keeps no copy of them after each round. This stays in our test area at Apple for now: nobody outside the company gets these times yet.
+- **2026-12-30 12:20 AM ET** ((private)): Scores, Flight status, Parcel tracker, and Air quality and pollen are left out of version 1.0. The work goes to the widgets that can show real data; the company looks again after the launch.
+- **2026-12-30 12:21 AM ET** ((private)): Evan answers A on #715 too: Current Location is built into a widget's Place setting as drawn, with the row in Setup that changes the city that waits.
 {% endraw %}
 
 </div>

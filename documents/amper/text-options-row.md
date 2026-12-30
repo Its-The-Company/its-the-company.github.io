@@ -5,7 +5,7 @@ section: "documents"
 description: "Maren, 27 December 2026, T-14091. It changes how an open Text&#x27;s options are arranged in the Builder. No option is taken away."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/text-options-row.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 69 · Tue Dec 29</span><span><code>pywidget/docs/design/builder-page/text-options-row.md</code></span></div><h1>A Text's options in three rows, so its Words stay in sight</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 70 · Wed Dec 30</span><span><code>pywidget/docs/design/builder-page/text-options-row.md</code></span></div><h1>A Text's options in three rows, so its Words stay in sight</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -165,7 +165,8 @@ in the text's own color, as today, and opens its sheet. "Straight" and "One colo
 
 ## The exact words
 
-New words only. Everything inside a sheet, and every note, keeps the words it has today.
+New words only. Everything inside a sheet, and every note but the two at the end of this table, keeps the words it has
+today.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 4: The exact words, scrolls sideways" style="--tw:640px" markdown="1">
@@ -176,7 +177,7 @@ New words only. Everything inside a sheet, and every note, keeps the words it ha
 | The same button, spoken | More letter options |
 | Its spoken value | "Outlined", "Bent", "Around a circle", "Outlined, bent", "Outlined, around a circle"; none when nothing is on |
 | Added to that value when the letters can't be drawn that way | has a note under Words; for a Value, which has no Words, has a note below |
-| Added to the Color menu's value when a fade can't show | the same two |
+| Added to the Color menu's value when a fade can't show, or when a color or a fade is on outlined letters that aren't filled | the same two |
 | The typeface menu's value when the typeface is missing, alone, as its label names the typeface | Has a note under Words; for a Value, Has a note below |
 | Its menu | Outline the letters… / Curve / Straight / Around a circle… / Bent… |
 | The Color menu, drawn | From the theme / Its own / Fades down / Fades across; an eye and "Hard to read" in their place while the colors are |
@@ -184,6 +185,9 @@ New words only. Everything inside a sheet, and every note, keeps the words it ha
 | Its menu | One color / Fades down… / Fades across… / Use the theme's color |
 | Sheet titles | Outline / Curve / Fade |
 | Sheet button | Done |
+| Note under Words, outlined letters that aren't filled with a color of their own (T-14264) | These letters aren’t filled, so their color doesn’t show. |
+| The same note when they have a fade (T-14264) | These letters aren’t filled, so their fade doesn’t show. |
+| The button under either | Fill the letters |
 
 </div>
 
@@ -199,7 +203,9 @@ Dark: 3-when-on-dark.png.
 
 **Notes and warnings.** They sit in one place, directly under Words, with the words and buttons they have today: a typeface
 that is missing, letters that had to stay ordinary, a live time that can't be outlined, curved or faded, and colors that are
-hard to read. Under the options, any one of them would push Words off the screen. The control each is about carries a
+hard to read. T-14264 adds one with new words, for a color or a fade on outlined letters that aren't filled. It says nothing
+about a color that the outline has too in light and in dark, as a new outline does, because that color is seen; a fade keeps
+its note, and so does a color that follows data. Under the options, any one of them would push Words off the screen. The control each is about carries a
 mark:
 
 
@@ -211,6 +217,7 @@ mark:
 | The letters stay ordinary | "!" at the corner of the … button |
 | The colors are hard to read | an eye and "Hard to read" in the Color menu |
 | A live time or value can't be outlined, curved or faded | "!" on the … button if an outline or curve is set, and at the corner of the Color menu, above its arrow, if a fade is set (not in the pictures); the reason is also in the menu |
+| Outlined letters aren't filled, so their color or fade doesn't show (T-14264) | "!" at the corner of the Color menu, above its arrow (not in the pictures) |
 
 </div>
 

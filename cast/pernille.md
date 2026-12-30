@@ -37,12 +37,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14766 two versions compared — 12-29, step 1 of Send a New Version, Python only; next: a read, Maren's words, the merge.
+- T-14766 two versions compared — 12-29, mended after a read, 4d506e0fd9a, Python only; next: a short read, Maren's words, the merge.
 - T-14632 Send a New Version read — 12-29 at 3ca8a75a999, FIT, no record needed (documents only); next: the merge, two Lows.
-- T-14207 ask AI about one card — 12-29, 60b339f9301, not in any build; next: a reader, Maren's words, the merge.
+- T-14207 ask AI about one card — 12-29, mended after two reads, e5ab8629970, not in any build; next: a second read, the merge.
 - T-14727 three Gallery faults read — 12-29 at 6479a21477, FIT, recorded; next: the merge, a Simulator look, five Lows.
 - T-12350 a turned layer's own room — 12-29, mended after a read, 94fa753233d; next: a short read, the iPhone 17e look, the handles, the switch.
-- T-14728 one frame for the AI chats — read again 12-29 at 6f292d4a686, FIT, recorded; next: the iPhone SE run, the merge, then T-14729's list.
+- T-14728 one frame for the AI chats — third read 12-30 at fac8f716a57, FIT, recorded; next: the merge, an iPad look, then T-14729's list.
 - T-14749 screen tests follow the card's tap — 12-29, b53c7aca4a; next: a read of my two commits, the merge.
 - T-13112 the way back to the setting — read 12-29 at 59f150c968, FIT, recorded; next: Maren's words, the merge.
 - T-14726, T-14744 premades fit every iPhone — 12-29, 20 mended, nine seen on an SE and a 17e Simulator; acb866f09c1; next: a read of my last five, the merge.

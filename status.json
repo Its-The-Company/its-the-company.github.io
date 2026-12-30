@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T05:50:42.372414+00:00",
+ "at": "2026-12-30T05:54:08.691247+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 10838,
+   "seconds": 11045,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-13369 Home, all at once",
    "model": "opus",
    "started": "2026-12-30T03:34:21.128Z",
-   "seconds": 8181,
+   "seconds": 8387,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14775 speed: pictures and pages",
    "model": "opus",
    "started": "2026-12-30T03:47:47.662Z",
-   "seconds": 7374,
+   "seconds": 7581,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14776 speed: Builder, Code, runs, chat",
    "model": "opus",
    "started": "2026-12-30T03:47:52.037Z",
-   "seconds": 7370,
+   "seconds": 7576,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14395 step 2, designs in launchers",
    "model": "opus",
    "started": "2026-12-30T04:35:01.430Z",
-   "seconds": 4540,
+   "seconds": 4747,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[tools] T-14708 finish the drives' cleanup",
    "model": "opus",
    "started": "2026-12-30T05:12:04.567Z",
-   "seconds": 2317,
+   "seconds": 2524,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[build] finish four half-started tasks from Christmas week",
    "model": "opus",
    "started": "2026-12-30T05:17:08.957Z",
-   "seconds": 2013,
+   "seconds": 2219,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[build] T-14790 let widgets import pathlib",
    "model": "opus",
    "started": "2026-12-30T05:25:45.600Z",
-   "seconds": 1496,
+   "seconds": 1703,
    "finished": null,
    "effort": "high"
   },
@@ -94,7 +94,7 @@
    "task": "[review] T-14207 read the mends of the ask card",
    "model": "opus",
    "started": "2026-12-30T05:33:56.177Z",
-   "seconds": 1006,
+   "seconds": 1212,
    "finished": null,
    "effort": "high"
   },
@@ -103,7 +103,7 @@
    "task": "[build] T-14799 drawing tool answers which iPhone",
    "model": "opus",
    "started": "2026-12-30T05:43:16.429Z",
-   "seconds": 445,
+   "seconds": 652,
    "finished": null,
    "effort": "high"
   }
@@ -192,7 +192,7 @@
    "of": 3,
    "read_at": "2026-12-30T00:29:25.636048-05:00"
   },
-  "read_at": "2026-12-30T05:51:00+00:00",
+  "read_at": "2026-12-30T05:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -202,6 +202,28 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T00:48:41-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-13211",
+    "k": "build",
+    "t": "Build the chalk, fog, neon and stitch looks",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T00:54:03-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-7005",
+    "k": "build",
+    "t": "Animate chess piece moves as a proof of concept",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T00:54:03-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -301,7 +323,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T00:51:00-05:00",
+  "at": "2026-12-30T00:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -608,17 +630,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T05:50:42Z",
+  "at": "2026-12-30T05:54:08Z",
   "s": {
    "T-13747": [
     "mergeq",
     "1st to merge",
-    1798608462372
+    1798608428691
    ],
    "T-11892": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-13211": [
+    "merged",
+    "on main 11:58 PM ET",
+    1798606682000,
+    "Pernille"
    ],
    "T-14395": [
     "merged",
@@ -630,11 +658,13 @@
   "nm": {
    "T-13747": "Alert only when the runs get nothing done",
    "T-11892": "Add the New formula sheet to the Builder",
+   "T-13211": "Build the chalk, fog, neon and stitch looks",
    "T-14395": "Open apps straight from a widget's buttons"
   },
   "wk": {
    "T-13747": "Odalys",
    "T-11892": "Idris",
+   "T-13211": "Pernille",
    "T-14395": "Idris",
    "T-14715": "Odalys",
    "T-14264": "Idris",
@@ -651,7 +681,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T05:50:42Z",
+  "at": "2026-12-30T05:54:08Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -664,12 +694,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 23,
+    "inline": 27,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 648
+    "parked": 652
    },
    "cur": [],
    "ld": [
@@ -679,12 +709,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T05:50:56Z",
-    "ld": 4.15,
+    "at": "2026-12-30T05:54:10Z",
+    "ld": 2.69,
     "c": 8,
     "sb": 1,
     "dk": [
-     29.0,
+     28.0,
      228.3
     ],
     "ss": [
@@ -696,16 +726,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T05:48:55Z",
-    "ld": 48.74,
+    "at": "2026-12-30T05:51:11Z",
+    "ld": 40.55,
     "c": 12,
     "sb": 2,
     "dk": [
-     257.4,
+     256.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-5",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-asked"
     ]
    }
@@ -737,15 +767,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T05:50:42+00:00"
+   "at": "2026-12-30T05:54:08+00:00"
   },
   "bl": {
    "n": 29,
-   "at": "2026-12-30T05:50:42+00:00"
+   "at": "2026-12-30T05:54:00+00:00"
   }
  },
  "fw": {
-  "at": 1798609810,
+  "at": 1798609934,
   "s": [
    [
     "main",
@@ -1131,12 +1161,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1576,
+   1578,
    1
   ]
  },
  "ck": {
-  "at": 1798609842,
+  "at": 1798610048,
   "n": 5,
   "j": [
    [
@@ -1159,12 +1189,12 @@
    ],
    [
     "T-14775",
-    0,
-    null,
-    1798609851
+    2,
+    2,
+    1798609871
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1184,6 +1214,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T00:48:41-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-30T00:54:03-05:00"
   },
   {
    "w": "Operator",
@@ -1242,12 +1281,12 @@
  ],
  "agents_now": {
   "main": 10,
-  "lanes": 5,
-  "total": 15,
-  "at": "12:51 AM",
+  "lanes": 6,
+  "total": 16,
+  "at": "12:54 AM",
   "why": "",
-  "at_iso": "2026-12-30T05:51:00+00:00",
+  "at_iso": "2026-12-30T05:54:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:54 AM ET</p></section>"
  }
 }

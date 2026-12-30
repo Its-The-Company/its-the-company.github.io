@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T23:13:05.883511+00:00",
+ "at": "2026-12-30T23:16:28.258096+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,8 +55,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 768,
-  "blocked_count": 35
+  "runnable_count": 767,
+  "blocked_count": 36
  },
  "meter": {
   "weekly": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T17:43:17.441024-05:00"
   },
-  "read_at": "2026-12-30T23:13:00+00:00",
+  "read_at": "2026-12-30T23:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -216,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T18:13:00-05:00",
+  "at": "2026-12-30T18:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -299,27 +299,31 @@
   ],
   "done": [
    {
+    "t": "The task graph now says which account has a task and why a task is on hold, in two different...",
+    "at": "2026-12-30T18:13:00-05:00"
+   },
+   {
     "t": "Test copies no longer fill the Mac mini's small disk.",
     "at": "2026-12-30T17:52:00-05:00"
    },
    {
     "t": "The Builder shows your widget right away and closes at once, a change you made is saved behind...",
     "at": "2026-12-30T16:52:00-05:00"
-   },
-   {
-    "t": "Eleven funny stand-in apps have finished icons, shown before and after two icon themes, and...",
-    "at": "2026-12-30T16:36:00-05:00"
    }
   ],
   "count": {
-   "next": 768,
+   "next": 767,
    "wait": 0,
-   "blocked": 35,
+   "blocked": 36,
    "you": 28
   },
   "fin": {
-   "n": 69,
+   "n": 70,
    "rows": [
+    [
+     "T-15048",
+     "Tell claimed tasks from..."
+    ],
     [
      "T-5964",
      "Keep the Mac mini disk free..."
@@ -339,10 +343,6 @@
     [
      "T-14925",
      "Fix a MacBook test job that..."
-    ],
-    [
-     "T-14957",
-     "Keep read marks the same on..."
     ]
    ]
   }
@@ -386,7 +386,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T23:13:05Z",
+  "at": "2026-12-30T23:16:28Z",
   "s": {
    "T-14328": [
     "mergetest",
@@ -411,7 +411,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T23:13:05Z",
+  "at": "2026-12-30T23:16:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -429,7 +429,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1844
+    "parked": 1847
    },
    "cur": [],
    "ld": [
@@ -439,12 +439,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T23:12:40Z",
-    "ld": 0.89,
+    "at": "2026-12-30T23:16:43Z",
+    "ld": 1.97,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.5,
+     26.4,
      228.3
     ],
     "ss": [
@@ -477,7 +477,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-30T23:04:19+00:00",
+   "counted": "2026-12-30T23:14:51+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -495,15 +495,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T23:13:05+00:00"
+   "at": "2026-12-30T23:16:28+00:00"
   },
   "bl": {
-   "n": 35,
-   "at": "2026-12-30T23:13:05+00:00"
+   "n": 36,
+   "at": "2026-12-30T23:16:28+00:00"
   }
  },
  "fw": {
-  "at": 1798672332,
+  "at": 1798672561,
   "s": [
    [
     "main",
@@ -573,15 +573,6 @@
     "T-14822",
     "building",
     1798612702,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14395",
-    "building",
-    1798619397,
     [],
     0,
     0
@@ -669,7 +660,7 @@
   ],
   "mh": [
    1,
-   1798672043,
+   1798672334,
    0
   ],
   "pr": 1,
@@ -970,17 +961,22 @@
     "T-5964",
     1798671155,
     0
+   ],
+   [
+    "T-15048",
+    1798672408,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2618,
+   2622,
    1
   ]
  },
  "ck": {
-  "at": 1798672385,
+  "at": 1798672588,
   "n": 5,
   "j": [
    [
@@ -1006,9 +1002,15 @@
     2,
     4,
     1798671679
+   ],
+   [
+    "T-14913",
+    0,
+    null,
+    1798672406
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1097,10 +1099,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "6:13 PM",
+  "at": "6:16 PM",
   "why": "",
-  "at_iso": "2026-12-30T23:13:00+00:00",
+  "at_iso": "2026-12-30T23:16:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:13 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:16 PM ET</p></section>"
  }
 }

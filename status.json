@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T01:48:10.920305+00:00",
+ "at": "2026-12-30T01:51:14.431426+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14207 change a function by asking Claude",
    "model": "opus",
    "started": "2026-12-30T00:39:35.154Z",
-   "seconds": 4115,
+   "seconds": 4299,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14744 last mends and exact looks",
    "model": "opus",
    "started": "2026-12-30T01:27:21.440Z",
-   "seconds": 1249,
+   "seconds": 1432,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14492 no-address tests and join main",
    "model": "opus",
    "started": "2026-12-30T01:37:46.138Z",
-   "seconds": 624,
+   "seconds": 808,
    "finished": null,
    "effort": "high"
   },
@@ -49,16 +49,7 @@
    "task": "[tools] T-14665 MacBook runs every test it can",
    "model": "opus",
    "started": "2026-12-30T01:38:04.032Z",
-   "seconds": 606,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-12350 a turned layer's own size",
-   "model": "opus",
-   "started": "2026-12-30T01:38:25.096Z",
-   "seconds": 585,
+   "seconds": 790,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[build] T-13207 four mends and 24-hour phones",
    "model": "opus",
    "started": "2026-12-30T01:44:08.000Z",
-   "seconds": 242,
+   "seconds": 426,
    "finished": null,
    "effort": "high"
   },
@@ -76,13 +67,21 @@
    "task": "[review] T-14632 design of a shared item's new version",
    "model": "opus",
    "started": "2026-12-30T01:44:47.471Z",
-   "seconds": 203,
+   "seconds": 386,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x3, Idris x3, Odalys",
+ "who": "Pernille x3, Idris x2, Odalys",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-12350 a turned layer's own size",
+   "model": "opus",
+   "started": "2026-12-30T01:38:25.096Z",
+   "seconds": null,
+   "finished": "2026-12-30T01:48:33.910000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14728 the shared chat's last mends",
@@ -106,14 +105,6 @@
    "started": "2026-12-30T01:37:52.447Z",
    "seconds": null,
    "finished": "2026-12-30T01:43:43.972000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-14728 two last mends of the shared chat",
-   "model": "opus",
-   "started": "2026-12-30T00:47:09.754Z",
-   "seconds": null,
-   "finished": "2026-12-30T01:39:12.191000+00:00"
   }
  ],
  "queue": {
@@ -165,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-30T01:48:00+00:00",
+  "read_at": "2026-12-30T01:51:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -195,14 +186,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T20:43:00-05:00",
+   "at": "2026-12-29T20:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T20:48:00-05:00",
+  "at": "2026-12-29T20:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -311,16 +302,6 @@
     "at": "2026-12-30T01:38:04.032Z",
     "o": "c",
     "task": "T-14665"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Give a turned layer its turned size",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T01:38:25.096Z",
-    "o": "c",
-    "task": "T-12350"
    },
    {
     "w": "Pernille",
@@ -499,19 +480,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T01:48:10Z",
+  "at": "2026-12-30T01:50:58Z",
   "s": {
    "T-14207": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-14728": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-14207": "Change a function by asking Claude"
+   "T-14207": "Change a function by asking Claude",
+   "T-14728": "Give every AI chat one shared frame"
   },
   "wk": {
    "T-14207": "Pernille",
+   "T-14728": "Idris",
    "T-14727": "Idris",
    "T-14749": "Pernille",
    "T-14726": "Pernille",
@@ -525,7 +513,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T01:48:10Z",
+  "at": "2026-12-30T01:50:58Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -543,7 +531,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 407
+    "parked": 410
    },
    "cur": [],
    "ld": [
@@ -553,8 +541,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T01:48:12Z",
-    "ld": 1.27,
+    "at": "2026-12-30T01:50:17Z",
+    "ld": 1.09,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -562,7 +550,7 @@
      228.3
     ],
     "ss": [
-     531.9,
+     531.8,
      953.7
     ],
     "sn": [
@@ -611,15 +599,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T01:48:10+00:00"
+   "at": "2026-12-30T01:51:14+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T01:48:04+00:00"
+   "at": "2026-12-30T01:50:58+00:00"
   }
  },
  "fw": {
-  "at": 1798595194,
+  "at": 1798595320,
   "s": [
    [
     "main",
@@ -711,8 +699,8 @@
    [
     "main",
     "T-14728/Idris",
-    "building",
-    1798591616,
+    "review",
+    1798595316,
     [],
     0,
     0
@@ -765,7 +753,7 @@
   ],
   "mh": [
    1,
-   1798595090,
+   1798595316,
    0
   ],
   "pr": 1,
@@ -1114,12 +1102,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1333,
+   1335,
    1
   ]
  },
  "ck": {
-  "at": 1798595290,
+  "at": 1798595458,
   "n": 5,
   "j": [
    [
@@ -1173,13 +1161,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 0,
-  "total": 7,
-  "at": "8:48 PM",
+  "total": 6,
+  "at": "8:51 PM",
   "why": "",
-  "at_iso": "2026-12-30T01:48:00+00:00",
+  "at_iso": "2026-12-30T01:51:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:51 PM ET</p></section>"
  }
 }

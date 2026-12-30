@@ -2,7 +2,7 @@
 layout: "default"
 title: "Every field in the app, and whether what is typed stays above the keyboard"
 section: "documents"
-description: "T-8083, Idris, 2026-12-25, measured again 2026-12-27. Read at 4749287f67. The question for each field: with the keyboard up, is the field (for one that takes several lines, the line with the caret) in sight, between\u2026"
+description: "T-8083, Idris, 2026-12-25, measured again on 12-27, 12-28 and 12-30. Read at 4749287f67. The question for each field: with the keyboard up, is the field (for one that takes several lines, the line with the caret) in\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/t8083-fields.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Review</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/reviews/t8083-fields.md</code></span></div><h1>Every field in the app, and whether what is typed stays above the keyboard</h1><div class="byline"><span>By Idris, Senior iOS engineer</span></div></div>
@@ -11,14 +11,14 @@ description: "T-8083, Idris, 2026-12-25, measured again 2026-12-27. Read at 4749
 <div class="doc-body" markdown="1">
 
 {% raw %}
-T-8083, Idris, 2026-12-25, measured again 2026-12-27. Read at 4749287f67. The question for each field: with the keyboard up, is the field
+T-8083, Idris, 2026-12-25, measured again on 12-27, 12-28 and 12-30. Read at 4749287f67. The question for each field: with the keyboard up, is the field
 (for one that takes several lines, the line with the caret) in sight, between what is fixed at the top of the page and the
 keys?
 
 **Run**: `FieldsOverKeyboardUITests` tapped into it, typed, and measured it. **Read**: only its code was read; nothing was
 measured. A field read is not a field tested.
 
-**Newest run, 12-27, 9:02 PM ET**, the MacBook runner's iPhone 18 Pro Simulator (402 x 874), job
+**On the iPhone 18 Pro, 12-27, 9:02 PM ET**, the MacBook runner's Simulator (402 x 874), job
 J-20261227-2102-land-chk-a5ab71-6-50e61e: **all twelve measured fields are in sight, with the keyboard up**, each at the first try. The tables
 give each one's top and bottom, and the open room, in points. A Note's words were measured too, at the usual and the largest text.
 
@@ -27,10 +27,10 @@ Two of the twelve were not shown in the run of 6:23 PM (J-20261227-1820-land-chk
 - **A Shape's label** touched the keys with its lower edge (512 to 546, the room ending at 546). The row "Kind from", which had not been there that
   morning, pushed it one row down, and iOS brings a field only as far as the edge of the keys. While a field of the list is typed in,
   the list now ends 12 points higher (`BuilderTryFoot`). With that room there all the time instead, a run (J-20261227-1953-land-chk-a5ab71-1-4718a0)
-  had one test hang twice on a new widget. With the room there only while typing, the same test passed in the newest run; what hung was not traced.
+  had one test hang twice on a new widget. With the room there only while typing, the same test passed in the 9:02 PM run; what hung was not traced.
 - **A Chart's label** was read with no keyboard up. The app didn't put the keys away: in a run that recorded each change of
   focus, the Simulator's keyboard lost its connection and iOS took the focus from the field. The test calls a field with no keyboard
-  not seen. If the keys go, it says so, taps the field once more and measures again; the newest run didn't need it.
+  not seen. If the keys go, it says so, taps the field once more and measures again; the 9:02 PM run didn't need it.
 
 An earlier run that day had all twelve in sight too (e0a4d86e02, job J-20261227-1054-land-chk-a5ab71-2-211f6c). The run
 of 12-26 (J-20261226-0550-land-chk-a5ab71-5-19ad39), which this page had called a 17e, was on an 18 Pro too: nine were in sight,
@@ -65,12 +65,14 @@ They may take 20 now. With that, both passed on the MacBook runner's iPhone 18 P
 
 
 The last four are from the MacBook runner's iPhone 17e Simulator (iOS 27.2, job J-20261230-0159-land-chk-a5ab71-2-0192a8). With
-them all twelve are in sight on the 17e. Nothing is measured on the iPhone SE.
+them all twelve are in sight on the 17e. No field is measured on the iPhone SE.
 
 **How much code shows while you type**, 12-28, the MacBook runner's iPhone 18 Pro Simulator (402 x 874), `CodeLinesUITests`, job
 J-20261228-1556-land-chk-a5ab71-1-34f0a9: 17 whole lines with the keyboard away and 10 with it up, then 9 once "Tap the
 checkmark to save your changes." shows over the code, as it does until a person's first save. One line is 22 points high. No console was
-open. On the iPhone 17e, 12-30 (the job above): 16, 9 and 8. The same counts on the iPhone SE are still owed.
+open. On the iPhone 17e, 12-30 (the job above): 16, 9 and 8; the app of 26 December, before the change, showed 9 and 7 there (job
+J-20261230-0909-land-chk-a5ab71-3-59b0d8). On the iPhone SE (3rd generation, 375 x 667), 12-30, job
+J-20261230-0737-land-chk-a5ab71-5-416986: 11, 6 and 5.
 
 ## The fields at risk: under the Builder's fixed preview
 

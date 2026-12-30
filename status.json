@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T19:56:13.736606+00:00",
+ "at": "2026-12-30T20:04:09.094712+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -31,28 +31,10 @@
  "workers": [
   {
    "name": "",
-   "task": "[test] T-14847 app run and pictures, Open an App",
-   "model": "sonnet",
-   "started": "2026-12-30T11:17:59.817Z",
-   "seconds": 31093,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
-   "task": "[build] T-12526 and T-12283, words clear the button",
-   "model": "sonnet",
-   "started": "2026-12-30T17:00:44.259Z",
-   "seconds": 10529,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
    "task": "[test] T-12794 last four pictures and finishing",
    "model": "sonnet",
    "started": "2026-12-30T18:09:11.808Z",
-   "seconds": 6421,
+   "seconds": 6897,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +43,7 @@
    "task": "[build] T-12889 test build: a widget reads a saved key",
    "model": "sonnet",
    "started": "2026-12-30T18:35:31.602Z",
-   "seconds": 4842,
+   "seconds": 5317,
    "finished": null,
    "effort": "high"
   },
@@ -70,13 +52,29 @@
    "task": "[build] T-13375 every new thing its own item on Home",
    "model": "sonnet",
    "started": "2026-12-30T18:35:40.913Z",
-   "seconds": 4832,
+   "seconds": 5308,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[build] T-12526 and T-12283, words clear the button",
+   "model": "sonnet",
+   "started": "2026-12-30T17:00:44.259Z",
+   "seconds": null,
+   "finished": "2026-12-30T19:58:39.749000+00:00"
+  },
+  {
+   "name": "",
+   "task": "[test] T-14847 app run and pictures, Open an App",
+   "model": "sonnet",
+   "started": "2026-12-30T11:17:59.817Z",
+   "seconds": null,
+   "finished": "2026-12-30T19:58:28.062000+00:00"
+  },
   {
    "name": "",
    "task": "[build] T-14802 killed runs in the report, then the test run",
@@ -92,28 +90,12 @@
    "started": "2026-12-30T03:47:47.662Z",
    "seconds": null,
    "finished": "2026-12-30T19:47:32.438000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-14913 menu on a tap that moves the caret",
-   "model": "sonnet",
-   "started": "2026-12-30T18:09:20.515Z",
-   "seconds": null,
-   "finished": "2026-12-30T19:47:31.887000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[site] T-14957 read marks, finish and commit",
-   "model": "sonnet",
-   "started": "2026-12-30T18:04:57.357Z",
-   "seconds": null,
-   "finished": "2026-12-30T19:45:43.280000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 779,
+  "runnable_count": 772,
   "blocked_count": 28
  },
  "meter": {
@@ -159,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-30T14:17:00.794782-05:00"
   },
-  "read_at": "2026-12-30T19:56:00+00:00",
+  "read_at": "2026-12-30T20:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -269,7 +251,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -278,14 +260,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T14:50:00-05:00",
+   "at": "2026-12-30T14:57:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T14:56:00-05:00",
+  "at": "2026-12-30T15:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -303,24 +285,6 @@
  "lanes": [],
  "tasks": {
   "run": [
-   {
-    "k": "test",
-    "t": "Choose Open an App for a Button in the Builder",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-30T11:17:59.817Z",
-    "o": "c",
-    "task": "T-14847"
-   },
-   {
-    "k": "build",
-    "t": "Keep layers clear of the refresh button",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-30T17:00:44.259Z",
-    "o": "c",
-    "task": "T-12526"
-   },
    {
     "k": "test",
     "t": "Build new ready-made data and richer Lists",
@@ -383,12 +347,6 @@
    },
    {
     "k": "build",
-    "t": "Build the chain behind the Follows rule together",
-    "s": "next",
-    "o": "i"
-   },
-   {
-    "k": "build",
     "t": "Build new ready-made data and richer Lists",
     "s": "next",
     "o": "i"
@@ -410,6 +368,12 @@
     "t": "Share saved data between a widget and a Page",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "build",
+    "t": "Open any Page from a layer and Edit Widget",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
@@ -427,7 +391,7 @@
    }
   ],
   "count": {
-   "next": 779,
+   "next": 772,
    "wait": 0,
    "blocked": 28,
    "you": 21
@@ -501,9 +465,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T19:56:13Z",
+  "at": "2026-12-30T20:03:52Z",
   "s": {
-   "T-14912": [
+   "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -513,6 +477,16 @@
     "Mac Mini \u00b7 test",
     null
    ],
+   "T-13395": [
+    "testq",
+    "1st for a Simulator",
+    1798660612919
+   ],
+   "T-13935": [
+    "testq",
+    "1st for a Simulator",
+    1798660612919
+   ],
    "T-12794": [
     "merged",
     "on main 7:42 AM ET",
@@ -520,13 +494,15 @@
    ]
   },
   "nm": {
-   "T-14912": "Open the Builder from no code",
+   "T-12106": "Merge app changes after a quick check",
    "T-12889": "Prove a widget can read a saved key",
+   "T-13395": "Follow a renamed Python file inside components too",
+   "T-13935": "Let a short swipe on a layout come back",
    "T-12794": "Build new ready-made data and richer Lists"
   }
  },
  "ln": {
-  "at": "2026-12-30T19:56:13Z",
+  "at": "2026-12-30T20:03:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -544,7 +520,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1488
+    "parked": 1496
    },
    "cur": [],
    "ld": [
@@ -554,12 +530,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T19:56:30Z",
-    "ld": 3.7,
+    "at": "2026-12-30T20:03:59Z",
+    "ld": 3.78,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.4,
+     18.7,
      228.3
     ],
     "ss": [
@@ -571,19 +547,19 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T19:55:41Z",
-    "ld": 45.45,
+    "at": "2026-12-30T20:01:56Z",
+    "ld": 54.1,
     "c": 12,
     "sb": 4,
     "dk": [
-     278.9,
+     279.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-asked"
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -596,7 +572,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-30T19:49:07+00:00",
+   "counted": "2026-12-30T19:59:35+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -614,15 +590,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T19:56:13+00:00"
+   "at": "2026-12-30T20:04:09+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2026-12-30T19:56:13+00:00"
+   "at": "2026-12-30T20:03:52+00:00"
   }
  },
  "fw": {
-  "at": 1798660565,
+  "at": 1798660989,
   "s": [
    [
     "main",
@@ -1127,7 +1103,7 @@
     "a",
     "T-14932",
     "building",
-    0,
+    1798656863,
     [],
     0,
     0
@@ -1136,7 +1112,7 @@
     "a",
     "T-11974",
     "building",
-    0,
+    1798652785,
     [],
     0,
     0
@@ -1162,7 +1138,7 @@
     "a",
     "T-13395",
     "building",
-    0,
+    1798656088,
     [],
     0,
     0
@@ -1180,7 +1156,7 @@
     "a",
     "T-14893",
     "building",
-    0,
+    1798658285,
     [],
     0,
     0
@@ -1189,7 +1165,7 @@
     "a",
     "T-14925",
     "building",
-    0,
+    1798655796,
     [],
     0,
     0
@@ -1198,7 +1174,7 @@
     "b",
     "T-13548",
     "building",
-    0,
+    1798657705,
     [],
     0,
     0
@@ -1223,16 +1199,6 @@
    null
   ],
   "m": [
-   [
-    "T-14605",
-    1798653576,
-    0
-   ],
-   [
-    "T-14958",
-    1798653824,
-    0
-   ],
    [
     "T-14947",
     1798655378,
@@ -1287,21 +1253,15 @@
   "x": [
    "held",
    "T-12045",
-   2422,
+   2429,
    1
   ],
   "mn": 49
  },
  "ck": {
-  "at": 1798660573,
+  "at": 1798661032,
   "n": 5,
   "j": [
-   [
-    "T-14912",
-    2,
-    3,
-    1798655322
-   ],
    [
     "T-14775",
     2,
@@ -1310,9 +1270,15 @@
    ],
    [
     "T-14329",
+    2,
+    4,
+    1798660541
+   ],
+   [
+    "T-14912",
     0,
     null,
-    1798660532
+    1798660912
    ]
   ],
   "wn": 1
@@ -1325,7 +1291,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-30T14:52:58-05:00"
+   "at": "2026-12-30T15:03:12-05:00"
   },
   {
    "w": "Operator",
@@ -1383,28 +1349,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-30T19:50:14Z",
-  "seconds": 161.0
+  "sent": "2026-12-30T20:00:07Z",
+  "seconds": 183.0
  },
- "inbox": [
-  {
-   "id": "c8232855179",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Company, 2:41 PM ET Jeremy, this is..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1413,13 +1367,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 3,
   "lanes": 6,
-  "total": 11,
-  "at": "2:56 PM",
+  "total": 9,
+  "at": "3:04 PM",
   "why": "",
-  "at_iso": "2026-12-30T19:56:00+00:00",
+  "at_iso": "2026-12-30T20:04:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:04 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T20:44:28.595842+00:00",
+ "at": "2026-12-30T20:47:29.967471+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12794 last four pictures and finishing",
    "model": "sonnet",
    "started": "2026-12-30T18:09:11.808Z",
-   "seconds": 9316,
+   "seconds": 9498,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-12889 test build: a widget reads a saved key",
    "model": "sonnet",
    "started": "2026-12-30T18:35:31.602Z",
-   "seconds": 7736,
+   "seconds": 7918,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-13375 every new thing its own item on Home",
    "model": "sonnet",
    "started": "2026-12-30T18:35:40.913Z",
-   "seconds": 7727,
+   "seconds": 7909,
    "finished": null,
    "effort": "high"
   }
@@ -141,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-30T15:20:51.732915-05:00"
   },
-  "read_at": "2026-12-30T20:44:00+00:00",
+  "read_at": "2026-12-30T20:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,7 +267,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T15:44:00-05:00",
+  "at": "2026-12-30T15:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -465,17 +465,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T20:44:04Z",
+  "at": "2026-12-30T20:47:29Z",
   "s": {
    "T-14925": [
     "mergeq",
     "1st to merge",
-    1798662544048
-   ],
-   "T-14932": [
-    "mergeq",
-    "2nd to merge",
-    1798662844048
+    1798662569967
    ],
    "T-14872": [
     "mergetest",
@@ -495,18 +490,17 @@
   },
   "nm": {
    "T-14925": "Fix a MacBook test job that failed",
-   "T-14932": "Fix the failed MacBook job for BuilderListWhichSeenUITests",
    "T-14872": "Fill in the widget on a newly placed copy",
    "T-13894": "Make every widget possible in the Builder",
    "T-12794": "Build new ready-made data and richer Lists"
   }
  },
  "ln": {
-  "at": "2026-12-30T20:44:04Z",
+  "at": "2026-12-30T20:47:29Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -515,12 +509,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 12,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1536
+    "parked": 1539
    },
    "cur": [],
    "ld": [
@@ -530,12 +524,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T20:43:42Z",
-    "ld": 2.66,
+    "at": "2026-12-30T20:47:33Z",
+    "ld": 2.64,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.0,
+     19.4,
      228.3
     ],
     "ss": [
@@ -547,16 +541,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T20:41:19Z",
-    "ld": 19.06,
+    "at": "2026-12-30T20:45:55Z",
+    "ld": 11.2,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
      283.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-5",
      "itsthecompany-runner-asked"
     ]
    }
@@ -588,15 +581,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T20:44:28+00:00"
+   "at": "2026-12-30T20:47:29+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-30T20:44:28+00:00"
+   "at": "2026-12-30T20:47:20+00:00"
   }
  },
  "fw": {
-  "at": 1798663347,
+  "at": 1798663601,
   "s": [
    [
     "main",
@@ -683,15 +676,7 @@
     "T-14776",
     "building",
     1798634927,
-    [
-     [
-      "T-14775",
-      1,
-      1798634927,
-      1,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -1125,17 +1110,22 @@
     "T-14957",
     1798660489,
     0
+   ],
+   [
+    "T-14932",
+    1798663561,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2468,
+   2473,
    1
   ]
  },
  "ck": {
-  "at": 1798663444,
+  "at": 1798663649,
   "n": 5,
   "j": [
    [
@@ -1161,6 +1151,12 @@
     0,
     null,
     1798663324
+   ],
+   [
+    "T-12106",
+    2,
+    0,
+    1798663555
    ]
   ],
   "wn": 4
@@ -1252,10 +1248,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "3:44 PM",
+  "at": "3:47 PM",
   "why": "",
-  "at_iso": "2026-12-30T20:44:00+00:00",
+  "at_iso": "2026-12-30T20:47:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:44 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:47 PM ET</p></section>"
  }
 }

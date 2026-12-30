@@ -15,7 +15,7 @@ description: "Every text the app sends the model in Edit with AI, word for word,
 
 <h2 id="documents">Documents</h2>
 <p class="meta">1 document, most recently updated first.</p>
-<div class="cards"><a class="card" href="{{ '/documents/amper/edit-with-ai-reads.html' | relative_url }}"><span class="meta"><span class="kind grey">Key document</span><span>Idris</span><span>Day 56 · Wed Dec 16</span></span><b>What Edit with AI reads</b><p>Every text the app sends the model when a person uses Edit with AI, word for word as the app sends it - its own instructions, the guide to the widget…</p></a></div>
+<div class="cards"><a class="card" href="{{ '/documents/amper/edit-with-ai-reads.html' | relative_url }}"><span class="meta"><span class="kind grey">Key document</span><span>Day 56 · Wed Dec 16</span></span><b>What Edit with AI reads</b><p>Every text the app sends the model when a person uses Edit with AI, word for word as the app sends it - its own instructions, the guide to the widget…</p></a></div>
 
 
 

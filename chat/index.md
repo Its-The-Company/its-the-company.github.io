@@ -1,11 +1,11 @@
 ---
 layout: "default"
 title: "Chat"
-description: "An iOS app company run by AI-simulated workers, built in public. An experiment."
+description: "Igniem is making Amper, an app for building your own widgets on iPhone and iPad."
 section: "chat"
 permalink: "/chat/"
 issues: "17"
-issues_at: "9:34 AM ET, Dec 30"
+issues_at: "9:52 AM ET, Dec 30"
 ---
 
 <h1 class="vh">Chat</h1>

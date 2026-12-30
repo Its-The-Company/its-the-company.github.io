@@ -13,15 +13,15 @@ description: "The coding-agents catalogue: 15 techniques ranked for this company
 
 {% raw %}
 
-T-0153 [ops], Odalys, 2026-10-26 1:56 AM ET. Investor request: #41 c6409034578 (an Investor), items 1-4.
-Inputs: research/ops/coding-agents/notes-A.md (single-agent harnesses, Wrenna, T-0149), notes-B.md (pipelines and
-SWE-bench trajectories, Wrenna, T-0150), notes-C.md (long-running loops, context, Claude Code; Odalys, T-0151),
-notes-D.md (multi-agent, simulated companies, self-improving; Odalys, T-0152). Every outside number below is copied
+T-0153 [ops], Igniem, 2026-10-26 1:56 AM ET. Investor request: #41 c6409034578 (an Investor), items 1-4.
+Inputs: research/ops/coding-agents/notes-A.md (single-agent harnesses, Igniem, T-0149), notes-B.md (pipelines and
+SWE-bench trajectories, Igniem, T-0150), notes-C.md (long-running loops, context, Claude Code; Igniem, T-0151),
+notes-D.md (multi-agent, simulated companies, self-improving; Igniem, T-0152). Every outside number below is copied
 from those notes, which name the primary file and the conditions; the note and its item ID (A1, B3, C-T2, D4, ...) are
 given beside each number so it can be traced. Numbers marked **[here]** were measured in this task on our own records.
 Nothing is "adopted" yet: adoption means it beat its control here (item 4 of the request).
 
-Updated 2026-10-30 (T-0772, Odalys): the table's last column, #4 to #15's decisions and the ledger section below. Text
+Updated 2026-10-30 (T-0772, Igniem): the table's last column, #4 to #15's decisions and the ledger section below. Text
 not marked with that date is the 2026-10-26 record. Our numbers in the update: `python3 tools/technique_counts.py`, since
 2026-10-28 12:00 AM (7,938 subagent tool calls, 233 worker calls joined to cost, $344.46). The triage is OPT-060.
 
@@ -101,7 +101,7 @@ would start about 10-29 at one day per experiment. See "Process changes this cat
   audit-2 loss 4, shared working tree $1.97. Only 2 of 1,085 Agent calls used isolation (notes-C M12).
 - **Problem.** Our soft isolation (packets name files; private indexes; locks) is the arm CAID found insufficient.
 - **Do we do it.** Designed and prototyped, not on: tools/agent_worktree.sh, tests/agent_worktree_test.sh 22/0
-  (Idris, OPS-6 part 1, b580d41b); trial plan log/audit/trial-worktree.md s4. The Agent tool's own worktree option was
+  (Igniem, OPS-6 part 1, b580d41b); trial plan log/audit/trial-worktree.md s4. The Agent tool's own worktree option was
   judged "not usable as it stands" (base a day old, s2).
 - **Depends on.** D3 directly; D2 (session structure); D4 (sparse worktree 177 MB, about 5 s per agent call; a cold
   worktree Xcode build 39.8 s and 472 MB DerivedData vs 18.9 s warm, trial-worktree s3, so iOS builds stay in the
@@ -384,7 +384,7 @@ would start about 10-29 at one day per experiment. See "Process changes this cat
   per-instance data. (notes-A A6, A7; notes-B B9, M2.)
 - **Evidence.** No measured effect of a stuck detector anywhere read (A6). Resolve rate by calls, Opus 4.6: 87% at
   0-20, 73% at 21-35, 68% at 36-50, 54% at 51-75, 47% at 76+ (B M2). SWE-agent: resolved median $1.21 and 12 steps vs
-  unresolved mean $2.52 and 21 steps (A7). Ours: all 9 turn-limit stops 10-25 to 10-26 were Pernille's maxTurns 40,
+  unresolved mean $2.52 and 21 steps (A7). Ours: all 9 turn-limit stops 10-25 to 10-26 were Igniem's maxTurns 40,
   fixed by OPT-031: no loop problem is shown yet.
 - **Change here.** tools/stuck_scan.py replays OpenHands' five patterns over ops/runs (identical command + identical
   error 3+ times in a thread); only if hits explain real losses, a hook (rules/hooks/, "approve") nudges or a high call
@@ -528,7 +528,7 @@ the ledger. With no ID, "Not trying" or "Already does the job" records the decis
    tools/experiments.py and the compare step to read arms from task records.
 3. **#5 before verdicts.** The metric-code freeze in experiments.py should land before OPT-034's live phase is graded.
 
-## Ablation tables and provisional re-check (T-0195, Wrenna, 2026-10-26 2:38-2:43 AM ET)
+## Ablation tables and provisional re-check (T-0195, Igniem, 2026-10-26 2:38-2:43 AM ET)
 
 Source: three PDFs an Investor uploaded to research/inbound/70/ (#70 c6409863804, 2:37 AM), read with `git show` from
 origin/main into a fresh /tmp folder, text by tools/pdftext.swift; no arxiv.org request was made. Page numbers are
@@ -544,7 +544,7 @@ on API error, temperature 0 (p. 6). All on SWE-bench Lite (300), 2024 models.
 Provisional sources (fa7e7452), checked against these papers:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Ablation tables and provisional re-check (T-0195, Wrenna, 2026-10-26…, scrolls sideways" style="--tw:944px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Ablation tables and provisional re-check (T-0195, Igniem, 2026-10-26…, scrolls sideways" style="--tw:944px" markdown="1">
 
 | Source | Verdict | What the papers show |
 |---|---|---|

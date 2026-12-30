@@ -24,7 +24,6 @@ task. A session that finishes everything except a look adds its row here before 
 | Task | What to look at |
 |---|---|
 | T-14042 | A Gallery widget with its own pictures: Gallery and Home Screen, light and dark; then ChessDesignUITests once (MacBook) |
-| T-13214 | Looks 14, 16, 19, 20, 24, 28 beside their drawings, light and dark, judged by someone who didn't build them; look 24 changed by hand, by the AI and in code |
 | T-13207 | Looks 03, 04, 07, 12, 25, 26, 29, the same way (look 07's Arabic needs a reader: a task of its own) |
 | T-13210 | Looks 02, 10, 15, 23, the same way |
 | T-13211 | Looks 01, 17, 18, 21, the same way |

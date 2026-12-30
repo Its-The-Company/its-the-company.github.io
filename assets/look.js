@@ -172,7 +172,7 @@ if(c&&c.classList.contains('lk-fold')&&b&&c.parentNode.classList.contains('lk-qs
 if(c){c.classList.add('lk-hit');setTimeout(function(){c.classList.remove('lk-hit')},2000);c.scrollIntoView({block:'center'});return}}
 if(!c)return;unfold(c);if(!c.classList.contains('lk-open'))toggle(c);c.classList.add('lk-hit');setTimeout(function(){c.classList.remove('lk-hit')},2000);
 c.scrollIntoView({block:'center'});n=c.querySelector('.lk-tn');if(n)n.focus({preventScroll:true})}
-var A=null,pic={},fc={};[].forEach.call(document.querySelectorAll('.lk-team a'),function(a){var m=/cast\/([^/.]+)\.html/.exec(a.getAttribute('href')||''),g=a.querySelector('img');if(m&&g)pic[m[1]]=g.getAttribute('src')});
+var A=null,pic={},fc={};
 try{fc=JSON.parse((document.getElementById('lk-run')||H).getAttribute('data-faces')||'{}')}catch(e){}
 function mk(p,t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;p.appendChild(e);return e}
 // a Queued row past the page's 30, from data-all ([id, number, name, worker, category]): drawn while it matches the search or is starred
@@ -300,7 +300,7 @@ if(a==='all'){if(P.all)all(row,P.all);return}
 if(!ms)return;var p=set(row,'week',a==='main'?m.weekly:(ms[a]||{}).week,168);if(p!==null&&p>=100)z++});
 var pz=document.getElementById('lk-pz');if(pz&&ms){pz.hidden=false;pz.querySelector('b').textContent=z}}
 S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
-// T-5837 (Odalys's review, 11-27): In flight's script (T-2667 to T-4747) left with the old task list; Sessions now's
+// T-5837 (Igniem's review, 11-27): In flight's script (T-2667 to T-4747) left with the old task list; Sessions now's
 // redraw is tools/site/home_sessions.py JS, which also keeps the Team row's count of workers at work.
 // T-4232 (friesevan #41 c6841754758): Home's Mode block (mode_html), first on the page. Each account's mode follows the
 // live status (lock_in.modes, through lockin.js's S.modes). A token holder picks an account (All accounts first) and a
@@ -390,7 +390,7 @@ function ag(id,t){var e=document.getElementById(id);if(e&&t){e.textContent=ago(t
 function fig(h,lab,v){[].forEach.call(document.querySelectorAll('.lk-bub a[href="#'+h+'"] .lk-f > span'),function(s){var b=s.querySelector('b');if(b&&s.lastChild&&s.lastChild.nodeValue===lab)b.textContent=v})}
 function words(w){var r=w.n-w.in_line-w.parked,ln=document.getElementById('lk-now'),nr=ln&&ln.getAttribute('data-road')==='merge.sh';if([w.n,w.in_line,w.parked].some(function(x){return typeof x!=='number'}))return 'parts not recorded';
 return w.in_line.toLocaleString('en-US')+(nr?' in line for the merge script, ':' in the merge queue, ')+w.parked.toLocaleString('en-US')+(nr?' sent back for a fix':' sent back to retry')+(r>0?', '+r+' in neither part':r<0?' (the parts come to '+(w.in_line+w.parked)+', '+(-r)+' over the count)':'')}
-// T-5837 (Odalys's review, 11-27): on the merge script's road the figure leaves out work sent back for a fix, as the
+// T-5837 (Igniem's review, 11-27): on the merge script's road the figure leaves out work sent back for a fix, as the
 // build's (home_flow.landing and now_words): it never says more is waiting than Sessions now's merge turn line
 function lw(w,nr){if(typeof w.n!=='number')return null;if(!nr||!w.n)return w.n;return typeof w.parked==='number'?Math.max(0,w.n-w.parked):null}
 function nwd(w,nr){var r;if(!nr)return words(w);if([w.n,w.in_line,w.parked].some(function(x){return typeof x!=='number'}))return 'parts not recorded';r=w.n-w.in_line-w.parked;
@@ -459,13 +459,13 @@ S.onStatus.push(read);if(S.status&&S.status())read()});
 // T-4136 (friesevan #41 c6816980644): Operators & Direct follows each status newer than the build that carries the
 // "operators" block; a status without it leaves the build's cards (tools/site/ops_look.py). Text goes in as textContent.
 document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite,sec=document.getElementById('lk-ops');if(!S||!S.onStatus||!sec)return;
-var F={Operator:sec.getAttribute('data-fo'),Direct:sec.getAttribute('data-fd')},B=+sec.getAttribute('data-at')||0,box=document.getElementById('lk-opl'),n=document.getElementById('lk-ops-n');
+var B=+sec.getAttribute('data-at')||0,box=document.getElementById('lk-opl'),n=document.getElementById('lk-ops-n');
 function mk(p,t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;p.appendChild(e);return e}
 function cap(s){s=String(s||'');return s.charAt(0).toUpperCase()+s.slice(1)}
 function mins(n){return n>=1440?Math.floor(n/1440)+' d '+Math.floor(n%1440/60)+' h':n>=60?Math.floor(n/60)+' h '+(n%60)+' min':n+' min'}
 function draw(st){var o=st&&st.operators;if(!Array.isArray(o)||!(Date.parse(st.at)>=B))return;box.textContent='';
-o.forEach(function(r){var w=r.w==='Direct'?'Direct':'Operator',c=mk(box,'div','lk-card lk-op'),q=mk(c,'div','lk-r1'),g,t,m,a,x=Date.parse(r.at);
-c.setAttribute('data-w',w.toLowerCase());if(F[w]){g=mk(mk(q,'span','lk-faces'),'img');g.src=F[w];g.alt='';g.width=g.height=40}
+o.forEach(function(r){var w=r.w==='Direct'?'Direct':'Operator',c=mk(box,'div','lk-card lk-op'),q=mk(c,'div','lk-r1'),t,m,a,x=Date.parse(r.at);
+c.setAttribute('data-w',w.toLowerCase());
 t=mk(q,'span','t');mk(t,'b','',r.t||'');m=mk(t,'span','',[w,r.m?[cap(r.m),r.e].filter(Boolean).join(' '):''].filter(Boolean).join(' · '));
 if(!isNaN(x)){m.appendChild(document.createTextNode(' · '));mk(m,'span','lk-nw',mins(Math.max(0,Math.floor((Date.now()-x)/6e4))))}
 if(r.a){m.appendChild(document.createTextNode(' '));a=mk(m,'span','lk-tag'+(r.sr?' lk-src':''),r.a);if(r.sr)a.title='Runs on: '+r.a}});
@@ -518,12 +518,7 @@ o.push('<div class="ss-acc ss-q"><h3>Queued next<small>in the order they start</
 var ms=fw.m||[];if(ms.length)o.push('<div class="ss-acc ss-m"><h3>Merged today<small>'+pl(Math.max(fw.mn||0,ms.length),'merge')+'</small></h3><ol class="ss-ml">'+ms.filter(function(x){return x[1]}).map(function(x){return '<li><span class="ss-mt">'+e(clk(x[1]))+'</span><span>'+e(fn(x[0]))+(x[2]>=60?'<small> waited '+e(sp(Math.floor(x[2]/60)))+' for the turn</small>':'')+'</span></li>'}).join('')+'</ol></div>');
 else o.push('<div class="ss-acc ss-m"><h3>Merged today<small>none yet</small></h3></div>');return o.join('')}
 function hfig(){var x=document.getElementById('ss-holdfig');return x}
-// the Team row's count of workers at work, which the old In flight list kept (home_look's build rule: each worker once,
-// over the main account's running tasks and the personal sessions not done)
-function wk(st,isPub){var e=document.getElementById('lk-working'),o={},l;if(!e||!st||!st.tasks)return;
-try{l=S.lane?S.lane.main(st,isPub).concat(S.lane.rows(st)):(st.tasks.run||[])}catch(x){l=st.tasks.run||[]}
-l.forEach(function(r){if(r&&r.w&&!r.d)o[String(r.w).toLowerCase()]=1});e.textContent=Object.keys(o).length+' working'}
-function draw(st,isPub){wk(st,isPub);if(st&&st.stg&&st.stg.nm)LN=st.stg.nm;var fw=st&&st.fw;if(!fw||!fw.at||(S.lastFw&&S.lastFw>fw.at))return;S.lastFw=fw.at;if(own)box.innerHTML=body(fw);var f=hfig();if(f)f.textContent=fw.x?sp(fw.x[2]):'none'}
+function draw(st,isPub){if(st&&st.stg&&st.stg.nm)LN=st.stg.nm;var fw=st&&st.fw;if(!fw||!fw.at||(S.lastFw&&S.lastFw>fw.at))return;S.lastFw=fw.at;if(own)box.innerHTML=body(fw);var f=hfig();if(f)f.textContent=fw.x?sp(fw.x[2]):'none'}
 S.ssBody=body;S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 
 // T-8289: Home's Work Now graph: the search over its cards and lists, and the merge queue redrawn from the live status

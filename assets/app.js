@@ -129,12 +129,12 @@ if (ls) lanes(body, ls, cards);
 var rest = ls ? [] : ws.filter(function (w) { return !carded[(w.name || '').toLowerCase()]; });
 if (rest.length) {
 add(body, 'p', 'now-sub', 'Working now');
-body.appendChild(list(rest, function (w) { return cap(w.name) + ': ' + taskLine(w); }));
+body.appendChild(list(rest, function (w) { return (w.name ? cap(w.name) + ': ' : '') + taskLine(w); }));
 } else if (s.active && !ws.length && !stale) add(body, 'p', 'muted', 'No worker call is running.');
 var rec = (st.recent || []).slice(0, 3);
 if (rec.length) {
 add(body, 'p', 'now-sub', 'Just finished');
-body.appendChild(list(rec, function (w) { return cap(w.name) + ': ' + (w.task || '') + (w.finished ? ', ' + ago(w.finished) + ' ago' : ''); }));
+body.appendChild(list(rec, function (w) { return (w.name ? cap(w.name) + ': ' : '') + (w.task || '') + (w.finished ? ', ' + ago(w.finished) + ' ago' : ''); }));
 }
 var q = st.queue || {};
 add(body, 'p', 'now-sub', 'Queue: ' + (q.runnable_count || 0) + ' ready, ' + (q.blocked_count || 0) + ' waiting or blocked');

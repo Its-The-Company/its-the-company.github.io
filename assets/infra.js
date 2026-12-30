@@ -1,4 +1,4 @@
-// Company > Infrastructure > Workflow (T-0203, #41 c6410160408). Odalys.
+// Company > Infrastructure > Workflow (T-0203, #41 c6410160408). Igniem.
 // Draws the workflow diagram from the Mermaid source the site build wrote into #wf-src (tools/site/workflow.py reads
 // it from the company's own files), with Mermaid 12.2.0 (MIT, self-hosted at assets/vendor/). Each box opens its step's
 // detail, the same <article> that is listed as text below the diagram, in a dialog. Old links to the one-page

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T04:17:37.218176+00:00",
+ "at": "2026-12-30T04:20:35.242449+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
    "started": "2026-12-30T00:47:09.754Z",
-   "seconds": 12627,
+   "seconds": 12805,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 5253,
+   "seconds": 5431,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 3633,
+   "seconds": 3811,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-13369 Home, all at once",
    "model": "opus",
    "started": "2026-12-30T03:34:21.128Z",
-   "seconds": 2596,
+   "seconds": 2774,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14775 speed: pictures and pages",
    "model": "opus",
    "started": "2026-12-30T03:47:47.662Z",
-   "seconds": 1789,
+   "seconds": 1967,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14776 speed: Builder, Code, runs, chat",
    "model": "opus",
    "started": "2026-12-30T03:47:52.037Z",
-   "seconds": 1785,
+   "seconds": 1963,
    "finished": null,
    "effort": "high"
   },
@@ -76,16 +76,7 @@
    "task": "[review] T-14665 last look and unfinished suites",
    "model": "opus",
    "started": "2026-12-30T03:49:24.494Z",
-   "seconds": 1692,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "ines",
-   "task": "[plan] T-14777 decide the stopped Builder lines",
-   "model": "opus",
-   "started": "2026-12-30T03:52:47.506Z",
-   "seconds": 1489,
+   "seconds": 1870,
    "finished": null,
    "effort": "high"
   },
@@ -94,13 +85,21 @@
    "task": "[review] T-14766 read the version comparison",
    "model": "opus",
    "started": "2026-12-30T04:09:14.408Z",
-   "seconds": 502,
+   "seconds": 680,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Maren, Pernille x2, Ines",
+ "who": "Idris x5, Maren, Pernille x2",
  "recent": [
+  {
+   "name": "ines",
+   "task": "[plan] T-14777 decide the stopped Builder lines",
+   "model": "opus",
+   "started": "2026-12-30T03:52:47.506Z",
+   "seconds": null,
+   "finished": "2026-12-30T04:19:30.819000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14766 compare two versions of an item",
@@ -124,14 +123,6 @@
    "started": "2026-12-30T03:58:16.204Z",
    "seconds": null,
    "finished": "2026-12-30T04:01:28.125000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-13207 read the weather looks' last mends",
-   "model": "opus",
-   "started": "2026-12-30T03:49:21.416Z",
-   "seconds": null,
-   "finished": "2026-12-30T03:57:51.508000+00:00"
   }
  ],
  "queue": {
@@ -183,7 +174,7 @@
    "of": 3,
    "read_at": "2026-12-29T22:21:07.816473-05:00"
   },
-  "read_at": "2026-12-30T04:17:00+00:00",
+  "read_at": "2026-12-30T04:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -291,7 +282,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T23:17:00-05:00",
+  "at": "2026-12-29T23:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -335,18 +326,17 @@
    "effort": "high"
   },
   {
-   "name": "Ines",
-   "state": "running",
-   "task": "[plan] T-14777 decide the stopped Builder lines",
-   "model": "opus",
-   "since": "2026-12-30T03:52:47.506Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines, P2, from T-0457 (old questions item 14): one...",
    "model": null,
    "since": null,
    "next": []
@@ -433,14 +423,14 @@
     "task": "T-14665"
    },
    {
-    "w": "Ines",
-    "k": "plan",
-    "t": "Take the stopped Builder features off the list",
+    "w": "Idris",
+    "k": "review",
+    "t": "Compare two versions of a shared item",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-30T03:52:47.506Z",
-    "o": "i",
-    "task": "T-14777"
+    "at": "2026-12-30T04:09:14.408Z",
+    "o": "c",
+    "task": "T-14766"
    }
   ],
   "src": "plan",
@@ -600,13 +590,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T04:17:19Z",
+  "at": "2026-12-30T04:20:35Z",
   "s": {
-   "T-13207": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-12794": [
     "testing",
     "Mac Mini \u00b7 test",
@@ -615,16 +600,14 @@
    "T-13565": [
     "testq",
     "1st for a Simulator",
-    1798602799929
+    1798602755242
    ]
   },
   "nm": {
-   "T-13207": "Build the seven looks that need iOS's typefaces",
    "T-12794": "Build new ready-made data and richer Lists",
    "T-13565": "Make the page work by ear"
   },
   "wk": {
-   "T-13207": "Pernille",
    "T-12794": "Idris",
    "T-13565": "Maren",
    "T-14492": "Idris",
@@ -642,7 +625,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T04:17:19Z",
+  "at": "2026-12-30T04:20:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -660,7 +643,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 556
+    "parked": 559
    },
    "cur": [],
    "ld": [
@@ -670,12 +653,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T04:16:49Z",
-    "ld": 6.46,
+    "at": "2026-12-30T04:20:42Z",
+    "ld": 5.29,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.6,
+     29.1,
      228.3
     ],
     "ss": [
@@ -687,16 +670,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T04:16:12Z",
-    "ld": 8.55,
+    "at": "2026-12-30T04:17:40Z",
+    "ld": 11.37,
     "c": 12,
     "sb": 1,
     "dk": [
-     256.3,
+     259.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -727,15 +710,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T04:17:37+00:00"
+   "at": "2026-12-30T04:20:35+00:00"
   },
   "bl": {
    "n": 47,
-   "at": "2026-12-30T04:17:19+00:00"
+   "at": "2026-12-30T04:20:35+00:00"
   }
  },
  "fw": {
-  "at": 1798604217,
+  "at": 1798604338,
   "s": [
    [
     "main",
@@ -813,7 +796,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1330,31 +1313,25 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1483,
+   1485,
    1
   ]
  },
  "ck": {
-  "at": 1798604239,
+  "at": 1798604435,
   "n": 5,
   "j": [
    [
     "T-12794",
-    1,
-    null,
-    1798601233
+    2,
+    2,
+    1798604260
    ],
    [
     "T-14728",
     0,
     null,
     1798603265
-   ],
-   [
-    "T-13207",
-    2,
-    2,
-    1798603400
    ],
    [
     "T-14643",
@@ -1455,13 +1432,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 8,
   "lanes": 6,
-  "total": 15,
-  "at": "11:17 PM",
+  "total": 14,
+  "at": "11:20 PM",
   "why": "",
-  "at_iso": "2026-12-30T04:17:00+00:00",
+  "at_iso": "2026-12-30T04:20:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:20 PM ET</p></section>"
  }
 }

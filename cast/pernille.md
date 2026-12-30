@@ -41,7 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14726 premades fit every iPhone — 12-29, Doubles mended, a test lists the rest; next: Simulator look, the merge.
 - T-14609 the study's four faults — joined with main 12-29, 92e7aa716f, its app run green before that; next: a read of the join, the merge.
 - T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
-- T-13207 seven looks mended — 12-29, f3c5c4b226; next: the other host tests, the picture run, Maren's look.
+- T-13207 seven looks mended — 12-29, 02392e1a73f, host tests green; next: pictures of 24 and 25 again, Maren's look, a reader.
 - T-12839 the phone check read — third read 12-29 at 62918d12fd, FIT, recorded; next: the merge, the phone run.
 - T-14346 say each thing once — mended again 12-29, df5c59f677; next: a short read, the page after T-9934, the MacBook run, the merge.
 - T-14545 built-in layers or Python, round two — 12-29, finished and handed back; next: Evan's word on the rule and the mends.

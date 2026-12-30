@@ -77,11 +77,12 @@ Tapping "Edit and run" on a Button turns the panel to Code; the preview, its siz
 
 ```python
 def read():
-    # Opacity follows this number: 1 is 100%. Change it, then tap Run.
+    # Opacity follows this: 1 is 100%.
+    # Change it, then tap Run.
     return {"opacity": 0.8}
 ```
 
-Any other setting's comment is "<Setting> follows this value. Change it, then tap Run."
+Any other setting's first line is "<Setting> follows this value." The second line is always the same: on one line with the first it ran off an iPhone's screen (T-13112, 2026-12-29).
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: T-13112: a function made from a layer&#x27;s setting, scrolls sideways" style="--tw:640px" markdown="1">

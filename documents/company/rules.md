@@ -1288,6 +1288,14 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-29 4:06 PM ET** ((private)): Current Location is built into a widget's Place setting as drawn on #715 (option A), with the row in Setup that changes the city that waits. 'For now': an Investor may still change it.
 - **2026-12-29 4:54 PM ET** ((private)): The Builder supports simple data settings; complicated logic (steps, Ifs in a tap and the like) is written in Python or by Edit with AI, not built up in the Builder. 'Several steps in one tap' stops: no further part is built. Agrees with an Investor, #688 c8201010026.
 - **2026-12-29 4:55 PM ET** ((private)): Build 26 goes out without the iPad walk; it is done for a later build on the Investors' own iPad, once that is with the Mac mini.
+- **2026-12-29 10:26 PM ET** ((private)): No separate Gallery updates are posted; Gallery news goes in the regular update. The next Gallery steps, hand-drawn cards included, are taken as standard work.
+- **2026-12-29 10:29 PM ET** ((private)): Projects are split in a single step and Home's screens are added with it, all at once, in one session if needed, because the app is not live.
+- **2026-12-29 10:30 PM ET** ((private)): Build 27 is not started until an Investor gives the go-ahead.
+- **2026-12-29 10:38 PM ET** ((private)): Hand-drawn Gallery cards are added only as an image for now. Editing them with AI and building them with a shape editor are on pause while the other work is finished.
+- **2026-12-29 10:41 PM ET** ((private)): The Builder gets no more Layer functionality that complicates the settings and replaces work that can be done in Python or with another component, like Images. The count of 416 study widgets is no longer reported.
+- **2026-12-29 10:42 PM ET** ((private)): Answer A on #721: both lists stop. The Builder features listed there under Logic and Rare looks are not built; what the Builder already has stays, and such widgets are made in Python, which Edit with AI can write.
+- **2026-12-29 10:44 PM ET** ((private)): Plan for all published widgets to be reviewed by Amper admins (the Investors) for now, images in widgets and cards included; auto-approval may come later.
+- **2026-12-29 10:47 PM ET** ((private)): The gaps in Layers can be designed and saved by users as Components; the most common ones can be built as Components in the base app later, if they are deemed useful enough.
 {% endraw %}
 
 </div>

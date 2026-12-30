@@ -37,6 +37,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14766 two versions compared — 12-29, step 1 of Send a New Version, Python only; next: a read, Maren's words, the merge.
 - T-14632 Send a New Version read — 12-29 at 3ca8a75a999, FIT, no record needed (documents only); next: the merge, two Lows.
 - T-14207 ask AI about one card — 12-29, 60b339f9301, not in any build; next: a reader, Maren's words, the merge.
 - T-14727 three Gallery faults read — 12-29 at 6479a21477, FIT, recorded; next: the merge, a Simulator look, five Lows.
@@ -47,7 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14726, T-14744 premades fit every iPhone — 12-29, 20 mended, nine seen on an SE and a 17e Simulator; acb866f09c1; next: a read of my last five, the merge.
 - T-14609 the study's four faults — joined with main 12-29, 92e7aa716f, its app run green before that; next: a read of the join, the merge.
 - T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
-- T-13207 seven looks mended — 12-29, 152bb82d032, seen in pictures, tests green; next: Maren's look, a short read, the merge.
+- T-13207 looks mended, 24-hour clocks — 12-29, 7e0c076671e, seen in pictures; next: a read, Maren's look, the merge.
 - T-12839 the phone check read — third read 12-29 at 62918d12fd, FIT, recorded; next: the merge, the phone run.
 - T-14346 say each thing once — mended again 12-29, df5c59f677; next: a short read, the page after T-9934, the MacBook run, the merge.
 - T-14545 built-in layers or Python, round two — 12-29, finished and handed back; next: Evan's word on the rule and the mends.

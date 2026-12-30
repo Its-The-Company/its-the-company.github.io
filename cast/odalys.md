@@ -34,6 +34,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Ines's conditions: by task kind first, each worker sees own numbers first; a quality number beside every cost change; blocker check before cost if blocked hours are large.
 - Site chat plan facts: measured floors behind #24
 - Deep clean 12-23: what the sweeps miss, what may not go
+- Sweeps and work: whose work is inside; count the save too
 - Short test runs: check the fakes came along; a MacBook red: rebuild its sandbox copy, look in <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/ first
 - Laptop posts: T-13715; a new loop job needs the loop restarted
 - Archive: dated task notes and older lessons (nothing deleted).

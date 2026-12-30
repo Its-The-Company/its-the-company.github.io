@@ -71,6 +71,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-29 T-14395 last look. Lesson: hold "seen on a phone" against the taps really measured
 - 12-29 T-14744 sixteen looks. Lesson: draw a list with its most rows, not the sample's one
 - 12-29 T-14632 new versions (copy). Lesson: whose is it, then which; name where each yes and no is kept
+- 12-29 T-14207 look. Lesson: a label goes where the screen rests; a new line must hold in every state
 {% endraw %}
 
 

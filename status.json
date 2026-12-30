@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T22:51:34.318532+00:00",
+ "at": "2026-12-30T22:54:47.537115+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 768,
+  "runnable_count": 767,
   "blocked_count": 35
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T17:13:48.128484-05:00"
   },
-  "read_at": "2026-12-30T22:51:00+00:00",
+  "read_at": "2026-12-30T22:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -122,6 +122,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T16:39:12-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-13211",
+    "k": "build",
+    "t": "Build the chalk, fog, neon and stitch looks",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T17:52:54-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -205,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T17:51:00-05:00",
+  "at": "2026-12-30T17:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -288,27 +299,31 @@
   ],
   "done": [
    {
+    "t": "Test copies no longer fill the Mac mini's small disk.",
+    "at": "2026-12-30T17:52:00-05:00"
+   },
+   {
     "t": "The Builder shows your widget right away and closes at once, a change you made is saved behind...",
     "at": "2026-12-30T16:52:00-05:00"
    },
    {
     "t": "Eleven funny stand-in apps have finished icons, shown before and after two icon themes, and...",
     "at": "2026-12-30T16:36:00-05:00"
-   },
-   {
-    "t": "The page about the Builder's ready-made data now shows today's screens and says which of them...",
-    "at": "2026-12-30T16:33:00-05:00"
    }
   ],
   "count": {
-   "next": 768,
+   "next": 767,
    "wait": 0,
    "blocked": 35,
    "you": 28
   },
   "fin": {
-   "n": 68,
+   "n": 69,
    "rows": [
+    [
+     "T-5964",
+     "Keep the Mac mini disk free..."
+    ],
     [
      "T-14776",
      "Draw Crayon in the Builder again"
@@ -328,10 +343,6 @@
     [
      "T-14957",
      "Keep read marks the same on..."
-    ],
-    [
-     "T-14985",
-     "Keep a Gallery card's title..."
     ]
    ]
   }
@@ -375,13 +386,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T22:51:17Z",
+  "at": "2026-12-30T22:54:31Z",
   "s": {
-   "T-5964": [
-    "mergeq",
-    "1st to merge",
-    1798671077905
-   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -400,7 +406,7 @@
    "T-12889": [
     "testq",
     "1st for a Simulator",
-    1798670477905
+    1798670491412
    ],
    "T-13894": [
     "merged",
@@ -409,7 +415,6 @@
    ]
   },
   "nm": {
-   "T-5964": "Keep the Mac mini disk free for good",
    "T-12106": "Merge app changes after a quick check",
    "T-11974": "Check every test widget on the company iPhone",
    "T-13845": "Give Throw Away Changes a limit to its waits",
@@ -418,11 +423,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T22:51:17Z",
+  "at": "2026-12-30T22:54:31Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -431,12 +436,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1822
+    "parked": 1825
    },
    "cur": [],
    "ld": [
@@ -446,8 +451,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T22:51:24Z",
-    "ld": 1.47,
+    "at": "2026-12-30T22:54:11Z",
+    "ld": 1.51,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -478,16 +483,16 @@
  },
  "hc": {
   "wait": {
-   "n": 3,
+   "n": 2,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-30T22:43:42+00:00",
+   "counted": "2026-12-30T22:54:01+00:00",
    "by": {
     "app": {
-     "n": 3,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -502,15 +507,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T22:51:34+00:00"
+   "at": "2026-12-30T22:54:47+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-30T22:51:17+00:00"
+   "at": "2026-12-30T22:54:31+00:00"
   }
  },
  "fw": {
-  "at": 1798671071,
+  "at": 1798671199,
   "s": [
    [
     "main",
@@ -562,15 +567,6 @@
     "T-14346",
     "held",
     1798578416,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14395",
-    "building",
-    1798605265,
     [],
     0,
     0
@@ -631,6 +627,15 @@
    ],
    [
     "a",
+    "T-13211",
+    "building",
+    1798671174,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-11974",
     "building",
     1798669882,
@@ -676,7 +681,7 @@
   ],
   "mh": [
    1,
-   1798671061,
+   1798671080,
    0
   ],
   "pr": 1,
@@ -972,17 +977,22 @@
     "T-13395",
     1798670798,
     0
+   ],
+   [
+    "T-5964",
+    1798671155,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2597,
+   2599,
    1
   ]
  },
  "ck": {
-  "at": 1798671077,
+  "at": 1798671271,
   "n": 5,
   "j": [
    [
@@ -996,9 +1006,15 @@
     0,
     null,
     1798670808
+   ],
+   [
+    "T-14328",
+    0,
+    null,
+    1798671259
    ]
   ],
-  "wn": 2
+  "wn": 3
  },
  "operators": [
   {
@@ -1018,6 +1034,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T16:39:12-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-30T17:52:54-05:00"
   },
   {
    "w": "Operator",
@@ -1067,12 +1092,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "5:51 PM",
+  "lanes": 6,
+  "total": 6,
+  "at": "5:54 PM",
   "why": "",
-  "at_iso": "2026-12-30T22:51:00+00:00",
+  "at_iso": "2026-12-30T22:54:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:54 PM ET</p></section>"
  }
 }

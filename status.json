@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T05:09:49.497896+00:00",
+ "at": "2026-12-30T05:12:40.652996+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
    "started": "2026-12-30T00:47:09.754Z",
-   "seconds": 15759,
+   "seconds": 15930,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 8386,
+   "seconds": 8557,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 6765,
+   "seconds": 6936,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-13369 Home, all at once",
    "model": "opus",
    "started": "2026-12-30T03:34:21.128Z",
-   "seconds": 5728,
+   "seconds": 5899,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14775 speed: pictures and pages",
    "model": "opus",
    "started": "2026-12-30T03:47:47.662Z",
-   "seconds": 4921,
+   "seconds": 5092,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14776 speed: Builder, Code, runs, chat",
    "model": "opus",
    "started": "2026-12-30T03:47:52.037Z",
-   "seconds": 4917,
+   "seconds": 5088,
    "finished": null,
    "effort": "high"
   },
@@ -76,12 +76,21 @@
    "task": "[build] T-14395 step 2, designs in launchers",
    "model": "opus",
    "started": "2026-12-30T04:35:01.430Z",
-   "seconds": 2088,
+   "seconds": 2259,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-14708 finish the drives' cleanup",
+   "model": "opus",
+   "started": "2026-12-30T05:12:04.567Z",
+   "seconds": 36,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Maren, Pernille x2",
+ "who": "Idris x4, Maren, Pernille x2, Odalys",
  "recent": [
   {
    "name": "idris",
@@ -119,7 +128,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 730,
+  "runnable_count": 732,
   "blocked_count": 29
  },
  "meter": {
@@ -165,7 +174,7 @@
    "of": 3,
    "read_at": "2026-12-29T23:52:24.569158-05:00"
   },
-  "read_at": "2026-12-30T05:09:00+00:00",
+  "read_at": "2026-12-30T05:13:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -269,7 +278,7 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 29,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -278,14 +287,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T00:05:00-05:00",
+   "at": "2026-12-30T00:12:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T00:09:00-05:00",
+  "at": "2026-12-30T00:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -329,6 +338,15 @@
    "effort": "high"
   },
   {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[tools] T-14708 finish the drives' cleanup",
+   "model": "opus",
+   "since": "2026-12-30T05:12:04.567Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
@@ -340,14 +358,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-0457 (old questions item 14): one...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-11922: tools/heavy_slot.py gives the...",
    "model": null,
    "since": null,
    "next": []
@@ -424,6 +434,16 @@
     "at": "2026-12-30T04:35:01.430Z",
     "o": "c",
     "task": "T-14395"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Clear much more space on all three drives",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T05:12:04.567Z",
+    "o": "c",
+    "task": "T-14708"
    }
   ],
   "src": "plan",
@@ -508,7 +528,7 @@
    }
   ],
   "count": {
-   "next": 730,
+   "next": 732,
    "wait": 0,
    "blocked": 29,
    "you": 21
@@ -582,12 +602,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T05:09:36Z",
+  "at": "2026-12-30T05:12:40Z",
   "s": {
    "T-14715": [
     "mergeq",
     "1st to merge",
-    1798607016237
+    1798607020652
    ],
    "T-14728": [
     "mergetest",
@@ -632,7 +652,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T05:09:36Z",
+  "at": "2026-12-30T05:12:40Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -645,12 +665,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 6,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 760
+    "parked": 763
    },
    "cur": [],
    "ld": [
@@ -660,12 +680,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T05:09:40Z",
-    "ld": 5.2,
+    "at": "2026-12-30T05:12:55Z",
+    "ld": 4.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.3,
+     28.9,
      228.3
     ],
     "ss": [
@@ -717,15 +737,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T05:09:49+00:00"
+   "at": "2026-12-30T05:12:40+00:00"
   },
   "bl": {
    "n": 29,
-   "at": "2026-12-30T05:09:49+00:00"
+   "at": "2026-12-30T05:12:40+00:00"
   }
  },
  "fw": {
-  "at": 1798607347,
+  "at": 1798607472,
   "s": [
    [
     "main",
@@ -880,6 +900,24 @@
     0
    ],
    [
+    "main",
+    "T-14789/Idris",
+    "building",
+    1798607447,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-14790/Pernille",
+    "building",
+    1798607467,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-13894",
     "building",
@@ -945,7 +983,7 @@
   ],
   "mh": [
    1,
-   1798607280,
+   1798607467,
    0
   ],
   "pr": 1,
@@ -1017,24 +1055,24 @@
    [],
    null
   ],
-  "m": [],
+  "m": [
+   [
+    "T-14264",
+    1798607451,
+    0
+   ]
+  ],
   "x": [
    "held",
    "T-12045/Pernille",
-   1535,
+   1537,
    1
   ]
  },
  "ck": {
-  "at": 1798607376,
+  "at": 1798607560,
   "n": 5,
   "j": [
-   [
-    "T-14264",
-    2,
-    4,
-    1798606581
-   ],
    [
     "T-14207",
     2,
@@ -1046,9 +1084,15 @@
     0,
     null,
     1798606939
+   ],
+   [
+    "T-11892",
+    0,
+    null,
+    1798607464
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1057,8 +1101,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-30T00:09:17-05:00"
+   "t": "Inbox \u2013 Evan's 12:11 AM Message on GitHub",
+   "at": "2026-12-30T00:12:14-05:00"
   },
   {
    "w": "Operator",
@@ -1119,7 +1163,18 @@
   "sent": "2026-12-30T05:05:11Z",
   "seconds": 241.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8210742970",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "A"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1134,13 +1189,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "12:09 AM",
+  "total": 14,
+  "at": "12:13 AM",
   "why": "",
-  "at_iso": "2026-12-30T05:09:00+00:00",
+  "at_iso": "2026-12-30T05:13:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:13 AM ET</p></section>"
  }
 }

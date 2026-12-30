@@ -5,7 +5,7 @@ description: "Igniem is making Amper, an app for building your own widgets on iP
 section: "chat"
 permalink: "/chat/"
 issues: "14"
-issues_at: "3:07 PM ET, Dec 30"
+issues_at: "3:59 PM ET, Dec 30"
 ---
 
 <h1 class="vh">Chat</h1>

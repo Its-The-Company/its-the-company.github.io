@@ -1337,6 +1337,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-30 1:18 PM ET** ((private)): One way to submit widgets, with a change history: when one Investor changes a premade the other need not say yes first (tests run, the other sees it at once, either can stop it until the build is made). A copy is enough in place of branches in version 1.0.
 - **2026-12-30 2:32 PM ET** ((private)): API keys never go in Python; saved keys are built first, to prevent accidental key sharing; the app flags anything that looks like an API key.
 - **2026-12-30 3:04 PM ET** ((private)): The app's name in App Store Connect is "Amper: Widgets & Home Screen", saved by Jeremy. On the Home Screen, on pages and on the icon it is still Amper.
+- **2026-12-30 3:05 PM ET** ((private)): On a card, the Extra Large view shows the widget at its real size; other parts may shift smoothly to make room, an exception for Extra Large only. Every other size keeps the title and buttons in place.
+- **2026-12-30 3:07 PM ET** ((private)): For the time being the main account starts no new building, checking or drawing; that work goes to the other accounts. Main answers the Investors, posts the hourly update and merges finished work; the three pieces already under way on main finish there.
 {% endraw %}
 
 </div>

@@ -80,7 +80,8 @@ chat, the iPad's chat window in the middle, the wand, and a second way in from t
 - **iPad.** The chat takes the right side. The tabs at the top and the button don't move. In a window under 760 points wide, the
   width at which the Builder goes to one column today, the chat opens under your work, as on an iPhone.
 - **One top line in every chat.** Left: the way back ("Layers" or "Code" in the Builder, "Close" elsewhere). Middle: "Edit with AI"
-  and what the chat is about. Right: the list of chats, and More.
+  and what the chat is about. Right: the list of chats, and More. Close, at the left, leaves the chat; Done, at the right, puts the
+  keyboard away. On a small iPhone Done stands in this line, in place of the list and More, while you type.
 - **Offers inside a feature may stay** (Fix with AI, Make one with AI, Describe Your Home Screen, Ask Edit with AI) if they open that
   same chat, in that same place, with your words or the subject filled in. Nothing is sent until you tap Send.
 - **One symbol.** The sparkles mean the AI and nothing else does. The row for your key in Settings gets a key.
@@ -91,7 +92,8 @@ chat, the iPad's chat window in the middle, the wand, and a second way in from t
 ### Every place today
 
 Read in the code at `1f548383c3`, 2026-12-29; paths are under `pywidget/ios/App/`. Not watched in the running app. **Of 15
-places, 1 keeps the rule and 14 break it.** Three of the 14 (6, 8 and 15) are already right on iPhone and wrong only on iPad.
+places, 1 kept the rule and 14 broke it.** With T-14728 a layout's chat (6 and 15) keeps it too: 3 keep it and 12 break it. One of the
+12 (8) is already right on iPhone and wrong only on iPad.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: Every place today, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -103,7 +105,7 @@ places, 1 keeps the rule and 14 break it.** Three of the 14 (6, 8 and 15) are al
 | 3 | Gallery | `Projects/AppShell.swift:421`, `Gallery/GalleryView.swift:488` | Sparkles alone. A sheet | Breaks: the sheet |
 | 4 | Settings | `Projects/AppShell.swift:429` | Sparkles alone. A sheet | Breaks: the sheet |
 | 5 | Layouts | `Layouts/LayoutsTab.swift:450`, `:400` | Sparkles, left of +. A sheet | Breaks: the sheet |
-| 6 | One layout | `Layouts/HomeScreenRow.swift:391`, `Layouts/LayoutEditorView.swift:145` | Sparkles. The chat opens under the page | Right on iPhone. On iPad it is under, not beside; its top line differs |
+| 6 | One layout | `Layouts/HomeScreenRow.swift:391`, `Layouts/LayoutEditorView.swift:224` | Sparkles. The chat opens under the page | Right since T-14728: under on iPhone, beside on iPad, with the Builder's top line. Before, it was under on iPad too |
 | 7 | The Builder, a widget | `Builder/BuilderScreen.swift:1719`, `AIEdit/AIEditOverBuilder.swift` | Sparkles. Under the widget, or at the right on iPad | **Keeps it.** A widget the Builder isn't editing still has its chat below on iPad |
 | 8 | The Builder, a Page or a script | `Builder/BuilderScriptPart.swift:493`, `:395` | Sparkles. The chat opens under the drawing | Right on iPhone. Under on iPad too |
 | 9 | The code editor | `PyWidgetApp.swift:2951`, `:2970`, `:3004` | Sparkles after Run and Clear, and a wand row in More. A sheet | Breaks: order, second way in, wand, sheet |
@@ -112,7 +114,7 @@ places, 1 keeps the rule and 14 break it.** Three of the 14 (6, 8 and 15) are al
 | 12 | Fix with AI on a run's page | `WidgetActivityView.swift:760` | Beside the error. A sheet; from the Builder, already in its panel | Breaks: the sheet |
 | 13 | Make one with AI, in a Gallery search that finds nothing | `Gallery/GalleryFront.swift:292`, `Gallery/GalleryView.swift:946` | Under the words. A sheet, words filled in | Breaks: the sheet |
 | 14 | The new Gallery front, in test builds | `Gallery/Showcase/ShowcaseSentenceAnswer.swift:138`, `Gallery/Showcase/ShowcaseTab.swift:89` | An offer in the search's answer opens a sheet. No sparkles on the front | Breaks: no button, and the sheet |
-| 15 | Describe Your Home Screen, on an empty layout | `Layouts/LayoutEditorView.swift:185` | A big button. The chat opens under the page | As 6 |
+| 15 | Describe Your Home Screen, on an empty layout | `Layouts/LayoutEditorView.swift:184` | A big button. The chat opens under the page | As 6 |
 
 </div>
 
@@ -187,9 +189,9 @@ picture is drawn in code.
   stays, behind its button. The post on #688 asks if that is all right.
 - **Opening something from the app's chat.** A project the chat makes opens above it, and the chat becomes that project's own, as it does
   today inside the sheet. If you open a project from the list yourself, the app's chat closes and is kept.
-- **The keyboard on an iPhone, not tried by the rule.** In the Builder today the widget folds to one line while the keys are up, and comes back when they
-  go (`AIEdit/AIEditOverBuilder.swift:269`). On the other screens only a little would stay in view. The first build tries this on a small iPhone before
-  any other screen follows. The frames that show words being typed are drawn without the keyboard, except frame 4 of `code-light.png`.
+- **The keyboard on an iPhone.** In the Builder today the widget folds to one line while the keys are up, and comes back when they
+  go (`AIEdit/AIEditOverBuilder.swift:269`). T-14728 tried it with a layout on an iPhone SE: the page is 120 points
+  high, and three lines of the chat and part of a fourth show over the message box. The frames that show words being typed are drawn without the keyboard, except frame 4 of `code-light.png`.
 
 ## How it all connects
 

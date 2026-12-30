@@ -1336,6 +1336,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-30 1:15 PM ET** ((private)): The plan for the Follows work is changed now: it stops. Rules that turn a value into a color, choice, symbol or switch are not built; a Python function or layer, or Edit with AI, does it. The simple Follows setting already in the app stays for the widgets that use it. Components go on by their own approved plan (#725). Home no longer waits for it.
 - **2026-12-30 1:18 PM ET** ((private)): One way to submit widgets, with a change history: when one Investor changes a premade the other need not say yes first (tests run, the other sees it at once, either can stop it until the build is made). A copy is enough in place of branches in version 1.0.
 - **2026-12-30 2:32 PM ET** ((private)): API keys never go in Python; saved keys are built first, to prevent accidental key sharing; the app flags anything that looks like an API key.
+- **2026-12-30 3:04 PM ET** ((private)): The app's name in App Store Connect is "Amper: Widgets & Home Screen", saved by Jeremy. On the Home Screen, on pages and on the icon it is still Amper.
 {% endraw %}
 
 </div>

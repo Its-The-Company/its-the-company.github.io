@@ -151,7 +151,7 @@ the person taps Stop. It can also search the web, which Anthropic does on its ow
 
 **What it sends**, from the device straight to Anthropic, nothing through the company: the chat so far, the project's
 name and file list, the text of each file Claude reads or writes, the pictures, PDFs and text files the person adds, a
-run report of a widget that failed (its message, its traceback, what it printed, what websites answered it) and the
+run report of a widget (what its newest run printed, however it ended; for failed runs the message, the traceback, what was printed and what websites answered) and the
 other run records of that project's widgets, Button taps included. Claude can read both after any message in a project's
 chat, with no question first; its steps can't open another project's. The chat over all projects reads none. The bracket's
 "widgets' run records" stands for the last two. The policy's "Edit with AI" section has the whole list, and the two must say the same.

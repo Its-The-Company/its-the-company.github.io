@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T03:17:37.272236+00:00",
+ "at": "2026-12-30T03:20:20.913519+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13207 four mends and 24-hour phones",
    "model": "opus",
    "started": "2026-12-30T01:44:08.000Z",
-   "seconds": 5609,
+   "seconds": 5772,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
    "started": "2026-12-30T00:47:09.754Z",
-   "seconds": 9027,
+   "seconds": 9191,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[tools] T-14708 daily sweep reaches the big folders",
    "model": "opus",
    "started": "2026-12-30T02:23:44.924Z",
-   "seconds": 3232,
+   "seconds": 3395,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 1653,
+   "seconds": 1817,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14766 compare two versions of an item",
    "model": "opus",
    "started": "2026-12-30T03:04:43.761Z",
-   "seconds": 773,
+   "seconds": 937,
    "finished": null,
    "effort": "high"
   },
@@ -67,16 +67,7 @@
    "task": "[tools] T-14665 mend the reader's Medium and Lows",
    "model": "opus",
    "started": "2026-12-30T03:09:07.301Z",
-   "seconds": 509,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14207 change a function by asking",
-   "model": "opus",
-   "started": "2026-12-30T03:11:31.370Z",
-   "seconds": 365,
+   "seconds": 673,
    "finished": null,
    "effort": "high"
   },
@@ -85,13 +76,21 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 33,
+   "seconds": 196,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x3, Idris x2, Odalys x2, Maren",
+ "who": "Pernille x3, Idris, Odalys x2, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-14207 change a function by asking",
+   "model": "opus",
+   "started": "2026-12-30T03:11:31.370Z",
+   "seconds": null,
+   "finished": "2026-12-30T03:19:49.879000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-14207 look at the ask card's screens",
@@ -115,14 +114,6 @@
    "started": "2026-12-30T03:08:33.918Z",
    "seconds": null,
    "finished": "2026-12-30T03:09:52.527000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14665 the MacBook runs every test it can",
-   "model": "opus",
-   "started": "2026-12-30T02:47:08.884Z",
-   "seconds": null,
-   "finished": "2026-12-30T03:08:51.539000+00:00"
   }
  ],
  "queue": {
@@ -169,12 +160,12 @@
   "usage_pct": 55.3,
   "work_pct": 100.0,
   "all": {
-   "pct": 67.7,
+   "pct": 68.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-29T14:57:34.115528-05:00"
+   "read_at": "2026-12-29T22:14:36.385169-05:00"
   },
-  "read_at": "2026-12-30T03:17:00+00:00",
+  "read_at": "2026-12-30T03:20:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -224,7 +215,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T22:17:00-05:00",
+  "at": "2026-12-29T22:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -354,16 +345,6 @@
     "at": "2026-12-30T03:09:07.301Z",
     "o": "i",
     "task": "T-14665"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Change a function by asking Claude",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T03:11:31.370Z",
-    "o": "c",
-    "task": "T-14207"
    },
    {
     "w": "Pernille",
@@ -532,19 +513,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T03:17:22Z",
+  "at": "2026-12-30T03:20:20Z",
   "s": {
-   "T-14492": [
+   "T-14728": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
-   "T-14492": "Make Open Page and controls open Amper's screens"
+   "T-14728": "Give every AI chat one shared frame"
   },
   "wk": {
-   "T-14492": "Idris",
+   "T-14728": "Idris",
    "T-12350": "Pernille",
    "T-14632": "Maren",
    "T-11916": "Odalys",
@@ -560,7 +541,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T03:17:22Z",
+  "at": "2026-12-30T03:20:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -578,7 +559,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 496
+    "parked": 499
    },
    "cur": [],
    "ld": [
@@ -588,8 +569,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T03:17:24Z",
-    "ld": 1.29,
+    "at": "2026-12-30T03:20:35Z",
+    "ld": 1.89,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -605,17 +586,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T03:16:44Z",
-    "ld": 55.7,
+    "at": "2026-12-30T03:19:55Z",
+    "ld": 54.73,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     258.3,
+     258.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-5",
      "itsthecompany-runner-asked"
     ]
@@ -630,7 +610,7 @@
    "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-30T03:07:46+00:00",
+   "counted": "2026-12-30T03:18:27+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -648,15 +628,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T03:17:37+00:00"
+   "at": "2026-12-30T03:20:20+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T03:17:22+00:00"
+   "at": "2026-12-30T03:20:20+00:00"
   }
  },
  "fw": {
-  "at": 1798600617,
+  "at": 1798600767,
   "s": [
    [
     "main",
@@ -710,7 +690,7 @@
     1798599681,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -766,8 +746,8 @@
    [
     "main",
     "T-14207/Pernille",
-    "review",
-    1798600301,
+    "building",
+    1798600639,
     [],
     0,
     0
@@ -820,7 +800,7 @@
   ],
   "mh": [
    1,
-   1798600301,
+   1798600639,
    0
   ],
   "pr": 1,
@@ -1179,12 +1159,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1423,
+   1425,
    1
   ]
  },
  "ck": {
-  "at": 1798600642,
+  "at": 1798600820,
   "n": 5,
   "j": [
    [
@@ -1192,12 +1172,6 @@
     2,
     0,
     1798600078
-   ],
-   [
-    "T-14492",
-    2,
-    3,
-    1798599836
    ],
    [
     "T-13207",
@@ -1233,8 +1207,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:16 PM Message on GitHub",
-   "at": "2026-12-29T22:17:22-05:00"
+   "t": "Work session",
+   "at": "2026-12-29T22:17:57-05:00"
   },
   {
    "w": "Operator",
@@ -1247,28 +1221,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T21:55:09Z",
-  "seconds": 8.0
+  "sent": "2026-12-30T03:16:49Z",
+  "seconds": 66.0
  },
- "inbox": [
-  {
-   "id": "c8208402786",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Why did the Mac Mini not reduce in..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1277,13 +1239,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
+  "main": 7,
   "lanes": 1,
-  "total": 9,
-  "at": "10:17 PM",
+  "total": 8,
+  "at": "10:20 PM",
   "why": "",
-  "at_iso": "2026-12-30T03:17:00+00:00",
+  "at_iso": "2026-12-30T03:20:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:20 PM ET</p></section>"
  }
 }

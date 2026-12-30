@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T08:12:40.426175+00:00",
+ "at": "2026-12-30T08:16:47.103491+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 17736,
+   "seconds": 17983,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14813 Evan's Crayon into the Gallery",
    "model": "opus",
    "started": "2026-12-30T06:30:36.904Z",
-   "seconds": 6123,
+   "seconds": 6370,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[test] T-14821 newcomers try the app overnight",
    "model": "opus",
    "started": "2026-12-30T06:30:55.316Z",
-   "seconds": 6105,
+   "seconds": 6351,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14775 T-14776 speed: Builder opening, leaving, Crayon",
    "model": "opus",
    "started": "2026-12-30T06:31:01.782Z",
-   "seconds": 6098,
+   "seconds": 6345,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-13369 Home, all at once",
    "model": "opus",
    "started": "2026-12-30T03:34:21.128Z",
-   "seconds": 16699,
+   "seconds": 16945,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14395 step 2, designs in launchers",
    "model": "opus",
    "started": "2026-12-30T04:35:01.430Z",
-   "seconds": 13058,
+   "seconds": 13305,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[tools] T-14838 Sonnet as the normal model",
    "model": "sonnet",
    "started": "2026-12-30T07:42:38.987Z",
-   "seconds": 1801,
+   "seconds": 2048,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[tools] T-14708 three last mends before the cleanup",
    "model": "opus",
    "started": "2026-12-30T07:57:00.545Z",
-   "seconds": 939,
+   "seconds": 1186,
    "finished": null,
    "effort": "high"
   },
@@ -94,7 +94,7 @@
    "task": "[design] T-7110 draw the message before a Component is replaced",
    "model": "opus",
    "started": "2026-12-30T07:58:27.468Z",
-   "seconds": 852,
+   "seconds": 1099,
    "finished": null,
    "effort": "high"
   },
@@ -103,7 +103,7 @@
    "task": "[site] T-14587 the approved wording on our public site",
    "model": "sonnet",
    "started": "2026-12-30T08:08:16.181Z",
-   "seconds": 264,
+   "seconds": 510,
    "finished": null,
    "effort": "high"
   },
@@ -112,12 +112,21 @@
    "task": "[tools] T-14842 replace the MacBook's starter without a person",
    "model": "sonnet",
    "started": "2026-12-30T08:08:27.469Z",
-   "seconds": 252,
+   "seconds": 499,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "wrenna",
+   "task": "[plan] T-14824 which newcomer tests to run",
+   "model": "sonnet",
+   "started": "2026-12-30T08:16:26.357Z",
+   "seconds": 20,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x3, Odalys x4, Idris x2, Maren x2",
+ "who": "Pernille x3, Odalys x4, Idris x2, Maren x2, Wrenna",
  "recent": [
   {
    "name": "idris",
@@ -155,7 +164,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 740,
+  "runnable_count": 737,
   "blocked_count": 30
  },
  "meter": {
@@ -201,7 +210,7 @@
    "of": 3,
    "read_at": "2026-12-30T03:01:45.282183-05:00"
   },
-  "read_at": "2026-12-30T08:13:00+00:00",
+  "read_at": "2026-12-30T08:17:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -320,7 +329,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T03:13:00-05:00",
+  "at": "2026-12-30T03:17:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -374,11 +383,12 @@
   },
   {
    "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[plan] T-14824 which newcomer tests to run",
+   "model": "sonnet",
+   "since": "2026-12-30T08:16:26.357Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Ines",
@@ -539,29 +549,37 @@
   "done": [
    {
     "w": "Maren",
-    "t": "The new app icon is now drawn inside the visual identity study, not as a task of its own.",
-    "at": "2026-12-30T03:03:00-05:00"
+    "t": "One way to submit a new widget, a new version or a change to a premade is planned and drawn,...",
+    "at": "2026-12-30T03:14:00-05:00"
    },
    {
-    "w": "Ines + odalys",
-    "t": "The board has no umbrella tasks any more except one that closes with the new Home, and no task...",
-    "at": "2026-12-30T02:57:00-05:00"
+    "w": "Maren",
+    "t": "On an iPhone 17e the sheet that colors several widgets fits with nothing cut off, and in dark...",
+    "at": "2026-12-30T03:14:00-05:00"
    },
    {
-    "w": "Idris + maren",
-    "t": "The location question and the press text say that a weather place goes to MET Norway.",
-    "at": "2026-12-30T02:57:00-05:00"
+    "w": "Operator",
+    "t": "Share of the MacBook runner's job slots in use stayed within its limit of 0.85 share for a full...",
+    "at": "2026-12-30T03:13:00-05:00"
    }
   ],
   "count": {
-   "next": 740,
+   "next": 737,
    "wait": 0,
    "blocked": 30,
    "you": 23
   },
   "fin": {
-   "n": 30,
+   "n": 32,
    "rows": [
+    [
+     "T-14814",
+     "Let testers send a changed..."
+    ],
+    [
+     "T-14446",
+     "See Widget Colors on an..."
+    ],
     [
      "T-14815",
      "Dissolve umbrella tasks and..."
@@ -577,14 +595,6 @@
     [
      "T-14494",
      "Put Python layers with..."
-    ],
-    [
-     "T-14790",
-     "Let a widget import pathlib..."
-    ],
-    [
-     "T-14649",
-     "Keep a Python layer's..."
     ]
    ]
   }
@@ -628,12 +638,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T08:12:40Z",
+  "at": "2026-12-30T08:16:47Z",
   "s": {
    "T-14318": [
     "mergeq",
     "1st to merge",
-    1798618240426
+    1798618247103
    ],
    "T-13369": [
     "mergetest",
@@ -671,6 +681,8 @@
    "T-14821": "Odalys",
    "T-13211": "Pernille",
    "T-14395": "Idris",
+   "T-14814": "Maren",
+   "T-14446": "Idris",
    "T-14815": "Ines",
    "T-12202": "Idris",
    "T-13243": "Odalys",
@@ -680,13 +692,11 @@
    "T-14766": "Pernille",
    "T-14665": "Odalys",
    "T-14799": "Pernille",
-   "T-14728": "Idris",
-   "T-13747": "Odalys",
-   "T-14715": "Odalys"
+   "T-14728": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-30T08:12:40Z",
+  "at": "2026-12-30T08:16:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -699,12 +709,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 6,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 943
+    "parked": 948
    },
    "cur": [],
    "ld": [
@@ -714,12 +724,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T08:12:20Z",
-    "ld": 7.83,
+    "at": "2026-12-30T08:17:09Z",
+    "ld": 8.36,
     "c": 8,
     "sb": 1,
     "dk": [
-     30.0,
+     29.1,
      228.3
     ],
     "ss": [
@@ -731,19 +741,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T08:05:14Z",
-    "ld": 38.35,
+    "at": "2026-12-30T08:14:45Z",
+    "ld": 25.7,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     251.7,
+     248.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-5",
-     "itsthecompany-runner-asked",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-asked"
     ]
    }
   }
@@ -752,11 +761,11 @@
   "wait": {
    "n": 7,
    "limit": 20,
-   "in_line": 0,
-   "parked": 7,
+   "in_line": 1,
+   "parked": 6,
    "open": true,
    "mq": false,
-   "counted": "2026-12-30T08:05:44+00:00",
+   "counted": "2026-12-30T08:15:55+00:00",
    "by": {
     "app": {
      "n": 7,
@@ -774,15 +783,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T08:12:40+00:00"
+   "at": "2026-12-30T08:16:47+00:00"
   },
   "bl": {
    "n": 30,
-   "at": "2026-12-30T08:12:40+00:00"
+   "at": "2026-12-30T08:16:47+00:00"
   }
  },
  "fw": {
-  "at": 1798618304,
+  "at": 1798618598,
   "s": [
    [
     "main",
@@ -855,15 +864,6 @@
     [],
     0,
     0
-   ],
-   [
-    "main",
-    "T-14446/Maren",
-    "merging",
-    1798617015,
-    [],
-    0,
-    1
    ],
    [
     "main",
@@ -1141,7 +1141,7 @@
   ],
   "mh": [
    1,
-   1798618219,
+   1798618499,
    0
   ],
   "pr": 1,
@@ -1207,17 +1207,22 @@
     "T-14790",
     1798615205,
     0
+   ],
+   [
+    "T-14446",
+    1798618451,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   1718,
+   1723,
    1
   ]
  },
  "ck": {
-  "at": 1798618360,
+  "at": 1798618607,
   "n": 5,
   "j": [
    [
@@ -1234,12 +1239,12 @@
    ],
    [
     "T-14318",
-    0,
-    null,
-    1798618289
+    2,
+    2,
+    1798618485
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1275,7 +1280,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-30T00:33:36-05:00"
   },
   {
@@ -1316,13 +1321,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 11,
+  "main": 12,
   "lanes": 5,
-  "total": 16,
-  "at": "3:13 AM",
+  "total": 17,
+  "at": "3:17 AM",
   "why": "",
-  "at_iso": "2026-12-30T08:13:00+00:00",
+  "at_iso": "2026-12-30T08:17:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 11, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:13 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>17</b> agents running now</p><p class=\"an-sub\">Main session 12, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:17 AM ET</p></section>"
  }
 }

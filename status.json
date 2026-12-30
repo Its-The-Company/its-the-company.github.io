@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T20:22:43.130775+00:00",
+ "at": "2026-12-30T20:25:50.507273+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12794 last four pictures and finishing",
    "model": "sonnet",
    "started": "2026-12-30T18:09:11.808Z",
-   "seconds": 8011,
+   "seconds": 8198,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-12889 test build: a widget reads a saved key",
    "model": "sonnet",
    "started": "2026-12-30T18:35:31.602Z",
-   "seconds": 6431,
+   "seconds": 6618,
    "finished": null,
    "effort": "high"
   },
@@ -52,13 +52,21 @@
    "task": "[build] T-13375 every new thing its own item on Home",
    "model": "sonnet",
    "started": "2026-12-30T18:35:40.913Z",
-   "seconds": 6422,
+   "seconds": 6609,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[build] T-14775 speed: pictures and pages",
+   "model": "opus",
+   "started": "2026-12-30T03:47:47.662Z",
+   "seconds": null,
+   "finished": "2026-12-30T20:23:25.797000+00:00"
+  },
   {
    "name": "",
    "task": "[build] T-12526 and T-12283, words clear the button",
@@ -82,14 +90,6 @@
    "started": "2026-12-30T18:14:48.590Z",
    "seconds": null,
    "finished": "2026-12-30T19:53:02.473000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-14775 speed: pictures and pages",
-   "model": "opus",
-   "started": "2026-12-30T03:47:47.662Z",
-   "seconds": null,
-   "finished": "2026-12-30T19:47:32.438000+00:00"
   }
  ],
  "queue": {
@@ -141,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-30T14:17:00.794782-05:00"
   },
-  "read_at": "2026-12-30T20:22:00+00:00",
+  "read_at": "2026-12-30T20:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,7 +267,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T15:22:00-05:00",
+  "at": "2026-12-30T15:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -465,7 +465,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T20:22:43Z",
+  "at": "2026-12-30T20:25:38Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -484,7 +484,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T20:22:43Z",
+  "at": "2026-12-30T20:25:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -502,7 +502,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1515
+    "parked": 1518
    },
    "cur": [],
    "ld": [
@@ -512,12 +512,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T20:22:40Z",
-    "ld": 1.56,
+    "at": "2026-12-30T20:25:43Z",
+    "ld": 1.36,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.9,
+     18.7,
      228.3
     ],
     "ss": [
@@ -572,15 +572,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T20:22:43+00:00"
+   "at": "2026-12-30T20:25:50+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-30T20:22:35+00:00"
+   "at": "2026-12-30T20:25:38+00:00"
   }
  },
  "fw": {
-  "at": 1798662105,
+  "at": 1798662230,
   "s": [
    [
     "main",
@@ -1123,12 +1123,12 @@
   "x": [
    "held",
    "T-12045",
-   2448,
+   2450,
    1
   ]
  },
  "ck": {
-  "at": 1798662163,
+  "at": 1798662338,
   "n": 5,
   "j": [
    [
@@ -1148,9 +1148,15 @@
     2,
     0,
     1798661944
+   ],
+   [
+    "T-13369",
+    0,
+    null,
+    1798662298
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1239,10 +1245,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "3:22 PM",
+  "at": "3:25 PM",
   "why": "",
-  "at_iso": "2026-12-30T20:22:00+00:00",
+  "at_iso": "2026-12-30T20:25:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:25 PM ET</p></section>"
  }
 }

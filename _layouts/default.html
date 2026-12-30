@@ -19,7 +19,12 @@
 
 /* ---------- tokens ---------- */
 :root{
-  --fs-0:.8125rem;--fs-1:.9375rem;--fs-2:1rem;--fs-3:1.125rem;--fs-4:1.375rem;--fs-5:1.75rem;
+  /* Text sizes (T-14946, JeremyFries 12-30). Seven, and no other; tests/site_text_sizes_test.py holds them.
+     --fs-xs 12: labels, chips, chart text (nothing is smaller)   --fs-0 13: notes, times, dense lists
+     --fs-1 15: controls and secondary text                       --fs-2 16: body text and typing boxes
+     --fs-3 18: section and card titles                           --fs-4 22: page titles and large figures
+     --fs-5 28: the one largest figure */
+  --fs-xs:.75rem;--fs-0:.8125rem;--fs-1:.9375rem;--fs-2:1rem;--fs-3:1.125rem;--fs-4:1.375rem;--fs-5:1.75rem;
   --lh-tight:1.2;--lh-body:1.55;
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
@@ -118,9 +123,9 @@ html .cv-tabs{top:var(--hdr-h)}html .cv-head{top:calc(var(--hdr-h) + var(--cv-ta
 .lk-home [id]{scroll-margin-top:calc(var(--hdr-h) + var(--s2))}
 @media (max-width:879px){
   header.site .wrap{flex-wrap:nowrap;gap:var(--s2);padding-bottom:6px}
-  header.site .tabs{padding:2px;gap:2px}header.site .tabs a{padding:5px 2px;font-size:14px}header.site .tabs a{position:relative}
+  header.site .tabs{padding:2px;gap:2px}header.site .tabs a{padding:5px 2px;font-size:13px}header.site .tabs a{position:relative}
   /* T-3185: a tab's count sits on its top corner, so four tabs and the info button fit one row at 320 px */
-  header.site .tabs a .nb{position:absolute;top:-6px;right:-2px;margin:0;min-width:16px;padding:0 4px;font-size:10px;line-height:16px;box-shadow:0 0 0 2px var(--head-bg)}
+  header.site .tabs a .nb{position:absolute;top:-6px;right:-2px;margin:0;min-width:16px;padding:0 4px;font-size:12px;line-height:16px;box-shadow:0 0 0 2px var(--head-bg)}
   header.site .tabs a .nbs{position:absolute;top:-6px;right:-2px;display:inline-flex;gap:2px}header.site .tabs a .nbs .nb{position:static;box-shadow:0 0 0 2px var(--head-bg)}
   header.site .hact{gap:4px}
 :root{--hdr-h:calc(54px + env(safe-area-inset-top))}
@@ -177,7 +182,7 @@ footer a{color:inherit}
 .status-line{margin:2px 0 var(--s2);font-size:var(--fs-2)}.status-line span{color:var(--muted);font-size:var(--fs-0)}
 .status-line.behind b{color:var(--accent)}.status-line.ahead b{color:var(--warm)}.status-line.ok b{color:var(--ok)}
 .week-strip{display:grid;gap:3px;margin:10px 0 6px}.wrow{display:grid;grid-template-columns:38px repeat(24,minmax(0,1fr));gap:2px;align-items:center}
-.wrow span{font-size:12px;color:var(--muted)}.wrow.head span{font-size:10px;white-space:nowrap;overflow:visible}
+.wrow span{font-size:12px;color:var(--muted)}.wrow.head span{font-size:12px;white-space:nowrap;overflow:visible}
 .h{display:block;height:14px;border-radius:2px;background:var(--line)}
 .h.c-work{background:var(--ok)}.h.c-overflow{background:var(--accent)}.h.c-api_now{background:repeating-linear-gradient(135deg,var(--ok) 0 3px,var(--accent) 3px 6px)}.h.c-limit_week,.h.c-limit_5h{background:var(--hot)}.h.c-share_spent{background:var(--warm)}
 .h.c-idle{background:var(--grey-bg);box-shadow:inset 0 0 0 1px var(--line)}.h.c-paused,.h.c-hold{background:var(--pink)}.h.c-logged_out{background:var(--blue-fg)}
@@ -191,10 +196,10 @@ footer a{color:inherit}
 .pipe li.now{color:var(--ink);font-weight:700}.pipe li.now .dot{transform:translateX(-50%) scale(1.35)}
 .track{display:flex;gap:3px;margin:var(--s2) 0}.track i{flex:1;height:14px;border-radius:3px;background:var(--line)}
 .track i.past{background:var(--accent);opacity:.55}.track i.now{background:var(--accent);outline:2px solid var(--accent);outline-offset:1px}.track i.launch{background:var(--ok)}
-.chart{width:100%;height:auto;display:block}.chart .lbl{font-size:11px;fill:var(--muted)}.chart .lbl.strong{fill:var(--ink);font-weight:700;font-size:12px}
-.chart.small .lbl{font-size:10px}.d-ok{fill:var(--ok)}.d-warm{fill:var(--warm)}.d-hot{fill:var(--hot)}
+.chart{width:100%;height:auto;display:block}.chart .lbl{font-size:12px;fill:var(--muted)}.chart .lbl.strong{fill:var(--ink);font-weight:700;font-size:12px}
+.chart.small .lbl{font-size:12px}.d-ok{fill:var(--ok)}.d-warm{fill:var(--warm)}.d-hot{fill:var(--hot)}
 /* hunt funnel (tools/site/funnel.py; Igniem's review 2026-10-24): chart capped at 460px, its labels 12.1 units so 12px+ render at 390 (viewBox 360 drawn at 358; Y-4, Y-6); at 880+ the note sits beside the chart and the open table spans both columns below it (Y-5); note and table full width, left-aligned, at every width */
-.funnel .chart{max-width:460px}.funnel .chart .lbl{font-size:12.1px}.chart .lbl.grp{fill:var(--ink);font-weight:600}.funnel .meta{margin-top:0}.funnel details{margin-top:var(--s2)}.funnel table{display:table;width:100%}.funnel .tbl>table{width:max(100%,var(--tw,0px))}.funnel caption{text-align:left}
+.funnel .chart{max-width:460px}.funnel .chart .lbl{font-size:12px}.chart .lbl.grp{fill:var(--ink);font-weight:600}.funnel .meta{margin-top:0}.funnel details{margin-top:var(--s2)}.funnel table{display:table;width:100%}.funnel .tbl>table{width:max(100%,var(--tw,0px))}.funnel caption{text-align:left}
 @media (min-width:880px){.report-grid.funnel{grid-template-columns:minmax(0,460px) minmax(0,1fr)}.report-grid.funnel>div{display:contents}.report-grid.funnel details{grid-column:1/-1}.funnel .tbl>table{width:100%}}
 .stack{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line);margin:var(--s2) 0 6px}.seg{display:inline-block;height:100%}
 .seg.project{background:var(--accent)}.seg.reports{background:var(--ok)}.seg.meetings{background:var(--warm)}.seg.hiring{background:var(--pink)}.seg.talk{background:var(--hot)}
@@ -218,7 +223,7 @@ img.portrait{width:120px;height:120px;border-radius:var(--r-l);flex:none;margin-
 .tag.urgent,.tag.emergency{background:var(--hot-bg);color:var(--hot);border-color:transparent;font-weight:700}
 .period h3{margin:14px 0 6px;font-size:var(--fs-1);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.period h3:first-child{margin-top:0}.period.wide{margin-top:18px}
 .rail{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line)}.rail li{position:relative;margin:0 0 10px;padding-left:var(--s3);font-size:var(--fs-1);overflow-wrap:anywhere}
-.rail li::before{content:"";position:absolute;left:-21px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.rail li::before{content:"";position:absolute;left:-21px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--muted);border:2px solid var(--bg)}
 .rail li.t-hire::before,.rail li.t-sale::before,.rail li.t-launch::before{background:var(--ok)}.rail li.t-departure::before{background:var(--hot)}.rail li.t-decision::before{background:var(--pink)}
 .rail time{display:inline-block;min-width:76px;color:var(--muted);font-size:var(--fs-0)}
 .people{display:flex;flex-wrap:wrap;gap:var(--s3)}
@@ -236,12 +241,16 @@ img.portrait{width:120px;height:120px;border-radius:var(--r-l);flex:none;margin-
 .nb{display:inline-block;min-width:20px;padding:0 6px;border-radius:var(--r-pill);background:#2563eb;color:#fff;font:700 12px/20px var(--font);text-align:center;letter-spacing:0;text-transform:none;vertical-align:middle;white-space:nowrap}
 .card,.btn.fld{position:relative}.card>.nb,.btn.fld>.nb{position:absolute;top:8px;right:8px}.card:has(>.nb) .meta{padding-right:44px}.btn.fld:has(>.nb) b{padding-right:30px}
 .nbs{display:inline-flex;gap:3px;vertical-align:middle}.nbs .nb{margin-left:0}.nb.nb-r{background:#dc2626}.nb.nb-b{background:#2563eb}
-.tabs a .nb,.subtabs a .nb{margin-left:6px;font-size:11px;line-height:18px;min-width:18px;padding:0 5px}
+.tabs a .nb,.subtabs a .nb{margin-left:6px;font-size:12px;line-height:18px;min-width:18px;padding:0 5px}
 .card:hover{border-color:var(--accent)}.card .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:var(--fs-0);color:var(--muted)}
 .card b{font-size:var(--fs-2);line-height:1.3;text-wrap:balance}.card p{margin:0;font-size:var(--fs-1);line-height:1.45;color:var(--muted)}
-.days{margin:var(--s2) 0 0 6px;padding-left:22px;border-left:2px solid var(--line)}
-.day{position:relative;margin:0 0 28px}.day::before{content:"";position:absolute;left:-31px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--page)}
-.day-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px var(--s3);margin:0 0 10px;font-size:20px}.day-head small{font-size:var(--fs-0);font-weight:400;color:var(--muted)}
+.days{margin:var(--s2) 0 0}
+.day{margin:0 0 28px}
+/* T-14957: a blue dot means "not read yet" and nothing else (the Issues rows, the report cards). */
+.iq-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin:7px 0 0 3px}.iq-dot.off{background:none}
+a.card{position:relative}a.card>.iq-dot{position:absolute;left:4px;top:21px;margin:0}
+.cv-tool.mark-all{display:flex;width:fit-content;margin:0 0 var(--s2) auto}
+.day-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px var(--s3);margin:0 0 10px;font-size:18px}.day-head small{font-size:var(--fs-0);font-weight:400;color:var(--muted)}
 .day-mood{margin-left:auto;font-size:var(--fs-0);font-weight:400;color:var(--muted)}
 .recs{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;gap:var(--s2)}
 .rec{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg);text-decoration:none;color:inherit}
@@ -255,7 +264,7 @@ p.behind{margin:22px 0 0;font-size:var(--fs-1);color:var(--muted)}
 .reports{list-style:none;padding:0}.reports li{margin:var(--s2) 0}.latest{font-size:var(--fs-1);color:var(--muted);margin:6px 0 0}
 .wpanel{margin:14px 0 0}.wpanel summary{display:inline-block;cursor:pointer;padding:var(--s2) var(--s4);border:1px solid var(--accent);border-radius:var(--r-pill);background:var(--bg);font-weight:600;list-style:none}
 .wpanel summary::-webkit-details-marker{display:none}.wpanel[open] summary{background:var(--accent);color:var(--accent-ink)}.wpanel .panel{margin-top:10px}
-.wp-list{margin:var(--s2) 0;padding-left:18px}.wp-list li{margin:4px 0}.wp-list small{color:var(--muted);text-transform:uppercase;font-size:11.5px;margin-right:4px}.wp-meter{margin:var(--s2) 0 4px}
+.wp-list{margin:var(--s2) 0;padding-left:18px}.wp-list li{margin:4px 0}.wp-list small{color:var(--muted);text-transform:uppercase;font-size:12px;margin-right:4px}.wp-meter{margin:var(--s2) 0 4px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:44px;padding:0 var(--s4);border:1px solid var(--line);border-radius:var(--r-m);background:var(--soft);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
 .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:transparent}
 .btn:disabled{opacity:.6;cursor:default}
@@ -397,8 +406,8 @@ section.now h3{margin:0 0 var(--s1)}
 .tl-stop{position:relative;flex:1 1 0;min-width:0;display:grid;grid-template-rows:18px 24px 18px;justify-items:center;align-items:center;font-size:12px;cursor:default;outline-offset:2px}
 .tl-stop::before{content:"";position:absolute;top:29px;left:-50%;width:100%;border-top:2px solid var(--muted)}.tl-stop:first-child::before{display:none}
 .tl-stop.tl-plan::before{border-top-style:dashed}
-.tl-name{font-weight:700;white-space:nowrap;color:var(--ink)}.tl-date{color:var(--muted);white-space:nowrap;font-size:11px;overflow:hidden;max-width:100%}.tl-what{display:none}
-.tl-dot{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:2px solid var(--bg);font-size:11px;font-weight:700}
+.tl-name{font-weight:700;white-space:nowrap;color:var(--ink)}.tl-date{color:var(--muted);white-space:nowrap;font-size:12px;overflow:hidden;max-width:100%}.tl-what{display:none}
+.tl-dot{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:2px solid var(--bg);font-size:12px;font-weight:700}
 .tl-research .tl-dot{background:var(--amber-bg);color:var(--amber-fg)}.tl-decided .tl-dot{background:var(--pink-bg);color:var(--pink-fg)}
 .tl-build .tl-dot{background:var(--blue-bg);color:var(--blue-fg)}.tl-beta .tl-dot{background:var(--green-bg);color:var(--green-fg)}
 .tl-submit .tl-dot{background:var(--hot-bg);color:var(--hot)}.tl-review .tl-dot{background:var(--grey-bg);color:var(--grey-fg)}
@@ -424,6 +433,8 @@ section.now h3{margin:0 0 var(--s1)}
 /* Reports and Records indexes: a plain list, not cards (site-v2.md section 9: cards on home and People only) */
 .ix .cards,.ix .recs{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
 .ix .card,.ix .rec{padding:var(--s3) 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}.ix .card:hover b,.ix .rec:hover b{text-decoration:underline}
+/* T-14957: a flat row has no padding at its side, so the unread dot stands in the page's margin, level with its tag. */
+.ix a.card>.iq-dot{left:-13px;top:19px}
 
 /* additions: plan 1.3,2,4,6.4,6.6; cap 4 KB raw / 1.5 KB gz (plan 7.1) */
 .badge{position:absolute;top:-4px;right:-4px;padding:0 6px;border-radius:9px;background:var(--hot);color:var(--bg);font:800 12px/18px var(--font)}
@@ -543,7 +554,7 @@ nav.subtabs.hometabs .num{font-weight:400}
 .cv-msg.cv-inv .cv-rx{justify-content:flex-end}
 .cv-rx1{padding:0 var(--s2);border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink)}
 .cv-rxp{display:flex;gap:var(--s1);justify-self:end;padding:var(--s1);border:1px solid var(--line);border-radius:999px;background:var(--bg)}
-.cv-rxp button{min-width:44px;min-height:44px;border:0;border-radius:999px;background:none;font-size:1.4rem;line-height:1;cursor:pointer}
+.cv-rxp button{min-width:44px;min-height:44px;border:0;border-radius:999px;background:none;font-size:1.375rem;line-height:1;cursor:pointer}
 .cv-rxp button:hover,.cv-rxp button:focus-visible{background:var(--line)}
 @media (hover:hover){.cv-copy{opacity:0}.cv-msg:hover .cv-copy,.cv-sys:hover .cv-copy,.cv-copy:focus-visible,.cv-copy.on{opacity:1}}
 /* T-8282, T-8357 (JeremyFries #503 c7642807086, c7652082268): Reply and the double-tap menu (assets/reply.js). No new colour or face.
@@ -863,7 +874,7 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
   .cv-dock:has(>textarea):has(.cv-att){grid-template-columns:auto minmax(0,1fr) auto auto auto;
     grid-template-areas:"grip grip grip grip grip" "att to pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
   .cv-dock .cv-att{grid-area:att;align-self:center;justify-content:center;width:40px;height:40px;padding:0;font-size:0}
-  .cv-dock .cv-att::before{content:"+";font-size:24px;font-weight:400;line-height:1}.cv-dock>.cv-files{grid-area:files;margin:0}
+  .cv-dock .cv-att::before{content:"+";font-size:22px;font-weight:400;line-height:1}.cv-dock>.cv-files{grid-area:files;margin:0}
   .cv-dock:has(.cv-att) .cv-tools .cv-send{align-self:center}
   .cv-dock:has(.cv-att)>.cv-to{flex-wrap:wrap;align-content:center;column-gap:var(--s1);row-gap:0;max-height:40px;overflow:hidden;line-height:1.25}
   .cv-dock:has(.cv-att)>.cv-to b{min-width:0;max-width:100%}.cv-dock:has(.cv-att)>.cv-to .cv-pm{display:none}
@@ -909,6 +920,7 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
 </main>
 <footer><span>{{ site.title }}</span>{% if page.url == "/" %}<a href="{{ '/connect.html' | relative_url }}#setup">Investor setup</a>{% endif %}<a href="{{ '/privacy.html' | relative_url }}">Privacy</a><a href="{{ '/support.html' | relative_url }}">Support</a><a href="{{ '/press.html' | relative_url }}">Press kit</a></footer>
 <script src="{{ '/assets/app.js' | relative_url }}"></script>
+<script src="{{ '/assets/readmarks.js' | relative_url }}" data-repo="Its-The-Company/itsthecompany"></script>
 <script src="{{ '/assets/bell.js' | relative_url }}"></script>
 <script src="{{ '/assets/swipe.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/badges.js' | relative_url }}"></script>

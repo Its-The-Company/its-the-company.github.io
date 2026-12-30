@@ -106,6 +106,9 @@ from 14 choices to 5. What moved costs one tap more; Search in Add takes the sam
 **A button's choices (T-14720).** `BuilderPalette.swift` (`actionSheet`), `BuilderRulesActions.swift`, and a third file
 the board line doesn't name, `BuilderMatchActions.swift`.
 
+**Changed 12-30 (#688, 2:11 AM ET; #726):** the first page is Refresh, the project's own functions and Ask Edit with AI.
+Add 1, On and Off, Next and Set to are not offered, and there is no step for naming a saved value.
+
 - First page: Refresh, Add 1, On and Off, Set to; then the project's own functions, if any; then the place for Ask Edit
   with AI; then More. The dashed box in the pictures is only that place and is never built as drawn. T-14721 replaces the
   `def name(state, args)` line there; until then the line stays.

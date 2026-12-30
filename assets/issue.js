@@ -109,14 +109,15 @@ mv.querySelectorAll('button')[[['N']].concat(G).findIndex((y) => y[0] === g[0])]
 });
 }
 function go(qs, v, name) {
-var keep = JSON.stringify(qs), u;
+var back = Q().hold(qs, N, ox(I)), u;
 Q().act(qs, N, ox(I), 'delay', v, Date.now()); Q().save(qs); paint(qs);
 st.textContent = '#' + N + ' moved to ' + name + ', ' + C.day(new Date(v).toISOString()) + '. '; u = mk(st, 'button', 'cv-tool', 'Undo'); u.type = 'button';
-u.onclick = () => { Object.assign(qs, JSON.parse(keep)); Q().save(qs); paint(qs); st.textContent = 'Undone.'; };
+u.onclick = () => { back(); Q().save(qs); paint(qs); st.textContent = 'Undone.'; };
 }
 function shut() { mv.hidden = x.hidden = I.state === 'closed'; pk.hidden = pk.hidden || mv.hidden; }
+if (I.state !== 'closed') Q().mark(N, ox(I));
 Q().load(repo).then((qs) => {
-if (I.state !== 'closed' && Q().badged(N, ox(I), qs, Date.now())) { Q().act(qs, N, ox(I), 'read', 0, Date.now()); Q().save(qs); if (window.IssueCount && window.IssueCount.read) window.IssueCount.read(1); }
+if (I.state !== 'closed') Q().seen(qs, N, ox(I));
 paint(qs);
 sv.onclick = () => { var v = Q().et(di.value, ti.value || '23:59'); if (!di.value || !v) { di.focus(); return; } pk.hidden = true; go(qs, v, Q().queue(N, ox(I), { d: { [N]: v } }, Date.now()) === 'N' ? 'Now' : C.grp(v, C.groups(Date.now()))[1]); };
 });

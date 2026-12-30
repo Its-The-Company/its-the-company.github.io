@@ -128,7 +128,7 @@ function mainN() { return issues.concat(flat(extra)).reduce((m, x) => x.state ==
 function byAt(a, b) { return a.created_at < b.created_at ? -1 : a.created_at > b.created_at ? 1 : 0; }
 function msgsOf(n) { return threads[n] || comments.filter((c) => numOf(c) === n).sort(byAt); }
 function allComments() { var by = {}; comments.concat(flat(threads)).forEach((c) => { by[c.id] = c; }); return Object.keys(by).map((k) => by[k]); }
-function markSeen(n) { var l = msgsOf(n); if (typeof n === 'number' && l.length) LS.setItem('company.seen.' + n, l[l.length - 1].created_at); }
+function markSeen(n) { var l = msgsOf(n); if (typeof n === 'number' && l.length) { LS.setItem('company.seen.' + n, l[l.length - 1].created_at); if (W.ReadMarks) W.ReadMarks.soon(); } }
 function parse() { var m = /^#t=(\w+)/.exec((W.location && W.location.hash) || ''); return m ? m[1] : 'main'; }
 function go(k) { if (k === 'main') k = mainN() || k; var h = '#t=' + k; if (W.location && W.location.hash !== h) W.location.hash = h; if (String(k) !== String(cur)) select(k); }
 function select(k) {

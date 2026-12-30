@@ -437,6 +437,9 @@ Owed: one real chat with the Investors' own key.
 "However the User wants" (an Investor, #643). Every layer takes any colour, see-through or not, or a fade with as many
 colours as the person adds; shadows, blending, mirror and stretch become rows in the Builder. No ready looks.
 
+**Changed 12-30:** T-11480, T-12929, T-12935 and T-12936 wait until tests show people miss them, and T-12927 is cut to its
+fault (a given color drawn in a design with no theme).
+
 Lines: **T-12926, T-12928, T-11480, T-12930, T-12935, T-12929, T-12931, T-12927**; T-12934, T-12936 and T-12944 only if
 there is room (T-12936 also needs part 16's T-12354). Designs: [`pywidget/docs/design/free-look.md`](../amper/free-look.html),
 `free-look/reach.md` and `free-look/palette-plan-checked.md` (steps E1, E2, E3, P and Q).
@@ -496,6 +499,10 @@ the address, and where it then shows; a table of one row more than fits; a grid 
 Owed: none on an iPhone. Services that need a key wait for part 20.
 
 ### Part 17. Buttons that run several steps (T-9934 leads)
+
+**Changed 12-30 (#688, 2:11 AM ET; #721):** of this part only T-9934's repair is left (a tap acts on the row it was in).
+T-12061 and T-12062 are archived, T-12060 closes after T-14723, and T-12819 waits until tests show people miss it. What
+follows is the earlier plan.
 
 A button can add one, check a limit, set back to 0, go to the next page and refresh, without a line of Python.
 
@@ -636,6 +643,8 @@ part 1's third group. What the study found is in pywidget/docs/design/free-look.
 lands. One session takes these together now, in this order: T-12944 (hold a layer to another), T-12947 (guides), T-11482
 (styled runs of text). A second takes T-13198 (the typefaces iOS already has: sixteen looks need one) with T-13199 (more
 points for paths) and T-13201 (growing dots). All thirty mockups are in pywidget/docs/design/look-premades.md once they land.
+
+**12-30:** of these, T-11482 now waits until tests show people miss it; its finished work stays parked.
 
 ## The hand-back
 

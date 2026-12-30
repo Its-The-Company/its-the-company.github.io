@@ -88,7 +88,7 @@ None of the newer tasks ends. Each of these was read again on the board against 
 
 None of the newer tasks waits.
 
-- **Saved keys, from step 7:** T-12890, T-12891, T-12897, T-12900, T-12901 and T-12953. They record which project may use a key. After the split that is an item, and doing it before would mean doing it twice. Only T-12890 needs the link; the others already wait for it. The parts of T-12888 that don't, such as T-12889, go on.
+- **Saved keys, from step 7:** T-14999, T-12891, T-12897, T-12900, T-12901 and T-12953. They record which project may use a key. After the split that is an item, and doing it before would mean doing it twice. Only T-14999 needs the link; the others already wait for it. Storing a key (T-12890) records no permission and no longer waits (12-30). The parts of T-12888 that don't, such as T-12889, go on.
 - **Pages,** unchanged: T-7804, T-4478, T-5664, T-6715, T-12421, T-12423, T-7335. Evan's answer 4: widgets first.
 
 ## Tasks that change

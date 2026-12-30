@@ -159,7 +159,8 @@ pick, then Setup's value, then the default. Words over such a color are checked 
 in code; and the colors inside a chart's series, until T-11480.
 
 **A linked copy** (T-12796's second half): a steer gives that copy values of its own, so those rows no longer follow the
-original. The sheet says so and offers to steer the original instead.
+original. The sheet says so and offers to steer the original instead. (12-30: linked copies became one name, one
+Component, with no rows of their own, so this paragraph no longer applies.)
 
 **What the app's engine does and the model doesn't:** a design with several displays, all of them; parts set for one size
 only; amounts held to the lowest and highest the row may have, with an amount that isn't a number refused; the
@@ -263,12 +264,12 @@ Each is one board line. Every file not marked new is on main. **Held** means a s
 6:03 AM ET on 12-25; bold marks the five files the Builder work is known to hold. Paths are under `pywidget/` except `documents/`.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Build steps, scrolls sideways" data-n="1 3" style="--tw:1251px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Build steps, scrolls sideways" data-n="1 3" style="--tw:1209px" markdown="1">
 
 | # | Line | Size | Files | Needs | Held |
 |---|---|---|---|---|---|
 | 1 | **The engine:** five moves, parts, undo one, leave alone, "stays", hard to read | M | `ios/App/Builder/SteerColor.swift`, `Steer.swift` (both new, with links in `ios/Core/Sources/PyWidgetCore/`, as its neighbors have); `ios/Tests/Core/SteerTests.swift` (new); `tests/builder/steer_cases.json` (new, written from `steer.py`) | – | none |
-| 2 | **A color that keeps its role** | M | `python/pywidget_builder/design.py`, `compiler.py`, `catalog.py`; `ios/Core/Sources/PyWidgetCore/BuilderDesignReader.swift`; `ios/Shared/TreePaint.swift`; `tests/builder/test_paint_keeps_role.py` (new); `documents/app/builder-blocks.md` | T-12926, T-11480, T-12796 | **compiler.py, catalog.py**, design.py, BuilderDesignReader |
+| 2 | **A color that keeps its role** | M | `python/pywidget_builder/design.py`, `compiler.py`, `catalog.py`; `ios/Core/Sources/PyWidgetCore/BuilderDesignReader.swift`; `ios/Shared/TreePaint.swift`; `tests/builder/test_paint_keeps_role.py` (new); `documents/app/builder-blocks.md` | T-12926 | **compiler.py, catalog.py**, design.py, BuilderDesignReader |
 | 3 | **Show it while dragging:** begin, preview, end; compile and draw without saving; one save, one Undo | M | `ios/App/Builder/BuilderSteerPreview.swift` (new); `ios/App/Builder/BuilderCanvasModel.swift`; `ios/Tests/BuilderSteerPreviewTests.swift` (new) | 1 | **BuilderCanvasModel** |
 | 4 | **"Whole widget" by hand** | L | `ios/App/Builder/BuilderSteerPanel.swift`, `BuilderSteerWheel.swift` (both new); `ios/App/Builder/BuilderCanvasView.swift`; `ios/UITests/BuilderSteerUITests.swift` (new); `documents/app/builder-canvas.md` | 2, 3, 9, T-12928 | **BuilderCanvasView** |
 | 5 | **"What it did", Leave Alone, and the record,** with changes made elsewhere and linked copies | L | `ios/App/Builder/BuilderSteerList.swift`, `BuilderSteerStore.swift` (both new); `ios/App/Builder/BuilderLayerRow.swift`; `ios/Tests/BuilderSteerStoreTests.swift` (new) | 4 | BuilderLayerRow |
@@ -284,8 +285,8 @@ Each is one board line. Every file not marked new is on main. **Held** means a s
 any of them, once what it needs is in. 4 then 5. After that 6, 7 and 8 share no file with each other.
 
 **Held files get small hooks only:** three calls in BuilderCanvasModel (3), one case in BuilderCanvasView (4), one paragraph
-in AIEditBuilder (8). Step 2 is the exception: it changes both readers and compiler.py for real, so it waits for T-11480 and for
-the Follows rule (T-12796), which is changing the same files.
+in AIEditBuilder (8). Step 2 is the exception: it changes both readers and compiler.py for real, but waits for nothing else since 12-30:
+T-11480 is not being built for now and T-12796 is stopped.
 
 **"Hard to read"** shares its check with T-12810. Whichever is built second uses the first one's.
 

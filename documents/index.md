@@ -16,7 +16,7 @@ description: "Every document the company can show in public, in folders: Amper (
 .rv-new .rv-r{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
 .rv-new .rv-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 var(--s3)}
 .rv-new .rv-row label{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:18px;
-  background:var(--bg);color:var(--ink);font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+  background:var(--bg);color:var(--ink);font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
 .rv-new .rv-row label small{font-weight:500;color:var(--muted)}
 .rv-new .rv-subs{display:none}
 .rv-new .kind{max-width:100%;white-space:normal;text-transform:none;letter-spacing:0;font-size:13px;line-height:1.3;border-radius:12px}

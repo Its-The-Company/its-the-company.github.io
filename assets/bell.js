@@ -37,7 +37,10 @@ function href(u) { return basePath + String(u || '').replace(/^\//, ''); }
 function here() { var p = location.pathname || '/'; return p.indexOf(basePath) === 0 ? '/' + p.slice(basePath.length) : p; }
 var hd = D.querySelector('header.site'), DE = D.documentElement;
 if (hd && window.ResizeObserver) new ResizeObserver(function () { DE.style.setProperty('--hdr-h', hd.getBoundingClientRect().height + 'px'); }).observe(hd);
-var NL = 'company.notify', NC = 'company.notify.count', CK = 'company.bell.chat', SK = 'company.bell.seen', RK = 'company.bell.read', GAP = 12e4, WEEK = 6048e5;
+var NL = 'company.notify', NC = 'company.notify.count', CK = 'company.bell.chat', RK = 'company.bell.read', GAP = 12e4, WEEK = 6048e5;
+var R = window.ReadMarks, signed = !!(S.getToken && S.getToken());
+function when(d) { return Date.parse(d.t) || 0; }
+function ready() { return !R || R.settled(); }
 var ctl = D.querySelector('header.site [data-notify-ctl]'), known = null, lastNote = 0, held = [], heldT = 0, title0 = D.title;
 var docs = [], rep = null, repo = '';
 function json(k, d, st) { try { return JSON.parse((st || LS).getItem(k)) || d; } catch (e) { return d; } }
@@ -55,14 +58,6 @@ return c.n;
 function plain(b) {
 b = String(b || '').replace(/<!--[\s\S]*?-->|<[^>]*>/g, '').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
 .replace(/^\s*(#+|>|[-*+]|\d+\.)\s+/gm, '').replace(/[*_\x60~]+/g, '').replace(/\s+/g, ' ').trim(); return b.length > 140 ? b.slice(0, 137) + '...' : b; }
-function opened() {
-var s = {};
-for (var k = 0; k < LS.length; k++) {
-var key = LS.key(k) || '';
-if (key === SK || key.indexOf('company.docs.seen.') === 0) json(key, []).forEach(function (i) { s[i] = 1; });
-}
-return s;
-}
 if (!LS.getItem('company.seen0')) try { LS.setItem('company.seen0', new Date().toISOString()); } catch (e) { /* blocked */ }
 function seenAt(n) { var s0 = LS.getItem('company.seen0') || '', x = LS.getItem('company.seen.' + n); return x && x > s0 ? x : s0; }
 function chatRows() { return (rep || json(CK, [])).filter(function (x) { return x.t > seenAt(x.n); }); }
@@ -117,10 +112,14 @@ weekCount(1);
 n.onclick = function () { if (window.focus) window.focus(); if (m.n) location.href = href('/chat/#t=' + m.n); else location.href = href('/chat/'); if (n.close) n.close(); };
 draw();
 }
-function issuesN() { var b = D.querySelector('nav a[data-issues] .nb'); return b && !b.hidden ? +b.textContent || 0 : 0; }
+function issuesN() {
+var a = D.querySelector('nav a[data-issues]');
+return a ? [].reduce.call(a.querySelectorAll('.nb'), function (n, b) { return b.hidden ? n : n + (+b.textContent || 0); }, 0) : 0;
+}
 function groups() {
-var o = opened(), cut = new Date(Date.now() - WEEK).toISOString(), fresh = docs.filter(function (d) { return !o[d.i] && d.t > cut; }), k = issuesN();
-return [['Chat', chatRows().map(function (x) { return { n: x.n, b: x.b, u: '/chat/#t=' + x.n }; })],
+var cut = new Date(Date.now() - WEEK).toISOString(), two = new Date(Date.now() - 1728e5).toISOString(), k = issuesN();
+var fresh = !ready() ? [] : docs.filter(function (d) { return !(R && R.at('page', d.i, when(d))) && (d.f !== 'reports' ? d.t > cut : signed || d.t > two); });
+return [['Chat', !ready() ? [] : chatRows().map(function (x) { return { n: x.n, b: x.b, u: '/chat/#t=' + x.n }; })],
 ['Issues', k ? [{ b: k + (k > 1 ? ' issues wait' : ' issue waits') + ' on you', u: '/issues/', c: k }] : []],
 ['Reports', fresh.filter(function (d) { return d.f === 'reports'; }).map(row)], ['Documents', fresh.filter(function (d) { return d.f !== 'reports'; }).map(row)]];
 }
@@ -170,10 +169,12 @@ if (!j) return;
 repo = String(j.repo || '');
 docs = (Array.isArray(j.docs) ? j.docs : []).filter(function (d) { return d.f !== 'reports'; })
 .concat((Array.isArray(j.reports) ? j.reports : []).map(function (d) { return { i: d.i, u: d.u, n: d.n, t: d.t, f: 'reports' }; }));
-var p = here(), mine = docs.filter(function (d) { return d.u === p || d.u === p.replace(/index\.html$/, ''); });
-if (mine.length) { var s = json(SK, []); mine.forEach(function (d) { if (s.indexOf(d.i) < 0) s.push(d.i); }); try { LS.setItem(SK, JSON.stringify(s.slice(-500))); } catch (e) { /* full */ } }
+var p = here(), mine = {};
+docs.forEach(function (d) { if (d.u === p || d.u === p.replace(/index\.html$/, '')) mine[d.i] = when(d); });
+if (R) R.mark('page', mine);
 draw(); read();
 }).catch(function () { /* the counts keep what they have */ });
+if (R) R.watch(draw);
 S.feed = feed;
 S.onReject.push(function () { rep = []; LS.removeItem(CK); D.title = title0; draw(); });
 on(window, 'storage', function () { draw(); });

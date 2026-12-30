@@ -19,7 +19,12 @@ return !m || h > 23 ? 0 : etMs(m[1], m[2] && ('0' + h).slice(-2) + ':' + m[3]) |
 }
 function due(n, o, st) { var v = st.d[n]; return v === undefined ? (o.dl || 0) : v; }
 function queue(n, o, st, now) { var v = due(n, o, st); return !v || v - now <= DAY || o.l.indexOf('emergency') >= 0 ? 'N' : 'L'; }
-function badged(n, o, st, now) { return st.r.indexOf(n) < 0; }
+function badged(n, o, st, now) {
+var R = window.ReadMarks;
+if (!R) return st.r.indexOf(n) < 0;
+var at = R.at('issue', n), v = due(n, o, st);
+return !at || (v > 0 && v - now <= DAY && at < v - DAY && o.l.indexOf('emergency') < 0);
+}
 function tier(n, o, st, now) { var v = st ? due(n, o, st) : (o.dl || 0); return !v || v <= now ? 'r' : 'b'; }
 function ints(a) { return Array.isArray(a) ? a.filter((v) => v > 0 && v % 1 === 0).slice(-300) : []; }
 function norm(x) {
@@ -31,6 +36,8 @@ return b;
 }
 function drop(a, n) { var k = a.indexOf(n); if (k >= 0) a.splice(k, 1); }
 function act(st, n, o, kind, v, now) {
+var R = window.ReadMarks;
+if (R) R[kind === 'unread' ? 'unmark' : 'mark']('issue', n);
 if (kind === 'delay') {
 st.d[n] = v; drop(st.r, n); st.q[n] = queue(n, o, st, now); st.r.push(n);
 } else if (kind === 'read') { if (st.r.indexOf(n) < 0) st.r.push(n); } else drop(st.r, n);
@@ -77,8 +84,7 @@ a.querySelectorAll('.nb').forEach((e) => e.remove());
 if (!w) { a.appendChild(D.createTextNode(' ')); w = a.appendChild(S.el('span', 'nbs')); }
 (c.red == null ? [['', c.n]] : [['nb-r', c.red], ['nb-b', c.n - c.red]]).forEach((p) => { if (p[1] > 0) { var e = w.appendChild(S.el('span', 'nb' + (p[0] ? ' ' + p[0] : ''))); e.textContent = String(p[1]); e.title = t; e.setAttribute('aria-label', t); } });
 }
-function put(n, ans, later, red) { var c = { n: n, ans: ans, later: later || 0, red: red == null ? null : red, t: Date.now(), live: 1 }, j = JSON.stringify(c); try { sessionStorage.setItem(K, j); localStorage.setItem(K, j); } catch (e) {} draw(c); }
-function last() { try { return JSON.parse(localStorage.getItem(K)); } catch (e) {} }
+function put(n, ans, later, red) { draw({ n: n, ans: ans, later: later || 0, red: red == null ? null : red, t: Date.now(), live: 1 }); }
 function build() { var o = D.querySelector('nav a[data-issues]>.nb[hidden]'), x; if (o) { x = o.cloneNode(1); x.hidden = !1; o.replaceWith(x); } }
 window.IssueCount = { answered: answered, count: count, put: put };
 window.IssueQ = { dl: dl, queue: queue, tier: tier, badged: badged, act: act, settle: settle, norm: norm, due: due, DAY: DAY, et: etMs };
@@ -100,29 +106,30 @@ return S.gh('/repos/' + repo + '/issues?labels=site-state&state=all&per_page=1')
 function mine(list, l) { return list.filter((c) => c.user && login(c.user) === l && String(c.body || '').indexOf(SM) === 0).sort((a, b) => (a.created_at < b.created_at ? -1 : 1))[0] || null; }
 function lget() { try { return norm(JSON.parse(LS.getItem(SL))); } catch (e) { return norm(); } }
 function load(repo) {
-var st = lget();
+var st = lget(), R = window.ReadMarks;
 rp = repo;
 return who().then((l) => home(repo).then((no) => {
-hno = no; if (!no) return st;
-return S.gh('/repos/' + repo + '/issues/' + no + '/comments?per_page=100').then(json).then((list) => {
-rem = mine(list, l);
+if (!no || !R) return st;
+return R.sync().then((list) => {
+if (!list) return st;
+hno = no; rem = mine(list, l);
 var r = norm(rem && (() => { try { return JSON.parse(rem.body.slice(SM.length)); } catch (e) { return null; } })());
 if (r.t > st.t) { st = r; try { LS.setItem(SL, JSON.stringify(st)); } catch (e) {} }
 return st;
 });
 })).catch(() => st);
 }
-function save(st) {
-st.t = Date.now();
-try { LS.setItem(SL, JSON.stringify(st)); sessionStorage.removeItem(K); } catch (e) {}
+function save(st, quiet) {
+if (!quiet) st.t = Date.now();
+try { LS.setItem(SL, JSON.stringify(st)); } catch (e) {}
 if (!hno) return;
 if (busy) { dirty = st; return; }
 busy = 1;
 var h = S.hdrs(); h['Content-Type'] = 'application/json';
 var body = JSON.stringify({ body: SM + '\n' + JSON.stringify(st) });
-fetch(S.API + '/repos/' + rp + (rem ? '/issues/comments/' + rem.id : '/issues/' + hno + '/comments'), { method: rem ? 'PATCH' : 'POST', headers: h, body: body }).then(S.checkAuth).then(json)
+fetch(S.API + '/repos/' + rp + (rem ? '/issues/comments/' + rem.id : '/issues/' + hno + '/comments'), { method: rem ? 'PATCH' : 'POST', headers: h, body: body, keepalive: true }).then(S.checkAuth).then(json)
 .then((c) => { rem = c; }, () => {})
-.then(() => { busy = 0; if (dirty) { var d = dirty; dirty = null; save(d); } });
+.then(() => { busy = 0; if (dirty) { var d = dirty; dirty = null; save(d, true); } });
 }
 function note(n, due, title) {
 if (typeof Notification === 'undefined' || Notification.permission !== 'granted' || LS.getItem('company.notify') !== 'on') return;
@@ -131,15 +138,32 @@ try { new Notification(due ? 'Issue #' + n + ' is due within 24 hours' : 'New is
 function sync(st, open, now, all) {
 var before = JSON.stringify(st), z = settle(st, open, now, all);
 z.fresh.forEach((n) => note(n, 0, open[n] && open[n].t)); z.moved.forEach((n) => note(n, 1, open[n] && open[n].t));
-if (JSON.stringify(st) !== before) save(st);
+if (JSON.stringify(st) !== before) save(st, true);
 }
-window.IssueQ.load = load; window.IssueQ.save = save; window.IssueQ.sync = sync;
-var gen = 0;
+function hold(st, n, o) {
+var keep = JSON.stringify(st), was = badged(n, o, st, Date.now());
+return () => { Object.assign(st, JSON.parse(keep)); if (was && window.ReadMarks) window.ReadMarks.unmark('issue', n); };
+}
+function mark(n, o) { var R = window.ReadMarks; if (R && badged(n, o, lget(), Date.now())) R.mark('issue', n); }
+function seen(st, n, o) {
+if (st.r.indexOf(n) >= 0 && !badged(n, o, st, Date.now())) return;
+act(st, n, o, 'read', 0, Date.now()); save(st, true);
+window.IssueCount.read(1);
+}
+Object.assign(window.IssueQ, { load: load, save: save, sync: sync, local: lget, hold: hold, mark: mark, seen: seen });
+var gen = 0, cur = null;
+function listing() { var root = D.getElementById('needs-root'); return root && !root.getAttribute('data-mode'); }
+function show() {
+var R = window.ReadMarks;
+if (!cur || listing() || (R && !R.known())) return;
+var x = count(cur.b, cur.open, cur.all, lget(), Date.now());
+draw({ n: x.n, ans: x.ans, later: x.later, red: x.red, t: cur.t, live: 1 });
+}
 function read(force) {
-var c = null, my; try { c = JSON.parse(sessionStorage.getItem(K) || 'null'); } catch (e) {}
-if (!force && c && Date.now() - c.t < AGE) return draw(c);
-if ((c = last())) draw(c);
-var root = D.getElementById('needs-root'); if (root && !root.getAttribute('data-mode')) return;
+var c = null, my;
+try { c = JSON.parse(sessionStorage.getItem(K)); } catch (e) {}
+if (c && c.b && Date.now() - c.t < AGE) { cur = c; show(); if (!force) return; }
+if (listing()) return;
 my = ++gen;
 fetch(me.getAttribute('data-count'), { cache: 'no-store' }).then(json).then((b) => {
 var rp = String(b.repo || '').split('/'), h = S.hdrs(); h['Content-Type'] = 'application/json';
@@ -152,11 +176,19 @@ open[i.number] = { l: i.labels.nodes.map((x) => String(x.name).toLowerCase()), a
 });
 var all = !r.i.pageInfo.hasNextPage, now = Date.now(), qs = {};
 Object.keys(open).forEach((k) => { var o = open[k]; if (b.skip.indexOf(+k) < 0 && !o.l.some((x) => NEVER.indexOf(x) >= 0) && o.l.indexOf('main') < 0 && o.l.indexOf('site-state') < 0) qs[k] = o; });
-return load(b.repo).then((st) => { if (my !== gen) return; sync(st, qs, now, all); var x = count(b, open, all, st, now); put(x.n, x.ans, x.later, x.red); });
-}, () => draw(last() || { n: b.n, t: Date.parse(b.at) }));
-}).catch(() => last() || build());
+return load(b.repo).then((st) => {
+if (my !== gen) return;
+sync(st, qs, now, all);
+Object.keys(open).forEach((k) => { delete open[k].t; });
+cur = { b: { rest: b.rest, rows: b.rows, named: b.named, skip: b.skip }, open: open, all: all, t: now };
+try { sessionStorage.setItem(K, JSON.stringify(cur)); } catch (e) {}
+show();
+});
+});
+}).catch(() => {});
 }
 window.IssueCount.read = read;
+if (window.ReadMarks) window.ReadMarks.watch(show);
 read();
 D.addEventListener('visibilitychange', () => { if (!D.hidden) read(); });
 })();

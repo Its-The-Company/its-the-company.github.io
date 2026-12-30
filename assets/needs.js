@@ -120,9 +120,9 @@ if (undo) { var u = mk(BAR, 'button', 'cv-tool', 'Undo'); u.type = 'button'; u.o
 }
 function where(v, now) { var G = C.groups(now); return v - now <= DAY ? 'Now, due ' + (v > now + 6e4 ? lab(v, now)[0].replace('Due ', '') : 'now') : C.grp(v, G)[1] + ', ' + lab(v, now)[0]; }
 function set(x, v) {
-var Q = window.IssueQ, keep = JSON.stringify(QST), now = Date.now();
+var Q = window.IssueQ, back = Q.hold(QST, x[1], ox(x)), now = Date.now();
 Q.act(QST, x[1], ox(x), 'delay', v, now); Q.save(QST); paint(); tally();
-line('#' + x[1] + ' moved to ' + where(v, now) + '. ', () => { Object.assign(QST, JSON.parse(keep)); Q.save(QST); paint(); tally(); });
+line('#' + x[1] + ' moved to ' + where(v, now) + '. ', () => { back(); Q.save(QST); paint(); tally(); });
 }
 function grab(x) {
 var li = x[0];
@@ -237,13 +237,22 @@ var qs = {}; ROWS.forEach((x) => { if (!x[0].hidden && OPEN[x[1]]) qs[x[1]] = ox
 window.IssueQ.sync(QST, qs, Date.now(), false); paint(); tally(); drawn();
 }
 round(); setInterval(round, 6e4);
+if (window.ReadMarks) window.ReadMarks.watch(() => { paint(); tally(); });
 }, drawn);
 }
 function tally() {
-var n = rest, a = 0, lt = 0, red = 0, now = Date.now(), Q = window.IssueQ;
-ROWS.forEach((x) => { if (!x[0].hidden) { if (x.ans) a++; else if (!QST || Q.badged(x[1], ox(x), QST, now)) { n++; if (QST && Q.queue(x[1], ox(x), QST, now) === 'L') lt++; if (QST && Q.tier(x[1], ox(x), QST, now) === 'r') red++; } } });
+var n = rest, a = 0, lt = 0, red = 0, now = Date.now(), Q = window.IssueQ, R = window.ReadMarks, un = [];
+ROWS.forEach((x) => { if (!x[0].hidden) { if (x.ans) a++; else if (QST && Q.badged(x[1], ox(x), QST, now)) { un.push(x); n++; if (Q.queue(x[1], ox(x), QST, now) === 'L') lt++; if (Q.tier(x[1], ox(x), QST, now) === 'r') red++; } } });
 if (ansN) ansN.textContent = String(a);
+if (!QST || (R && !R.known())) return;
 if (window.IssueCount) window.IssueCount.put(n, a, lt, red);
+button(un);
+}
+var every = null;
+function button(un) {
+if (!every) { every = el('button', 'cv-tool mark-all', 'Mark all as read'); every.type = 'button'; root.insertBefore(every, root.firstChild); }
+every.hidden = !un.length;
+every.onclick = () => { var Q = window.IssueQ, now = Date.now(); un.forEach((x) => { Q.act(QST, x[1], ox(x), 'read', 0, now); }); Q.save(QST); paint(); tally(); };
 }
 function fold() {
 Array.prototype.forEach.call(document.querySelectorAll('ul[data-group]'), (ul) => {
@@ -269,8 +278,8 @@ if (hidden) mk(root, 'p', 'iq-note', hidden + ' request' + (hidden === 1 ? '' : 
 fold();
 ROWS = rows; OPEN = open;
 rows.forEach((x) => { meta(x[0], open[x[1]]); });
-var wait = rows.length, done = () => { if (!--wait) { tally(); ready(); } };
-if (!wait) { tally(); ready(); }
+var wait = rows.length, done = () => { if (!--wait) ready(); };
+if (!wait) ready();
 rows.forEach((x) => {
 var i = open[x[1]];
 thread(i).then((cs) => { if (answered(i, cs[cs.length - 1] || null, inv)) { x.ans = true; place(x); } done(); }, done);

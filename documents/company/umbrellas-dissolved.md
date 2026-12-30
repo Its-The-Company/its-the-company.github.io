@@ -73,13 +73,13 @@ It is an ordinary task, not a group, and it stays open until any conceivable wid
 with AI, and its Layers are easy to use. Eight tasks waited for all of it. This is what each of them really waits for:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The Builder (T-13894), scrolls sideways" style="--tw:594px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The Builder (T-13894), scrolls sideways" style="--tw:638px" markdown="1">
 
 | Task | It waits for |
 |---|---|
 | T-9934, T-11805, T-11480, T-11482, T-12927 | nothing |
-| T-12796 | T-12794 |
-| T-12819 | T-9934, T-12794 |
+| T-12796 | stopped 12-30 (#688), not built |
+| T-12819 | waits until tests show people miss it (12-30) |
 | T-12060 | T-14723, and it stays on hold (#721) |
 
 </div>

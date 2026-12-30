@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T07:18:55.906173+00:00",
+ "at": "2026-12-30T07:22:03.652493+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 16132,
+   "seconds": 16320,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-13369 Home, all at once",
    "model": "opus",
    "started": "2026-12-30T03:34:21.128Z",
-   "seconds": 13474,
+   "seconds": 13662,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14395 step 2, designs in launchers",
    "model": "opus",
    "started": "2026-12-30T04:35:01.430Z",
-   "seconds": 9834,
+   "seconds": 10022,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] finish four half-started tasks from Christmas week",
    "model": "opus",
    "started": "2026-12-30T05:17:08.957Z",
-   "seconds": 7306,
+   "seconds": 7494,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 14511,
+   "seconds": 14699,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14813 Evan's Crayon into the Gallery",
    "model": "opus",
    "started": "2026-12-30T06:30:36.904Z",
-   "seconds": 2899,
+   "seconds": 3086,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[test] T-14821 newcomers try the app overnight",
    "model": "opus",
    "started": "2026-12-30T06:30:55.316Z",
-   "seconds": 2880,
+   "seconds": 3068,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[build] T-14775 T-14776 speed: Builder opening, leaving, Crayon",
    "model": "opus",
    "started": "2026-12-30T06:31:01.782Z",
-   "seconds": 2874,
+   "seconds": 3061,
    "finished": null,
    "effort": "high"
   },
@@ -94,7 +94,7 @@
    "task": "[tools] T-14708 two mends before the cleanup",
    "model": "opus",
    "started": "2026-12-30T06:43:08.529Z",
-   "seconds": 2147,
+   "seconds": 2335,
    "finished": null,
    "effort": "high"
   }
@@ -137,7 +137,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 747,
+  "runnable_count": 746,
   "blocked_count": 28
  },
  "meter": {
@@ -183,7 +183,7 @@
    "of": 3,
    "read_at": "2026-12-30T00:52:11.572905-05:00"
   },
-  "read_at": "2026-12-30T07:19:00+00:00",
+  "read_at": "2026-12-30T07:22:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -314,7 +314,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T02:19:00-05:00",
+  "at": "2026-12-30T02:22:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -531,6 +531,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "A widget that uses Python's pathlib, or one of fifteen other common modules, keeps updating on...",
+    "at": "2026-12-30T02:20:00-05:00"
+   },
+   {
     "w": "Idris+pernille+wrenna",
     "t": "Two copies of one Python layer can each have their own color and numbers, kept when the code...",
     "at": "2026-12-30T01:47:00-05:00"
@@ -539,22 +544,21 @@
     "w": "Pernille",
     "t": "When a maker sends a new version of a shared widget, Amper no longer misses a rule changed from...",
     "at": "2026-12-30T01:43:00-05:00"
-   },
-   {
-    "w": "Odalys+idris",
-    "t": "A test on the MacBook can now choose its iPhone model, a small iPhone 17e included, and a...",
-    "at": "2026-12-30T01:31:00-05:00"
    }
   ],
   "count": {
-   "next": 747,
+   "next": 746,
    "wait": 0,
    "blocked": 28,
    "you": 20
   },
   "fin": {
-   "n": 25,
+   "n": 26,
    "rows": [
+    [
+     "T-14790",
+     "Let a widget import pathlib..."
+    ],
     [
      "T-14649",
      "Keep a Python layer's..."
@@ -574,10 +578,6 @@
     [
      "T-14728",
      "Give every AI chat one..."
-    ],
-    [
-     "T-13747",
-     "Alert only when the runs get..."
     ]
    ]
   }
@@ -621,32 +621,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T07:18:55Z",
+  "at": "2026-12-30T07:22:03Z",
   "s": {
+   "T-14446": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-14776": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-14790": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-13211": [
     "testq",
     "1st for a Simulator",
-    1798613815906
+    1798613763652
    ],
    "T-7005": [
     "testq",
     "1st for a Simulator",
-    1798613815906
+    1798613763652
    ],
    "T-14821": [
     "testq",
     "2nd for a Simulator",
-    1798614595906
+    1798614603652
    ],
    "T-14395": [
     "merged",
@@ -656,20 +656,21 @@
    ]
   },
   "nm": {
+   "T-14446": "See Widget Colors on an iPhone 17e",
    "T-14776": "Draw Crayon in the Builder again",
-   "T-14790": "Let a widget import pathlib by itself",
    "T-13211": "Build the chalk, fog, neon and stitch looks",
    "T-7005": "Animate chess piece moves as a proof of concept",
    "T-14821": "Let newcomers try the app every night",
    "T-14395": "Open apps straight from a widget's buttons"
   },
   "wk": {
+   "T-14446": "Idris",
    "T-14776": "Pernille",
-   "T-14790": "Pernille",
    "T-13211": "Pernille",
    "T-7005": "Idris",
    "T-14821": "Odalys",
    "T-14395": "Idris",
+   "T-14790": "Pernille",
    "T-14649": "Idris",
    "T-14766": "Pernille",
    "T-14665": "Odalys",
@@ -680,12 +681,11 @@
    "T-14264": "Idris",
    "T-14777": "Operator",
    "T-14695": "Odalys",
-   "T-14492": "Idris",
-   "T-14744": "Pernille"
+   "T-14492": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-30T07:18:55Z",
+  "at": "2026-12-30T07:22:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -703,7 +703,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 737
+    "parked": 740
    },
    "cur": [],
    "ld": [
@@ -713,12 +713,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T07:18:29Z",
-    "ld": 4.45,
+    "at": "2026-12-30T07:22:14Z",
+    "ld": 4.7,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.5,
+     28.2,
      228.3
     ],
     "ss": [
@@ -730,15 +730,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-30T07:06:10Z",
-    "ld": 3.17,
+    "at": "2026-12-30T07:21:25Z",
+    "ld": 19.07,
     "c": 12,
-    "sb": 0,
+    "sb": 2,
     "dk": [
-     260.3,
+     256.9,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner-5",
+     "itsthecompany-runner-asked"
+    ]
    }
   }
  },
@@ -768,15 +771,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T07:18:55+00:00"
+   "at": "2026-12-30T07:22:03+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2026-12-30T07:18:55+00:00"
+   "at": "2026-12-30T07:22:03+00:00"
   }
  },
  "fw": {
-  "at": 1798615079,
+  "at": 1798615209,
   "s": [
    [
     "main",
@@ -927,7 +930,7 @@
     1798614350,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1244,17 +1247,22 @@
     "T-14329",
     1798613544,
     0
+   ],
+   [
+    "T-14790",
+    1798615205,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   1664,
+   1666,
    1
   ]
  },
  "ck": {
-  "at": 1798615135,
+  "at": 1798615323,
   "n": 5,
   "j": [
    [
@@ -1268,12 +1276,6 @@
     2,
     4,
     1798614372
-   ],
-   [
-    "T-14790",
-    2,
-    2,
-    1798614372
    ]
   ],
   "wn": 1
@@ -1285,8 +1287,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 2:17 AM Message on GitHub",
-   "at": "2026-12-30T02:17:45-05:00"
+   "t": "Work session",
+   "at": "2026-12-30T02:19:56-05:00"
   },
   {
    "w": "Operator",
@@ -1344,28 +1346,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-30T07:12:02Z",
-  "seconds": 163.0
+  "sent": "2026-12-30T07:17:08Z",
+  "seconds": 166.0
  },
- "inbox": [
-  {
-   "id": "c8213372869",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "an Investor, 1:34 AM ET The..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1377,10 +1367,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "2:19 AM",
+  "at": "2:22 AM",
   "why": "",
-  "at_iso": "2026-12-30T07:19:00+00:00",
+  "at_iso": "2026-12-30T07:22:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:19 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:22 AM ET</p></section>"
  }
 }

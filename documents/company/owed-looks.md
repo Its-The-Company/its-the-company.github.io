@@ -80,6 +80,25 @@ task. A session that finishes everything except a look adds its row here before 
 | T-11380 | The rest of the Home Screen guide's check |
 
 </div>
+
+
+## T-11974: Test widgets on the company iPhone
+
+Where: the company's iPhone SE. Pictures and films: `/Volumes/SANDISK SSD/company-scratch/T-11974-pernille/`.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: T-11974: Test widgets on the company iPhone, scrolls sideways" style="--tw:1166px" markdown="1">
+
+| Task | What it is | What is left to see | On main at | Seen |
+|---|---|---|---|---|
+| T-5829 | Animate a widget from frames as a Pro view | All ten frames in order, the loop judged on film. The Pro part is gone; T-10025 removes its marks | see its record | Partly, 12-30 1:53 to 1:54 PM: the stills show frames 0 to 7 and 9, not 8; the loop is not judged; `export/`, `stills/D-*` |
+| T-5830 | Pick animation frames or take them from a video | A loop from a person's own video | 3bd17d7b17 | |
+| T-5658 | Test: Permissions | Each state of Settings; the Ask row is T-6057 | fced0ff4db | |
+| T-5660 | Test: Python in the widget | Heavy, Slow, Not allowed, Fail; the two review points on python_run.py | 7e6baafd7a | Normal only, 12-30: good at 1:32 PM, `raw/1798655549-lNGDujolqv0I.png`; at 1:32:54 PM 4 pass, 1 fail, "Runs in: the app, expected the widget", `raw/1798655586-OlY7yuJP5ld0.png` |
+| T-5661 | Test: Libraries | Posting the rows to Jeremy | 2dd900c52d | Both columns, 12-30 1:28 PM: `stills/T-5661-libraries-widget-both-columns-12-30-128pm.png` |
+| T-5662 | Test: Animation | Failed: blank on the Large size (T-14998) | 7d2ee86f04 | 12-30 1:35 to 1:46 PM, blank: `raw/1798655887-27-Lf-GFf_Iq.png` |
+
+</div>
 {% endraw %}
 
 </div>

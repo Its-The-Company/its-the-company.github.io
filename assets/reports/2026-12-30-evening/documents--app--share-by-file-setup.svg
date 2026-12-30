@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="856" viewBox="0 0 480 856" role="img" aria-labelledby="t d">
+<!-- Drawn by hand, as code, by Idris for T-14477 (2026-12-30). No generated image. -->
+<title id="t">Filling in a widget that someone sent you</title>
+<desc id="d">A file is imported. Its pywidget.json has a setup part that says what to ask for, and the project is someone else's until it is made yours. Make It Mine writes a record for each widget that asks and saves the answers that came along. Is a setting still blank? If not, the widget runs. If so, the widget says Needs setup and nothing of it runs. A tap on it, or the button on the project's page, opens the form Set It Up. Each answer is saved as it is given, and after the last blank the widget runs.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="tip"/></marker>
+</defs>
+<style>text{font:17px -apple-system,"SF Pro Text",Helvetica,Arial,sans-serif}.b{font-weight:600}.t{font-size:22px;font-weight:600}.line{fill:none;stroke-width:1.5}.bg{fill:#f7f7f8}.box{fill:#ffffff}.wait{fill:#fff6e5}.runs{fill:#e9f6ec}.edge{stroke:#8a9099}.wedge{stroke:#b7791f}.redge{stroke:#2f855a}.ink{fill:#1d1f23}.soft{fill:#4a4f57}.tip{fill:#4a4f57}.way{stroke:#4a4f57}@media (prefers-color-scheme:dark){.bg{fill:#17181b}.box{fill:#24262c}.wait{fill:#43351a}.runs{fill:#1d3527}.edge{stroke:#7d8490}.wedge{stroke:#e0a53c}.redge{stroke:#5bbd86}.ink{fill:#f1f2f4}.soft{fill:#c0c5ce}.tip{fill:#aab0bb}.way{stroke:#aab0bb}}</style>
+<rect width="480" height="856" class="bg"/>
+<text x="24" y="38" class="ink t">A widget that waits for answers</text>
+
+<!-- 1. the file -->
+<rect x="24" y="60" width="432" height="112" rx="12" class="box"/>
+<rect x="24" y="60" width="432" height="112" rx="12" class="line edge"/>
+<text x="240" y="88" class="ink b" text-anchor="middle">A file is imported</text>
+<text x="240" y="114" class="ink" text-anchor="middle">Its setup part says what to ask for</text>
+<text x="240" y="138" class="soft" text-anchor="middle">The project is someone else’s</text>
+<text x="240" y="160" class="soft" text-anchor="middle">until it is made yours</text>
+<path d="M240,172 V204" class="line way" marker-end="url(#a)"/>
+
+<!-- 2. make it mine -->
+<rect x="24" y="206" width="432" height="92" rx="12" class="box"/>
+<rect x="24" y="206" width="432" height="92" rx="12" class="line edge"/>
+<text x="240" y="234" class="ink b" text-anchor="middle">Make It Mine</text>
+<text x="240" y="260" class="ink" text-anchor="middle">A record for each widget that asks;</text>
+<text x="240" y="284" class="ink" text-anchor="middle">answers that came along are saved</text>
+<path d="M240,298 V330" class="line way" marker-end="url(#a)"/>
+
+<!-- 3. blanks? -->
+<path d="M240,332 L352,378 L240,424 L128,378 z" class="box"/>
+<path d="M240,332 L352,378 L240,424 L128,378 z" class="line edge"/>
+<text x="240" y="384" class="ink b" text-anchor="middle">A blank left?</text>
+<path d="M240,424 V470" class="line way" marker-end="url(#a)"/>
+<text x="252" y="450" class="ink b">yes</text>
+
+<!-- 4. needs setup -->
+<rect x="24" y="472" width="340" height="96" rx="12" class="wait"/>
+<rect x="24" y="472" width="340" height="96" rx="12" class="line wedge"/>
+<text x="194" y="502" class="ink b" text-anchor="middle">“Needs setup”</text>
+<text x="194" y="528" class="ink" text-anchor="middle">Nothing of this widget runs: no</text>
+<text x="194" y="552" class="ink" text-anchor="middle">refresh, button, Page or Shortcut</text>
+<path d="M194,568 V620" class="line way" marker-end="url(#a)"/>
+<text x="206" y="599" class="soft">a tap, or the card</text>
+
+<!-- 5. the form -->
+<rect x="24" y="622" width="340" height="96" rx="12" class="box"/>
+<rect x="24" y="622" width="340" height="96" rx="12" class="line edge"/>
+<text x="194" y="652" class="ink b" text-anchor="middle">The form “Set It Up”</text>
+<text x="194" y="678" class="ink" text-anchor="middle">Each answer is checked and</text>
+<text x="194" y="702" class="ink" text-anchor="middle">saved with the widget’s settings</text>
+<path d="M194,718 V766" class="line way" marker-end="url(#a)"/>
+<text x="206" y="747" class="soft">the last blank is filled</text>
+
+<!-- 6. runs -->
+<rect x="24" y="768" width="432" height="64" rx="32" class="runs"/>
+<rect x="24" y="768" width="432" height="64" rx="32" class="line redge"/>
+<text x="240" y="806" class="ink b" text-anchor="middle">The widget runs</text>
+<path d="M352,378 H420 V766" class="line way" marker-end="url(#a)"/>
+<text x="376" y="368" class="ink b">no</text>
+</svg>

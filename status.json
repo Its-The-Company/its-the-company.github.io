@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T03:42:18.530727+00:00",
+ "at": "2026-12-30T03:45:31.638759+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13207 four mends and 24-hour phones",
    "model": "opus",
    "started": "2026-12-30T01:44:08.000Z",
-   "seconds": 7090,
+   "seconds": 7283,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
    "started": "2026-12-30T00:47:09.754Z",
-   "seconds": 10508,
+   "seconds": 10701,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[test] T-14446 see Widget Colors on iPhone 17e",
    "model": "opus",
    "started": "2026-12-30T02:50:03.466Z",
-   "seconds": 3135,
+   "seconds": 3328,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14766 compare two versions of an item",
    "model": "opus",
    "started": "2026-12-30T03:04:43.761Z",
-   "seconds": 2254,
+   "seconds": 2447,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[tools] T-14665 mend the reader's Medium and Lows",
    "model": "opus",
    "started": "2026-12-30T03:09:07.301Z",
-   "seconds": 1991,
+   "seconds": 2184,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14207 Maren's changes to the ask card",
    "model": "opus",
    "started": "2026-12-30T03:17:04.024Z",
-   "seconds": 1514,
+   "seconds": 1707,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[build] T-13369 Home, all at once",
    "model": "opus",
    "started": "2026-12-30T03:34:21.128Z",
-   "seconds": 477,
+   "seconds": 670,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[ops] T-14708 what the SSDs still hold",
    "model": "opus",
    "started": "2026-12-30T03:36:29.725Z",
-   "seconds": 348,
+   "seconds": 541,
    "finished": null,
    "effort": "high"
   }
@@ -128,17 +128,17 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 737,
+  "runnable_count": 739,
   "blocked_count": 39
  },
  "meter": {
   "weekly": {
-   "pct": 69.0,
-   "resets_at": "2027-01-03T07:00:00+00:00",
+   "pct": 70.0,
+   "resets_at": "2027-01-03T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-29T22:16:47.584283-05:00",
-   "source": "usage",
-   "left": 31.0,
+   "read_at": "2026-12-29T22:43:57.410291-05:00",
+   "source": "live",
+   "left": 30.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -148,7 +148,7 @@
    "read_at": "2026-12-29T22:16:47.584283-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-29T22:16:47.584283-05:00"
+  "read_at": "2026-12-29T22:43:57.410291-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -169,12 +169,12 @@
   "usage_pct": 55.3,
   "work_pct": 100.0,
   "all": {
-   "pct": 68.7,
+   "pct": 69.0,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-29T22:14:36.385169-05:00"
   },
-  "read_at": "2026-12-30T03:42:00+00:00",
+  "read_at": "2026-12-30T03:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -282,7 +282,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T22:42:00-05:00",
+  "at": "2026-12-29T22:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -437,6 +437,12 @@
   "src": "plan",
   "open": [
    {
+    "k": "fix",
+    "t": "Make every page of the app fast",
+    "s": "next",
+    "o": "i"
+   },
+   {
     "k": "build",
     "t": "Build the chain behind the Follows rule together",
     "s": "next",
@@ -490,12 +496,6 @@
     "t": "Show everything you made on Home",
     "s": "next",
     "o": "i"
-   },
-   {
-    "k": "build",
-    "t": "Open one item in the Builder",
-    "s": "next",
-    "o": "i"
    }
   ],
   "done": [
@@ -516,7 +516,7 @@
    }
   ],
   "count": {
-   "next": 737,
+   "next": 739,
    "wait": 0,
    "blocked": 39,
    "you": 31
@@ -590,7 +590,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T03:42:18Z",
+  "at": "2026-12-30T03:45:20Z",
   "s": {
    "T-14728": [
     "mergetest",
@@ -605,7 +605,7 @@
    "T-13565": [
     "testq",
     "1st for a Simulator",
-    1798601838530
+    1798601840927
    ]
   },
   "nm": {
@@ -632,7 +632,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T03:42:18Z",
+  "at": "2026-12-30T03:45:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -650,7 +650,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 521
+    "parked": 524
    },
    "cur": [],
    "ld": [
@@ -660,12 +660,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T03:42:25Z",
-    "ld": 7.26,
+    "at": "2026-12-30T03:44:54Z",
+    "ld": 6.7,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.1,
+     22.0,
      228.3
     ],
     "ss": [
@@ -719,15 +719,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T03:42:18+00:00"
+   "at": "2026-12-30T03:45:31+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T03:42:18+00:00"
+   "at": "2026-12-30T03:45:31+00:00"
   }
  },
  "fw": {
-  "at": 1798602080,
+  "at": 1798602219,
   "s": [
    [
     "main",
@@ -1308,12 +1308,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1447,
+   1450,
    1
   ]
  },
  "ck": {
-  "at": 1798602138,
+  "at": 1798602320,
   "n": 5,
   "j": [
    [
@@ -1321,12 +1321,6 @@
     0,
     null,
     1798600238
-   ],
-   [
-    "T-14492",
-    2,
-    1,
-    1798601497
    ],
    [
     "T-14329",
@@ -1344,8 +1338,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:41 PM Message on GitHub",
-   "at": "2026-12-29T22:42:22-05:00"
+   "t": "Work session",
+   "at": "2026-12-29T22:43:45-05:00"
   },
   {
    "w": "Operator",
@@ -1403,29 +1397,19 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-30T03:38:44Z",
-  "seconds": 54.0
+  "sent": "2026-12-30T03:41:14Z",
+  "seconds": 38.0
  },
  "inbox": [
   {
-   "id": "c8208913189",
+   "id": "c8208986627",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "Company, 10:36 PM ET Builder update,..."
-  },
-  {
-   "id": "c8208933613",
-   "state": "received",
-   "position": 2,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "A"
+   "title": "All published widgets will be..."
   }
  ],
  "trimmed": [
@@ -1446,10 +1430,10 @@
   "main": 8,
   "lanes": 6,
   "total": 14,
-  "at": "10:42 PM",
+  "at": "10:45 PM",
   "why": "",
-  "at_iso": "2026-12-30T03:42:00+00:00",
+  "at_iso": "2026-12-30T03:45:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:45 PM ET</p></section>"
  }
 }

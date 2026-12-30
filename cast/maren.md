@@ -67,6 +67,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-29 T-14639 92 cards. Lesson: check a layout takes drawings before naming it
 - 12-29 T-14642 own cards (copy). Lesson: a check can write files; read git status after
 - 12-29 T-14664 one place for the AI (copy). Lesson: read the code for what the keyboard hides before promising "stays in view"
+- 12-29 T-13207 looks. Lesson: measure each size's gap on its own
 {% endraw %}
 
 

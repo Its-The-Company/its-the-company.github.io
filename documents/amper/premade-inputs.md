@@ -230,9 +230,10 @@ Each save, in this order:
 
 1. **Write.** Read `premade.json` from the premade's App Group folder (`files.shared(script_id)`, the folder
    `_premade.Store` opens); replace only the keys the Page owns (s4.2); keep every other key (the GitHub cache, a
-   sensor's kept reading); write a temp file and rename it, as `Store.save` does. The write is queued on **the run
-   queue**, behind any run of the same premade, so a widget run that saves its cache never interleaves with it
-   (ADR-007, one queue). A file that exists and does not parse is never overwritten: the Page shows
+   sensor's kept reading); write a temp file and rename it, as `Store.save` does. The write takes the
+   file's own lock (s2.3.1), which a widget run that saves its cache takes too, so the two never interleave. It was
+   also queued on the run queue until 2026-12-29 (T-14775): behind any run, for at most 5 s, and then the change was
+   taken back. The lock never needed it. A file that exists and does not parse is never overwritten: the Page shows
    `page.unreadable` and saves nothing.
 2. **Run.** Queue a widget run of that premade (`WidgetWriter.refresh([id], trigger:)` with a new trigger,
    `.settingsSaved`), the way `launcherSlotsChanged` re-runs launchers after a slot edit (T-4218). It writes

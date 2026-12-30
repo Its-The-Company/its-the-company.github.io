@@ -630,8 +630,29 @@ The faults above that Maren wanted mended are mended in code, up to fe2cac60a4, 
 - **Still owed by T-12794:** see START HERE below.
 - **Compiles on today's main:** the type check of b3281e73c0 ended about 9 PM with 0 errors in the app's module, the 8 changed unit
   test files, all 171 screen test files and the changed app files.
-- **START HERE (December 30, 7:35 AM ET). Eight of the ten tests have passed on the iPhone 17e, four of them this morning. Only
-  `testThreeTestsAndOnNowLight` and `...Dark` are owed; their job is made when this branch lands. Nothing in the app or the tests changed.**
+- **START HERE (December 30, 4:40 PM ET). The work is finished but for one line of "Done when": not every screen has been seen on the
+  iPhone 17e. The last four tests passed on an iPhone 18 Pro. No 17e job is queued for this task. Nothing in the app or tests changed.**
+  - **Head tested:** 3ba086854ef on branch `T-12794-finish` (copy `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/wt`), main at
+    941fe8541e3 merged in. The finishing commit on top changes only documents and this file.
+  - **Python, on that tree:** `test_ready_time`, `test_ready_forecast`, `test_ready_sun`, `test_list_which`, `test_value_written`:
+    151 run, all passed.
+  - **Screen tests, 4:18 to 4:24 PM:** job J-20261230-1606-land-chk-a5ab71-5-279c8f, 4 tests, 0 failures, "asked for iPhone 18 Pro; ran
+    on iPhone 18 Pro, iOS 27.2": `testThreeTestsAndOnNow` and `testAValueWithNoData`, Light and Dark. The one iPhone 17e on the
+    MacBook was taken. The 7:35 AM note's "next" job, and the two 17e job files of 3:46 PM, were deleted on the coordinator's word;
+    the board note of 3:20 PM that says the four are asked again on main is out of date.
+  - **"Done when", point by point.** Tests on fixed clocks at midnight and both clock changes: the Python files above hold them
+    (by their names; I did not check row by row), and they pass. The merge's own `land:xc` run is still to come. "Seen: each on the
+    iPhone 17e, light and dark": **not met.** Never on the 17e: three rules, the trains on their way now. On the 17e only on
+    December 26, older code: a Value with no data and Choose data, and the widgets with ready-made data. Docs page: done.
+  - **If the 17e line is wanted whole:** `testThreeTestsAndOnNow` of `BuilderListWhichSeenUITests` and `testAValueWithNoData` of
+    `BuilderValueNoDataSeenUITests`, Light and Dark, on an iPhone 17e. Whether to tick the line without it is the coordinator's call.
+  - **For Maren, the pictures to look at** (`/Volumes/SANDISK SSD/company-scratch/T-12794-idris/`, `17e-1230/LIST.md` and
+    `18pro-1230/LIST.md`; the page shows 27). `written-settings` and `written-weekday` (17e): the font button is cut, "Theme (Serif
+    in light, Ro…", and "Thursday" stands in the middle with Left chosen. `1-value-no-data` (18 Pro): the same cut button, and the
+    line under the layer's name is cut. `which-one-test-*` and `written-nine-forms` (17e): the refresh button lies on a time and on
+    "Dec 24" (known, T-12526). `which-three-tests-2`, `-3` and `which-on-now-open` (18 Pro): nothing I'd change. The page changed
+    under your name today; read it once.
+- **As it was on December 30, 7:35 AM ET. Eight of the ten tests have passed on the iPhone 17e, four of them this morning.**
   - **Passed on the MacBook, 6:50 to 7:02 AM, on ca35e3e0870 (main at 466005d4d36, two commits of notes on it):** job
     J-20261230-0617-land-chk-a5ab71-1-5639c3, 4 tests, 0 failures, "ran on iPhone 17e, iOS 27.2 (made for this job)": `testDatesDark`
     (93 s), `testDatesLight` (102 s), `testNoListAndOneTestDark` (169 s), `testNoListAndOneTestLight` (129 s). The four of December 29

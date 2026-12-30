@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-30T22:46:19.719976+00:00",
+ "at": "2026-12-30T22:51:34.318532+00:00",
  "session": {
   "active": true,
-  "kind": "evening",
-  "started": "2026-12-30T17:32:00-05:00",
+  "kind": "coord",
+  "started": "2026-12-29T15:59:11-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -21,11 +21,35 @@
  "recent": [
   {
    "name": "",
-   "task": "[report] evening",
+   "task": "[build] T-14775 speed: pictures and pages",
    "model": "opus",
-   "started": "2026-12-30T22:32:19.534Z",
+   "started": "2026-12-30T03:47:47.662Z",
    "seconds": null,
-   "finished": "2026-12-30T22:36:01.444Z"
+   "finished": "2026-12-30T22:50:45.765000+00:00"
+  },
+  {
+   "name": "",
+   "task": "[test] T-12794 last four pictures and finishing",
+   "model": "sonnet",
+   "started": "2026-12-30T18:09:11.808Z",
+   "seconds": null,
+   "finished": "2026-12-30T21:29:57.343000+00:00"
+  },
+  {
+   "name": "",
+   "task": "[build] T-12889 test build: a widget reads a saved key",
+   "model": "sonnet",
+   "started": "2026-12-30T18:35:31.602Z",
+   "seconds": null,
+   "finished": "2026-12-30T21:22:35.696000+00:00"
+  },
+  {
+   "name": "",
+   "task": "[build] T-13375 every new thing its own item on Home",
+   "model": "sonnet",
+   "started": "2026-12-30T18:35:40.913Z",
+   "seconds": null,
+   "finished": "2026-12-30T21:11:45.012000+00:00"
   }
  ],
  "queue": {
@@ -77,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T17:13:48.128484-05:00"
   },
-  "read_at": "2026-12-30T22:46:00+00:00",
+  "read_at": "2026-12-30T22:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -98,17 +122,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T16:39:12-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-5964",
-    "k": "tools",
-    "t": "Keep the Mac mini disk free for good",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T17:18:43-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -176,7 +189,7 @@
   }
  ],
  "disk": {
-  "free_gb": 26,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -185,14 +198,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T17:43:00-05:00",
+   "at": "2026-12-30T17:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T17:46:00-05:00",
+  "at": "2026-12-30T17:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -202,10 +215,15 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-29T15:58:48.371090-05:00"
+ },
  "lanes": [],
  "tasks": {
   "run": [],
+  "src": "plan",
   "open": [
    {
     "k": "build",
@@ -289,8 +307,33 @@
    "you": 28
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 68,
+   "rows": [
+    [
+     "T-14776",
+     "Draw Crayon in the Builder again"
+    ],
+    [
+     "T-15016",
+     "Draw the parody apps Jeremy..."
+    ],
+    [
+     "T-12794",
+     "Build new ready-made data..."
+    ],
+    [
+     "T-14925",
+     "Fix a MacBook test job that..."
+    ],
+    [
+     "T-14957",
+     "Keep read marks the same on..."
+    ],
+    [
+     "T-14985",
+     "Keep a Gallery card's title..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -332,12 +375,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T22:46:08Z",
+  "at": "2026-12-30T22:51:17Z",
   "s": {
-   "T-13395": [
+   "T-5964": [
     "mergeq",
     "1st to merge",
-    1798668968073
+    1798671077905
    ],
    "T-12106": [
     "mergetest",
@@ -357,7 +400,7 @@
    "T-12889": [
     "testq",
     "1st for a Simulator",
-    1798670468073
+    1798670477905
    ],
    "T-13894": [
     "merged",
@@ -366,7 +409,7 @@
    ]
   },
   "nm": {
-   "T-13395": "Follow a renamed Python file inside components too",
+   "T-5964": "Keep the Mac mini disk free for good",
    "T-12106": "Merge app changes after a quick check",
    "T-11974": "Check every test widget on the company iPhone",
    "T-13845": "Give Throw Away Changes a limit to its waits",
@@ -375,7 +418,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T22:46:08Z",
+  "at": "2026-12-30T22:51:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -388,12 +431,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 30,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1817
+    "parked": 1822
    },
    "cur": [],
    "ld": [
@@ -403,12 +446,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T22:46:09Z",
-    "ld": 2.44,
+    "at": "2026-12-30T22:51:24Z",
+    "ld": 1.47,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.5,
+     26.7,
      228.3
     ],
     "ss": [
@@ -418,16 +461,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-30T22:29:48Z",
-    "ld": 55.75,
+    "at": "2026-12-30T22:46:50Z",
+    "ld": 37.01,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     277.6,
+     275.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-3",
      "itsthecompany-runner-asked"
     ]
@@ -460,15 +502,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T22:46:19+00:00"
+   "at": "2026-12-30T22:51:34+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-30T22:46:19+00:00"
+   "at": "2026-12-30T22:51:17+00:00"
   }
  },
  "fw": {
-  "at": 1798670691,
+  "at": 1798671071,
   "s": [
    [
     "main",
@@ -589,15 +631,6 @@
    ],
    [
     "a",
-    "T-5964",
-    "building",
-    1798669123,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-11974",
     "building",
     1798669882,
@@ -643,7 +676,7 @@
   ],
   "mh": [
    1,
-   1798669866,
+   1798671061,
    0
   ],
   "pr": 1,
@@ -934,41 +967,40 @@
     "T-11974",
     1798668629,
     0
+   ],
+   [
+    "T-13395",
+    1798670798,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2591,
+   2597,
    1
   ]
  },
  "ck": {
-  "at": 1798670768,
+  "at": 1798671077,
   "n": 5,
   "j": [
-   [
-    "T-14775",
-    2,
-    3,
-    1798669788
-   ],
    [
     "T-14892",
     0,
     null,
     1798669799
+   ],
+   [
+    "T-13680",
+    0,
+    null,
+    1798670808
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
-  {
-   "w": "Operator",
-   "a": "Main",
-   "t": "Evening report",
-   "at": "2026-12-30T17:32:00-05:00"
-  },
   {
    "w": "Operator",
    "a": "Evan's Account",
@@ -986,15 +1018,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T16:39:12-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-30T17:18:43-05:00"
   },
   {
    "w": "Operator",
@@ -1032,21 +1055,24 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "5:46 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "5:51 PM",
   "why": "",
-  "at_iso": "2026-12-30T22:46:00+00:00",
-  "started": "5:32 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:32 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:46 PM ET</p></section>"
+  "at_iso": "2026-12-30T22:51:00+00:00",
+  "started": "3:59 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:51 PM ET</p></section>"
  }
 }

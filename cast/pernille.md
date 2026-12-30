@@ -37,8 +37,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14807 a reason for Internal error — 12-30 at 37ea8a06b86, NOT FIT, no record; next: "Tap again" for taps, a short read.
-- T-14847 a Button opens the picked app — 12-30, partial 820d8685dd1, Python green; next: the Swift run, pictures, Maren's words.
+- T-8083 the 17e's line counts read — 12-30 at 5498740e446, FIT, recorded; next: the merge, a 17e "before" count.
+- T-14807 a reason for Internal error — read again 12-30 at 3d37d6c3d8b, FIT, no record yet; next: green-tap.log green, the record, the merge.
+- T-14847 a Button opens the picked app — 12-30, partial e13777a68fe, Python green, no Swift test run; next: run, pictures, faults, finishing commit.
 - T-14806 no zstd offered — 12-30, ec0773a5156, host tests only; next: a read, the merge; net.get left as is.
 - T-5663 the Builder test widget read — 12-30 at 0cde7e34cad, FIT, recorded; next: the merge, a 17e picture before the tick.
 - T-14395 step 4 not started — 12-30, no copy, claim check refused mine; a second worker sees the copy exists first.

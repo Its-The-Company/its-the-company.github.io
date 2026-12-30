@@ -124,6 +124,78 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
   ordinary user); the analyst uses Opus. The budget is checked after the pilot's real costs are known. run.json holds
   no usage yet, so the three runs of 12-25 have none on record.
 
+## The nightly runs
+
+Evan asked on 2026-12-30 for simple <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> runs whenever the iPhone has free time, overnight above all (#688
+c8212190988). The first night was 2026-12-30, started by hand (T-14821). Where this section and section 5 differ, this one
+holds for the nights.
+
+**What a night is for.** To find where people get stuck, in ordinary use of the newest main. It is not a gate: a run that
+gives up is a finding, never a red, and stops nothing from landing.
+
+**Goals.**
+- An everyday outcome in the words of someone who doesn't know the app: what they want to see on the Home Screen, never a
+  screen's or a button's name. `tools/ux_run.py check-goal` refuses a goal that uses the app's own words.
+- Five types, and a night has at least one of each: by hand from nothing; a Gallery widget changed (its setting, colors,
+  layout or code, a different depth each night); Python, by a tester told they are an experienced programmer; hand and
+  Python together; and one goal that an earlier night's fix should have made easier.
+- The other half of a night repeats goals with a fresh tester. A problem that two testers meet by themselves is worth more
+  than two problems met once.
+- AI goals are not part of the nights. They use Evan's key and have a count and a ruling of their own (section 7).
+- A goal retires when three fresh testers in a row finish it with nothing new said. New ones come from what the Investors
+  find by hand and from features that landed that week.
+
+**Hours and order of work.** The device suite and the blind runs share one phone and one lock, so they take turns.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The nightly runs, scrolls sideways" style="--tw:823px" markdown="1">
+
+| ET | On the phone | Beside it |
+|---|---|---|
+| from 1:00 AM | nothing | main's tip is chosen; the app (Release) and the phone runner are built, signed with what is there already |
+| from 2:00 AM | the device suite's kept list | |
+| then, to 5:30 AM at the latest | blind runs, back to back, at most 8 | each run's record is checked as it ends: faults, counts, pictures |
+| to 8:00 AM | the device suite's weekly slices | one reader goes through all the night's runs together |
+| 9:00 AM | free | the night's page is ready |
+
+</div>
+
+
+- A new run starts only if 30 minutes are left before 5:30. A run has a limit of 20 minutes and 90 actions.
+- Two runs in a row that end with a fault of the tool stop the night; the reason goes on the board once.
+- The phone goes back clean: the app under test is deleted, which takes its widgets off the Home Screen.
+
+**From findings to fixes.**
+1. The run's own page: tester, goal, finished or not, minutes, actions, each problem with its picture's number, the widget
+   made and whether a person would keep it, and what could not be changed. Each problem is marked as the app's, Apple's or
+   the test tool's. The tool's never reach the app's list.
+2. A senior iOS engineer reads all of a night's runs at once, with the code open, and groups the problems by cause, not by
+   screen. Several problems with one cause are one fix.
+3. A cause goes to the board when two testers met it, or one was stopped by it. The line names the runs and pictures. What was
+   met once waits in the night's page for a second sighting.
+4. The fix's line names the goal that must get easier. The next night runs that goal again on a build with the fix; the line
+   closes when a fresh tester gets through without meeting the problem.
+5. Style of the app's own screens and accessibility are left out until the Investors say so (rulings of 12-29 and 12-30).
+   How the widgets people make come out is in.
+
+**How a night starts by itself.** Not built yet. What is there already does most of it:
+- `tools/jobs_loop.py` calls `device_suite.py tick` every 15 minutes, and the suite knows the night's hours, the phone's
+  state, the battery and the lock. The blind runs become one more job there, `ux_night`, with the same hours and the same
+  "skipped, and why, once a day" row when the phone is missing or locked.
+- The suite itself says "No Claude, no network", so the tester's sessions should not be started inside it. The change in
+  `device_suite.py` is one: between the kept list and the weekly slices it leaves the phone alone until `ux_night` has
+  finished or 5:30 has come.
+- The job that starts a Claude session unattended has a pattern to copy, `tools/backlog_audit.sh`: a switch file, the
+  governor asked first, a limit of tries, one message at the first failure.
+- The build can't be the suite's own: that is a Debug build made with leave to renew signing. The night needs a Release
+  build signed with the profiles on the Mac mini, and stops with a message if one has run out.
+- `ops/ux_runs.json` allows a number of runs for each build number. Main's build number stays the same for weeks, so a nightly job
+  needs a number per night instead. The ruling of 12-30 is the go for by-hand and Python runs; the number is the company's to set.
+- The goals and which of them ran move from T-14821's scratch folder into one file in `ops/`.
+
+**What a run costs.** Measured on 2026-12-30, in the record of each run (`tokens` in run.json). The first four runs took 4, 8, 11
+and 17 minutes of test and 4 to 17 minutes on the clock, with about one minute between runs.
+
 ## 6. Feedback and self-improvement
 
 - **The analyst** (a separate session with the full repository, the design guide in creative/approved.md, and the
@@ -263,7 +335,7 @@ own sessions, not investors/billing.json).
    (the tester's own count of its calls must match the phone tools' record). tests/ux_run_test.py drives a made-up phone on
    the Mac with a stand-in tester. The Investors' hold (#503 c7898957533) is in the code: tools/ux_run.py refuses every run
    but that made-up phone's unless ops/ux_runs.json says "on": true, names the Investors' go and has runs left for that
-   build number. The go is an entry in log/rulings.md later than the hold whose Affects line names the <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> phone tests
+   build number. The go is an entry in log/rulings.md later than the hold whose Affects line names the blind phone tests
    (T-10509, T-12022, or words such as "blind iPhone tests"), with no later entry naming them too. It checks which entry is
    named, not what it says, so whoever switches it on reads the go first.
    **Confirmed on the phone, 12-25:** the build installs, the runner answers over the cable, and taps, typing, swipes and
@@ -275,7 +347,20 @@ own sessions, not investors/billing.json).
    mark is still a harness fault with no verdict: it says "the phone tools were killed, or left no word that they were asked
    to end".
    **Faults of the tool seen in these runs** (none mended on 12-25): the picture after typing had no keyboard in
-   all seven typing steps, and in six of them the next picture has it; after the seventh, another screen opened (T-13244).
+   all seven typing steps, and in six of them the next picture has it; after the seventh, another screen opened (T-13244;
+   mended 12-30: the test framework puts the keyboard away while it types, and the picture was taken before it was back.
+   The runner now watches for 2 s after typing; on the company iPhone SE the keyboard was there after four typings of
+   four). Found and mended with it: the iPhone has no SIM, its status bar switches between "No SIM" and "SOS only", and the
+   tool took that for a change of the screen, so dead_ends stayed empty and slow_waits gave the bar's timing. The
+   runner now leaves the bar out. The dead_ends and slow_waits of every run before n1-05-counter (12-30) can't be used.
+   **The heaviest one (T-14862, mended 12-30): the tool pressed Cancel in the app's own questions.** Every touch was asked of
+   the Home Screen's app. The test framework takes an alert of another app for an interruption, presses its Cancel, and
+   sends the touch to the page behind, while the record says "button 'Create'". On 12-30 all six taps on Create in two runs
+   made nothing, and I first reported that as the app's fault. A touch, a swipe or typing is now asked of the app in front,
+   and of the Home Screen only when that is in front or iOS asks something of its own; "aimed" in each step says which.
+   A question the framework still answers by itself is a harness fault, found in the runner's log, and every run keeps that
+   log. Before a silent tap is called the app's, read it. The time inside a tap now covers a wait for the app to come to
+   rest, not the Home Screen, so action_ms before and after this mend don't compare.
    A run starts on whatever the last one left (T-13242). Two steps took 64 s each and were not called slow, and waits used up
    the 60 actions: since 12-30 a wait is free, and run.json lists every step over 15 s in slow_steps, with the part spent
    inside the action itself, and the tester's tokens (T-13243). Why those two took 64 s is still not known: the time was

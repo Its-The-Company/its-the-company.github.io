@@ -56,17 +56,21 @@ They may take 20 now. With that, both passed on the MacBook runner's iPhone 18 P
 | Connect's data file name | 427 to 449 | 117 to 516 |
 | New file in Code | 275 to 310 | 0 to 516 |
 | Gallery's search | 47 to 91 | 0 to 516 |
-| Button, Shape and Chart: label; Text with the preview kept by hand | *to be measured* | |
+| Button: label, 12-30 | 291 to 325 | 229 to 516 |
+| Shape: label, 12-30 | 419 to 453 | 228 to 516 |
+| Chart: label, 12-30 | 293 to 327 | 228 to 516 |
+| Text: its words with the preview kept open by hand, 12-30 | 269 to 356 | 228 to 516 |
 
 </div>
 
 
-Nothing is measured on the iPhone SE.
+The last four are from the MacBook runner's iPhone 17e Simulator (iOS 27.2, job J-20261230-0159-land-chk-a5ab71-2-0192a8). With
+them all twelve are in sight on the 17e. Nothing is measured on the iPhone SE.
 
 **How much code shows while you type**, 12-28, the MacBook runner's iPhone 18 Pro Simulator (402 x 874), `CodeLinesUITests`, job
 J-20261228-1556-land-chk-a5ab71-1-34f0a9: 17 whole lines with the keyboard away and 10 with it up, then 9 once "Tap the
 checkmark to save your changes." shows over the code, as it does until a person's first save. One line is 22 points high. No console was
-open. The same counts on the iPhone 17e and the iPhone SE are still owed.
+open. On the iPhone 17e, 12-30 (the job above): 16, 9 and 8. The same counts on the iPhone SE are still owed.
 
 ## The fields at risk: under the Builder's fixed preview
 

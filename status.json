@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-30T02:06:45.241575+00:00",
+ "at": "2026-12-30T02:09:54.789833+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14207 change a function by asking Claude",
    "model": "opus",
    "started": "2026-12-30T00:39:35.154Z",
-   "seconds": 5230,
+   "seconds": 5419,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14744 last mends and exact looks",
    "model": "opus",
    "started": "2026-12-30T01:27:21.440Z",
-   "seconds": 2363,
+   "seconds": 2553,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14492 no-address tests and join main",
    "model": "opus",
    "started": "2026-12-30T01:37:46.138Z",
-   "seconds": 1739,
+   "seconds": 1928,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[tools] T-14665 MacBook runs every test it can",
    "model": "opus",
    "started": "2026-12-30T01:38:04.032Z",
-   "seconds": 1721,
+   "seconds": 1910,
    "finished": null,
    "effort": "high"
   },
@@ -58,38 +58,46 @@
    "task": "[build] T-13207 four mends and 24-hour phones",
    "model": "opus",
    "started": "2026-12-30T01:44:08.000Z",
-   "seconds": 1357,
+   "seconds": 1546,
    "finished": null,
    "effort": "high"
   },
+  {
+   "name": "idris",
+   "task": "[build] T-14728 two last mends of the shared chat",
+   "model": "opus",
+   "started": "2026-12-30T00:47:09.754Z",
+   "seconds": 4965,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-14632 second reading of the version design",
+   "model": "opus",
+   "started": "2026-12-30T02:09:06.990Z",
+   "seconds": 47,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Pernille x3, Idris x3, Odalys",
+ "recent": [
   {
    "name": "pernille",
    "task": "[build] T-12350 keep the new setting back from the AI",
    "model": "opus",
    "started": "2026-12-30T01:54:19.860Z",
-   "seconds": 745,
-   "finished": null,
-   "effort": "high"
+   "seconds": null,
+   "finished": "2026-12-30T02:09:31.440000+00:00"
   },
   {
    "name": "maren",
    "task": "[design] T-14632 mends after the design reading",
    "model": "opus",
    "started": "2026-12-30T01:54:27.972Z",
-   "seconds": 737,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Pernille x4, Idris, Odalys, Maren",
- "recent": [
-  {
-   "name": "idris",
-   "task": "[build] T-14728 two last mends of the shared chat",
-   "model": "opus",
-   "started": "2026-12-30T00:47:09.754Z",
    "seconds": null,
-   "finished": "2026-12-30T02:06:40.772000+00:00"
+   "finished": "2026-12-30T02:07:52.299000+00:00"
   },
   {
    "name": "idris",
@@ -106,14 +114,6 @@
    "started": "2026-12-30T01:38:25.096Z",
    "seconds": null,
    "finished": "2026-12-30T01:48:33.910000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14728 the shared chat's last mends",
-   "model": "opus",
-   "started": "2026-12-30T01:39:40.211Z",
-   "seconds": null,
-   "finished": "2026-12-30T01:47:06.517000+00:00"
   }
  ],
  "queue": {
@@ -165,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-30T02:06:00+00:00",
+  "read_at": "2026-12-30T02:10:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -202,7 +202,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T21:06:00-05:00",
+  "at": "2026-12-29T21:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -230,9 +230,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-14492 no-address tests and join main",
+   "task": "[build] T-14728 two last mends of the shared chat",
    "model": "opus",
-   "since": "2026-12-30T01:37:46.138Z",
+   "since": "2026-12-30T00:47:09.754Z",
    "next": [],
    "effort": "high"
   },
@@ -242,15 +242,6 @@
    "task": "[tools] T-14665 MacBook runs every test it can",
    "model": "opus",
    "since": "2026-12-30T01:38:04.032Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-14632 mends after the design reading",
-   "model": "opus",
-   "since": "2026-12-30T01:54:27.972Z",
    "next": [],
    "effort": "high"
   },
@@ -269,6 +260,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -282,6 +281,16 @@
     "at": "2026-12-30T00:39:35.154Z",
     "o": "i",
     "task": "T-14207"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give every AI chat one shared frame",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T00:47:09.754Z",
+    "o": "c",
+    "task": "T-14728"
    },
    {
     "w": "Pernille",
@@ -324,22 +333,12 @@
     "task": "T-13207"
    },
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Give a turned layer its turned size",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T01:54:19.860Z",
-    "o": "c",
-    "task": "T-12350"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
+    "w": "Idris",
+    "k": "review",
     "t": "Let makers send a new version of an item",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-30T01:54:27.972Z",
+    "at": "2026-12-30T02:09:06.990Z",
     "o": "c",
     "task": "T-14632"
    }
@@ -500,7 +499,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-30T02:06:45Z",
+  "at": "2026-12-30T02:09:37Z",
   "s": {
    "T-14492": [
     "mergetest",
@@ -526,7 +525,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-30T02:06:45Z",
+  "at": "2026-12-30T02:09:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -544,7 +543,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 425
+    "parked": 428
    },
    "cur": [],
    "ld": [
@@ -554,12 +553,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-30T02:06:47Z",
-    "ld": 2.31,
+    "at": "2026-12-30T02:09:14Z",
+    "ld": 2.0,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.9,
+     21.5,
      228.3
     ],
     "ss": [
@@ -612,15 +611,15 @@
      "open": true
     }
    },
-   "at": "2026-12-30T02:06:45+00:00"
+   "at": "2026-12-30T02:09:54+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-30T02:06:45+00:00"
+   "at": "2026-12-30T02:09:47+00:00"
   }
  },
  "fw": {
-  "at": 1798596349,
+  "at": 1798596471,
   "s": [
    [
     "main",
@@ -712,8 +711,8 @@
    [
     "main",
     "T-14728/Idris",
-    "review",
-    1798595316,
+    "building",
+    1798596422,
     [],
     0,
     1
@@ -766,7 +765,7 @@
   ],
   "mh": [
    1,
-   1798595646,
+   1798596422,
    0
   ],
   "pr": 1,
@@ -1115,12 +1114,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1352,
+   1354,
    1
   ]
  },
  "ck": {
-  "at": 1798596405,
+  "at": 1798596577,
   "n": 5,
   "j": [
    [
@@ -1130,19 +1129,19 @@
     1798595936
    ],
    [
-    "T-12350",
-    2,
-    2,
-    1798596050
-   ],
-   [
     "T-14665",
     0,
     null,
     1798596318
+   ],
+   [
+    "T-14744",
+    0,
+    null,
+    1798596494
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1177,10 +1176,10 @@
   "main": 7,
   "lanes": 0,
   "total": 7,
-  "at": "9:06 PM",
+  "at": "9:10 PM",
   "why": "",
-  "at_iso": "2026-12-30T02:06:00+00:00",
+  "at_iso": "2026-12-30T02:10:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:10 PM ET</p></section>"
  }
 }

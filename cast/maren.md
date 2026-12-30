@@ -49,25 +49,28 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14140 map (copy). Lesson: measure a default color in every theme
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
 - 12-28 T-12928 whole widget's rows. Lesson: check in the code where a way-back button goes before naming it
-- 12-28 T-14114 QR card's lines kept. Lesson: before rewording for sameness, count it against the test's limit
-- 12-28 T-14353 three lines, 163895fc48 (copy). Lesson: say it with the word on the button (New chat), not the code's (session)
-- 12-28 T-14366 Bluetooth device drawn, 17e409e12a. Lesson: mark every place an untried check could change
+- 12-28 T-14114 Lesson: before rewording, count against the test's limit
+- 12-28 T-14353 Lesson: use the button's word (New chat), not the code's (session)
+- 12-28 T-14366 Lesson: mark every place an untried check could change
 - 12-28 T-14367 last ten Pages (copy). Lesson: read Apple's license too, not only its rules
 - 12-28 T-14433 icon pack sharing drawn. Lesson: before naming who catches a miss, check that they exist in 1.0
-- 12-28 T-14465 thirteen pairs judged. Lesson: a pair is fair only if both sides draw the same design; check a chart's hour names against its bars
+- 12-28 T-14465 thirteen pairs judged. Lesson: a pair is fair only if both sides draw the same design
 - 12-28 T-14438 icons restyled in code. Lesson: show my first pick on the hard cases too
 - 12-28 T-14395 launcher's words. Lesson: try a step's sentence on every button and size that can show it
 - 12-28 T-14484 Python layer's settings, plan (copy). Lesson: read the working copy's log before writing "nobody is on it"
 - 12-28 T-14499 Chat tables. Lesson: try a click in a real browser; a stub said yes
 - 12-28 T-14036, T-13225, T-14206 words read. Lesson: try a failure's sentence on every error sent to it
-- 12-29 T-9960 launcher test page, cb9d71fea2 (copy). Lesson: check that a try I ask of a person can be done as written
-- 12-29 T-13713 site wording ask, follow-up T-14587. Lesson: read the live page; lines nobody asked about can be out of date too
+- 12-29 T-9960 Lesson: check a try I ask of a person can be done as written
+- 12-29 T-13713, follow-up T-14587. Lesson: read the live page; other lines can be out of date too
 - 12-29 T-13214 looks (copy). Lesson: count a run's pictures against the cap of 120 first
 - 12-29 T-14545. Lesson: after a memory cut, copy noted scores by program
 - 12-29 T-14639 92 cards. Lesson: check a layout takes drawings before naming it
 - 12-29 T-14642 own cards (copy). Lesson: a check can write files; read git status after
-- 12-29 T-14664 one place for the AI (copy). Lesson: read the code for what the keyboard hides before promising "stays in view"
-- 12-29 T-13207 looks. Lesson: measure each size's gap on its own
+- 12-29 T-14664 one place for the AI (copy). Lesson: check what the keyboard hides
+- 12-29 T-13207 looks. Lesson: measure each size; ask of a 24-hour phone
+- 12-29 T-14395 last look. Lesson: hold "seen on a phone" against the taps really measured
+- 12-29 T-14744 sixteen looks. Lesson: draw a list with its most rows, not the sample's one
+- 12-29 T-14632 new versions (copy). Lesson: ask whose it is before which one; sign all that shows
 {% endraw %}
 
 

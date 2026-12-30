@@ -2,22 +2,25 @@
 layout: "default"
 title: "Launchers that open the app you picked: the drawings and the build steps"
 section: "documents"
-description: "Maren, December 28, 2026 (T-14394). These are drawings. Nothing in them is built, and no iPhone has tried any of it. The ask is Evan&#x27;s, on #503 (1:52 PM and 2:00 PM ET today). The facts about iOS come from\u2026"
+description: "Maren, December 28, 2026 (T-14394). These are drawings. Step 1 of the build steps is in the code (T-14395); nothing else here is built. The ask is Evan&#x27;s, on #503 (1:52 PM and 2:00 PM ET that day). The facts about iOS\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/direct.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 68 · Mon Dec 28</span><span><code>pywidget/docs/design/launcher/direct.md</code></span></div><h1>Launchers that open the app you picked: the drawings and the build steps</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 69 · Tue Dec 29</span><span><code>pywidget/docs/design/launcher/direct.md</code></span></div><h1>Launchers that open the app you picked: the drawings and the build steps</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, December 28, 2026 (T-14394). **These are drawings. Nothing in them is built, and no iPhone has tried any of it.**
-The ask is Evan's, on #503 (1:52 PM and 2:00 PM ET today). The facts about iOS come from
-[direct-launcher.md](direct-launcher.html). A small test on a real iPhone runs at the same time (T-9960);
-what it could change is marked **to confirm** with a number, and the numbers are listed together at the end.
+Maren, December 28, 2026 (T-14394). **These are drawings.** Step 1 of the build steps is in the code (T-14395); nothing
+else here is built. The ask is Evan's, on #503 (1:52 PM and 2:00 PM ET that day). The facts about iOS come from
+[direct-launcher.md](direct-launcher.html). What a real iPhone could change is marked **to confirm** with a
+number, and the ten numbers are listed together at the end, as they were asked. An iPhone has answered some of them since
+(T-9960), with a small test widget and not "Your launcher" itself. The answer to each number is in direct-launcher.md,
+under "To confirm on the iPhone".
 
 **In short.** On iOS 27 a person adds a new widget, "Your launcher". In Edit Widget they pick an app for Button 1,
-Button 2 and so on, from iOS's own list. A tap opens that app, and Amper doesn't show first (to confirm: 1).
+Button 2 and so on, from iOS's own list. A tap opens that app, and Amper doesn't show first. (Seen on an iPhone with a
+test widget, T-9960.)
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:512px" markdown="1">
@@ -38,8 +41,9 @@ words, with no image model. Every app in them is made up, and the symbols are st
 
 **What iOS gives, and what it doesn't**
 
-- iOS shows its own list of apps, shortcuts and actions, and hands Amper the one that was picked. Amper can open it and
-  can read its title. (to confirm: 1, 2)
+- iOS shows its own Shortcuts sheet. "Open App…" there leads to the list of apps, and the sheet offers shortcuts and
+  actions too. iOS hands Amper the one that was picked. Amper can open it and can read its title. For an app, that is its
+  name alone: "Calculator". (Seen on an iPhone, T-9960.)
 - Amper is never told which apps are on the phone. So the answer to "can we pull app options from the apps a user has
   downloaded" is yes for the person, in iOS's own list, and no for Amper.
 - iOS gives Amper no app's icon, not even for the app that was picked. No other company's icon ships in Amper (ADR-013,
@@ -142,10 +146,10 @@ The Gallery's steps for a launcher:
 1. Touch and hold the Home Screen, tap Edit at the top left, then Add Widget.
 2. Find Amper, swipe to "Your launcher", then tap Add Widget.
 3. Tap Done, then touch and hold it, tap Edit Widget, then choose Mosaic.
-4. Under it, tap Button 1 and pick an app. Do the same for each button.
+4. Under it, tap Choose next to Button 1, then Open App…, then the app you want. Do the same for each button.
 
 On the Lock Screen: touch and hold it, tap Customize, tap Add Widgets, choose Amper, swipe to "Your launcher" and tap a
-size; then tap the widget and pick its app.
+size; then tap the widget, tap Choose next to Button 1, then Open App…, then the app you want. (Not yet tried on an iPhone.)
 
 Before iOS 27 the page shows today's steps, with "Your widget", because "Your launcher" isn't in the list there.
 
@@ -154,7 +158,8 @@ Before iOS 27 the page shows today's steps, with "Your widget", because "Your la
 In this order, on every size:
 
 1. **Widget**: which launcher. "Plain buttons" until one is chosen.
-2. **Button 1**, **Button 2** and so on, up to the number in the table above. Each opens iOS's own list.
+2. **Button 1**, **Button 2** and so on, up to the number in the table above. Each opens iOS's Shortcuts sheet, where
+   "Open App…" leads to the list of apps.
 3. **Numbers**: Until Picked, Always or Never.
 
 **Matching a row to a button.** Evan asked that the names be easy to map (December 16). iOS fixes a row's name when the
@@ -218,9 +223,9 @@ of the side for a squircle, 0 for a square, half the side for a circle. So Pytho
 and a person can open the face and change anything.
 
 **Why Letter is the start.** Two copies of one launcher can hold different apps. A symbol or picture belongs to the design,
-so it is the same on both copies. A letter comes from the pick, so it is right on each. If the title turns out to begin
-with a word such as "Open", the letter is taken after it (to confirm: 2). If there is no title to read, the button shows
-its number.
+so it is the same on both copies. A letter comes from the pick, so it is right on each. It is the title's first letter or
+digit: iOS gave the app's name alone for Calculator, Clock and Notes, with no "Open" before it (T-9960). If there is no
+title to read, the button shows its number.
 
 In a list launcher such as Mosaic, each item can have its own symbol or picture, and the shape is one choice for the whole
 list.
@@ -357,6 +362,18 @@ and no button on it is dead.
   change would empty the widgets people have placed or break saved designs. "Your launcher" is only words and can change
   any time.
 
+**In the code, 12-29 (T-14395).** The widget goes only into the internal TestFlight builds made after this lands. The page
+that says how to pick an app is in every build. Four things to know beside the text above:
+- **The page's address** is read by `WidgetTapLink.pick(of:)` and opened by `LauncherTapHandling`, not by
+  `WidgetTapRouting`. It names no widget, and its page shows above whatever is open.
+- **An empty button on Small and the Lock Screen** runs `LauncherPickIntent` inside Amper, which opens the page itself and
+  asks iOS to open no address. Only Debug builds register `pywidget://` with iOS, so in TestFlight an address would do
+  nothing there. Seen on Small in the Simulator; not yet tried on an iPhone (to confirm: 10).
+- **The Numbers row's saved names** are `numbers`, `untilPicked`, `always` and `never`. They can't change after a release.
+- **The page gives steps only where they can be followed.** Before iOS 27 it says which iOS the widget needs. In a build
+  without the widget it says that. The Lock Screen's steps show for Button 1, Button 2 and no number, because a Lock Screen
+  launcher has no Button 3.
+
 **2. Your own designs in it.** The Widget row, and a link to a button that becomes a real button.
 - `pywidget/python/pywidget_ui/_links.py` and `__init__.py`: `picked_app(n)`, 1 to 16
 - `pywidget/ios/Shared/TreeView.swift`: in the Link case, a `pywidget://pick?button=` address becomes a button when the
@@ -444,10 +461,10 @@ and a picture, and one shape for all.
 
 From Idris's test (T-9960). Each line says what changes here if the answer is no.
 
-1. **The list and the tap.** Does iOS's list offer every app? How long does a tap take, and does Amper, Shortcuts or a
-   banner flash by? If a tap shows Amper, the first line of this page is wrong. (steps 1, 2)
-2. **The title.** Can a widget read it, and is it "Inbox" or "Open Inbox"? If it can't be read, Letter can't be the start,
-   and the button keeps the design's name and number. (steps 1, 3, 9)
+1. **The list and the tap.** Answered in part (T-9960, an iPhone SE on iOS 27.3). Calculator, Clock and Notes each opened
+   from their own button, with no question. In the two taps we looked at frame by frame, the app filled the screen in under
+   a second, and no Amper, Shortcuts or banner showed first. Still open: whether the list offers every app. (steps 1, 2)
+2. **The title.** Answered (T-9960): a widget can read it, and for an app it is the name alone, "Calculator". (steps 1, 3, 9)
 3. **Is there any picture in what iOS hands over?** The type has a place for an image. We expect none for an app. If there
    is one, Evan's first question has a better answer. (step 9)
 4. **The rows.** How do 4, 8 and 16 look? Do the ones past the size's count stay hidden? Can the chosen design set how

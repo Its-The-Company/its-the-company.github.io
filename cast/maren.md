@@ -63,14 +63,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-29 T-9960 Lesson: check a try I ask of a person can be done as written
 - 12-29 T-13713, follow-up T-14587. Lesson: read the live page; other lines can be out of date too
 - 12-29 T-13214 looks (copy). Lesson: count a run's pictures against the cap of 120 first
-- 12-29 T-14545. Lesson: after a memory cut, copy noted scores by program
+- 12-29 T-14545 Lesson: after a memory cut, copy scores by program
 - 12-29 T-14639 92 cards. Lesson: check a layout takes drawings before naming it
 - 12-29 T-14642 own cards (copy). Lesson: a check can write files; read git status after
 - 12-29 T-14664 one place for the AI (copy). Lesson: check what the keyboard hides
 - 12-29 T-13207 looks. Lesson: measure each size; ask of a 24-hour phone
 - 12-29 T-14395 last look. Lesson: hold "seen on a phone" against the taps really measured
 - 12-29 T-14744 sixteen looks. Lesson: draw a list with its most rows, not the sample's one
-- 12-29 T-14632 new versions (copy). Lesson: ask whose it is before which one; sign all that shows
+- 12-29 T-14632 new versions (copy). Lesson: whose is it, then which; name where each yes and no is kept
 {% endraw %}
 
 

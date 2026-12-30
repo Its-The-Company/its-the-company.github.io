@@ -5,7 +5,7 @@ section: "documents"
 description: "T-8778, Wrenna, with Maren (the screens) and Pernille (the review: truth, law, App Review). 2026-12-13. A plan, not code. Nothing here is built until the Investors fully approve it (an Investor, typed into the Mac mini\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/community-gallery.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 53 · Sun Dec 13</span><span><code>pywidget/docs/design/community-gallery.md</code></span></div><h1>Community widgets and Pages in the Gallery: the plan for 1.0</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 53 · Sun Dec 13</span><span><code>pywidget/docs/design/community-gallery.md</code></span></div><h1>Community widgets and Pages in the Gallery: the plan for 1.0</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -16,6 +16,9 @@ code.** Nothing here is built until the Investors fully approve it (an Investor,
 6:01 PM ET 12-13, `log/rulings.md` 2026-12-13 18:01: "only ever ask for investor input via the public channels (the
 main thread and Issues)"). The Operator asks on #503, where the plan began. The frames are in `community-gallery/`, drawn as code by
 `community-gallery/draw.py` (`python3 -I draw.py --check`).
+
+**Added 2026-12-29 (T-14632, Maren):** section 18, "Send a New Version", with frame 05: how a maker changes an item that
+is already in the Gallery. A design, like the rest; nothing of it is built.
 
 ## The two-minute summary
 
@@ -122,8 +125,8 @@ shared writes (the 12-13 6:02 PM <span title="The worker who reads both graders 
    colours (worked out from the item's drawing, as T-8774's colour facts are, gallery-search.md section 9: shown to
    the maker, not typed or changed by them, and checked again at the desk), and a
    **maker handle** (a made-up name, at most 30 characters, set at the first share, reviewed like any other words, and
-   changed only by sending it again for review; section 8.1). Below them is the licence line. Then three ticks, all
-   required: "I made this, or I have the right to share it."; "I agree to the Gallery rules."; and "PyWidget's
+   changed only by sending it again for review; section 8.1). Below them is the licence line. Then three ticks, the
+   first two required and the third not (18.2): "I made this, or I have the right to share it."; "I agree to the Gallery rules."; and "PyWidget's
    reviewers are AI agents from Anthropic. I agree they read this item and my handle." (Guideline 5.1.2(i), 8.1).
 4. **Send for review.** The item is saved to the Gallery's waiting list (section 10), and the maker sees "Sent for
    review".
@@ -439,7 +442,7 @@ Python in the Gallery waits for Apple's answer and ADR-006's S3b gate.
   allowed after Apple answers, the phone asks at Get for each item, which is 4.7.3's "explicit user consent in each
   instance".
 - **The copy is theirs.** The maker's later changes never reach it (ADR-006 13.3 item 5). Its credit (section 9)
-  stays with it.
+  stays with it. Section 18.5 says how the person can see that a newer version is in the Gallery.
 
 ### 5.4 The letter to Apple
 
@@ -514,7 +517,8 @@ public canvas (T-8747, T-8767) makes the same change, so the two go into the pol
 
 | Data | Whose | Why | Kept | Public? | App Privacy label (to confirm at step K) |
 |---|---|---|---|---|---|
-| The item: blocks, title, description, category, colours | Maker | To list it | While listed. Withdrawn: out of the index at the next desk run (at most 12 hours) and deleted within 30 days. Not listed: deleted after 30 days | Yes, when listed | Other User Content |
+| The item: blocks, title, description, category, colours, What's new, card, samples | Maker | To list it | While listed. Withdrawn: out of the index at the next desk run (at most 12 hours) and deleted within 30 days. Not listed, taken back or set aside: deleted after 30 days. A replaced version: 18.10 | Yes, when listed | Other User Content |
+| The maker's yes or no to the AI reader, and the marks of our checks: the words they are about, and the maker's answer if we asked (18.10) | Maker | To ask before the AI reads, to know when two signatures are needed, and to show whoever reads the item where to look | As the submission | No | Other User Content |
 | Maker handle | Maker | Credit, the licence's attribution, the maker's page | As the item | Yes | Name, conservatively, in case a real one slips through |
 | iCloud user record ID (`creatorUserRecordID`) on what they write | Makers, reporters | One person's limits, reports counted once per person, bans | With the record it is on | **No.** The listing carries a random maker ID that the desk assigns instead (10.2); the link between the two is readable by the desk only | User ID |
 | A report: which item, one reason | Reporter | Guideline 1.2 | 90 days after its decision | No | Other User Content |
@@ -530,14 +534,15 @@ public canvas (T-8747, T-8767) makes the same change, so the two go into the pol
 
 - **Apple** keeps every record, in iCloud.
 - **Anthropic**, whose AI model the company's workers run on, receives an item's words and its maker handle whenever
-  a worker reads them. A report sends it only the item and the reason, never anything about the reporter. The
-  workers run on the two Investors' personal Claude accounts (`investors/billing.json`: personal lanes on, API keys
-  off), so consumer terms apply. As recalled, under those Anthropic is not a processor with a GDPR Art. 28 agreement,
+  a worker reads them. A report sends it only the item and the reason, never anything about the reporter. The maker
+  answers for each version they send. If the answer is no, or missing (`ai_may_read`, 18.10), no AI worker reads that
+  version or a report on it, and nothing of that version goes to Anthropic: an Investor reads it. The workers run on the
+  two Investors' personal Claude accounts (`investors/billing.json`: personal lanes on, API keys off), so consumer terms apply. As recalled, under those Anthropic is not a processor with a GDPR Art. 28 agreement,
   and chats may be used for training depending on the account's setting. **So this is a go-live condition:** either
   the desk's reading runs under commercial terms with a processing agreement (an API key, which is real money and the
   Investors' approve, section 15 question 8), or the Investors confirm a setting that keeps these chats out of
-  training and step K finds that lawful. The desk's own working copies on the Mac mini are deleted when the decision
-  is written, and within 30 days at most.
+  training and step K finds that lawful. The desk's own working copies on the Mac mini are deleted when the item
+  is refused or its listing is finished (18.11), and within 30 days at most.
 - **Telling people and asking first (Guideline 5.1.2(i)).** The saved Guidelines say: "You must clearly disclose
   where personal data will be shared with third parties, including with third-party AI, and obtain explicit
   permission before doing so." The Share screen therefore names it ("PyWidget's reviewers are AI agents from
@@ -587,7 +592,8 @@ to make their item, its words and their maker name public.
   delete path, and no discrimination for using it. The company is far below CCPA's thresholds
   (01b-review-and-marketplace.md section 2) and honours it anyway, as the draft already promises.
 - **Collect only what is needed (Commandment 6):** no email, no account, no device data, nothing about who got which
-  item. A Get is not recorded anywhere.
+  item. A Get is not recorded anywhere. (Changed by the ruling of 2026-12-26 11:16 AM on #503, item 7: the number of
+  downloads is counted. It is one number for each item, and who got it is still not recorded. Section 18.7.)
 
 ### 8.3 What the two policy texts need
 
@@ -705,8 +711,10 @@ These are proposed. The exact role names and permissions are checked against App
 </div>
 
 
+**The iCloud names and fields in 18.10, the signed line too, belong to this schema** from the first build with a shelf, and before it is deployed.
+
 A listed item is a **copy the desk writes**, so its maker can't change it after it is read. Changes go through review
-again. The listing shows a random maker ID, never the iCloud ID, which improves on the canvas (T-8747 s5 lets readers
+again, as a new version of the item (section 18). The listing shows a random maker ID, never the iCloud ID, which improves on the canvas (T-8747 s5 lets readers
 see `creatorUserRecordID`).
 
 **Changed 12-23 (T-8861, Idris; Pernille agreed in review):** a reporter may read their own report, which this table
@@ -826,6 +834,7 @@ Report through More, the Page badge). T-8774's own card wasn't drawn yet, so its
 | `02-in-review-iphone.svg` | My Gallery items (In review, Listed, Not listed with a reason, Removed with Ask for a review); an item in review |
 | `03-report-block-iphone.svg` | More on an item's page (Report, Block, Gallery rules); the Report sheet, with its notice and support links; Block |
 | `04-maker-page-iphone.svg` | A maker's page (name and listed items only, no dates or counts of followers); a Get copy's credit, and what it shows if the item is removed later |
+| `05-new-version-iphone.svg` | Send a New Version (section 18): the rows in My Gallery items; the check page, its top and its end; the item's page with its version line (T-14632) |
 
 </div>
 
@@ -850,7 +859,7 @@ measured.
 | E | Community items in the Gallery: cards in T-8776's search, the item page, the preview from blocks and samples, Get with the `from` credit and permission asks, removal notices | Idris | `pywidget/ios/App/Gallery/` (T-8776's views), `pywidget/ios/App/Projects/` | Host and UI tests: premades first, the "premades only" switch, preview inert, Get writes `from` and the ready rows | 2 |
 | F | Report, Block, the maker page, Blocked makers in Settings (frames 03, 04) | Maren with Idris | `pywidget/ios/App/Community/ReportSheet.swift`, `MakerPageView.swift`, Settings | UI tests: hidden at once, three reports, Block and Unblock | 2 |
 | G | The 13+ check with Declared Age Range: community items, sharing and reporting off below 13 or when not shared | Idris with Wrenna | `pywidget/ios/App/Community/AgeGate.swift` | Host tests of each answer, including declined | 1 |
-| H | The desk tool: fetch, re-check with A and B, queue for a worker, write decisions, rebuild the index, carry out withdrawals, deletions, removals and bans, the 30-day sweep, the decision log | Odalys with Pernille | `tools/gallery_desk.py`, `ops/gallery/` | `tests/gallery_desk_test.py` against a stand-in: each state change, a forged submission refused, the log holds no words or iCloud IDs | 3 |
+| H | The desk tool: fetch, re-check with A and B, queue for a worker, write decisions, rebuild the index, carry out withdrawals, deletions, removals and bans, the 30-day sweep, the decision log | Odalys with Pernille | `tools/gallery_desk.py`, `ops/gallery/` | `tests/gallery_desk_test.py` against a stand-in: each state change, a forged submission refused, each part changed after signing and nothing unsigned listed (18.11), the log holds no words or iCloud IDs | 3 |
 | I | The desk's drawings: the app's renderer in the iPhone Simulator draws each item's sizes and Pages, light and dark, for the desk | Idris | `pywidget/ios/Tests/GalleryDeskRender.swift` (new; the `PyWidgetTests` target, which runs hosted in the app) | A golden item draws the same each run | 1 |
 | J | The desk routine and the Gallery rules: who reads, how often, the 24- and 48-hour targets, escalation, reasons, the transactional wordings for the Investors to approve once | Ines with Wrenna | `handbook/` (the routine), `site/pages/gallery-rules.md`, [`pywidget/docs/release/gallery-wording.md`](gallery-wording.html) | `tools/` site tests for the new page | 1 |
 | K | Privacy, licence and takedown words: both policy texts, the App Privacy label, the age-rating answers, the Gallery terms, the Legal notices page, the App Store description, the App Review notes; reading Apple's DPLA on CloudKit data, Anthropic's terms, the DSA, the UK Online Safety Act and UK GDPR, and 17 U.S.C. 512 | Wrenna | `pywidget/docs/release/privacy-policy-draft.md`, `site/pages/privacy.md`, [`pywidget/docs/release/privacy-label.md`](privacy-label.html), [`pywidget/docs/release/submission-answers.md`](submission-answers.html), `site/pages/legal-notices.md`, `site/pages/gallery-terms.md` | The site's documents tests; Pernille's review | 2 |
@@ -927,6 +936,406 @@ product changes must be described with specificity in the Notes for Review secti
 - [`documents/restructuring/work/01b-review-and-marketplace.md`](../restructuring/01b-review-and-marketplace.html); [`documents/restructuring/03-structure.md`](../restructuring/03-structure.html) (section 3, "Making a component publishable"; section 4).
 - `pywidget/docs/release/privacy-policy-draft.md`, `site/pages/privacy.md`, `pywidget/docs/release/apple-marketplace-question-draft.md`.
 - The Gallery plan: `ops/plans/gallery-and-designer.md` at bed8c17cad (lane a3's branch).
+
+## 18. Send a New Version (frame 05)
+
+T-14632, Maren, 2026-12-29. Evan asked on #688: "do we support users editing and republishing their projects?" Not today:
+no person can share anything yet, and in the store as built a changed item is a new item. **This section is a design.
+Nothing in it is built.** The Gallery study (`pywidget/docs/research/gallery-study/`) calls the same thing an update.
+
+**In short.** A maker changes their project and taps Send a New Version. The version in the Gallery stays there until the
+new one has been read and an Investor has signed it. Then the new one takes its place, on the same page. Copies people
+already got are theirs and never change by themselves. If the new version is refused, the maker sees why, and the old one
+stays.
+
+
+
+Three answers of 2026-12-26 on #503 are newer than sections 3.1, 4.2, 8.2 and 8.4, and this section follows them: an AI
+reader only points and **one Investor signs each listing** (both sign when something is doubtful or the maker didn't let the AI
+read), the number of downloads is counted, and sharing starts at age 18. The Investors sign in Amper (18.14).
+
+### 18.1 The way in
+
+- **Settings, Gallery, My Gallery items.** A listed item has the button **Send a New Version**. It opens the check page
+  with the project that item was shared from. There is nothing to pick.
+- **On the project's page**, Share to the Gallery knows that the project is already listed. It shows "This project is in
+  the Gallery as Dice tray." with Send a New Version and Share as a New Item, so nobody lists one thing twice by mistake.
+- **How the phone knows which project it was.** It writes the pair, project and item, in its own file when the first
+  version is sent. The pair is never sent, so nothing about the maker's projects reaches us.
+- **When the phone doesn't know** (a new iPhone, or the app was installed again), it asks once: "Which project is Dice
+  tray?", with the maker's Builder projects. One made from someone else's item is there only if Dice tray credits that item
+  too. The check page then shows the two versions side by side, which is where a wrong pick is seen. The list ends with "It
+  isn't on this device", which leads to the item in the Gallery, as for a deleted project (18.3).
+- **With another Apple Account** the item isn't in My Gallery items, and the phone can't change it or take it out. The maker
+  writes to the support address.
+
+### 18.2 The check page
+
+One page, in this order. The project's own name, its history and its other files are never on it, because they are never
+sent.
+
+1. **The two versions beside each other**, "In the Gallery now" and "New version", with a switch for the sizes. A size that
+   only one of them has shows "Not in version 1" or "Not in the new version" in the other's place.
+2. **What changed**, worked out by the phone from the two copies: a credit that is missing, which always comes first, then
+   sizes added or taken away, colors, words, blocks, data. At most five lines, the rest as "And 3 more changes." The maker
+   can't edit it, and only the maker and the desk see it.
+3. **What's new**, the maker's own line for everybody. It has to be filled in, with 1 to 140 letters, and it goes through
+   the words check like every other word. The first version of an item has "This is the first version.", written by the app.
+4. **Its page:** title, description, category and card, filled in from the listed version. The title and the category show
+   what they are; the description and the card show "Same as version 1" until the maker changes them. The maker's name isn't
+   here: it belongs to the maker, not to one item (3.1).
+5. **The checks** of 3.3, all of them again on the new copy, and the questions before Send (T-13558). An answer the phone
+   kept from the last version isn't asked for again while its words are the same.
+6. **The three ticks** of 3.1, again, because each is said about one exact copy. The third, about the AI, may stay off
+   (18.11). Then **Send for review**, gray until the rest is done.
+
+### 18.3 What can't be sent
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 18.3 What can&#x27;t be sent, scrolls sideways" style="--tw:960px" markdown="1">
+
+| Case | How it is noticed | What the maker sees |
+|---|---|---|
+| Nothing changed | The new copy, title, description, category and card equal the listed version's. What's new alone doesn't count, and neither does a new name for the project or the maker's own Setup answers, which are never sent. The app and catalog versions in the copy (3.4) are left out too, or every update of Amper would look like a change, and so is the item's own credit (18.12) | "Nothing has changed since version 1." Send stays gray |
+| A check fails | As for a first share (3.3) | The failed check with its fix. Send stays gray |
+| The project was deleted | The pair on the phone points at nothing | On the row: "You deleted its project. To change it, get your item from the Gallery and send that copy." with Show in the Gallery. Get then makes a project with the item's ID in its credit, so the phone knows the pair again |
+| Another project | The desk sees old and new side by side | Refused at the desk, reason 12 (18.9). One item can't become a different widget, because its downloads, its ratings and its page were earned by the first |
+| A version is already waiting | One item has at most one version waiting | The row has Take Back Version 2 in place of Send a New Version |
+| The item was withdrawn or removed | Its state | No button. The project can be shared as a new item, which starts at version 1 and is read like any other |
+| No connection | The page needs the listed version to compare with, and Send needs iCloud | "Can't reach iCloud. Check your connection and try again." What the maker wrote stays |
+| Signed out, paused, banned, 5 sent today, 10 waiting | As for a first share. A new version counts as one of the 5 and one of the 10 | The words that exist for each |
+| Under 18 | iOS's declared age range, as for a first share | The button isn't there, as Share to the Gallery isn't. The wording file has no line about age yet; step G of section 13 decides whether one is needed |
+
+</div>
+
+
+### 18.4 While it waits, and when it is refused
+
+**The listed version isn't touched until the new one is listed.** It is found, shown, got and reported as before.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 18.4 While it waits, and when it is refused, scrolls sideways" style="--tw:640px" markdown="1">
+
+| State | The row in My Gallery items |
+|---|---|
+| Waiting | "Listed", "Version 1, Dec 2, 2026"; under it "Version 2 in review" and "Version 1 stays in the Gallery until it has been read."; **Take Back Version 2** |
+| Listed | "Listed", "Version 2, Dec 31, 2026"; **Send a New Version** |
+| Refused | "Listed", "Version 3, Dec 12, 2026"; under it "Version 4 not listed" and "Doesn't work. Version 3 stays in the Gallery."; **Send a New Version** and **Ask for a review** |
+| Taken back | As before it was sent. Nothing says that it was |
+| Listed, and the one before it removed (18.7's third answer) | As Listed; under it "Version 1 was removed" and the reason, because it counts toward a ban; **Ask for a review** too |
+| Hidden while reports are read | "In review", as now; **Send a New Version**, because a mended one can be the answer (18.7). The rows about a waiting or refused version leave out "stays in the Gallery" |
+| Removed | "Removed" and the reason, as now. No Send a New Version, and no line about a version that waited |
+
+</div>
+
+
+- **One item, one row.** The submission of the current version carries it. When version 2 is listed, version 1's gets the
+  state "replaced" and has no row. Withdraw is for the whole item, whichever submission it is written on.
+- **Taken back, set aside** (18.11) **and replaced** are states of their own. None of them waits, so none counts toward the 10.
+- **Take Back Version 2** and **Withdraw** are two different things. Take Back stops the waiting version and never touches
+  the listed one. Withdraw takes the whole item out of the Gallery, and stops a waiting version too.
+- **A refused version** is refused for one of the fixed reasons. It is deleted after 30 days, like any item that wasn't
+  listed (8.1). It isn't a removal, so it doesn't count toward a ban.
+- **Numbers count listed versions only.** After a refused version 4 the next one sent is version 4 again. So people never
+  see a gap and never learn that something was refused. The desk gives the number before the signing (18.11); the phone shows
+  the one it will be.
+
+### 18.5 People who already got it
+
+**Their copy is theirs.** Nothing changes it: no new version, no refusal, no removal.
+
+**Recommended: they are told quietly, and only where they look.**
+
+- On the project page of their copy, a gray line under its credit: **"Version 2 is in the Gallery."** with Show in the
+  Gallery.
+- On the item's page, a box above Get: **"You have version 1"**, "Get makes a second copy, with version 2. The copy you have
+  stays as it is."
+- **No notification, no badge, no number on a tab**, and nothing on the Home Screen.
+- **Nothing is sent.** The copy's credit holds the item's ID and the version it came from. The phone compares them with the
+  index it last fetched for the Gallery, and opening a project never fetches one. So neither the maker nor we learn who
+  has an old copy. The line appears after the person's next visit to the Gallery, not before.
+- **Neither the line nor the box** once any of the person's copies is the current version.
+- **No line** when the person blocked the maker, when the item is hidden or withdrawn, when the person reported it, or when
+  this app is too old to read the new version. When it was removed, the line about the removal (11.3) stands there instead.
+
+**Why not silence:** a person whose widget has a mistake in it would never learn that the maker mended it. **Why not a
+notification:** they asked for a widget, not for news from its maker, and it would be a message set off by another person.
+
+**Get never overwrites.** It makes a second project beside the first. Bringing a new version into a copy the person has
+changed (the study's Update, Keep Mine and Go Back) is a later step and not part of this one.
+
+### 18.6 The version line
+
+On the item's page, under its description:
+
+> **What's new**
+> Version 2, Dec 31, 2026
+> Roll two dice at once. Warmer colors, and a Large size with the last five rolls.
+
+- The words are "Version", the number, a comma and the date, in the phone's own date style. The date is the day it was
+  listed, not the day it was sent.
+- The first version reads "Version 1, Dec 2, 2026" and "This is the first version."
+- Only the newest version can be seen and got. There is no list of older ones: each would need its reports, its removals
+  and its reading kept up.
+- **A new version doesn't move the item up**, and its card says nothing of it. Where the Gallery sorts by date, the date is
+  the first version's. Otherwise sending again would be a way to the top.
+- What's new is shown with the maker's name above it and can be reported with the item.
+
+### 18.7 Numbers and reports
+
+- **Downloads:** one number for the item, all versions together. A person who has a copy and gets the newer version isn't
+  counted again. Their own phone decides that from the copy it holds, so nothing about them is sent. How a Get is
+  counted at all isn't designed here.
+- **Stars, if they are built:** they stay with the item. A tap shows "Since version 3: 22 of 23", and a review says which
+  version it was written for ([`pywidget/docs/decisions/gallery-ratings.md`](gallery-ratings.html), a plan and not decided).
+- **A report** names the item, as now, and the version the person was looking at. It hides the whole item on the
+  reporter's phone, newer versions too, and each person still counts once for an item.
+
+**A new version never clears a report.** While an item is hidden, or a report on it is open, nothing newer is listed, except as
+the third answer below. Whoever answers the report sees the waiting version too, and picks one of three:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 18.7 Numbers and reports, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Answer | What happens |
+|---|---|
+| The item stays | The report is closed. The waiting version is read next, as usual |
+| The item is removed | Both go. The waiting version is refused with the same reason, and people see "Removed" (11.3) |
+| That version is removed, and the waiting one is listed | Only when the new one has been read and signed as well, and no longer has the fault. It counts as a removal for the maker (11.3). Copies of the old version show why it was removed |
+
+</div>
+
+
+- A report that arrives after its version was replaced is still read, and there are three ways it can end. The fault is in the
+  new version too: it counts against the item. The fault was only in the old one: that version is recorded as removed, and
+  the reporter gets the third answer's words. There was no fault: the reporter gets the words for an item that stays. Once the
+  old version is deleted (18.10), only the current one can be read for it.
+- Reports are answered within 24 hours, so one open report holds a new version back by about a day. Each new report starts
+  that again.
+
+### 18.8 The card and the pictures
+
+- **The card** ([`pywidget/docs/design/own-cards/README.md`](own-cards-readme.html)) stays as it is unless the maker changes it on the check page. A
+  changed card is part of the new version: it is checked in light and dark, waits with it, and the old card shows until the
+  new version is listed.
+- **The pictures** on the page and in the Gallery are drawn by each phone from the item's own blocks (5.3), so no picture is
+  sent and none can be left over from the old version. A phone keeps its drawn pictures by item **and version**, and draws new
+  ones when the version changes.
+- **The samples** the maker chose for the page follow the same rule as the card.
+
+### 18.9 New words, all drafts
+
+They follow `creative/approved.md` item 8. None is approved: they join [`pywidget/docs/release/gallery-wording.md`](gallery-wording.html) as drafts
+in step 9 of 18.13, and that file goes to the Investors once, before the shelf opens.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 18.9 New words, all drafts, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Where | Words |
+|---|---|
+| Buttons | Send a New Version; Take Back Version 2; Share as a New Item |
+| The picker's last line, and what it opens | It isn't on this device. To change Dice tray, get it from the Gallery and send that copy. |
+| Take back, confirm | Take back version 2? Version 1 stays in the Gallery. |
+| Taken back too late | Version 2 was already listed. |
+| After sending | Version 2 is sent. You'll see the answer in My Gallery items, usually within 2 days. |
+| What's new, under the field | In your words, for everyone to read. 80 of 140 letters. |
+| What's new, empty | Say what's new, in a few words. |
+| Above Send, added in front of the sentence that is there for every share | This is for Dice tray, and takes the place of version 1 when it's listed. |
+| New reason 12, for a version only | it's a different widget: share it as a new item |
+| Reporter, the third answer | We looked at your report. That version was removed, and a newer one took its place. It stays hidden on this device. |
+| A copy of a removed version | Version 1 of `<title>` was removed from the Gallery: `<reason>`. Your copy stays yours. |
+
+</div>
+
+
+The other new words are in 18.1 to 18.6, word for word. A version that is refused uses the reasons that exist, with a
+capital, because each stands at the start of its line.
+
+**Above Send, the app already has its sentence** (`send_words` in `gallery/questions.py`, T-13558): what leaves the phone, that a
+person at Amper reads it and decides, and how long it is kept. It stays, whole, and covers What's new as "what you wrote". The
+frame shows a shorter line in its place, "Sent: the new copy, What's new, and which item it's for ...", as a drawing only.
+
+**One line that exists is no longer the whole truth.** The third tick says that the reviewers are AI agents. Since the ruling
+of 12-26 an Investor decides, and the maker may say no to the AI. The frame shows the tick as it stands in the wording file;
+step 9 brings a corrected draft of it, for first shares and new versions alike.
+
+### 18.10 The steps for the store
+
+**An item keeps its ID and its page. Each listed version is a record of its own that never changes**: `<item ID>.<version>`,
+such as `g-….1` and `g-….2`. So a listed copy still never changes after it is read. The index says which version is the
+current one, and writing the index is the moment the new one takes over. The Gallery never lists both, and it is never
+without one.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 18.10 The steps for the store, scrolls sideways" style="--tw:1145px" markdown="1">
+
+| Step | On the phone or in iCloud | What it saves | Kept |
+|---|---|---|---|
+| 1. First share | Phone | The pair, project and item. Its `PWSubmission` has the fields of row 2, without `replaces` | On this phone, until the project or the item is gone |
+| 2. Send a New Version | iCloud, a new `PWSubmission` | The item as sent, with **What's new** in it, **the card** and **the samples** (18.8); **`replaces`**, the item's ID; **`ai_may_read`**, the maker's yes or no (missing counts as no); and **the marks of the questions with their answers** (T-13558), never the lines they stand in | As any submission: not listed, taken back or set aside, 30 days; listed, until 30 days after a newer version is listed |
+| 3. Take Back | iCloud, the same `PWSubmission` | **`taken_back`**, yes. The existing `withdrawn` keeps its meaning: the whole item | With the submission |
+| 4. Listed | iCloud, a new `PWItem`, written by the desk | The signed copy, card and samples, the version number and the day | While it is the current version |
+| The signed line | iCloud, the Investors' signed list (step 40 of the study's plan) | The item's ID, the version, and the fingerprint of everything the signature covers (18.11). A phone shows an item only if this line fits what it fetched. A removed version gets a signed line too, so an old one can't bring it back. Each line is signed by itself and the list only collects them, so the desk can add a listing's line or take it out again without breaking the others; for the same version, a removal's line wins over a listing's, and a line that removes the whole item wins over every version's | As long as that version's `PWItem`; for a removal, as long as row 10's record |
+| 5. The switch | iCloud, `PWIndex`, written by the desk | The item's row, with **`version`**, the catalog version it needs (18.5) and the day of the first listing (18.6). The submission then gets its state, as now, the same **`version`** and its day | Until the next index |
+| 6. The old version | iCloud, the old `PWItem` | Nothing new | Deleted a day later, because a phone may hold an index for 6 hours. With an open report on it, when that is answered |
+| 7. Refresh and open | Phone, its cache | The item by ID **and version**, and its drawn pictures | Until a newer version is fetched, or iOS clears it |
+| 8. Get | Phone, the new project's `from` | The item's ID, title, maker and licence, as now, and the **version** that was really fetched | With the person's project |
+| 9. Report | iCloud, `PWGalleryReport` | The item and the reason, as now, and the **version**. The phone deletes its kept copies of every version. The phone's own list of kept reports must still open when one has no version | 90 days after its decision, as now |
+| 10. One version removed | iCloud, `PWRemoved`, written by the desk | The item, reason and date, as now, and the **version**. Without a version it means the whole item | As now |
+
+</div>
+
+
+**An old index must not make an item vanish.** A phone that was last opened two days ago shows its old index first. A tap then
+asks for version 1, which iCloud has already deleted. As built, the store marks an item iCloud doesn't have as gone, by the
+item's ID, and it stays gone when the next index comes. So with versions, "gone" is kept by ID **and version**, and a missing
+version means: fetch the index again, once and now (`refresh` has no way yet to skip the 6 hours), and open the current
+version. If the index doesn't list the item, or its current version is missing too, the item is gone until an index names another
+version. One this app is too old to read is left out, not marked as gone, so it is there after an update.
+
+**The first build with a shelf has this shape already**, the signed line too, even if Send a New Version comes later. It is
+settled before the records are fixed in iCloud, so no app is ever out that can't open such an item.
+
+**New data in all:** What's new, the card, the samples and the signed line, which are public; the item's ID on a submission; a
+version number on five records; the days of listing; one mark for Take Back; whether an AI may read it, and the marks with
+their answers, which only the maker and the desk can read. **Nothing about the people who got it.**
+
+### 18.11 The steps for the reading desk
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 18.11 The steps for the reading desk, scrolls sideways" style="--tw:797px" markdown="1">
+
+| Step | What the desk does | What it saves |
+|---|---|---|
+| 1. Whose is it | Every 30 minutes it fetches what waits, looks up each sender in `PWMakerKey` and checks that the listed item is theirs. The phone's word counts for nothing, because a changed app can write any item's ID. If it isn't theirs, it is refused before anybody reads it, and **it touches nothing else** | The decision, in the log |
+| 2. Which one | Among the owner's own versions of that item, without the ones taken back: the newest, by iCloud's own date. The older ones are set aside | The state "set aside" on those |
+| 3. Hold | If the item is hidden or has an open report, the version goes with that report (18.7) | Nothing |
+| 4. Check | The checks of 3.3, with the same code, and "nothing changed" again. The desk works out the search facts itself; the ones that were sent count for nothing | Nothing |
+| 5. Draw and compare | Old beside new, every size, light and dark. The changed parts and What's new come first, then all of the new copy: a small change can turn the meaning of what didn't change | A working copy on the Mac mini, deleted when it is refused or step 8 is done (8.1's 30 days at most) |
+| 6. Read | The AI reader points at what to look at. It decides nothing. If `ai_may_read` is no or missing, it doesn't read | Its marks, with the working copy |
+| 7. Sign | One Investor signs in Amper (18.14), or refuses with one reason. The Mac mini can't sign. **Both sign when something is doubtful or the maker didn't let the AI read** | The signed line, with the working copy until step 8 |
+| 8. List | Writes the new `PWItem` and its signed line, takes the last look (below), writes the index, then the submission's state. All of it is **from its own signed working copy**: it never reads the submission's content again | The records of 18.10. In `ops/gallery/decisions.jsonl` the line it writes today, and the **version** |
+| 9. Clear up | Deletes the old `PWItem` and its signed line a day later, and old submissions after 30 days | Nothing |
+
+</div>
+
+
+**The signature covers everything people will see, and its place:** the copy with What's new, the maker's name, the card, the
+samples, the search facts, the item's ID, and the version it replaces. A maker can write their submission until it is deleted,
+so nothing in it counts after the signing except Take Back and Withdraw. This holds for first shares too (step H). The desk
+gives the item's ID and the version number before the signing, or a run that stopped would list a first share twice.
+
+**The last look** comes directly before the index is written. If it finds anything, the new `PWItem` and its signed line leave
+iCloud again. If it is held or waits, the working copy keeps the line, good while the version it replaces is the same.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 18.11 The steps for the reading desk, scrolls sideways" style="--tw:617px" markdown="1">
+
+| It finds | Then |
+|---|---|
+| Taken back, or set aside for a newer one | The version is dropped |
+| Withdrawn, or Delete my Gallery data | The whole item goes, with all versions |
+| The maker is banned, or the item was removed | The version is refused with that reason |
+| The item is hidden, or a report is open, other than the ones this version was signed to answer (18.7's third answer) | It is held (18.7) |
+| The Gallery is paused (4.2) | It waits |
+| Another version is the current one by now | Back to step 5, and signed again |
+
+</div>
+
+
+**When a run stopped halfway:** if the index doesn't name the new version yet, the next run does step 8 again, look and all. It
+uses a `PWItem` that is already there only if the signature fits it, and deletes it if not. If the index does name it, the
+switch has happened, and only the submission's state is left to write.
+
+A new version is read within the same 48 hours as a first share.
+
+### 18.12 Edge cases
+
+- **Two versions in a row.** The maker takes back the one that waits, changes the project and sends again. Both count toward
+  the 5 a day.
+- **Taken back after the last look** (18.11). The row shows version 2 as listed, with "Version 2 was already listed." The
+  maker can send another version, or withdraw the item.
+- **The way back to an older version.** The maker changes the project back and sends it as a new version. Nothing goes back
+  by itself, because a signature is for one exact copy at one time.
+- **A maker the person blocked.** Hidden as before, and no line on the person's copy. A new version doesn't get round a block:
+  it goes by the maker, not by the item.
+- **Copies shared again by others.** An item made from version 1 is its own item. It keeps its credit, and a new version of
+  the first doesn't touch it.
+- **The maker's own copy.** An item that comes back through Get names itself in its credit. When it is sent as a new version
+  of that same item, that one credit is left out, and earlier makers stay.
+- **The license.** Version 2 is under CC BY 4.0 like version 1. What people got of version 1 stays theirs to use under it.
+- **A copyright notice** about an older version is handled as in 11.4, and the item is removed if the current version holds
+  the work too.
+
+**Apple's Guideline 1.2, for new versions** (Block and Contact are as in 4.4):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 18.12 Edge cases, scrolls sideways" style="--tw:540px" markdown="1">
+
+| Duty | How a new version meets it |
+|---|---|
+| Filter before posting | Nothing new shows before it has been checked, read and signed. A good first version buys no trust for the second |
+| Report, with a timely answer | Report on the item's page covers every version. A new version can't make an open report go away |
+| Remove | One version or the whole item, at the desk |
+
+</div>
+
+
+### 18.13 Build steps
+
+Each is for one worker, with its review by another. They wait for what sections 13 and 14 wait for, and steps 5 to 8 for the
+screens and the desk they change (steps D, E, F and H of section 13). They are not on the board. Files marked "new" and the
+views of steps D to H don't exist yet.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 18.13 Build steps, scrolls sideways" data-n="1" style="--tw:1012px" markdown="1">
+
+| Step | What | Files | Tests |
+|---|---|---|---|
+| 1 | What's new in the shared copy (1 to 140 letters, the words check on it), the version in `from`, and one function that compares two copies: equal or not, and the list of what changed | `pywidget/python/pywidget_builder/community.py`, `wordcheck.py` | `pywidget/tests/builder/test_community.py`, `test_wordcheck.py`: empty, 140 and 141 letters, a link in it; equal copies; the same project under a newer app and catalog version is equal; What's new alone is equal; a title alone; each kind of change, a dropped credit too; the item's own credit left out |
+| 2 | Versions in the records: names by ID and version, the index row, the cache, "gone", card and samples, reports and removals with a version and the third outcome | `pywidget/ios/App/Community/GalleryStore.swift`, `GalleryStandIn.swift`; `pywidget/ios/App/Gallery/GallerySearch.swift`, `GalleryFacts.swift` | `pywidget/ios/Tests/GalleryStoreTests.swift`: an old index still opens the old version for a day; an index two days old leads to the new version; a current version that is missing is asked for once; no old picture or copy after the switch; a report on a replaced version; one version removed; kept reports without a version still open |
+| 3 | Sending and taking back: `replaces`, `ai_may_read`, the marks with their answers, `taken_back`, one waiting version for an item, the pair on the phone, the states of 18.4, reason 12, the desk's order (18.11) in the stand-in | `GalleryStore.swift`, `GalleryStandIn.swift` | `GalleryStoreTests.swift`: the old one stays while waiting and when refused; Take Back at each moment never unlists; Withdraw stops both; another person's submission is refused and the maker's own still waits; two phones; an open report holds the new one; one row for an item |
+| 4 | Steps 2 and 3 in iCloud, with T-12175 | `pywidget/ios/App/Community/GalleryCloudKit.swift` (new) | `pywidget/ios/Tests/GalleryCloudKitTests.swift` (new): every call answers as the stand-in does |
+| 5 | The rows in My Gallery items, and Share on a project that is already listed | `pywidget/ios/App/Community/MyGalleryItemsView.swift`, `ShareToGalleryView.swift` | UI tests: each row of 18.4, a deleted project, the picker when the pair is lost, and its last line |
+| 6 | The check page | `pywidget/ios/App/Community/NewVersionView.swift` (new) | UI tests: nothing changed, What's new empty, a failed check, no connection, the third tick off, sent |
+| 7 | The version line, the "You have version 1" box, the line on a copy's project page, and the version in Report | `pywidget/ios/App/Gallery/Showcase/ShowcaseScreen.swift`, `ShowcaseGet.swift`; `pywidget/ios/App/Projects/ProjectsView.swift`; `pywidget/ios/App/Community/ReportSheet.swift` | Host tests of when the line shows and when not; one that no request is made; UI tests that Get makes a second project and that a reporter sees the third answer |
+| 8 | The desk: 18.11, all but the signing itself, whose signature it only checks | `tools/gallery_desk.py`, once step H has made it; `pywidget/ios/Tests/GalleryDeskRender.swift` (step I) for old beside new | `tests/gallery_desk_test.py`: after a forged item ID the maker's own version is still read; each signed part changed after signing, and nothing unsigned is listed; the third tick off, or missing: the AI isn't called and one signature isn't enough; each case of the last look between the two writes; a run stopped after each write; the log holds no words |
+| 9 | The words of this section as drafts, a tick 3 that may stay off, and What's new in the rules and the privacy texts | [`pywidget/docs/release/gallery-wording.md`](gallery-wording.html), `privacy-policy-draft.md`; `site/pages/gallery-rules.md`, `privacy.md` | The site's documents tests |
+
+</div>
+
+
+**Order:** 1, 2 and 3, then 4 to 8 side by side; 1, 2, the record fields of 3 and the signed line before the first build with a
+shelf (18.10). 9 can go at any time before the wording file is sent. Each step updates `documents/app/community-gallery.md`.
+The end-to-end proof of section 13 (step M) gains one round: send version 2 from one test account and see it from another that
+has version 1.
+
+**The study's build plan** (`ops/plans/gallery-study-build.md`) has the same things in short, and they are built once:
+
+- For versions of a shared item, its steps 20 (one lasting number), 31 (send, wait, change, take out) and 36 (a copy remembers
+  where it came from) are built as this section says. The numbers of a project's parts, the first share, and `origin` in
+  `ProjectOrigin.swift` for our own widgets and for files stay there.
+- Its step 38 keeps what this section leaves out: Update, Keep Mine and Go Back.
+- Its step 31 also changes the limits, to ten a day and one new item waiting, new versions aside. Until then the 5 and 10 of
+  18.3 hold.
+- The signing is its steps 40 (phones obey signed lists, with the signed line of 18.10) and 55 (the Investors sign in Amper,
+  18.14). Nothing is listed before both exist.
+
+### 18.14 Where the Investors say yes
+
+**In Amper, with their admin accounts; there is no question left for them.** an Investor, 2026-12-29 8:56 AM ET (#688 c8187843254):
+"allow the investors (who have admin privileges) to edit the premades and (eventually) be able to approve and take down other
+users' submitted widgets". He names no place. **"In Amper" is our reading**, because those accounts exist only there. It
+replaces the separate approval app of the Gallery study (its step 55).
+
+The admin's screens are only in the company's TestFlight builds of Amper, and such a build stops opening after 90 days, so
+a fresh one must always be out. Whether they move into the App Store version is
+decided when sharing opens (`accounts.md`, sections 6, 7 and 9). The yes is signed by a key in the Investor's iPhone: the
+admin role alone isn't enough.
+
+**Not checked:** nothing here was seen on a phone or run as code; the frame is a drawing. Whether iCloud lets the desk write
+these records is as open as in section 16. Whether Apple has a view on updates of shared items is not known, and the letter
+to Apple should say that items can have new versions.
 {% endraw %}
 
 </div>

@@ -37,12 +37,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14632 Send a New Version read — 12-29 at 3ca8a75a999, FIT, no record needed (documents only); next: the merge, two Lows.
+- T-14207 ask AI about one card — 12-29, 60b339f9301, not in any build; next: a reader, Maren's words, the merge.
 - T-14727 three Gallery faults read — 12-29 at 6479a21477, FIT, recorded; next: the merge, a Simulator look, five Lows.
 - T-12350 a turned layer's own room — 12-29, mended after a read, 94fa753233d; next: a short read, the iPhone 17e look, the handles, the switch.
 - T-14728 one frame for the AI chats — read again 12-29 at 6f292d4a686, FIT, recorded; next: the iPhone SE run, the merge, then T-14729's list.
 - T-14749 screen tests follow the card's tap — 12-29, b53c7aca4a; next: a read of my two commits, the merge.
 - T-13112 the way back to the setting — read 12-29 at 59f150c968, FIT, recorded; next: Maren's words, the merge.
-- T-14726, T-14744 premades fit every iPhone — 12-29, 19 mended, 612b4256f6f; next: a read, Simulator look, the merge.
+- T-14726, T-14744 premades fit every iPhone — 12-29, 20 mended, nine seen on an SE and a 17e Simulator; acb866f09c1; next: a read of my last five, the merge.
 - T-14609 the study's four faults — joined with main 12-29, 92e7aa716f, its app run green before that; next: a read of the join, the merge.
 - T-13518 previews run again — 12-29 at 16c2d6edea, FIT, recorded; next: the MacBook run, the merge.
 - T-13207 seven looks mended — 12-29, 152bb82d032, seen in pictures, tests green; next: Maren's look, a short read, the merge.
@@ -51,7 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14545 built-in layers or Python, round two — 12-29, finished and handed back; next: Evan's word on the rule and the mends.
 - T-14542 why merges fell — 12-29, a peak of helpers ended; documents rule mended; next: a short second read, the merge.
 - T-14036 the Add sheet names the settings — read again 12-29 at cdb3bed537, FIT, recorded; next: the merge, a look at the new Gallery's sheet.
-- T-14492 Open Page and a control open Amper — 12-28 at e8221d4094, FIT, recorded; next: first compile, seen proof, merge.
+- T-14492 Open Page and a control open Amper — read again 12-29 at e70611c4460, FIT, recorded; next: the merge, an iPhone.
 - T-14395 "Your launcher" read — 12-29 at da6a4e0eea1, FIT, recorded; next: the merge, a placed widget on iOS 26 before testers.
 - T-14206 functions as cards in a Data list — 12-29 at c806b9082b, FIT, recorded; next: the merge (first to compile it), two Lows before T-14208.
 - T-12045 one-size settings renamed and shared — mended 12-28, 09d1a07283; next: a short second read, T-13225 on main, one old test out, the merge.

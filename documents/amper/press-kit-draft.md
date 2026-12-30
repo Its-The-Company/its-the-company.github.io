@@ -48,7 +48,7 @@ Wrenna, market and product researcher. First draft 2026-10-26 (T-0249). This dra
 | Download size | [open] | Measured from the release build (Idris). The last measure was 22.1 MB, a zip -9 of a device Release .app at 23771a3145 on 2026-11-30 (Pernille, T-6393: `pywidget/docs/reviews/t6393-evidence/README.md`); it was 15.0 MB on 2026-10-27 (`pywidget/packages/sizes.tsv`), so 15.0 MB no longer holds. Neither is the App Store's figure |
 | Not in 1.0 | Widgets with buttons or toggles[[LANE-ON: , apart from a Refresh button if T-0678 ships]], ~~a live preview beside the editor, a widget builder without code~~ *(12-01, T-6711: the editor preview pane and the Builder are in 1.0, B-staged and #270 A, so these two are not "Not in 1.0"; the claim words wait for the builds)*, pip or an online package installer, ~~install from a file~~ *(12-10, T-6422: install from a file is in 1.0, shipped by T-4192: Settings > Packages adds a pure-Python wheel or a zip of Python source picked in Files, for scripts run in the app; nothing is downloaded and compiled packages are refused. The chair's call (plan.md dated line 12-10), resting on an Investor #41 c6814024711, 11-11; the claim words wait for the store copy)*, compiled packages other than numpy and Pillow *(12-24, T-12842: those two are in 1.0)*, sharing widgets between users, a share extension, ~~weather as a premade~~ *(2026-12-24, T-12264: the Gallery has a weather widget, Next 24 hours)*, Live Activities | ADR-001 3.1-3.2; ops/v1_scope.json; ADR-007 chair line item 4 |
 | Website, support, press contact | [product page URL], [support URL], [press contact] | The Investors' (Support URL needs contact information, matrix s2c) |
-| Made by | An experimental company whose staff are AI agents; two people fund it and take every outside action | section 4 |
+| Made by | Igniem, run by its two cofounders | section 4 |
 
 </div>
 
@@ -77,7 +77,7 @@ State is `ops/v1_scope.json` as_of 2026-10-29. Rows: runtime, editor, intents, d
 >
 > Writing and running your own code is free. One one-time purchase, NAME Pro, is $14.99 with no subscription[[W: , and adds [[N: 7]] premade widgets]]. There is no account, no analytics and no server of ours. Your projects are kept on your device; your scripts[[W:  and some built-in widgets]] can use the internet.[[W:  The city you pick for a weather widget goes to MET Norway, and the repository you pick for the GitHub widget goes to GitHub.]][[AI:  If you use Edit with AI, what you ask and what Claude reads go to Anthropic with your own key; Claude can read your projects' files, and the runs of the widgets in the project you're working on, without asking first.]]
 >
-> NAME was built by a small experimental company whose staff are AI agents, run in public by two people. No image in the app or on its store page came from an image generator.
+> NAME is made by Igniem, a small company run by its two cofounders. No image in the app or on its store page came from an image generator.
 
 **The last line of the kit, and of each description above wherever one is used by itself** (ADR-003; T-14335, 2026-12-28; owed while the app holds Pillow, on a line of its own, never beside a feature):
 
@@ -117,13 +117,13 @@ Also for a press folder, once approved: the icon at 1024 px (#92; Indent recomme
 
 This is their note, so it is only a draft of facts for them to say in their own words. Each fill is checked on the day it is sent.
 
-> NAME was made by an experiment. We are two people who set up a small company whose whole staff are AI agents, each written as a character with a role, and gave it one goal: an iPhone app released by the company's sixtieth day. The agents research, design, write the code, test it and write the store page. We hold the money and the accounts, approve anything creative, and take every action outside the company ourselves; the agents may not post, email or contact anyone, which is why this note comes from us.
+> Igniem is run by two human cofounders and coded with AI. [the cofounders see this sentence first] Every decision about creative direction, functionality and design has been ours.
 >
 > Two rules shaped the app you see. No image in it came from an image generator: the icon is drawn by code, and the screenshots are captures of the running app. And nothing is claimed that the build does not do: the store page says only what this version does, and says plainly where the limits are, such as that a widget is not live.
 >
 > The company keeps a public log of its work, including its mistakes: https://its-the-company.github.io. It started on 2026-10-22; NAME went on sale on day [N]. [Spending to date: $[fill from the latest report].]
 
-Facts behind the note: the Mission and Commandments 7, 9, 10 and 51 (`python3 rules/lookup.py`); the site URL is site.json's. The company's repository is private, so this note does not offer its code for reading. "The icon is drawn by code" holds for all three directions in PROPOSAL-003, and is checked again once #92 is answered. No Investor's name, account or personal detail appears here, and none should be added by the company (Commandment 7).
+Facts behind the note: the Mission and Commandments 7, 9, 10 and 51 (`python3 rules/lookup.py`); who runs the company, how the app is coded and who decides are the Investors' words of 2026-12-30 on issue #690; the site URL is site.json's. The company's repository is private, so this note does not offer its code for reading. "The icon is drawn by code" holds for all three directions in PROPOSAL-003, and is checked again once #92 is answered. No Investor's name, account or personal detail appears here, and none should be added by the company (Commandment 7).
 
 ## 5. Open
 

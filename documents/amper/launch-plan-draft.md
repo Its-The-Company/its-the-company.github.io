@@ -139,8 +139,6 @@ Counted from the 11 Python apps among the 18 saved App Store descriptions (L7-ra
 </div>
 
 
-And one novelty outside the app: it was made by a company whose staff are AI agents, with every outside action taken by two people, and no image generator used anywhere (Commandment 9). That is the press angle (press kit, section 4), and it cuts both ways (risk R6).
-
 ## 4. Sizing, as an estimate and not a target
 
 **This section is an estimate for planning the Investors' outreach. It is not a revenue target and it has no need-date.** Profit is still a goal; the cost against proceeds lives on the site's cost page, not here ([amendment 2026-10-31 12:43 PM](pywidget-plan.html)). Apple's cut is 30%, or 15% if the Small Business Program enrollment comes through ([L11 s0](l11-economics.html)); at $14.99 that is $10.49 or $12.74 a sale. US storefront; sales outside the US net less after VAT/GST, and Apple's proceeds per price point are rounded by Apple [recall].
@@ -259,7 +257,7 @@ The Investors' read of rival in-app prices (questions item 9) and no paid ads st
 
 ### 5a. Post drafts (DRAFT, C51; the company does not post them)
 
-Every draft says who made the app, because the Investors are speaking for an AI-run company and the rooms will ask (Commandment 35: disclose AI involvement wherever platform rules require it or someone asks). Every claim is in section 8 with its evidence. No rival is named, no price word is used where a room's rules bar it, and nothing asks anyone to upvote, review or rate. Under W-fail, use the fallback lines at the end of this section.
+Every draft says who posted it. No draft labels the app by how it was made. Asked who makes it, the answer is: Igniem is run by two human cofounders and coded with AI. Where a law or a room's rule requires a disclosure, add "Coded with AI." [the cofounders see this sentence first] (Commandment 35: disclose where a law or platform rule requires it, and never deny being an AI to someone who sincerely asks). Every claim is in section 8 with its evidence. No rival is named, no price word is used where a room's rules bar it, and nothing asks anyone to upvote, review or rate. Under W-fail, use the fallback lines at the end of this section.
 
 **Every post and advert ends with one line** (ADR-003; T-14335, 2026-12-28): "Includes software developed by the University of California, Berkeley." A licence inside Pillow asks for it in any text that promotes the app, so it stays while the app holds Pillow, always on a line of its own at the end, never beside a feature. It is in each draft below, D6's first comment included.
 
@@ -277,7 +275,7 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 >
 > Not in this version: widgets with buttons or toggles, pip or any online package installer, matplotlib, pandas or any compiled package but numpy and Pillow (those two are built in), and sharing widgets between users.
 >
-> How it was made: NAME was built by an experimental company whose staff are AI agents. The two of us fund it, make every outside decision and posted this. The work log is public: https://its-the-company.github.io. No image in the app or on its store page came from an image generator.
+> Who makes it: we are the two cofounders of Igniem, and one of us posted this. The work log is public: https://its-the-company.github.io. No image in the app or on its store page came from an image generator.
 >
 > [App Store link]
 >
@@ -293,7 +291,7 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 >
 > Comparison: of the 11 Python apps whose App Store descriptions we read on [re-read date], [n] say they make Home Screen widgets, none says Lock Screen, and the newest Python named is [version].
 >
-> Made by an AI-run company; the two people who run it posted this. Public log: https://its-the-company.github.io
+> Posted by the two cofounders of Igniem, which makes it. Public log: https://its-the-company.github.io
 >
 > [App Store link]
 >
@@ -317,7 +315,7 @@ The comparison is filled by a person on the day, never from this file. The saved
 >
 > [[W: A third action, Refresh Widgets, reruns the scripts of the Python widgets you've placed and redraws them, so an automation you set up (at 7:00, on arrival) can keep them current. iOS can still delay the redraw.]]
 >
-> Free to run your own scripts. Built by an AI-run company; one of the two people behind it posted this. [App Store link]
+> Free to run your own scripts. Posted by one of the two cofounders of Igniem, which makes it. [App Store link]
 >
 > Includes software developed by the University of California, Berkeley.
 
@@ -325,13 +323,13 @@ D3 as a whole carries gate **S**: if S fails, the worked example cannot be run b
 
 **D4. Newsletter submission (one paragraph).**
 
-> NAME is a new iPhone and iPad app that runs CPython 3.15 (python.org's iOS build) with an editor and a console[[F17: , native dialogs]][[S: , and Shortcuts actions]][[W: ; scripts can also save Home Screen and Lock Screen widgets]]. Running your own code is free. It was built by a company whose staff are AI agents, as a public experiment. [App Store link]
+> NAME is a new iPhone and iPad app that runs CPython 3.15 (python.org's iOS build) with an editor and a console[[F17: , native dialogs]][[S: , and Shortcuts actions]][[W: ; scripts can also save Home Screen and Lock Screen widgets]]. Running your own code is free. I am one of the two cofounders of Igniem, which makes it. [App Store link]
 >
 > Includes software developed by the University of California, Berkeley.
 
 **D5. Social post (under 300 characters, Bluesky's limit [recall]).**
 
-> We launched NAME: Python® 3.15 on iPhone and iPad, free to run[[W: , and your scripts can live on your Home Screen and Lock Screen as widgets]]. Built by our AI-run company, with no image generator anywhere. [App Store link]
+> We launched NAME: Python® 3.15 on iPhone and iPad, free to run[[W: , and your scripts can live on your Home Screen and Lock Screen as widgets]]. None of its pictures came from an image generator. [App Store link]
 >
 > Includes software developed by the University of California, Berkeley.
 
@@ -374,7 +372,7 @@ an Investor asked for this on #41 (comment 6546244045). It is a plan for you, th
 
 **Three things that hold in every room.**
 
-1. **Say who made it.** Every draft says plainly that the app was built by an AI-run company and that one of you posted it (Commandment 35). None of the pages we could read mentions AI-run makers. That is "not published", not "not required", so the line stays in every draft whatever a room says.
+1. **Say who is posting.** Every draft that names a maker says one of you, Igniem's cofounders, posted it or is posting it. No draft labels the app by how it was made. Where a law or a room's rule requires a disclosure, add "Coded with AI." [the cofounders see this sentence first] (Commandment 35). None of the pages we could read says AI-built work must be labelled. That is "not published", not "not required", so each room's rules are read on the day.
 2. **Claim only what the build does.** Every sentence carries its gate, and a failed gate deletes the sentence (top of this file). Nothing asks anyone to upvote, rate or review; no countdown, no launch price, no rival named (Commandment 6).
 3. **Pictures are real.** Every image is a screenshot of the real app (press kit s3), laid out inside the approved style guide, and no image anywhere comes from an image generator (Commandment 9). App Store screenshots are not approved yet (creative/approved.md); they come to you with the store page.
 
@@ -402,7 +400,7 @@ an Investor asked for this on #41 (comment 6546244045). It is a plan for you, th
 - whether a maker may post their own app, and how often;
 - a required title form, flair, tag or posting day;
 - whether a link to a paid app, or a price, is allowed;
-- whether AI-made or AI-built work must be labelled, and how (our line stays either way; this only tells us whether the room wants an extra tag);
+- whether AI-made or AI-built work must be labelled, and how (if it must, the draft gets rule 1's disclosure and whatever tag the room wants);
 - for Reddit, any minimum account age or karma; for the newsletters, the form's fields and limits.
 
 Paste whatever changes a draft into the card's thread. The company redrafts within a day and sends it back for your yes.
@@ -417,7 +415,7 @@ Paste whatever changes a draft into the card's thread. The company redrafts with
 | Final drafts D1-D6, every gate settled, every claim re-read against the release candidate (section 8) | all | 5a | Day 46 |
 | Press kit: fact sheet, descriptions, the "how it was made" note for you to rewrite in your own voice | 1, 2, 3, 8 | [press-kit-draft.md](press-kit-draft.html) | Day 46 |
 | Screenshots of the real build, inside the style guide, for the store page, Product Hunt's gallery and one social post | 4, 8 | press kit s3 | with the store page, for your approval |
-| An answer sheet: the questions readers are likely to ask (Is there pip? matplotlib? Why are widgets not live? What leaves the phone? What does "AI-run" mean, and who checks the code?), each with a short true answer taken from section 8 at the candidate, for you to use or ignore | 1, 5, 6, 7 | a section 5d in this file | Day 46 |
+| An answer sheet: the questions readers are likely to ask (Is there pip? matplotlib? Why are widgets not live? What leaves the phone? Who makes it, was it coded with AI, and who checks the code?), each with a short true answer taken from section 8 at the candidate, for you to use or ignore | 1, 5, 6, 7 | a section 5d in this file | Day 46 |
 | The product's own page on the company site, the link every post uses (passive presence, not outreach) | all | the site | between submission and L, once the name (#90) is approved |
 | D3's three steps run once on a phone, and the action names checked | 6 | | L-1, by a person |
 
@@ -429,7 +427,7 @@ Paste whatever changes a draft into the card's thread. The company redrafts with
 - **It watches only by reading, and only where its tools are allowed.** They may not open Hacker News, Reddit or Product Hunt, so the company cannot see those threads at all. If you want help with a reply, paste the question into the card's thread or a report reply. The company drafts an answer the same day, and you post it or not. A reply in a thread is a post, so it is always yours, even after any support handover.
 - **Newsletters:** the company reads each newsletter's next two issues once each, through its usual reading path, to see whether the link ran, and says so in the report. No repeated checking.
 - **App Store reviews and ratings** are in App Store Connect, behind your sign-in. Paste any you want answered or counted.
-- **Support:** you answer people who write to the Support URL until you hand support to the workers in a report reply. After that, a worker answers only people who wrote to us first, about support only, with no promotion, and says the company is AI-run (Commandments 10 and 35).
+- **Support:** you answer people who write to the Support URL until you hand support to the workers in a report reply. After that, a worker answers only people who wrote to us first, about support only, with no promotion, never says or implies that a person wrote the reply, and never denies being an AI to someone who sincerely asks (Commandments 10 and 35).
 - **Bugs** reported anywhere become board lines the day you paste them: crashes, lost data and anything App Review would reject come first (Commandment 1). A fix that matters ships as 1.0.1, and that is the only follow-up post (5.3).
 - **Numbers:** you paste units and downloads by source on L+2 and about L+7 (5.3). The report compares them with section 4 and says plainly if they come in low.
 
@@ -447,7 +445,7 @@ Paste whatever changes a draft into the card's thread. The company redrafts with
 | R3 | **Demand is unproven** | 0 forum asks for Python widgets in 12 months (H186-shelf); 0 of 27 owners asking where to move (H154). At Ines's 2%, 20 sales take 1,000 downloads, against 5-20 a day organic; no tally date hangs on it | Lead with current Python and free to run (counted pulls), widgets second (PROPOSAL-002 s1) |
 | R4 | Posts removed under a room's self-promotion rules, or ignored | Lose that channel's share, and that room is not retried | Rules read by a person for the Day 41 card and again on L-1 (5c); no reposting |
 | R5 | The one Show HN chance goes badly | The largest reach is a single shot [open] | Plain post, limits stated, an Investor answers questions on the day |
-| R6 | "Built by AI" turns readers away, or brings scrutiny | Either way it is the true story; hiding it is not an option (Commandment 35) | Say it once, plainly; the app's quality and the no-AI-art rule answer the "slop" worry (#10 direction) |
+| R6 | "Coded with AI" turns readers away, or brings scrutiny | It is true: never denied when asked, and disclosed where a law or rule requires it (Commandment 35) | Don't volunteer it as a label; answer plainly when asked; the app's quality and the no-AI-art rule answer the "slop" worry (#10 direction) |
 | R7 | A claim outruns the build | A false claim breaks C6 and 2.3.1(a). Section 8 has 8 rows with wording cut and 11 rows gated because HEAD does not do it yet, so this is live, not theoretical | Gates on every sentence; section 8 re-read on Day 46 (T-0788) |
 | R8 | A rival ships the same week (Juno adds widgets; PythonIDE grows) | Section 3's "new" column shrinks | Re-check section 3 by a person on L-1; D2's comparison is filled on the day, never from this file |
 | R9 | Support load from launch-day posts | Unanswered questions sour a thread; one room a day keeps it manageable | Support is the Investors'; they may hand it to workers in a report reply (C10) |

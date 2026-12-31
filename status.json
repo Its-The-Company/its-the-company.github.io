@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-31T22:44:47.091504+00:00",
+ "at": "2026-12-31T22:47:55.360805+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-31T16:58:41-05:00",
+  "kind": "evening",
+  "started": "2026-12-31T17:43:12-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -16,13 +16,23 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
+ "workers": [
+  {
+   "name": "",
+   "task": "[report] evening",
+   "model": "opus",
+   "started": "2026-12-31T22:44:10.635Z",
+   "seconds": 224,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
  "who": "",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 296,
+  "runnable_count": 297,
   "blocked_count": 28
  },
  "meter": {
@@ -68,7 +78,7 @@
    "of": 3,
    "read_at": "2026-12-31T17:24:41.317125-05:00"
   },
-  "read_at": "2026-12-31T22:44:00+00:00",
+  "read_at": "2026-12-31T22:48:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -101,23 +111,23 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 24,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 574
+   "free_gb": 570
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T17:34:00-05:00",
+   "at": "2026-12-31T17:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T17:44:00-05:00",
+  "at": "2026-12-31T17:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -130,8 +140,16 @@
  "pool": null,
  "lanes": [],
  "tasks": {
-  "run": [],
-  "src": "plan",
+  "run": [
+   {
+    "k": "report",
+    "t": "Evening",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T22:44:10.635Z",
+    "o": "c"
+   }
+  ],
   "open": [
    {
     "k": "fix",
@@ -209,27 +227,14 @@
    }
   ],
   "count": {
-   "next": 296,
+   "next": 297,
    "wait": 0,
    "blocked": 28,
    "you": 24
   },
   "fin": {
-   "n": 3,
-   "rows": [
-    [
-     "T-15221",
-     "Show every open task as a..."
-    ],
-    [
-     "T-14893",
-     "Say what to do after a..."
-    ],
-    [
-     "T-14427",
-     "Bring in every app icon from..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -271,7 +276,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T22:44:25Z",
+  "at": "2026-12-31T22:47:55Z",
   "s": {
    "T-15237": [
     "testing",
@@ -290,7 +295,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T22:44:25Z",
+  "at": "2026-12-31T22:47:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -308,7 +313,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8615
+    "parked": 8619
    },
    "cur": [],
    "ld": [
@@ -318,12 +323,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T22:44:00Z",
-    "ld": 5.97,
+    "at": "2026-12-31T22:47:58Z",
+    "ld": 5.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.2,
+     26.2,
      228.3
     ],
     "ss": [
@@ -333,12 +338,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T22:42:08Z",
-    "ld": 13.75,
+    "at": "2026-12-31T22:44:56Z",
+    "ld": 13.39,
     "c": 12,
     "sb": 1,
     "dk": [
-     277.7,
+     277.3,
      926.4
     ],
     "sn": [
@@ -373,15 +378,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T22:44:47+00:00"
+   "at": "2026-12-31T22:47:55+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2026-12-31T22:44:25+00:00"
+   "at": "2026-12-31T22:47:55+00:00"
   }
  },
  "fw": {
-  "at": 1798757021,
+  "at": 1798757158,
   "s": [
    [
     "main",
@@ -408,7 +413,7 @@
     1798754792,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -663,7 +668,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798757065,
+  "at": 1798757275,
   "n": 5,
   "j": [
    [
@@ -683,19 +688,22 @@
     0,
     null,
     1798757045
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798757175
    ]
   ],
-  "wn": 3
+  "wn": 4
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T16:58:41-05:00"
+   "a": "Main",
+   "t": "Evening report",
+   "at": "2026-12-31T17:43:12-05:00"
   },
   {
    "w": "Operator",
@@ -708,27 +716,14 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-31T22:29:16Z",
-  "seconds": 283.0
+  "sent": "2026-12-31T22:44:22Z",
+  "seconds": 139.0
  },
- "inbox": [
-  {
-   "id": "c8267248989",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "When these are done, put the results..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
-  "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -736,13 +731,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 1,
-  "total": 1,
-  "at": "5:44 PM",
+  "total": 2,
+  "at": "5:48 PM",
   "why": "",
-  "at_iso": "2026-12-31T22:44:00+00:00",
-  "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:44 PM ET</p></section>"
+  "at_iso": "2026-12-31T22:48:00+00:00",
+  "started": "5:43 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:43 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:48 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T15:44:57.668529+00:00",
+ "at": "2026-12-31T15:47:55.482282+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[ops] T-15199 Read open tasks, Builder part 1",
    "model": "sonnet",
    "started": "2026-12-31T15:36:47.684Z",
-   "seconds": 489,
+   "seconds": 667,
    "finished": null,
    "effort": "high"
   },
@@ -31,25 +31,7 @@
    "task": "[ops] T-15199 Read open tasks, Builder part 2",
    "model": "sonnet",
    "started": "2026-12-31T15:36:49.984Z",
-   "seconds": 487,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
-   "task": "[ops] T-15199 Read open tasks, app part 1",
-   "model": "sonnet",
-   "started": "2026-12-31T15:36:52.330Z",
-   "seconds": 485,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
-   "task": "[ops] T-15199 Read open tasks, app part 2",
-   "model": "sonnet",
-   "started": "2026-12-31T15:36:54.723Z",
-   "seconds": 482,
+   "seconds": 665,
    "finished": null,
    "effort": "high"
   },
@@ -58,13 +40,38 @@
    "task": "[ops] T-15199 Read open tasks, tests and tools",
    "model": "sonnet",
    "started": "2026-12-31T15:36:57.831Z",
-   "seconds": 479,
+   "seconds": 657,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[build] T-15202 Command that joins small tasks",
+   "model": "sonnet",
+   "started": "2026-12-31T15:47:19.134Z",
+   "seconds": 36,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[ops] T-15199 Read open tasks, app part 1",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:52.330Z",
+   "seconds": null,
+   "finished": "2026-12-31T15:47:42.915000+00:00"
+  },
+  {
+   "name": "",
+   "task": "[ops] T-15199 Read open tasks, app part 2",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:54.723Z",
+   "seconds": null,
+   "finished": "2026-12-31T15:46:36.289000+00:00"
+  },
   {
    "name": "",
    "task": "[review] Re-read the mended first send",
@@ -80,28 +87,12 @@
    "started": "2026-12-31T15:22:35.400Z",
    "seconds": null,
    "finished": "2026-12-31T15:29:53.478000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[review] Two newcomer repairs in Projects",
-   "model": "opus",
-   "started": "2026-12-31T15:16:37.728Z",
-   "seconds": null,
-   "finished": "2026-12-31T15:22:00.717000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] Two newcomer repairs in Projects",
-   "model": "sonnet",
-   "started": "2026-12-31T13:49:04.086Z",
-   "seconds": null,
-   "finished": "2026-12-31T15:16:18.351000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 757,
+  "runnable_count": 758,
   "blocked_count": 40
  },
  "meter": {
@@ -147,7 +138,7 @@
    "of": 3,
    "read_at": "2026-12-31T10:22:26.216469-05:00"
   },
-  "read_at": "2026-12-31T15:44:00+00:00",
+  "read_at": "2026-12-31T15:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -284,7 +275,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T10:44:00-05:00",
+  "at": "2026-12-31T10:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -325,27 +316,18 @@
     "t": "Read every open task and close the doubles",
     "m": "sonnet",
     "e": "high",
-    "at": "2026-12-31T15:36:52.330Z",
-    "o": "c",
-    "task": "T-15199"
-   },
-   {
-    "k": "ops",
-    "t": "Read every open task and close the doubles",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-31T15:36:54.723Z",
-    "o": "c",
-    "task": "T-15199"
-   },
-   {
-    "k": "ops",
-    "t": "Read every open task and close the doubles",
-    "m": "sonnet",
-    "e": "high",
     "at": "2026-12-31T15:36:57.831Z",
     "o": "c",
     "task": "T-15199"
+   },
+   {
+    "k": "build",
+    "t": "Join small tasks into one without losing words",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T15:47:19.134Z",
+    "o": "c",
+    "task": "T-15202"
    }
   ],
   "src": "plan",
@@ -426,7 +408,7 @@
    }
   ],
   "count": {
-   "next": 757,
+   "next": 758,
    "wait": 0,
    "blocked": 40,
    "you": 32
@@ -500,12 +482,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T15:44:49Z",
+  "at": "2026-12-31T15:47:55Z",
   "s": {
+   "T-13009": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-15199": [
     "merged",
-    "on main 10:43 AM ET",
-    1798731805000
+    "on main 10:46 AM ET",
+    1798732015000
    ],
    "T-13894": [
     "merged",
@@ -514,12 +501,13 @@
    ]
   },
   "nm": {
+   "T-13009": "Share the same parts across sizes in four widgets",
    "T-15199": "Read every open task and close the doubles",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T15:44:49Z",
+  "at": "2026-12-31T15:47:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -537,7 +525,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 281
+    "parked": 284
    },
    "cur": [],
    "ld": [
@@ -547,12 +535,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T15:44:22Z",
-    "ld": 2.59,
+    "at": "2026-12-31T15:47:57Z",
+    "ld": 1.98,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.5,
+     17.2,
      228.3
     ],
     "ss": [
@@ -562,16 +550,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T15:34:13Z",
-    "ld": 26.29,
+    "at": "2026-12-31T15:44:29Z",
+    "ld": 33.86,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     278.9,
+     273.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-5",
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-asked"
     ]
    }
@@ -603,15 +592,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T15:44:57+00:00"
+   "at": "2026-12-31T15:47:55+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T15:44:57+00:00"
+   "at": "2026-12-31T15:47:46+00:00"
   }
  },
  "fw": {
-  "at": 1798731839,
+  "at": 1798731959,
   "s": [
    [
     "main",
@@ -697,7 +686,15 @@
     "T-14511",
     "building",
     0,
-    [],
+    [
+     [
+      "T-13009",
+      1,
+      0,
+      1,
+      1
+     ]
+    ],
     0,
     0
    ],
@@ -928,12 +925,12 @@
   "x": [
    "held",
    "T-12045",
-   3610,
+   3612,
    1
   ]
  },
  "ck": {
-  "at": 1798731889,
+  "at": 1798732075,
   "n": 5,
   "j": [
    [
@@ -1035,13 +1032,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 6,
-  "total": 11,
-  "at": "10:44 AM",
+  "total": 10,
+  "at": "10:48 AM",
   "why": "",
-  "at_iso": "2026-12-31T15:44:00+00:00",
+  "at_iso": "2026-12-31T15:48:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:44 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:48 AM ET</p></section>"
  }
 }

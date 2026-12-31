@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T02:45:07.243801+00:00",
+ "at": "2026-12-31T02:48:14.731940+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T21:08:36.825248-05:00"
   },
-  "read_at": "2026-12-31T02:45:00+00:00",
+  "read_at": "2026-12-31T02:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -159,17 +159,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a5",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T15:30:21-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "b",
     "task": "T-13548",
     "k": "build",
@@ -200,7 +189,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -209,14 +198,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T21:38:00-05:00",
+   "at": "2026-12-30T21:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T21:45:00-05:00",
+  "at": "2026-12-30T21:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -386,12 +375,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T02:44:55Z",
+  "at": "2026-12-31T02:48:00Z",
   "s": {
    "T-13211": [
     "mergeq",
     "1st to merge",
-    1798685095110
+    1798685100173
    ],
    "T-14775": [
     "mergetest",
@@ -403,11 +392,6 @@
     "on main 5:10 PM ET",
     1798668619000
    ],
-   "T-13894": [
-    "merged",
-    "on main 2:14 PM ET",
-    1798658083000
-   ],
    "T-12731": [
     "merged",
     "on main 2:00 PM ET",
@@ -418,12 +402,11 @@
    "T-13211": "Build the chalk, fog, neon and stitch looks",
    "T-14775": "Make every page of the app fast",
    "T-11974": "Check every test widget on the company iPhone",
-   "T-13894": "Make every widget possible in the Builder",
    "T-12731": "Make Dice really tumble on the Home Screen"
   }
  },
  "ln": {
-  "at": "2026-12-31T02:44:55Z",
+  "at": "2026-12-31T02:48:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -436,12 +419,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7416
+    "parked": 7419
    },
    "cur": [],
    "ld": [
@@ -451,12 +434,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T02:44:59Z",
-    "ld": 6.69,
+    "at": "2026-12-31T02:47:49Z",
+    "ld": 5.79,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.7,
+     23.8,
      228.3
     ],
     "ss": [
@@ -468,16 +451,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-31T02:36:42Z",
-    "ld": 23.79,
+    "at": "2026-12-31T02:47:29Z",
+    "ld": 32.61,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     274.1,
+     273.0,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-5"
     ]
    }
@@ -509,15 +493,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T02:45:07+00:00"
+   "at": "2026-12-31T02:48:14+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-31T02:45:07+00:00"
+   "at": "2026-12-31T02:48:14+00:00"
   }
  },
  "fw": {
-  "at": 1798685044,
+  "at": 1798685289,
   "s": [
    [
     "main",
@@ -592,6 +576,15 @@
     0
    ],
    [
+    "main",
+    "T-14813",
+    "merging",
+    1798685156,
+    [],
+    0,
+    1
+   ],
+   [
     "a",
     "T-12949",
     "building",
@@ -645,15 +638,6 @@
     0
    ],
    [
-    "a",
-    "T-13894",
-    "building",
-    1798662621,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-13548",
     "building",
@@ -665,7 +649,7 @@
   ],
   "mh": [
    1,
-   1798678948,
+   1798685156,
    0
   ],
   "pr": 1,
@@ -1056,12 +1040,12 @@
   "x": [
    "held",
    "T-12045",
-   2830,
+   2834,
    1
   ]
  },
  "ck": {
-  "at": 1798685095,
+  "at": 1798685280,
   "n": 5,
   "j": [
    [
@@ -1075,9 +1059,21 @@
     2,
     1,
     1798684482
+   ],
+   [
+    "T-13211",
+    0,
+    null,
+    1798685100
+   ],
+   [
+    "T-14813",
+    0,
+    null,
+    1798685244
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -1122,7 +1118,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-30T15:30:21-05:00"
   },
   {
@@ -1155,12 +1151,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "9:45 PM",
+  "lanes": 4,
+  "total": 4,
+  "at": "9:48 PM",
   "why": "",
-  "at_iso": "2026-12-31T02:45:00+00:00",
+  "at_iso": "2026-12-31T02:48:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 9:48 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T12:33:34.547304+00:00",
+ "at": "2026-12-31T12:36:33.089306+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 749,
+  "runnable_count": 748,
   "blocked_count": 43
  },
  "meter": {
@@ -79,7 +79,7 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T12:33:00+00:00",
+  "read_at": "2026-12-31T12:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -190,7 +190,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 26,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -199,14 +199,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T07:22:00-05:00",
+   "at": "2026-12-31T07:35:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T07:33:00-05:00",
+  "at": "2026-12-31T07:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -215,12 +215,7 @@
   }
  },
  "next_tick_why": "session",
- "idle": {
-  "since": "2026-12-31T07:09:06-05:00",
-  "minutes": 24,
-  "why": "a tick has spent 4 min on steps before the session",
-  "healed": []
- },
+ "idle": null,
  "pool": {
   "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
@@ -294,27 +289,32 @@
   ],
   "done": [
    {
+    "t": "The website takes updates again; a check that stopped every publish since just after midnight...",
+    "at": "2026-12-31T07:33:00-05:00"
+   },
+   {
     "t": "When you send a widget to a friend, you see first what goes along, in words that fit any text size.",
     "at": "2026-12-31T06:52:00-05:00"
    },
    {
     "t": "Before you make a widget from a friend your own, you see everything in it, in words that fit any...",
     "at": "2026-12-31T06:52:00-05:00"
-   },
-   {
-    "t": "In the drawing where you place a shape's points, each point's number now stays inside its circle...",
-    "at": "2026-12-31T06:51:00-05:00"
    }
   ],
   "count": {
-   "next": 749,
+   "next": 748,
    "wait": 0,
    "blocked": 43,
    "you": 34
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-15134",
+     "Let the site publish again"
+    ]
+   ]
   }
  },
  "qr": [
@@ -356,7 +356,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T12:33:19Z",
+  "at": "2026-12-31T12:36:33Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -381,7 +381,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T12:33:19Z",
+  "at": "2026-12-31T12:36:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -399,7 +399,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8004
+    "parked": 8007
    },
    "cur": [],
    "ld": [
@@ -409,8 +409,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T12:32:31Z",
-    "ld": 2.42,
+    "at": "2026-12-31T12:35:44Z",
+    "ld": 2.31,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -424,18 +424,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T12:30:59Z",
-    "ld": 2.95,
+    "at": "2026-12-31T12:34:55Z",
+    "ld": 2.42,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     274.8,
+     278.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-asked"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -466,15 +465,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T12:33:34+00:00"
+   "at": "2026-12-31T12:36:33+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T12:33:19+00:00"
+   "at": "2026-12-31T12:36:33+00:00"
   }
  },
  "fw": {
-  "at": 1798720356,
+  "at": 1798720477,
   "s": [
    [
     "main",
@@ -745,19 +744,19 @@
   "x": [
    "held",
    "T-12045",
-   3419,
+   3421,
    2
   ]
  },
  "ck": {
-  "at": 1798720399,
+  "at": 1798720593,
   "n": 5,
   "j": [
    [
-    "T-11970",
+    "T-14808",
     2,
     3,
-    1798717929
+    1798720495
    ]
   ],
   "wn": 0
@@ -846,10 +845,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "7:33 AM",
+  "at": "7:36 AM",
   "why": "",
-  "at_iso": "2026-12-31T12:33:00+00:00",
+  "at_iso": "2026-12-31T12:36:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:33 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:36 AM ET</p></section>"
  }
 }

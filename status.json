@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T13:44:30.912871+00:00",
+ "at": "2026-12-31T13:47:36.735146+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,7 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
+ "workers": [
+  {
+   "name": "",
+   "task": "[review] Sign two mended sentences",
+   "model": "opus",
+   "started": "2026-12-31T13:46:03.874Z",
+   "seconds": 92,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
  "who": "",
  "recent": [
   {
@@ -80,13 +90,24 @@
   "usage_pct": 54.2,
   "work_pct": 100.0,
   "all": {
-   "pct": 88.7,
+   "pct": 89.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T06:04:50.418016-05:00"
+   "read_at": "2026-12-31T08:05:41.084908-05:00"
   },
-  "read_at": "2026-12-31T13:44:00+00:00",
+  "read_at": "2026-12-31T13:47:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-14541",
+    "k": "ops",
+    "t": "Make the slow command check fast",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T08:47:14-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-11895",
@@ -141,6 +162,7 @@
     "e": "high",
     "at": "2026-12-31T06:05:40-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    },
    {
@@ -189,19 +211,19 @@
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 624
+   "free_gb": 620
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T08:39:00-05:00",
+   "at": "2026-12-31T08:46:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T08:44:00-05:00",
+  "at": "2026-12-31T08:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -218,7 +240,16 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "k": "review",
+    "t": "Sign two mended sentences",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T13:46:03.874Z",
+    "o": "c"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -359,12 +390,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T13:44:30Z",
+  "at": "2026-12-31T13:47:28Z",
   "s": {
    "T-0556": [
     "mergeq",
     "1st to merge",
-    1798724670912
+    1798724728706
    ],
    "T-13680": [
     "mergetest",
@@ -376,6 +407,11 @@
     "Mac Mini \u00b7 test",
     null
    ],
+   "T-14541": [
+    "merged",
+    "on main 6:15 AM ET",
+    1798715724000
+   ],
    "T-13894": [
     "merged",
     "on main 11:26 PM ET",
@@ -386,11 +422,12 @@
    "T-0556": "Take the last missing app pictures",
    "T-13680": "Let a person ask the AI for a Python layer",
    "T-14872": "Fill in the widget on a newly placed copy",
+   "T-14541": "Make the slow command check fast",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T13:44:30Z",
+  "at": "2026-12-31T13:47:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -403,12 +440,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8075
+    "parked": 8078
    },
    "cur": [],
    "ld": [
@@ -418,16 +455,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T13:43:46Z",
-    "ld": 3.27,
+    "at": "2026-12-31T13:47:06Z",
+    "ld": 2.69,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.2,
+     20.8,
      228.3
     ],
     "ss": [
-     624.1,
+     620.5,
      953.7
     ],
     "sn": []
@@ -475,15 +512,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T13:44:30+00:00"
+   "at": "2026-12-31T13:47:36+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T13:44:30+00:00"
+   "at": "2026-12-31T13:47:36+00:00"
   }
  },
  "fw": {
-  "at": 1798724564,
+  "at": 1798724813,
   "s": [
    [
     "main",
@@ -549,15 +586,6 @@
    ],
    [
     "a",
-    "T-0556",
-    "building",
-    1798714754,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-11895",
     "building",
     1798714700,
@@ -611,7 +639,15 @@
     "T-14300",
     "building",
     1798715140,
-    [],
+    [
+     [
+      "T-12788",
+      1,
+      1798715140,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -653,7 +689,7 @@
   ],
   "mh": [
    1,
-   1798723811,
+   1798724807,
    0
   ],
   "pr": 1,
@@ -774,12 +810,12 @@
   "x": [
    "held",
    "T-12045",
-   3489,
+   3493,
    1
   ]
  },
  "ck": {
-  "at": 1798724670,
+  "at": 1798724848,
   "n": 5,
   "j": [
    [
@@ -812,6 +848,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-31T08:42:27-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T08:47:14-05:00"
   },
   {
    "w": "Operator",
@@ -876,13 +921,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "8:44 AM",
+  "main": 1,
+  "lanes": 6,
+  "total": 7,
+  "at": "8:47 AM",
   "why": "",
-  "at_iso": "2026-12-31T13:44:00+00:00",
+  "at_iso": "2026-12-31T13:47:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:44 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:47 AM ET</p></section>"
  }
 }

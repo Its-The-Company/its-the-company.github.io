@@ -525,21 +525,20 @@ S.ssBody=body;S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 document.addEventListener('DOMContentLoaded',function(){var sec=document.getElementById('lk-ss'),S=window.CompanySite;if(!sec||!sec.classList.contains('wg'))return;
 function wgm(q,h){var t=String(q).toLowerCase().split(/\s+/).filter(Boolean);h=String(h).toLowerCase();return t.length>0&&t.every(function(x){return h.indexOf(x)>=0})}
 var inp=sec.querySelector('#wg-find'),mer=sec.querySelector('#wg-m'),out=sec.querySelector('#wg-hits'),go=sec.querySelector('#wg-go'),say=sec.querySelector('#wg-ms'),src=sec.getAttribute('data-merged'),
-mb=sec.querySelector('#wg-mb'),ml=sec.querySelector('#wg-ml'),ls=[],busy=0,done=0,wait=0,SHOW=200,ps=[].slice.call(sec.querySelectorAll('.wg-ob .wg-t,.wg-ss,.wg-ls li,.wg-gp li,.wg-next li')),mt=[];
+mb=sec.querySelector('#wg-mb'),ml=sec.querySelector('#wg-ml'),mc=[],busy=0,done=0,wait=0,SHOW=200,ps=[].slice.call(sec.querySelectorAll('.wg-ob .wg-t,.wg-ss,.wg-ls li,.wg-gp li,.wg-next li')),mt=[];
 function mg(){return sec.classList.contains('mg')}
 // T-15175: what the In hand and On hold chips leave of the cards with no link, as a selector ('' for All groups)
 function chip(){var f=sec.querySelector('[name=wg-f]:checked');return{'wg-f1':':is(.c-hand,.c-claimed)','wg-f2':':is(.c-held,.c-files)'}[f&&f.id]||''}
-function run(){var q=inp.value,on=q.trim().length>0,m=mg(),ok={},n=0;
+function run(){var q=inp.value,on=q.trim().length>0,m=mg(),ok={},n=0,k=0;
 function add(id){if(!ok.hasOwnProperty(id)){ok[id]=1;n++}}
-(m?ps.concat(mt):ps).forEach(function(e){if(e.wgT==null)e.wgT=e.textContent;var hit=on&&wgm(q,e.wgT);if(hit!=!!e.wgH){e.wgH=hit;e.classList.toggle('wg-hit',hit)}
-if(e.tagName=='LI'&&e.closest('.wg-ls,.wg-gp'))e.hidden=on&&!hit;if(hit&&!(m&&e.closest('.wg-ob')))add((e.querySelector('b')||e).textContent)});
+(m?ps.concat(mt,mc):ps).forEach(function(e){if(e.wgT==null)e.wgT=e.wgC?e.wgC.join(' ')+' MERGED':e.textContent;var hit=on&&wgm(q,e.wgT);if(hit!=!!e.wgH){e.wgH=hit;e.classList.toggle('wg-hit',hit)}
+if(e.wgC){e.hidden=on?!hit:!!e.wgL;if(on||e.wgS){e.wgS=on&&hit;tell(e,e.wgS&&++k<=SHOW)}}else if(e.tagName=='LI'&&e.closest('.wg-ls,.wg-gp'))e.hidden=on&&!hit;if(hit&&!(m&&e.closest('.wg-ob')))add((e.querySelector('b')||e).textContent)});
 sec.querySelectorAll('.wg-g').forEach(function(g){var f=on?g.querySelector('.wg-hit'):null;g.classList.toggle('wg-off',on&&!f);if(f&&io){g.wgTo=f;g.wgA=0;io.unobserve(g);io.observe(g)}});
-var c=chip();sec.querySelectorAll('.wg-ls:not(.wg-dn),.wg-gp').forEach(function(d){var k=d.matches('.wg-gp')?c:'',f=on||!!k,any=!!d.querySelector('li:not([hidden])'+k);d.open=f&&any;d.classList.toggle('wg-off',f&&!any)});
-if(m)ls.forEach(function(x){var got=on?x.n.filter(function(t){return wgm(q,t[0]+' '+t[1]+' '+(t[2]||'MERGED'))}):[];got.forEach(function(t){add(t[0])});x.q=on;fill(x,got,on);x.d.open=on&&got.length>0;x.d.classList.toggle('wg-off',on&&!got.length)});
+var c=chip();sec.querySelectorAll('.wg-ls,.wg-gp').forEach(function(d){var k=d.matches('.wg-gp')?c:'',f=on||!!k,any=!!d.querySelector('li:not([hidden])'+k);if(f){if(d.wgO==null)d.wgO=!!d.open;d.open=any}else if(d.wgO!=null){d.open=d.wgO;d.wgO=null}d.classList.toggle('wg-off',f&&!any)});
 out.textContent=on?(n?n+(n==1?' task found.':' tasks found.'):m?'No task matches.':'No open task matches.')+(src&&!m?' Show merged tasks searches the finished ones too.':''):'';
 marks();var f=on&&n?first():null;go.hidden=!f;go.wgE=f;if(f)go.textContent=(n==1?'Go to ':'Go to the first, ')+f.querySelector('b').textContent}
 // found is not yet seen: a hit can be 20 rows down, or in a group a phone keeps closed. The button (or Enter) goes to it
-function first(){var b=mg()?'.wg-mb':'.wg-ob';return sec.querySelector(b+' .wg-t.wg-hit')||sec.querySelector('.wg-gp li.wg-hit')||sec.querySelector('.wg-ls li.wg-hit')||sec.querySelector('.wg-next li.wg-hit,.wg-ss.wg-hit')}
+function first(){var b=mg()?'.wg-mb':'.wg-ob';return sec.querySelector(b+' .wg-t.wg-hit')||sec.querySelector('.wg-gp li.wg-hit')||sec.querySelector('.wg-ls li.wg-hit')||(mg()&&sec.querySelector('.wg-mc li.wg-hit'))||sec.querySelector('.wg-next li.wg-hit,.wg-ss.wg-hit')}
 function show(e){restore(1);var g=e.closest('.wg-g'),o=e.closest('details');if(o)o.open=true;if(g&&g.classList.contains('fit')){g.wgFull=true;refit()}if(!(g||e).offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true;run()}if(g){
 o=g.querySelector('.wg-o');if(o&&!o.checked&&!g.querySelector('.wg-sc').offsetParent)o.checked=true;g.wgTo=e;g.wgA=0;aim(g)}
 if(!e.matches('a[href]'))e.tabIndex=-1;e.focus({preventScroll:true});e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'})}
@@ -561,7 +560,7 @@ function at(t){return[+(12+t[2]/166*sx).toFixed(1),+(12+t[3]*sy).toFixed(1)]}
 g.n.forEach(function(t){var c=at(t),k=t[4]?t[4].s:'merged';by[k]=(by[k]||'')+'M'+(c[0]-q/2).toFixed(1)+','+(c[1]-q/2).toFixed(1)+'h'+q.toFixed(1)+'v'+q.toFixed(1)+'h-'+q.toFixed(1)+'z'});
 Object.keys(by).forEach(function(k){sv(s,'path',{'class':'q s-'+k,d:by[k]})})}
 function card(p,t){var o=t[4]||0,e=el(p,'span','wg-t s-'+(o?o.s:'merged')+(o&&o.m?' pt':'')),l,i,k;e.setAttribute('role','button');e.style.left=t[2]+'px';e.style.top=t[3]*120+'px';
-l=el(e,'span','wg-l');el(l,'b',null,t[0]);if(o&&o.p!=null)el(l,'i','wg-p p'+o.p,'P'+o.p);if(o&&o.m)el(l,'i','wg-pt','Part merged');if(o&&o.a)el(l,'span','wg-s wg-a-'+o.a,o.l);
+l=el(e,'span','wg-l');el(l,'b',null,t[0]);if(o&&o.p!=null)el(l,'i','wg-p p'+o.p,'P'+o.p);if(o&&o.m)el(l,'i','wg-pt','Part merged');if(o&&o.x)el(l,'i','wg-na','Not app');if(o&&o.a)el(l,'span','wg-s wg-a-'+o.a,o.l);
 el(e,'span','wg-n',t[1]);el(e,'span','wg-w',o?o.w:t[4]===0?'FINISHED':'MERGED');k=o?{building:1,review:2,merging:3}[o.s]:0;
 if(k){l=el(e,'span','wg-lad');l.setAttribute('aria-hidden','true');for(i=0;i<3;i++)el(l,'i',i<k?'on':'')}mt.push(e)}
 function draw(p,g,i,small,q){var wide=g.w>322,h=(g.r-1)*120+94,s=el(p,'section','wg-g c-'+g.c+(wide?' wide':'')),t=el(s,'h3'),o,l,c,v;
@@ -573,21 +572,22 @@ s.wgD=[g.e,g.d];wires(v,g.n,s.wgD);g.n.forEach(function(t){q.push(function(){car
 // the arrows between cards n ([.., .., left px, row]): solid ones, then dashed, two card numbers each
 function wires(v,n,es){var heads='';es.forEach(function(k,z){var d='',j,a,b,x,y,X,Y,m;for(j=0;j<k.length;j+=2){a=n[k[j]];b=n[k[j+1]];x=a[2]+78;y=a[3]*120+94;X=b[2]+78;Y=b[3]*120;m=Math.max(12,(Y-y)/2);
 d+='M'+x+','+y+'C'+x+','+(y+m)+' '+X+','+(Y-m)+' '+X+','+(Y-1);heads+='M'+X+','+(Y-1)+'l-3.5,-7h7zM'+(x-3)+','+y+'a3,3 0 1,0 6,0a3,3 0 1,0 -6,0'}if(d)sv(v,'path',{'class':z?'d':'',d:d})});if(heads)sv(v,'path',{'class':'h',d:heads})}
-// a list's rows are made when it is opened, or by a search (the first SHOW of its matches)
-function fill(x,ts,q){x.u.textContent='';if(!ts.length)return;(q?ts.slice(0,SHOW):ts).forEach(function(t){var l=el(x.u,'li',q?'wg-hit':'');el(l,'b',null,t[0]);el(l,'span',null,t[1]);el(l,'em','s-merged',t[2]||'MERGED')});
-if(q&&ts.length>SHOW)el(x.u,'li',null,num(ts.length-SHOW)+' more match; add a word to narrow the search.')}
-function rest(p,x){var d=el(p,'details','wg-ls wg-dn'),s=el(d,'summary'),r={d:d,n:x.n};el(s,'b',null,x.t);el(s,'span',null,num(x.n.length)+(x.n.length==1?' task':' tasks'));r.u=el(d,'ul');ls.push(r);
-d.addEventListener('toggle',function(){if(d.open&&!r.q&&!r.u.firstChild)fill(r,r.n)})}
+// a finished task with no arrow is a small cell: its number, and its name when it is pressed or a search finds it
+function tell(e,on){var n=e.querySelector('span');if(on&&!n)el(e,'span',null,e.wgC[1]);else if(!on&&n)n.remove();e.classList.toggle('on',!!on)}
 // drawn in slices of 30 ms, off the page, so a slow phone can still scroll and tap while the thousands of cards are made
-function put(j){var small=window.matchMedia&&matchMedia('(max-width:719px)').matches,f=document.createDocumentFragment(),q=[],k=0;j.g.forEach(function(g,i){q.push(function(){draw(f,g,i,small,q)})});
-return new Promise(function(ok,no){(function slice(){try{for(var t=performance.now();k<q.length&&performance.now()-t<30;k++)q[k]();if(k<q.length)setTimeout(slice,0);else{mb.appendChild(f);tail(j);ok()}}catch(e){no(e)}})()})}
-function tail(j){var f=document.createDocumentFragment(),h=el(f,'h3','wg-h','Finished tasks with no arrow');h.id='wg-mh';h.tabIndex=-1;
-el(f,'p','wg-note','The graph has no arrow to or from these, so they have no row to stand in. Some do name another task, or are named by one, that gets no arrow here, such as an open task outside the app. They are listed by the larger task their line says they are part of, or by number.');el(f,'a','wg-tl','Back to the switch').href='#wg-tl';
-j.l.forEach(function(x){rest(f,x)});ml.appendChild(f);
-done=num(j.n)+' finished tasks, '+num(j.m)+' of them named in the title of a commit on main: '+num(j.k)+' stand in the graph and '+num(j.n-j.k)+' with no arrow are in the lists below it.'}
+function put(j){var small=window.matchMedia&&matchMedia('(max-width:719px)').matches,f=document.createDocumentFragment(),q=[],k=0;j.g.forEach(function(g,i){q.push(function(){draw(f,g,i,small,q)})});var low=tail(j,q,small);
+return new Promise(function(ok,no){(function slice(){try{for(var t=performance.now();k<q.length&&performance.now()-t<30;k++)q[k]();if(k<q.length)setTimeout(slice,0);else{mb.appendChild(f);ml.appendChild(low);twins();ok()}}catch(e){no(e)}})()})}
+function tail(j,q,small){var f=document.createDocumentFragment(),h=el(f,'h3','wg-h','Finished tasks with no arrow'),u,b,LOT=300;h.id='wg-mh';h.tabIndex=-1;
+el(f,'p','wg-note','The graph has no arrow to or from these. The newest come first; press one for its name.');el(f,'a','wg-tl','Back to the switch').href='#wg-tl';u=el(f,'ul','wg-mc');
+u.addEventListener('click',function(e){var c=e.target.closest('li');if(c)tell(c,!c.classList.contains('on'))});
+j.l.forEach(function(t,i){q.push(function(){var c=el(u,'li','s-merged');el(c,'b',null,t[0]);c.title=t[1];c.wgC=t;if(small&&i>=LOT)c.hidden=c.wgL=true;mc.push(c)})});
+if(small&&j.l.length>LOT){b=el(f,'button','wg-go wg-more','Show '+num(j.l.length-LOT)+' more');b.type='button';b.addEventListener('click',function(){b.remove();mc.forEach(function(c){if(c.wgL){c.wgL=false;c.hidden=false}});run()})}
+done=num(j.n)+' finished tasks, '+num(j.m)+' of them named in the title of a commit on main: '+num(j.k)+' stand in the graph and '+num(j.n-j.k)+' with no arrow stand below it.';return f}
+// an open task with no open link can be linked to a finished one: it then stands in the merged graph, and not beside it too
+function twins(){var at={};mt.forEach(function(e){at[e.querySelector('b').textContent]=1});sec.querySelectorAll('.wg-gd li').forEach(function(e){e.classList.toggle('wg-dup',!!at[e.querySelector('b').textContent])})}
 function flip(){restore(1);var on=mer.checked&&!!done;sec.classList.toggle('mg',on);say.textContent=on?done:'';if(!mer.checked||done){refit();run();return}
 say.textContent='Loading the merged tasks.';if(busy)return;busy=1;
-fetch(src).then(function(r){if(!r.ok)throw 0;return r.json()}).then(put).then(function(){busy=0;flip()},function(){busy=0;mb.textContent=ml.textContent='';mt=[];ls=[];mer.checked=false;sec.classList.remove('mg');say.textContent='The merged tasks could not be loaded. Turn the switch on to try again.'})}
+fetch(src).then(function(r){if(!r.ok)throw 0;return r.json()}).then(put).then(function(){busy=0;flip()},function(){busy=0;mb.textContent=ml.textContent='';mt=[];mc=[];mer.checked=false;sec.classList.remove('mg');say.textContent='The merged tasks could not be loaded. Turn the switch on to try again.'})}
 if(inp&&mer&&out){inp.parentNode.hidden=false;inp.addEventListener('input',function(){clearTimeout(wait);if(mg())wait=setTimeout(run,120);else run()});
 inp.addEventListener('keydown',function(e){if(e.key!='Enter')return;e.preventDefault();clearTimeout(wait);run();if(go.wgE)show(go.wgE)});go.addEventListener('click',function(){if(go.wgE)show(go.wgE)})}
 // the links past the graph and back: at once, not Home's smooth scroll, and held for a few frames, as groups painted on

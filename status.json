@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T19:06:32.782339+00:00",
+ "at": "2026-12-31T19:09:38.153768+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 279,
+  "runnable_count": 278,
   "blocked_count": 44
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T13:36:09.245890-05:00"
   },
-  "read_at": "2026-12-31T19:06:00+00:00",
+  "read_at": "2026-12-31T19:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T14:06:00-05:00",
+  "at": "2026-12-31T14:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +310,31 @@
   ],
   "done": [
    {
+    "t": "When a script in the Builder asks a question you can type the answer under it, and a warning...",
+    "at": "2026-12-31T14:09:00-05:00"
+   },
+   {
     "t": "Commits the merge gate blocked per day stayed within its limit of 1 commits for a full day, so...",
     "at": "2026-12-31T13:48:00-05:00"
    },
    {
     "t": "Edit with AI is now told how to make a tap's move really move, and to keep a drawn loop to a...",
     "at": "2026-12-31T13:37:00-05:00"
-   },
-   {
-    "t": "After you change a widget, the steps for putting it on the Home Screen are one tap away on its...",
-    "at": "2026-12-31T13:08:00-05:00"
    }
   ],
   "count": {
-   "next": 279,
+   "next": 278,
    "wait": 0,
    "blocked": 44,
    "you": 40
   },
   "fin": {
-   "n": 26,
+   "n": 27,
    "rows": [
+    [
+     "T-11878",
+     "Answer a script's question..."
+    ],
     [
      "T-12761",
      "Teach Edit with AI what..."
@@ -350,10 +354,6 @@
     [
      "T-15209",
      "Draw round three of Amper's look"
-    ],
-    [
-     "T-14511",
-     "Keep the design check green..."
     ]
    ]
   }
@@ -397,24 +397,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T19:06:24Z",
+  "at": "2026-12-31T19:09:18Z",
   "s": {
-   "T-11878": [
-    "mergeq",
-    "1st to merge",
-    1798743204639
+   "T-14911": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-11878": "Answer a script's question in the Builder"
+   "T-14911": "Take our notes out of people's files"
   }
  },
  "ln": {
-  "at": "2026-12-31T19:06:24Z",
+  "at": "2026-12-31T19:09:18Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -423,12 +423,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 13,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8397
+    "parked": 8400
    },
    "cur": [],
    "ld": [
@@ -438,8 +438,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T19:05:58Z",
-    "ld": 0.95,
+    "at": "2026-12-31T19:09:19Z",
+    "ld": 0.82,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -453,17 +453,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T19:03:58Z",
-    "ld": 30.04,
+    "at": "2026-12-31T19:09:04Z",
+    "ld": 32.81,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     282.1,
+     282.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -494,15 +493,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T19:06:32+00:00"
+   "at": "2026-12-31T19:09:38+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T19:06:32+00:00"
+   "at": "2026-12-31T19:09:38+00:00"
   }
  },
  "fw": {
-  "at": 1798743938,
+  "at": 1798744062,
   "s": [
    [
     "main",
@@ -813,15 +812,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798743984,
+  "at": 1798744158,
   "n": 5,
   "j": [
-   [
-    "T-11878",
-    2,
-    1,
-    1798743312
-   ],
    [
     "T-14911",
     2,
@@ -936,10 +929,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "2:06 PM",
+  "at": "2:09 PM",
   "why": "",
-  "at_iso": "2026-12-31T19:06:00+00:00",
+  "at_iso": "2026-12-31T19:09:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:09 PM ET</p></section>"
  }
 }

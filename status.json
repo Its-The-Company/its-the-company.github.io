@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:03:21.438556+00:00",
+ "at": "2026-12-31T11:06:31.438882+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T05:33:50.698719-05:00"
   },
-  "read_at": "2026-12-31T11:03:00+00:00",
+  "read_at": "2026-12-31T11:06:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -133,6 +133,39 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T05:58:20-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-13894",
+    "k": "build",
+    "t": "Make every widget possible in the Builder",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T06:05:39-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-14300",
+    "k": "build",
+    "t": "Counter from a URL says when its address fails",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T06:05:40-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-12788",
+    "k": "test",
+    "t": "Leave the app's device handler in place after each test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T06:05:40-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -194,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T06:03:00-05:00",
+  "at": "2026-12-31T06:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -205,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 15.4 a core is over 10)",
   "n": 8,
   "at": "2026-12-29T15:58:48.371090-05:00"
  },
@@ -364,22 +397,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T11:01:27Z",
+  "at": "2026-12-31T11:06:31Z",
   "s": {
    "T-14541": [
     "mergeq",
     "1st to merge",
-    1798714587856
+    1798714591438
    ],
    "T-12304": [
     "mergeq",
     "2nd to merge",
-    1798714407856
+    1798714411438
    ],
    "T-12722": [
     "mergeq",
     "2nd to merge",
-    1798714407856
+    1798714411438
    ],
    "T-12526": [
     "mergetest",
@@ -390,6 +423,11 @@
     "merged",
     "on main 5:24 AM ET",
     1798712668000
+   ],
+   "T-13894": [
+    "merged",
+    "on main 11:26 PM ET",
+    1798691210000
    ]
   },
   "nm": {
@@ -397,11 +435,12 @@
    "T-12304": "Keep the number inside a point's circle at large text",
    "T-12722": "Every layer of an animation can be picked",
    "T-12526": "Keep layers clear of the refresh button",
-   "T-0556": "Take the last missing app pictures"
+   "T-0556": "Take the last missing app pictures",
+   "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T11:01:27Z",
+  "at": "2026-12-31T11:06:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -410,16 +449,16 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 3
+    "parked": 4
    },
    "m": {
     "checking": null,
-    "inline": 8,
+    "inline": 13,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7912
+    "parked": 3960
    },
    "cur": [],
    "ld": [
@@ -429,8 +468,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T11:03:04Z",
-    "ld": 15.8,
+    "at": "2026-12-31T11:06:35Z",
+    "ld": 20.59,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -442,43 +481,42 @@
      953.7
     ],
     "sn": [
-     "iPhone 17e"
+     "iPhone 17"
     ]
    },
    "macbook": {
-    "at": "2026-12-31T11:02:18Z",
-    "ld": 48.98,
+    "at": "2026-12-31T11:06:31Z",
+    "ld": 39.04,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     289.8,
+     288.8,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 5,
+   "n": 4,
    "limit": 20,
-   "in_line": 4,
+   "in_line": 3,
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T10:55:20+00:00",
+   "counted": "2026-12-31T11:05:36+00:00",
    "by": {
     "app": {
-     "n": 5,
+     "n": 3,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -488,15 +526,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T11:03:21+00:00"
+   "at": "2026-12-31T11:06:31+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T11:01:27+00:00"
+   "at": "2026-12-31T11:06:20+00:00"
   }
  },
  "fw": {
-  "at": 1798714879,
+  "at": 1798715132,
   "s": [
    [
     "main",
@@ -550,7 +588,7 @@
     1798626904,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -601,41 +639,6 @@
     "T-12314",
     "building",
     1798714700,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-11903",
-    "building",
-    1798701935,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-14671",
-    "building",
-    1798701935,
-    [
-     [
-      "T-11903",
-      1,
-      1798701935,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13894",
-    "building",
-    1798700404,
     [],
     0,
     0
@@ -762,12 +765,12 @@
   "x": [
    "held",
    "T-12045",
-   3327,
+   3331,
    3
   ]
  },
  "ck": {
-  "at": 1798714887,
+  "at": 1798715191,
   "n": 5,
   "j": [
    [
@@ -781,9 +784,21 @@
     2,
     3,
     1798714784
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798714990
+   ],
+   [
+    "T-14871",
+    0,
+    null,
+    1798715051
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -803,6 +818,24 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-31T05:58:20-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T06:05:39-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-31T06:05:40-05:00"
   },
   {
    "w": "Operator",
@@ -843,12 +876,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 4,
-  "total": 4,
-  "at": "6:03 AM",
+  "lanes": 6,
+  "total": 6,
+  "at": "6:06 AM",
   "why": "",
-  "at_iso": "2026-12-31T11:03:00+00:00",
+  "at_iso": "2026-12-31T11:06:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:03 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:06 AM ET</p></section>"
  }
 }

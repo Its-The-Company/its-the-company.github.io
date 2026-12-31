@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T21:04:35.875678+00:00",
+ "at": "2026-12-31T21:07:26.515968+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,28 +16,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "",
    "task": "[build] Repair the Settings crash",
    "model": "opus",
    "started": "2026-12-31T19:51:32.926Z",
-   "seconds": 4382,
-   "finished": null,
-   "effort": "high"
+   "seconds": null,
+   "finished": "2026-12-31T21:06:46.076000+00:00"
   },
   {
    "name": "",
    "task": "[build] New layer lands clear of others",
    "model": "sonnet",
    "started": "2026-12-31T20:10:12.117Z",
-   "seconds": 3263,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-31T21:06:07.949000+00:00"
+  },
   {
    "name": "",
    "task": "[fix] Repair the Settings crash",
@@ -53,22 +50,6 @@
    "started": "2026-12-31T19:32:33.499Z",
    "seconds": null,
    "finished": "2026-12-31T19:34:27.248000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[review] Read T-14874's last commit",
-   "model": "opus",
-   "started": "2026-12-31T17:48:41.067Z",
-   "seconds": null,
-   "finished": "2026-12-31T17:51:36.847000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[plan] T-15199 Igniem sorts the single-widget tasks",
-   "model": "sonnet",
-   "started": "2026-12-31T16:44:50.254Z",
-   "seconds": null,
-   "finished": "2026-12-31T16:51:17.086000+00:00"
   }
  ],
  "queue": {
@@ -120,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T15:45:41.775974-05:00"
   },
-  "read_at": "2026-12-31T21:04:00+00:00",
+  "read_at": "2026-12-31T21:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -246,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T16:04:00-05:00",
+  "at": "2026-12-31T16:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -263,24 +244,7 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [
-   {
-    "k": "build",
-    "t": "Repair the Settings crash",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T19:51:32.926Z",
-    "o": "c"
-   },
-   {
-    "k": "build",
-    "t": "New layer lands clear of others",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-31T20:10:12.117Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -433,12 +397,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T21:04:18Z",
+  "at": "2026-12-31T21:07:26Z",
   "s": {
    "T-13352": [
     "mergeq",
     "1st to merge",
-    1798750158685
+    1798750166515
    ],
    "T-12106": [
     "mergetest",
@@ -458,7 +422,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T21:04:18Z",
+  "at": "2026-12-31T21:07:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -471,12 +435,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 15,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4436
+    "parked": 4440
    },
    "cur": [],
    "ld": [
@@ -486,12 +450,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T21:04:12Z",
-    "ld": 4.61,
+    "at": "2026-12-31T21:07:35Z",
+    "ld": 3.27,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.4,
+     31.8,
      228.3
     ],
     "ss": [
@@ -501,17 +465,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T20:48:54Z",
-    "ld": 27.78,
+    "at": "2026-12-31T21:04:59Z",
+    "ld": 56.37,
     "c": 12,
     "sb": 3,
     "dk": [
-     273.1,
+     275.7,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -525,7 +489,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T20:55:50+00:00",
+   "counted": "2026-12-31T21:06:02+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -543,15 +507,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T21:04:35+00:00"
+   "at": "2026-12-31T21:07:26+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T21:04:28+00:00"
+   "at": "2026-12-31T21:07:26+00:00"
   }
  },
  "fw": {
-  "at": 1798750979,
+  "at": 1798751239,
   "s": [
    [
     "main",
@@ -904,20 +868,19 @@
     "T-15221",
     1798750264,
     0
+   ],
+   [
+    "T-14808",
+    1798751235,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798751058,
+  "at": 1798751246,
   "n": 5,
   "j": [
-   [
-    "T-14808",
-    2,
-    3,
-    1798749680
-   ],
    [
     "T-14872",
     2,
@@ -1017,13 +980,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 0,
   "lanes": 6,
-  "total": 8,
-  "at": "4:04 PM",
+  "total": 6,
+  "at": "4:08 PM",
   "why": "",
-  "at_iso": "2026-12-31T21:04:00+00:00",
+  "at_iso": "2026-12-31T21:08:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:08 PM ET</p></section>"
  }
 }

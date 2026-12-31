@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T04:28:59.140787+00:00",
+ "at": "2026-12-31T04:32:04.951234+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,8 +55,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 751,
-  "blocked_count": 40
+  "runnable_count": 750,
+  "blocked_count": 41
  },
  "meter": {
   "weekly": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T22:59:42.885301-05:00"
   },
-  "read_at": "2026-12-31T04:29:00+00:00",
+  "read_at": "2026-12-31T04:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -242,14 +242,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T23:22:00-05:00",
+   "at": "2026-12-30T23:29:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T23:29:00-05:00",
+  "at": "2026-12-30T23:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -332,27 +332,31 @@
   ],
   "done": [
    {
+    "t": "A widget's Place can be Current Location, so the widget follows you without a town being typed.",
+    "at": "2026-12-30T23:29:00-05:00"
+   },
+   {
     "t": "The research behind the 12 questions on Amper's look is written up: what was measured, what...",
     "at": "2026-12-30T22:58:00-05:00"
    },
    {
     "t": "The steps for putting a widget on the Home Screen now name the brush newer iPhones show as well...",
     "at": "2026-12-30T22:55:00-05:00"
-   },
-   {
-    "t": "A color you give a gauge, a bar or a refresh button is now used in a widget with no theme,...",
-    "at": "2026-12-30T22:45:00-05:00"
    }
   ],
   "count": {
-   "next": 751,
+   "next": 750,
    "wait": 0,
-   "blocked": 40,
-   "you": 31
+   "blocked": 41,
+   "you": 32
   },
   "fin": {
-   "n": 91,
+   "n": 92,
    "rows": [
+    [
+     "T-12979",
+     "Offer Current Location..."
+    ],
     [
      "T-14822",
      "Find Amper's own visual identity"
@@ -372,10 +376,6 @@
     [
      "T-14813",
      "Put Evan's Crayon into the..."
-    ],
-    [
-     "T-13211",
-     "Build the chalk, fog, neon..."
     ]
    ]
   }
@@ -419,7 +419,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T04:28:46Z",
+  "at": "2026-12-31T04:31:44Z",
   "s": {
    "T-12949": [
     "mergetest",
@@ -456,7 +456,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T04:28:46Z",
+  "at": "2026-12-31T04:31:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -474,7 +474,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7520
+    "parked": 7523
    },
    "cur": [],
    "ld": [
@@ -484,12 +484,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T04:28:50Z",
-    "ld": 2.91,
+    "at": "2026-12-31T04:31:22Z",
+    "ld": 3.76,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.2,
+     27.1,
      228.3
     ],
     "ss": [
@@ -499,18 +499,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T04:27:00Z",
-    "ld": 60.76,
+    "at": "2026-12-31T04:30:19Z",
+    "ld": 59.8,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     269.8,
+     269.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-5",
      "itsthecompany-runner-asked"
     ]
    }
@@ -518,16 +517,16 @@
  },
  "hc": {
   "wait": {
-   "n": 1,
+   "n": 0,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 0,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T04:21:11+00:00",
+   "counted": "2026-12-31T04:31:37+00:00",
    "by": {
     "app": {
-     "n": 1,
+     "n": 0,
      "limit": 20,
      "open": true
     },
@@ -542,15 +541,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T04:28:59+00:00"
+   "at": "2026-12-31T04:32:04+00:00"
   },
   "bl": {
-   "n": 40,
-   "at": "2026-12-31T04:28:46+00:00"
+   "n": 41,
+   "at": "2026-12-31T04:32:04+00:00"
   }
  },
  "fw": {
-  "at": 1798691235,
+  "at": 1798691487,
   "s": [
    [
     "main",
@@ -607,13 +606,31 @@
     0
    ],
    [
+    "main",
+    "T-13369",
+    "merging",
+    1798691462,
+    [],
+    0,
+    1
+   ],
+   [
+    "main",
+    "T-14979",
+    "merging",
+    1798691463,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12949",
     "building",
     1798684525,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -715,7 +732,7 @@
   ],
   "mh": [
    1,
-   1798689356,
+   1798691463,
    0
   ],
   "pr": 1,
@@ -1131,33 +1148,50 @@
     "T-13894",
     1798691213,
     0
+   ],
+   [
+    "T-12979",
+    1798691344,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2933,
+   2937,
    1
   ]
  },
  "ck": {
-  "at": 1798691326,
+  "at": 1798691504,
   "n": 5,
   "j": [
-   [
-    "T-12949",
-    2,
-    0,
-    1798689090
-   ],
    [
     "T-13680",
     2,
     1,
     1798689865
+   ],
+   [
+    "T-13369",
+    0,
+    null,
+    1798691383
+   ],
+   [
+    "T-14873",
+    0,
+    null,
+    1798691414
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798691428
    ]
   ],
-  "wn": 0
+  "wn": 3
  },
  "operators": [
   {
@@ -1246,10 +1280,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "11:29 PM",
+  "at": "11:32 PM",
   "why": "",
-  "at_iso": "2026-12-31T04:29:00+00:00",
+  "at_iso": "2026-12-31T04:32:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:32 PM ET</p></section>"
  }
 }

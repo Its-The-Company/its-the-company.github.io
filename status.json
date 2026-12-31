@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T16:00:08.624437+00:00",
+ "at": "2026-12-31T16:03:11.342979+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-15202 Command that joins small tasks",
    "model": "sonnet",
    "started": "2026-12-31T15:47:19.134Z",
-   "seconds": 769,
+   "seconds": 952,
    "finished": null,
    "effort": "high"
   },
@@ -31,13 +31,30 @@
    "task": "[plan] T-15199 Decide the task joins",
    "model": "sonnet",
    "started": "2026-12-31T15:53:20.508Z",
-   "seconds": 408,
+   "seconds": 590,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[ops] T-15204 Free the Mac mini's own disk",
+   "model": "sonnet",
+   "started": "2026-12-31T16:02:57.196Z",
+   "seconds": 14,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[docs] T-0788 Take out the \"coded with AI\" line",
+   "model": "sonnet",
+   "started": "2026-12-31T16:03:05.814Z",
+   "seconds": null,
+   "finished": "2026-12-31T16:03:06.026Z"
+  },
   {
    "name": "",
    "task": "[ops] T-15199 Read open tasks, Builder part 1",
@@ -61,20 +78,12 @@
    "started": "2026-12-31T15:36:49.984Z",
    "seconds": null,
    "finished": "2026-12-31T15:48:05.532000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[ops] T-15199 Read open tasks, app part 1",
-   "model": "sonnet",
-   "started": "2026-12-31T15:36:52.330Z",
-   "seconds": null,
-   "finished": "2026-12-31T15:47:42.915000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 753,
+  "runnable_count": 754,
   "blocked_count": 40
  },
  "meter": {
@@ -120,7 +129,7 @@
    "of": 3,
    "read_at": "2026-12-31T10:22:26.216469-05:00"
   },
-  "read_at": "2026-12-31T16:00:00+00:00",
+  "read_at": "2026-12-31T16:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -257,7 +266,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T11:00:00-05:00",
+  "at": "2026-12-31T11:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -292,6 +301,15 @@
     "at": "2026-12-31T15:53:20.508Z",
     "o": "c",
     "task": "T-15199"
+   },
+   {
+    "k": "ops",
+    "t": "Free much more of the Mac mini's own disk",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T16:02:57.196Z",
+    "o": "c",
+    "task": "T-15204"
    }
   ],
   "src": "plan",
@@ -372,7 +390,7 @@
    }
   ],
   "count": {
-   "next": 753,
+   "next": 754,
    "wait": 0,
    "blocked": 40,
    "you": 32
@@ -446,17 +464,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T16:00:08Z",
+  "at": "2026-12-31T16:03:11Z",
   "s": {
-   "T-14874": [
+   "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
+   "T-15204": [
+    "merged",
+    "on main 11:02 AM ET",
+    1798732930000
+   ],
    "T-15199": [
     "merged",
-    "on main 10:54 AM ET",
-    1798732451000
+    "on main 11:01 AM ET",
+    1798732910000
    ],
    "T-13894": [
     "merged",
@@ -465,13 +488,14 @@
    ]
   },
   "nm": {
-   "T-14874": "Offer Put It on the Home Screen after editing",
+   "T-12106": "Merge app changes after a quick check",
+   "T-15204": "Free much more of the Mac mini's own disk",
    "T-15199": "Read every open task and close the doubles",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T16:00:08Z",
+  "at": "2026-12-31T16:03:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -489,7 +513,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 296
+    "parked": 299
    },
    "cur": [],
    "ld": [
@@ -499,31 +523,31 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T16:00:16Z",
-    "ld": 3.52,
+    "at": "2026-12-31T16:03:15Z",
+    "ld": 3.65,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.3,
+     17.1,
      228.3
     ],
     "ss": [
-     615.4,
+     616.6,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T15:51:19Z",
-    "ld": 36.05,
+    "at": "2026-12-31T16:01:28Z",
+    "ld": 31.86,
     "c": 12,
     "sb": 3,
     "dk": [
-     274.3,
+     272.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
+     "itsthecompany-runner",
      "itsthecompany-runner-4",
      "itsthecompany-runner-asked"
     ]
@@ -556,15 +580,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T16:00:08+00:00"
+   "at": "2026-12-31T16:03:11+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T16:00:08+00:00"
+   "at": "2026-12-31T16:03:11+00:00"
   }
  },
  "fw": {
-  "at": 1798732721,
+  "at": 1798732975,
   "s": [
    [
     "main",
@@ -898,12 +922,12 @@
   "x": [
    "held",
    "T-12045",
-   3625,
+   3629,
    1
   ]
  },
  "ck": {
-  "at": 1798732808,
+  "at": 1798732991,
   "n": 5,
   "j": [
    [
@@ -917,6 +941,12 @@
     2,
     0,
     1798732279
+   ],
+   [
+    "T-12106",
+    2,
+    1,
+    1798732888
    ]
   ],
   "wn": 0
@@ -928,8 +958,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:56 AM Message on GitHub",
-   "at": "2026-12-31T10:58:12-05:00"
+   "t": "Work session",
+   "at": "2026-12-31T11:01:11-05:00"
   },
   {
    "w": "Operator",
@@ -987,28 +1017,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-31T15:55:31Z",
-  "seconds": 159.0
+  "sent": "2026-12-31T15:56:19Z",
+  "seconds": 6.0
  },
- "inbox": [
-  {
-   "id": "c8258844939",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Also, progress on the super-deep..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1017,13 +1035,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 6,
-  "total": 8,
-  "at": "11:00 AM",
+  "total": 9,
+  "at": "11:03 AM",
   "why": "",
-  "at_iso": "2026-12-31T16:00:00+00:00",
+  "at_iso": "2026-12-31T16:03:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:00 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:03 AM ET</p></section>"
  }
 }

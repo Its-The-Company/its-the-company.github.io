@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T16:06:15.739115+00:00",
+ "at": "2026-12-31T16:12:39.861018+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,16 +22,7 @@
    "task": "[build] T-15202 Command that joins small tasks",
    "model": "sonnet",
    "started": "2026-12-31T15:47:19.134Z",
-   "seconds": 1136,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
-   "task": "[plan] T-15199 Decide the task joins",
-   "model": "sonnet",
-   "started": "2026-12-31T15:53:20.508Z",
-   "seconds": 775,
+   "seconds": 1520,
    "finished": null,
    "effort": "high"
   },
@@ -40,22 +31,29 @@
    "task": "[ops] T-15204 Free the Mac mini's own disk",
    "model": "sonnet",
    "started": "2026-12-31T16:02:57.196Z",
-   "seconds": 198,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
-   "task": "[release] T-0788 Take out the \"coded with AI\" line",
-   "model": "sonnet",
-   "started": "2026-12-31T16:03:26.477Z",
-   "seconds": 169,
+   "seconds": 582,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[release] T-0788 Take out the \"coded with AI\" line",
+   "model": "sonnet",
+   "started": "2026-12-31T16:03:26.477Z",
+   "seconds": null,
+   "finished": "2026-12-31T16:12:27.742000+00:00"
+  },
+  {
+   "name": "",
+   "task": "[plan] T-15199 Decide the task joins",
+   "model": "sonnet",
+   "started": "2026-12-31T15:53:20.508Z",
+   "seconds": null,
+   "finished": "2026-12-31T16:07:09.186000+00:00"
+  },
   {
    "name": "",
    "task": "[docs] T-0788 Take out the \"coded with AI\" line",
@@ -71,22 +69,6 @@
    "started": "2026-12-31T15:36:47.684Z",
    "seconds": null,
    "finished": "2026-12-31T15:50:13.484000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[ops] T-15199 Read open tasks, tests and tools",
-   "model": "sonnet",
-   "started": "2026-12-31T15:36:57.831Z",
-   "seconds": null,
-   "finished": "2026-12-31T15:48:48.869000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[ops] T-15199 Read open tasks, Builder part 2",
-   "model": "sonnet",
-   "started": "2026-12-31T15:36:49.984Z",
-   "seconds": null,
-   "finished": "2026-12-31T15:48:05.532000+00:00"
   }
  ],
  "queue": {
@@ -136,9 +118,9 @@
    "pct": 90.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T10:22:26.216469-05:00"
+   "read_at": "2026-12-31T10:29:05.732768-05:00"
   },
-  "read_at": "2026-12-31T16:06:00+00:00",
+  "read_at": "2026-12-31T16:12:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -197,12 +179,23 @@
    },
    {
     "lane": "a4",
-    "task": "T-15176",
+    "task": "T-11878",
     "k": "fix",
-    "t": "Say which day a layer's refused changes were left out",
+    "t": "Answer a script's question in the Builder",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-31T10:23:23-05:00",
+    "at": "2026-12-31T11:10:54-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-12788",
+    "k": "test",
+    "t": "Leave the app's device handler in place after each test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T11:10:54-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -259,7 +252,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -268,14 +261,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T11:04:00-05:00",
+   "at": "2026-12-31T11:11:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T11:06:00-05:00",
+  "at": "2026-12-31T11:12:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -303,15 +296,6 @@
     "task": "T-15202"
    },
    {
-    "k": "plan",
-    "t": "Read every open task and close the doubles",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-31T15:53:20.508Z",
-    "o": "c",
-    "task": "T-15199"
-   },
-   {
     "k": "ops",
     "t": "Free much more of the Mac mini's own disk",
     "m": "sonnet",
@@ -319,15 +303,6 @@
     "at": "2026-12-31T16:02:57.196Z",
     "o": "c",
     "task": "T-15204"
-   },
-   {
-    "k": "release",
-    "t": "Do the final sweep of launch posts and press kit",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-31T16:03:26.477Z",
-    "o": "c",
-    "task": "T-0788"
    }
   ],
   "src": "plan",
@@ -482,56 +457,62 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T16:05:55Z",
+  "at": "2026-12-31T16:12:39Z",
   "s": {
+   "T-15176": [
+    "mergeq",
+    "1st to merge",
+    1798733319861
+   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-13894": [
+    "merged",
+    "on main 11:08 AM ET",
+    1798733284000
    ],
    "T-15204": [
     "merged",
     "on main 11:02 AM ET",
     1798732930000
    ],
-   "T-15199": [
+   "T-12788": [
     "merged",
-    "on main 11:01 AM ET",
-    1798732910000
-   ],
-   "T-13894": [
-    "merged",
-    "on main 11:26 PM ET",
-    1798691210000
+    "on main 10:15 AM ET",
+    1798730135000
    ]
   },
   "nm": {
+   "T-15176": "Say which day a layer's refused changes were left out",
    "T-12106": "Merge app changes after a quick check",
+   "T-13894": "Make every widget possible in the Builder",
    "T-15204": "Free much more of the Mac mini's own disk",
-   "T-15199": "Read every open task and close the doubles",
-   "T-13894": "Make every widget possible in the Builder"
+   "T-12788": "Leave the app's device handler in place after each test"
   }
  },
  "ln": {
-  "at": "2026-12-31T16:05:55Z",
+  "at": "2026-12-31T16:12:39Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 5
+    "parked": 4
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 302
+    "parked": 4266
    },
    "cur": [],
    "ld": [
@@ -541,12 +522,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T16:05:25Z",
-    "ld": 3.79,
+    "at": "2026-12-31T16:12:19Z",
+    "ld": 3.25,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.0,
+     26.7,
      228.3
     ],
     "ss": [
@@ -556,16 +537,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T16:01:28Z",
-    "ld": 31.86,
+    "at": "2026-12-31T16:09:56Z",
+    "ld": 41.02,
     "c": 12,
     "sb": 3,
     "dk": [
-     272.7,
+     267.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4",
      "itsthecompany-runner-asked"
     ]
@@ -598,15 +579,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T16:06:15+00:00"
+   "at": "2026-12-31T16:12:39+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T16:06:15+00:00"
+   "at": "2026-12-31T16:12:32+00:00"
   }
  },
  "fw": {
-  "at": 1798733095,
+  "at": 1798733467,
   "s": [
    [
     "main",
@@ -659,7 +640,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -672,7 +653,7 @@
       1,
       1798724901,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -691,7 +672,7 @@
     "a",
     "T-13009",
     "building",
-    0,
+    1798726261,
     [],
     0,
     1
@@ -717,7 +698,7 @@
     "a",
     "T-12951",
     "building",
-    0,
+    1798727171,
     [],
     0,
     1
@@ -735,14 +716,23 @@
     "a",
     "T-13894",
     "building",
-    0,
+    1798715139,
     [],
     0,
     0
    ],
    [
     "a",
-    "T-15176",
+    "T-11878",
+    "building",
+    1798733454,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-12788",
     "building",
     0,
     [],
@@ -753,7 +743,7 @@
     "a",
     "T-12761",
     "building",
-    0,
+    1798727871,
     [],
     0,
     0
@@ -771,7 +761,7 @@
     "b",
     "T-13548",
     "building",
-    0,
+    1798716763,
     [],
     0,
     0
@@ -940,28 +930,22 @@
   "x": [
    "held",
    "T-12045",
-   3631,
+   3637,
    1
   ]
  },
  "ck": {
-  "at": 1798733155,
+  "at": 1798733559,
   "n": 5,
   "j": [
    [
-    "T-12951",
-    2,
-    2,
-    1798732081
-   ],
-   [
-    "T-14874",
-    2,
+    "T-15176",
     0,
-    1798732279
+    null,
+    1798733373
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1006,8 +990,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-31T10:23:23-05:00"
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-31T11:10:53-05:00"
   },
   {
    "w": "Operator",
@@ -1047,13 +1031,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 2,
   "lanes": 6,
-  "total": 10,
-  "at": "11:06 AM",
+  "total": 8,
+  "at": "11:12 AM",
   "why": "",
-  "at_iso": "2026-12-31T16:06:00+00:00",
+  "at_iso": "2026-12-31T16:12:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:12 AM ET</p></section>"
  }
 }

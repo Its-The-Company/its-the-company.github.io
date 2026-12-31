@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T12:58:25.840589+00:00",
+ "at": "2026-12-31T13:00:48.852324+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,18 +16,18 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "",
    "task": "[review] T-14652 settle diff",
    "model": "opus",
    "started": "2026-12-31T12:56:31.537Z",
-   "seconds": 114,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-12-31T13:00:20.866000+00:00"
   }
  ],
- "who": "",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -77,7 +77,7 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T12:58:00+00:00",
+  "read_at": "2026-12-31T13:00:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -204,7 +204,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T07:58:00-05:00",
+  "at": "2026-12-31T08:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -221,16 +221,7 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [
-   {
-    "k": "review",
-    "t": "Let Edit with AI write a layer's settings",
-    "m": "opus",
-    "at": "2026-12-31T12:56:31.537Z",
-    "o": "c",
-    "task": "T-14652"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -363,17 +354,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T12:58:18Z",
+  "at": "2026-12-31T13:00:48Z",
   "s": {
-   "T-12106": [
-    "testing",
-    "MacBook \u00b7 test",
+   "T-14871": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-0556": [
-    "merged",
-    "on main 5:24 AM ET",
-    1798712668000
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-13894": [
     "merged",
@@ -382,13 +373,13 @@
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check",
+   "T-14871": "Start Write Python with a small widget",
    "T-0556": "Take the last missing app pictures",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T12:58:18Z",
+  "at": "2026-12-31T13:00:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -406,7 +397,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8029
+    "parked": 8032
    },
    "cur": [],
    "ld": [
@@ -416,12 +407,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T12:57:57Z",
-    "ld": 7.48,
+    "at": "2026-12-31T13:00:28Z",
+    "ld": 4.99,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.1,
+     25.2,
      228.3
     ],
     "ss": [
@@ -433,17 +424,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-31T12:50:03Z",
-    "ld": 18.89,
+    "at": "2026-12-31T12:57:57Z",
+    "ld": 26.83,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     283.4,
+     283.9,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -474,15 +466,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T12:58:25+00:00"
+   "at": "2026-12-31T13:00:48+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T12:58:18+00:00"
+   "at": "2026-12-31T13:00:48+00:00"
   }
  },
  "fw": {
-  "at": 1798721839,
+  "at": 1798721964,
   "s": [
    [
     "main",
@@ -753,12 +745,12 @@
   "x": [
    "held",
    "T-12045",
-   3443,
+   3445,
    1
   ]
  },
  "ck": {
-  "at": 1798721898,
+  "at": 1798722048,
   "n": 5,
   "j": [
    [
@@ -781,12 +773,12 @@
    ],
    [
     "T-12106",
-    0,
-    null,
-    1798721853
+    2,
+    3,
+    1798721877
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -869,13 +861,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "7:58 AM",
+  "total": 6,
+  "at": "8:00 AM",
   "why": "",
-  "at_iso": "2026-12-31T12:58:00+00:00",
+  "at_iso": "2026-12-31T13:00:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:00 AM ET</p></section>"
  }
 }

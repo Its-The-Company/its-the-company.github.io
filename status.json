@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T20:49:58.940712+00:00",
+ "at": "2026-12-31T20:58:13.495605+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Repair the Settings crash",
    "model": "opus",
    "started": "2026-12-31T19:51:32.926Z",
-   "seconds": 3506,
+   "seconds": 4000,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] New layer lands clear of others",
    "model": "sonnet",
    "started": "2026-12-31T20:10:12.117Z",
-   "seconds": 2386,
+   "seconds": 2881,
    "finished": null,
    "effort": "high"
   }
@@ -74,7 +74,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 280,
+  "runnable_count": 282,
   "blocked_count": 43
  },
  "meter": {
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-31T15:16:06.548513-05:00"
   },
-  "read_at": "2026-12-31T20:51:00+00:00",
+  "read_at": "2026-12-31T20:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -163,6 +163,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T09:26:11-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-15222",
+    "k": "tools",
+    "t": "Replace Features with Themes in our tools",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T15:55:43-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -228,14 +239,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T15:45:00-05:00",
+   "at": "2026-12-31T15:52:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T15:51:00-05:00",
+  "at": "2026-12-31T15:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -348,7 +359,7 @@
    }
   ],
   "count": {
-   "next": 280,
+   "next": 282,
    "wait": 0,
    "blocked": 43,
    "you": 39
@@ -422,12 +433,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T20:49:58Z",
+  "at": "2026-12-31T20:58:13Z",
   "s": {
    "T-13352": [
     "mergeq",
     "1st to merge",
-    1798750138940
+    1798750153495
    ],
    "T-12106": [
     "mergetest",
@@ -447,7 +458,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T20:49:58Z",
+  "at": "2026-12-31T20:58:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -456,16 +467,16 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 3
+    "parked": 4
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8501
+    "parked": 4430
    },
    "cur": [],
    "ld": [
@@ -475,8 +486,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T20:50:04Z",
-    "ld": 2.4,
+    "at": "2026-12-31T20:58:20Z",
+    "ld": 4.75,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -514,7 +525,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T20:45:38+00:00",
+   "counted": "2026-12-31T20:55:50+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -532,15 +543,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T20:49:58+00:00"
+   "at": "2026-12-31T20:58:13+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T20:49:58+00:00"
+   "at": "2026-12-31T20:58:13+00:00"
   }
  },
  "fw": {
-  "at": 1798750137,
+  "at": 1798750586,
   "s": [
    [
     "main",
@@ -626,15 +637,23 @@
     "T-13935",
     "building",
     1798727171,
-    [],
+    [
+     [
+      "T-12951",
+      1,
+      1798727171,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
    [
     "a",
-    "T-15219",
+    "T-15222",
     "building",
-    1798747449,
+    1798750543,
     [],
     0,
     0
@@ -880,12 +899,17 @@
     "T-12822",
     1798747552,
     0
+   ],
+   [
+    "T-15221",
+    1798750264,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798750198,
+  "at": 1798750693,
   "n": 5,
   "j": [
    [
@@ -944,6 +968,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T15:55:43-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-31T15:45:14-05:00"
   },
   {
@@ -985,12 +1018,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "3:51 PM",
+  "lanes": 6,
+  "total": 8,
+  "at": "3:58 PM",
   "why": "",
-  "at_iso": "2026-12-31T20:51:00+00:00",
+  "at_iso": "2026-12-31T20:58:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:58 PM ET</p></section>"
  }
 }

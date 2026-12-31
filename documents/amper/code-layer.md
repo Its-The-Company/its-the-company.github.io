@@ -363,6 +363,8 @@ The plan was: the catalog's row, both readers, the compiler (`compile_design(…
 
 *Also from the review of step 4: built, 12-24 (T-12836).* Edit with AI took a design that holds this layer, so a request could change it, drop it or add one unasked. The app now holds the layer as it holds an Animation (A`AIEdit/AIEditPythonLayer.swift`, asked in `AIEditBuilder.designProblem`), and `firstTurn` tells the model. *Still open:* a look on a phone at the limits of the one background (section 2).
 
+*Since T-13680 (12-30, partial):* Edit with AI may add the layer, with a reason or when asked, and the app draws it before it is kept. One that was there before the request is still the person's: it goes, or draws something else, only with their own words from that request. The rules tell Claude of the block in their part "python" alone, so `catalog.AI_UNTOLD` is empty; what a person set by hand in it (`pieces`, `settings`) is in `AI_UNTOLD_SETTINGS`. The page for readers is `documents/app/ai-edit.md`, "A Python layer from Edit with AI".
+
 *The person's background on a layer that fills the widget (decided by Maren, 24 December. Built, 12-24, T-12836; not seen on a phone yet).* It fills the widget to its edges, and the code's own shows nowhere. As step 4 had built it, the person's colour was a box inside the margins, and the code's stayed round it as a rim 16 points wide.
 
 

@@ -158,6 +158,8 @@ Investors' words stay in log/<span title="The worker who reads both graders and 
 - (private) \| 2026-12-26 5:29 PM ET \| update \| by (private) \| rewritten by the 2026-12-26 5:34 PM ET ruling
 - (private) \| 2026-12-28 8:46 PM ET \| update \| by Operator \| the same message holds two more rulings
 - (private) \| 2026-12-29 9:13 AM ET \| update \| by (private) \| rewritten by the 2026-12-29 10:22 AM ET ruling
+- (private) \| 2026-11-14 5:42 PM ET \| update \| by (private) \| rewritten by the 2026-12-31 8:06 AM ET ruling
+- (private) \| 2026-12-30 3:07 PM ET \| update \| by (private) \| rewritten by the 2026-12-31 8:40 AM ET ruling
 {% endraw %}
 
 </div>

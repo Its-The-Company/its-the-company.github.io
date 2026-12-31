@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T14:24:43.374993+00:00",
+ "at": "2026-12-31T14:27:50.488519+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,22 +22,30 @@
    "task": "[build] Two newcomer repairs in Projects",
    "model": "sonnet",
    "started": "2026-12-31T13:49:04.086Z",
-   "seconds": 2139,
+   "seconds": 2326,
    "finished": null,
    "effort": "high"
   },
   {
    "name": "",
-   "task": "[build] Cards for unlinked tasks in the graph",
+   "task": "[review] Unlinked task cards on Home's graph",
    "model": "opus",
-   "started": "2026-12-31T13:55:19.618Z",
-   "seconds": 1763,
+   "started": "2026-12-31T14:26:28.989Z",
+   "seconds": 81,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[build] Cards for unlinked tasks in the graph",
+   "model": "opus",
+   "started": "2026-12-31T13:55:19.618Z",
+   "seconds": null,
+   "finished": "2026-12-31T14:26:06.027000+00:00"
+  },
   {
    "name": "",
    "task": "[review] Sign two mended sentences",
@@ -112,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-31T08:53:40.885658-05:00"
   },
-  "read_at": "2026-12-31T14:24:00+00:00",
+  "read_at": "2026-12-31T14:27:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -133,6 +141,28 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T09:11:01-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-12951",
+    "k": "build",
+    "t": "Keep a widget's look and use it again",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T09:26:11-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-13935",
+    "k": "fix",
+    "t": "Let a short swipe on a layout come back",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T09:26:11-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -229,7 +259,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T09:24:00-05:00",
+  "at": "2026-12-31T09:27:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -256,12 +286,12 @@
     "o": "c"
    },
    {
-    "k": "build",
-    "t": "Cards for unlinked tasks in the graph",
+    "k": "review",
+    "t": "Unlinked task cards on Home's graph",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-31T13:55:19.618Z",
-    "o": "i"
+    "at": "2026-12-31T14:26:28.989Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -416,22 +446,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T14:24:43Z",
+  "at": "2026-12-31T14:27:34Z",
   "s": {
    "T-11895": [
     "mergeq",
     "1st to merge",
-    1798727023374
+    1798727074759
    ],
    "T-0556": [
     "mergeq",
     "2nd to merge",
-    1798724683374
+    1798724734759
    ],
    "T-14541": [
     "mergeq",
     "3rd to merge",
-    1798726003374
+    1798726054759
    ],
    "T-14872": [
     "testing",
@@ -453,7 +483,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T14:24:43Z",
+  "at": "2026-12-31T14:27:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -466,12 +496,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 18,
+    "inline": 20,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8115
+    "parked": 8118
    },
    "cur": [],
    "ld": [
@@ -481,12 +511,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T14:24:18Z",
-    "ld": 4.05,
+    "at": "2026-12-31T14:27:36Z",
+    "ld": 4.08,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.3,
+     18.5,
      228.3
     ],
     "ss": [
@@ -534,15 +564,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T14:24:43+00:00"
+   "at": "2026-12-31T14:27:50+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T14:24:43+00:00"
+   "at": "2026-12-31T14:27:43+00:00"
   }
  },
  "fw": {
-  "at": 1798726965,
+  "at": 1798727212,
   "s": [
    [
     "main",
@@ -610,8 +640,8 @@
    [
     "main",
     "T-15175",
-    "building",
-    1798725308,
+    "review",
+    1798727193,
     [],
     0,
     0
@@ -636,42 +666,19 @@
    ],
    [
     "a",
-    "T-11895",
+    "T-12951",
     "building",
-    1798714700,
-    [
-     [
-      "T-15176",
-      1,
-      1798714700,
-      1,
-      0
-     ]
-    ],
+    1798727171,
+    [],
     0,
     0
    ],
    [
     "a",
-    "T-12314",
+    "T-13935",
     "building",
-    1798714700,
-    [
-     [
-      "T-11895",
-      1,
-      1798714700,
-      1,
-      0
-     ],
-     [
-      "T-15176",
-      1,
-      1798714700,
-      1,
-      0
-     ]
-    ],
+    1798727171,
+    [],
     0,
     0
    ],
@@ -739,7 +746,7 @@
   ],
   "mh": [
    1,
-   1798725308,
+   1798727193,
    0
   ],
   "pr": 1,
@@ -865,12 +872,12 @@
   "x": [
    "held",
    "T-12045",
-   3529,
+   3533,
    1
   ]
  },
  "ck": {
-  "at": 1798727083,
+  "at": 1798727254,
   "n": 5,
   "j": [
    [
@@ -931,6 +938,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-31T09:26:11-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-31T06:05:39-05:00"
   },
@@ -980,12 +996,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "9:24 AM",
+  "lanes": 6,
+  "total": 8,
+  "at": "9:27 AM",
   "why": "",
-  "at_iso": "2026-12-31T14:24:00+00:00",
+  "at_iso": "2026-12-31T14:27:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:24 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:27 AM ET</p></section>"
  }
 }

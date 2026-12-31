@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T20:01:42.922333+00:00",
+ "at": "2026-12-31T20:04:49.307766+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Repair the Settings crash",
    "model": "opus",
    "started": "2026-12-31T19:51:32.926Z",
-   "seconds": 609,
+   "seconds": 796,
    "finished": null,
    "effort": "high"
   }
@@ -109,9 +109,9 @@
    "pct": 91.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T14:20:21.466454-05:00"
+   "read_at": "2026-12-31T14:29:27.341487-05:00"
   },
-  "read_at": "2026-12-31T20:01:00+00:00",
+  "read_at": "2026-12-31T20:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -154,6 +154,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T09:26:11-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-15219",
+    "k": "fix",
+    "t": "Repair the crash when Settings opens",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T15:04:09-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -210,7 +221,7 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 31,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -219,14 +230,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T14:54:00-05:00",
+   "at": "2026-12-31T15:02:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T15:01:00-05:00",
+  "at": "2026-12-31T15:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -405,13 +416,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T20:01:42Z",
+  "at": "2026-12-31T20:04:49Z",
   "s": {
-   "T-14914": [
-    "mergeq",
-    "1st to merge",
-    1798747302922
-   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -424,17 +430,16 @@
    ]
   },
   "nm": {
-   "T-14914": "Say a failed run above the keyboard",
    "T-12106": "Merge app changes after a quick check",
    "T-15219": "Repair the crash when Settings opens"
   }
  },
  "ln": {
-  "at": "2026-12-31T20:01:42Z",
+  "at": "2026-12-31T20:04:49Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -443,12 +448,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8452
+    "parked": 8456
    },
    "cur": [],
    "ld": [
@@ -458,12 +463,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T20:00:55Z",
-    "ld": 3.22,
+    "at": "2026-12-31T20:04:44Z",
+    "ld": 2.75,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.8,
+     30.1,
      228.3
     ],
     "ss": [
@@ -473,12 +478,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T20:00:38Z",
-    "ld": 30.16,
+    "at": "2026-12-31T20:02:39Z",
+    "ld": 23.91,
     "c": 12,
     "sb": 2,
     "dk": [
-     277.0,
+     275.9,
      926.4
     ],
     "sn": [
@@ -514,15 +519,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T20:01:42+00:00"
+   "at": "2026-12-31T20:04:49+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T20:01:42+00:00"
+   "at": "2026-12-31T20:04:49+00:00"
   }
  },
  "fw": {
-  "at": 1798747275,
+  "at": 1798747400,
   "s": [
    [
     "main",
@@ -605,15 +610,6 @@
    ],
    [
     "a",
-    "T-14914",
-    "building",
-    1798740419,
-    [],
-    0,
-    1
-   ],
-   [
-    "a",
     "T-13352",
     "building",
     1798743214,
@@ -656,7 +652,10 @@
    "",
    0,
    [],
-   null
+   [
+    "T-14914",
+    1798747405
+   ]
   ],
   "m": [
    [
@@ -848,7 +847,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798747302,
+  "at": 1798747489,
   "n": 5,
   "j": [
    [
@@ -868,7 +867,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-31T14:47:13-05:00"
+   "at": "2026-12-31T15:04:04-05:00"
   },
   {
    "w": "Operator",
@@ -887,6 +886,15 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-31T09:26:11-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T15:04:09-05:00"
   },
   {
    "w": "Operator",
@@ -917,8 +925,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-31T19:46:20Z",
-  "seconds": 52.0
+  "sent": "2026-12-31T20:02:36Z",
+  "seconds": 88.0
  },
  "inbox": [],
  "trimmed": [
@@ -936,12 +944,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "3:01 PM",
+  "lanes": 6,
+  "total": 7,
+  "at": "3:04 PM",
   "why": "",
-  "at_iso": "2026-12-31T20:01:00+00:00",
+  "at_iso": "2026-12-31T20:04:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:04 PM ET</p></section>"
  }
 }

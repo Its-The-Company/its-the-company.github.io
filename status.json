@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T10:53:52.760018+00:00",
+ "at": "2026-12-31T10:57:05.592470+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 755,
+  "runnable_count": 754,
   "blocked_count": 43
  },
  "meter": {
@@ -101,30 +101,8 @@
    "of": 3,
    "read_at": "2026-12-31T05:33:50.698719-05:00"
   },
-  "read_at": "2026-12-31T10:54:00+00:00",
+  "read_at": "2026-12-31T10:57:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-15151",
-    "k": "fix",
-    "t": "Fix a MacBook test job that failed",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T05:39:52-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-14541",
-    "k": "ops",
-    "t": "Make the slow command check fast",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T04:56:50-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a3",
     "task": "T-11903",
@@ -189,7 +167,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -198,14 +176,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T05:48:00-05:00",
+   "at": "2026-12-31T05:55:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T05:54:00-05:00",
+  "at": "2026-12-31T05:57:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -257,12 +235,6 @@
    },
    {
     "k": "build",
-    "t": "Give every widget and Page its place on Home",
-    "s": "next",
-    "o": "i"
-   },
-   {
-    "k": "build",
     "t": "Share saved data between a widget and a Page",
     "s": "next",
     "o": "i"
@@ -284,9 +256,19 @@
     "t": "Show everything you made on Home",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "build",
+    "t": "Open one item in the Builder",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
+   {
+    "t": "The new Home page, where every widget and every Page has a card of its own, is built and stays...",
+    "at": "2026-12-31T05:56:00-05:00"
+   },
    {
     "t": "Add in the Builder now opens on six pieces, Text, Value, Image, Shape, Symbol and Button, and...",
     "at": "2026-12-31T04:55:00-05:00"
@@ -294,21 +276,21 @@
    {
     "t": "There is now a drawing you can pull with a finger that shows how the Builder's window could...",
     "at": "2026-12-31T04:40:00-05:00"
-   },
-   {
-    "t": "The words above the chat box are never cut off on a phone.",
-    "at": "2026-12-31T03:25:00-05:00"
    }
   ],
   "count": {
-   "next": 755,
+   "next": 754,
    "wait": 0,
    "blocked": 43,
    "you": 34
   },
   "fin": {
-   "n": 99,
+   "n": 100,
    "rows": [
+    [
+     "T-13369",
+     "Give every widget and Page..."
+    ],
     [
      "T-14719",
      "Shorten the Builder's Add list"
@@ -328,10 +310,6 @@
     [
      "T-14478",
      "Plan ratings and reviews for..."
-    ],
-    [
-     "T-13845",
-     "Give Throw Away Changes a..."
     ]
    ]
   }
@@ -375,32 +353,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T10:53:52Z",
+  "at": "2026-12-31T10:56:46Z",
   "s": {
-   "T-13369": [
+   "T-14541": [
     "mergeq",
     "1st to merge",
-    1798713472760
+    1798714546381
    ],
    "T-12304": [
     "mergeq",
     "2nd to merge",
-    1798714372760
+    1798714426381
    ],
    "T-12722": [
     "mergeq",
     "2nd to merge",
-    1798714372760
+    1798714426381
+   ],
+   "T-15151": [
+    "mergeq",
+    "3rd to merge",
+    1798714606381
    ],
    "T-13680": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-14541": [
-    "merged",
-    "on main 2:18 AM ET",
-    1798701482000
    ],
    "T-13894": [
     "merged",
@@ -409,20 +387,20 @@
    ]
   },
   "nm": {
-   "T-13369": "Give every widget and Page its place on Home",
+   "T-14541": "Make the slow command check fast",
    "T-12304": "Keep the number inside a point's circle at large text",
    "T-12722": "Every layer of an animation can be picked",
+   "T-15151": "Fix a MacBook test job that failed",
    "T-13680": "Let a person ask the AI for a Python layer",
-   "T-14541": "Make the slow command check fast",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T10:53:52Z",
+  "at": "2026-12-31T10:56:46Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -431,12 +409,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7905
+    "parked": 7908
    },
    "cur": [],
    "ld": [
@@ -446,8 +424,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T10:53:25Z",
-    "ld": 2.06,
+    "at": "2026-12-31T10:56:24Z",
+    "ld": 2.51,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -455,40 +433,40 @@
      228.3
     ],
     "ss": [
-     627.8,
+     627.0,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T10:44:51Z",
-    "ld": 34.72,
+    "at": "2026-12-31T10:56:02Z",
+    "ld": 58.01,
     "c": 12,
     "sb": 3,
     "dk": [
-     289.8,
+     290.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 2,
+   "n": 5,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 4,
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T10:44:59+00:00",
+   "counted": "2026-12-31T10:55:20+00:00",
    "by": {
     "app": {
-     "n": 2,
+     "n": 5,
      "limit": 20,
      "open": true
     },
@@ -503,15 +481,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T10:53:52+00:00"
+   "at": "2026-12-31T10:57:05+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T10:53:36+00:00"
+   "at": "2026-12-31T10:57:05+00:00"
   }
  },
  "fw": {
-  "at": 1798714376,
+  "at": 1798714502,
   "s": [
    [
     "main",
@@ -749,12 +727,12 @@
   "x": [
    "held",
    "T-12045",
-   3319,
+   3321,
    2
   ]
  },
  "ck": {
-  "at": 1798714432,
+  "at": 1798714606,
   "n": 5,
   "j": [
    [
@@ -762,12 +740,6 @@
     2,
     2,
     1798713483
-   ],
-   [
-    "T-13369",
-    2,
-    4,
-    1798713685
    ],
    [
     "T-14329",
@@ -791,24 +763,6 @@
   "wn": 1
  },
  "operators": [
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-31T05:39:52-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T04:56:50-05:00"
-  },
   {
    "w": "Operator",
    "a": "Evan's Account",
@@ -857,12 +811,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "5:54 AM",
+  "lanes": 3,
+  "total": 3,
+  "at": "5:57 AM",
   "why": "",
-  "at_iso": "2026-12-31T10:54:00+00:00",
+  "at_iso": "2026-12-31T10:57:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:54 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:57 AM ET</p></section>"
  }
 }

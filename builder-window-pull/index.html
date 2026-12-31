@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Builder window that follows your finger: a drawing, not the app</title>
+<meta name="description" content="A drawing to try in a browser: pull the Builder's window up or down. Nothing here is built in PyWidget.">
+<link rel="icon" href="data:,">
+<style>
+/* The app's own colors by role (swiss-tokens.md, tokens.css). No color here is new. */
+:root{
+  --canvas:#FFFFFF;--surface:#FFFFFF;--sunken:#F1F1EF;--hairline:#D6D6D3;--strong:#8B8B89;
+  --text:#111111;--text2:#595959;--accent:#C8281D;--accent2:#C8281D;--on:#FFFFFF;
+  --page:#ECECEA;--card:#FFFFFF;--card-text:#1C1C1E;--card-text2:#5F5F66;--shade:17,17,17;
+  color-scheme:light}
+:root[data-mode=dark]{
+  --canvas:#0C0C0C;--surface:#191919;--sunken:#070707;--hairline:#2C2C2C;--strong:#6D6D6D;
+  --text:#F0F0F0;--text2:#AFAFAF;--accent:#FF6B5B;--accent2:#FF6B5B;--on:#140404;
+  --page:#1B1B1B;--card:#1C1C1E;--card-text:#FFFFFF;--card-text2:#B5B5BC;
+  color-scheme:dark}
+:root[data-look=paper]{--canvas:#F7F5F0;--sunken:#EEEBE4;--hairline:#E3DFD6;--strong:#C9C4B8;--text:#1C1B19;--text2:#5C5850;--accent:#2350B0;--accent2:#2350B0;--shade:28,27,25}
+:root[data-look=paper][data-mode=dark]{--canvas:#0A0C13;--surface:#151926;--sunken:#06070C;--hairline:#262C3E;--strong:#394158;--text:#EEF0F8;--text2:#A9AFC5;--accent:#A08BFF;--accent2:#FF9B6A;--on:#120A33}
+:root[data-contrast=more]{--hairline:#8B8B89;--strong:#6E6E6B;--text2:#515151;--accent:#A70201;--accent2:#A70201}
+:root[data-contrast=more][data-mode=dark]{--hairline:#414141;--strong:#8A8A8A;--text2:#AFAFAF;--accent:#FF8E7F;--accent2:#FF8E7F}
+
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/22px -apple-system,system-ui,"Helvetica Neue",sans-serif;background:var(--page);color:var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button,input,select{font:inherit;color:inherit}
+.wrap{display:grid;justify-items:center;gap:16px;padding-bottom:40px}
+header{padding:12px 16px 0;max-width:640px;width:100%}
+h1{font-size:20px;line-height:25px;letter-spacing:-.3px}
+header p{font-size:15px;line-height:20px;color:var(--text2);margin-top:2px;position:relative}
+#live{position:absolute;left:0;top:0;color:var(--text);font-weight:600;font-variant-numeric:tabular-nums;opacity:0}
+@media (max-width:899px){.pulling #about{opacity:0}.pulling #live{opacity:1}}
+
+/* the phone */
+.phone{position:relative;background:var(--canvas);overflow:hidden;width:100%;max-width:440px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;isolation:isolate}
+.phone.framed{border-radius:44px;box-shadow:0 0 0 1px var(--strong),0 0 0 9px var(--canvas),0 0 0 10px var(--strong)}
+.clock{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:flex-end;padding:0 32px 12px 44px;font-weight:600}
+.topline{position:absolute;left:0;right:0;height:44px;display:flex;align-items:center;gap:8px;padding:0 16px}
+.pill{height:36px;min-width:36px;padding:0 11px;border:1px solid var(--hairline);border-radius:18px;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:600}
+.topline .gap{flex:1}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
+.acc{color:var(--accent)}
+.room{position:absolute;left:0;right:0;bottom:0;overflow:hidden;contain:strict}
+.window{position:absolute;left:0;right:0;top:0;overflow:hidden;touch-action:none;z-index:2;cursor:grab;contain:strict}
+.window.held{cursor:grabbing}
+.w{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;background:var(--card);color:var(--card-text);overflow:hidden}
+.w::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--hairline);pointer-events:none}
+.part{position:absolute;white-space:nowrap}
+.part.ring{outline:2px solid var(--accent);outline-offset:4px}
+.t-title{font:700 17px/20px ui-serif,"New York",Georgia,serif;color:#2350B0}
+[data-mode=dark] .t-title{color:#8FB0FF}
+.t-num{font:700 46px/46px ui-serif,"New York",Georgia,serif}
+.t-num small{font:400 14px/16px -apple-system,system-ui,sans-serif;color:var(--card-text2);margin-left:5px}
+.t-btn{background:#2350B0;color:#fff;border-radius:9px;font-size:14px;font-weight:600;line-height:32px;text-align:center}
+.bars{position:absolute;display:flex;align-items:flex-end;gap:7px}
+.bars i{flex:1;background:#2350B0;border-radius:4px 4px 2px 2px}
+[data-mode=dark] .bars i,[data-mode=dark] .t-btn{background:#3E6BD6}
+.names,.tools,.foldline{position:absolute;left:0;right:0;will-change:transform,opacity}
+.names{height:44px;text-align:center;font-size:13px;line-height:18px;font-weight:600;color:var(--text2);padding-top:3px}
+.dots{display:flex;gap:9px;justify-content:center;margin-top:8px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--strong)}
+.dots i.on{background:var(--text)}
+.tools{height:44px;display:flex;justify-content:center}
+.tools button{width:44px;height:44px;border:0;background:none;padding:12px;display:grid;place-items:center}
+.tools .off{opacity:.45}
+.foldline{top:0;height:52px;padding-left:64px;display:flex;align-items:center}
+.foldline b{font-size:13px;line-height:18px;display:block}
+.foldline span{font-size:12px;line-height:16px;color:var(--text2)}
+.foldline svg{position:absolute;right:16px;color:var(--text2)}
+.grip{position:absolute;left:0;right:0;bottom:0;height:20px;border:0;background:none;width:100%;padding:0;touch-action:none;cursor:grab}
+.grip:focus-visible{outline:2px solid var(--accent);outline-offset:-3px;border-radius:8px}
+.grip i{position:absolute;left:50%;top:7px;width:36px;height:5px;margin-left:-18px;border-radius:3px;background:var(--strong)}
+.chip{position:absolute;left:50%;top:1px;transform:translateX(38px);background:var(--accent);color:var(--on);border-radius:9px;font-size:11px;line-height:17px;font-weight:600;padding:0 8px;opacity:0;transition:opacity .12s}
+.chip.on{opacity:1}
+.light{position:absolute;left:0;width:100%;height:200px;top:-100px;z-index:1;pointer-events:none;will-change:transform}
+.list{position:absolute;left:0;right:0;top:0;overflow-y:auto;will-change:transform;touch-action:pan-y;padding:16px;overscroll-behavior:contain;background:var(--canvas)}
+.row{display:flex;align-items:center;gap:12px;min-height:56px;border-bottom:1px solid var(--hairline)}
+.row em{flex:0 0 32px;height:32px;border-radius:8px;background:var(--sunken);display:grid;place-items:center;color:var(--accent);font:600 15px/1 -apple-system,system-ui}
+.row div{flex:1;font-size:15px;line-height:20px}
+.row small{display:block;color:var(--text2);font-size:13px;line-height:18px}
+.row s{color:var(--text2);text-decoration:none}
+.spot{position:absolute;width:44px;height:44px;margin:-22px;border-radius:50%;background:rgba(128,128,128,.35);box-shadow:0 0 0 1.5px var(--text);pointer-events:none;opacity:0;z-index:9;left:0;top:0}
+
+/* the panel */
+.panel{width:100%;max-width:440px;padding:0 16px;display:grid;gap:14px}
+.box{background:var(--canvas);border:1px solid var(--hairline);border-radius:14px;padding:14px}
+.box h2{font-size:15px;line-height:20px;margin-bottom:8px}
+.live{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;font-variant-numeric:tabular-nums}
+.live div{font-size:13px;line-height:18px;color:var(--text2)}
+.live b{display:block;font-size:20px;line-height:25px;color:var(--text);font-weight:600;white-space:nowrap}
+.meter{height:8px;border-radius:4px;background:var(--sunken);box-shadow:inset 0 0 0 1px var(--hairline);margin:12px 0 0;overflow:hidden}
+.meter i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 0;transform:scaleX(0)}
+.slide{display:grid;grid-template-columns:1fr auto;font-size:15px;line-height:20px;margin-top:10px}
+.slide output{font-variant-numeric:tabular-nums;font-weight:600}
+.slide input{grid-column:1/3;width:100%;height:32px;accent-color:var(--accent);margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btns button{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--strong);background:var(--canvas);font-size:15px;font-weight:600}
+.btns button[aria-pressed=true]{background:var(--text);color:var(--canvas);border-color:var(--text)}
+.btns+.btns,.btns+label,.pick+.btns,.btns+.pick{margin-top:10px}
+.pick{font-size:13px;line-height:18px;color:var(--text2);display:block;margin-bottom:6px}
+.btns+.pick{margin-top:14px}
+.copy{font:600 15px/20px ui-monospace,Menlo,monospace;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (min-width:900px){
+  .wrap{grid-template-columns:minmax(0,460px) 440px;justify-content:center;align-items:start;gap:24px 40px;padding-top:12px}
+  header{grid-column:1/3;max-width:940px}
+  .phonebox{padding:12px}
+  .panel{padding:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>A window that follows your finger</h1>
+  <p><span id="about">A drawing, not the app. Pull up or down anywhere above the line, on the widget too.</span><b id="live" aria-hidden="true"></b></p>
+</header>
+<div class="phonebox"><div class="phone" id="phone">
+  <div class="clock" id="clock"><span>9:41</span><span aria-hidden="true">100%</span></div>
+  <div class="topline" id="topline">
+    <span class="pill"><svg class="i" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></span>
+    <span class="pill acc"><svg class="i" viewBox="0 0 24 24"><path d="m12 4 9 5-9 5-9-5zM3 14l9 5 9-5"/></svg></span>
+    <span class="pill">Water</span><span class="gap"></span>
+    <span class="acc"><svg class="i" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></span>
+  </div>
+  <div class="room" id="room">
+    <div class="list" id="list" tabindex="0" aria-label="Layers"></div>
+    <div class="window" id="window">
+      <div class="foldline" id="foldline"><div><b>Water</b><span id="foldsize">Small</span></div><svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></div>
+      <div class="names" id="names"><span id="sizename">Small</span><div class="dots" id="dots"><i></i><i></i><i></i></div></div>
+      <div class="tools" id="tools">
+        <button class="acc" aria-label="Test"><svg class="i" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5v14l12-7z"/></svg></button>
+        <button aria-label="Preview"><svg class="i" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        <button aria-label="Undo"><svg class="i" viewBox="0 0 24 24"><path d="M9 5 4 10l5 5M4.5 10H14a5 5 0 0 1 0 10h-3"/></svg></button>
+        <button class="off" aria-label="Redo"><svg class="i" viewBox="0 0 24 24"><path d="m15 5 5 5-5 5m4.5-5H10a5 5 0 0 0 0 10h3"/></svg></button>
+        <button class="acc" aria-label="Theme"><svg class="i" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c2 0 2-1.500 1.500-3s.5-3 2.500-3h2a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><path d="M8 10h.01M12 7.500h.01M16 10h.01"/></svg></button>
+        <button aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.400 1.400M17.600 17.600 19 19M5 19l1.400-1.400M17.600 6.400 19 5"/></svg></button>
+        <button class="acc" aria-label="Add"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      </div>
+      <button class="grip" id="grip" aria-label="Preview"><i id="bar"></i><span class="chip" id="chip"></span></button>
+    </div>
+    <canvas class="light" id="light"></canvas>
+  </div>
+  <div class="spot" id="spot"></div>
+</div></div>
+
+<div class="panel">
+  <section class="box" aria-label="Live numbers">
+    <h2 id="state" role="status">At rest</h2>
+    <div class="live">
+      <div>Pull<b id="nPull">0 pt</b></div><div>Comes loose at<b id="nLoose">44 pt</b></div><div>Speed<b id="nSpeed">0 pt/s</b></div>
+      <div>Strain<b id="nStrain">0%</b></div><div>Let go now<b id="nLand">Usual</b></div><div>Frames<b id="nFps">–</b></div>
+    </div>
+    <div class="meter"><i id="meter"></i></div>
+  </section>
+  <section class="box">
+    <h2>Make it yours</h2>
+    <div class="btns" id="feel"><button data-feel="tight">A bit tighter</button><button data-feel="drawn" aria-pressed="true">As drawn</button><button data-feel="loose">A bit looser</button></div>
+    <label class="slide">Comes loose after <output id="oT"></output><input id="sT" type="range" min="20" max="100" step="2"></label>
+    <label class="slide">How hard it resists <output id="oR"></output><input id="sR" type="range" min="1" max="4" step="0.250"></label>
+    <label class="slide">A flick is faster than <output id="oF"></output><input id="sF" type="range" min="100" max="1200" step="50"></label>
+    <label class="slide">Glides into place in <output id="oG"></output><input id="sG" type="range" min="0.150" max="0.700" step="0.050"></label>
+    <label class="slide">How bright the light is <output id="oL"></output><input id="sL" type="range" min="0" max="160" step="10"></label>
+    <span class="pick" style="margin-top:12px">Your numbers, to send back</span>
+    <div class="copy" id="numbers"></div>
+  </section>
+  <section class="box">
+    <h2>Try it on</h2>
+    <span class="pick">Mode</span>
+    <div class="btns" data-set="mode"><button data-v="light">Light</button><button data-v="dark">Dark</button></div>
+    <span class="pick">Look</span>
+    <div class="btns" data-set="look"><button data-v="swiss">Swiss</button><button data-v="paper">Paper and Studio</button></div>
+    <span class="pick">Screen</span>
+    <div class="btns" data-set="screen"><button data-v="own" id="ownScreen">Yours</button><button data-v="se">iPhone SE</button><button data-v="mid">iPhone 17e</button><button data-v="max">18 Pro Max</button></div>
+    <span class="pick">Settings</span>
+    <div class="btns"><button data-t="reduce" aria-pressed="false">Reduce Motion</button><button data-t="contrast" aria-pressed="false">Increase Contrast</button><button data-t="over" aria-pressed="false">Pull on the widget with a layer chosen</button></div>
+  </section>
+  <section class="box">
+    <h2>Watch one pull</h2>
+    <div class="btns"><button data-play="small">A small pull</button><button data-play="fold">Fold</button><button data-play="back">Change your mind</button><button data-play="flick">Flick</button><button data-play="end">Past the end</button></div>
+  </section>
+</div>
+</div>
+<script>
+"use strict";
+// T-15086, a drawing, not the app. Lengths in points, times in seconds, down is positive. A size's place is `m`:
+// 0 Folded, 1 Usual, 2 Expanded; the window's height `w` counts everything down to the line, the handle too.
+const $ = id => document.getElementById(id), root = document.documentElement;
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v)), lerp = (a, b, t) => a + (b - a) * t;
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const NAMES = ["Folded", "Usual", "Expanded"], PAGES = ["Small", "Medium", "Large"];
+const DRAWN = { T: 44, R: 2, F: 400, G: 0.3, L: 100 };
+const FEEL = { drawn: DRAWN, tight: { T: 60, R: 2.5, F: 500, G: 0.3, L: 100 }, loose: { T: 30, R: 1.5, F: 300, G: 0.35, L: 100 } };
+const N = { ...DRAWN };                 // the numbers the panel changes
+const TAP = 10, SIDE = 8, CATCH = 16, BACK = 100, FLICK = 20;   // the numbers it doesn't
+const STRIP = 52, GRIP = 20, REST = 136, TOP = 8;               // 136: 8 + the stage + 8 + 44 + 8 + 44 + 4 + 20, less the stage
+
+let W = 390, ROOM = 710, sizes = [], playing = null;
+const S = { mode: "rest", base: 1, page: 0, pos: 0, m: 1, w: 0, dir: 0, strain: 0, end: false, lit: 0, litBrink: 0, fx: 195,
+  glide: null, turn: null, f: null, ring: null, chip: "", buzz: 0, opts: { reduce: false, contrast: false, over: false } };
+window.pull = { S, N };
+
+// ---- the screen
+const SCREENS = { se: [375, 667, 20, 9], mid: [390, 844, 56, 34], max: [440, 956, 71, 34] };
+const WIDGETS = w => w < 350 ? [[141, 141], [292, 141], [292, 311]] : w < 385 ? [[148, 148], [321, 148], [321, 324]]
+  : w < 428 ? [[158, 158], [338, 158], [338, 354]] : [[170, 170], [364, 170], [364, 382]];
+let screen = "own";
+const wide = () => innerWidth >= 900;
+function layout() {
+  if (screen === "own" && wide()) screen = "mid";
+  $("ownScreen").hidden = wide();
+  let [w, h, status, foot] = screen === "own" ? [Math.min(innerWidth, 440), clamp(innerHeight - 70, 560, 900), 0, 9] : SCREENS[screen];
+  w = Math.min(w, innerWidth);
+  W = w; ROOM = h - status - 44 - foot;
+  const p = $("phone");
+  p.classList.toggle("framed", wide());
+  p.style.width = w + "px"; p.style.height = h + "px";
+  $("clock").style.height = status + "px"; $("clock").style.display = status ? "" : "none";
+  $("clock").style.paddingBottom = status > 30 ? "12px" : "0";
+  $("topline").style.top = status + "px"; $("room").style.top = status + 44 + "px";
+  sizes = WIDGETS(w).map(([a, b]) => {
+    const e = Math.floor(Math.min(ROOM - 250, b * 4)), big = e >= b + 60, stage = big ? e : b;
+    const fit = Math.floor(Math.min((w - 64) / a, (stage - 32) / b) / 0.25) * 0.25;
+    return { a, b, big, fit: clamp(fit, 1, 4), H: [STRIP + GRIP, b + REST, stage + REST] };
+  });
+  drawWidgets();
+  if (S.base === 2 && !sizes[S.page].big) S.base = 1;
+  S.w = sizes[S.page].H[S.base];
+  const c = $("light"), r = Math.min(devicePixelRatio || 1, 3);
+  c.width = Math.round(W * r); c.height = 200 * r; c.getContext("2d").setTransform(r, 0, 0, r, 0, 0);
+  settleList(); drawn = "";
+}
+
+// ---- the widget and the list, made up
+let faces = [];
+function drawWidgets() {
+  faces.forEach(f => f.remove());
+  faces = sizes.map(({ a, b }, i) => {
+    const d = document.createElement("div");
+    d.className = "w"; d.style.cssText = `width:${a}px;height:${b}px;border-radius:24px`;
+    const bars = (l, t, w, h) => `<div class="bars" style="left:${l}px;top:${t}px;width:${w}px;height:${h}px">${[4, 6, 3, 7, 5, 8, 3].map(v => `<i style="height:${v * 12}%"></i>`).join("")}</div>`;
+    const k = i === 0 ? a : 150;
+    d.innerHTML = `<div class="part t-title" data-p="Title" style="left:16px;top:14px">Water today</div>
+      <div class="part t-num" data-p="Value" style="left:16px;top:${i === 2 ? 48 : b * 0.29}px">3<small>glasses</small></div>
+      <div class="part t-btn" data-p="Button" style="left:16px;bottom:16px;width:${(i === 2 ? a : k) - 32}px;height:32px">Add a glass</div>`
+      + (i === 1 ? bars(172, 20, a - 190, b - 38) : i === 2 ? bars(16, 120, a - 32, b - 190) : "");
+    $("window").insertBefore(d, $("foldline"));
+    return d;
+  });
+  ring(null);
+}
+$("list").innerHTML = [["A", "Text: Title", "Water today"], ["{}", "Value: Glasses", "From water.json"], ["◻", "Button: Add a glass", "Runs add_glass"], ["▦", "Shape: This week", "Medium and Large"], ["▤", "Column", "3 inside"], ["A", "Text: Goal", "Large only"], ["○", "Shape: Ring", "Large only"], ["A", "Text: Best day", "Large only"], ["☆", "Symbol: Drop", "Large only"], ["A", "Text: Streak", "Large only"]]
+  .map(([i, t, d]) => `<div class="row"><em>${i}</em><div>${t}<small>${d}</small></div><s>›</s></div>`).join("");
+function ring(p) {
+  if (S.ring) S.ring.classList.remove("ring");
+  S.ring = p; if (p) p.classList.add("ring");
+}
+
+// ---- heights
+const heights = () => sizes[S.page].H;
+const highest = () => sizes[S.page].big ? 2 : 1;
+const next = (b, dir) => dir > 0 ? (b < highest() ? b + 1 : null) : b > 0 ? b - 1 : null;
+function place(w) {                     // the window's height as a place between two sizes
+  const H = heights();
+  if (w <= H[1]) return clamp((w - H[0]) / (H[1] - H[0]), 0, 1);
+  return H[2] > H[1] ? clamp(1 + (w - H[1]) / (H[2] - H[1]), 1, 2) : 1;
+}
+
+// ---- the finger
+const now = () => performance.now() / 1000;
+function speed(axis, t = now()) {       // over its last tenth of a second: a finger that lies still has none
+  const f = S.f, then = t - 0.1, a = f.trail;
+  let i = a.length - 1;
+  while (i > 0 && a[i].t > then) i--;
+  const p = a[i], q = a[i + 1];
+  if (p.t < then && !q) return 0;
+  const from = p.t < then ? lerp(p[axis], q[axis], (then - p.t) / (q.t - p.t)) : p[axis];
+  return (a[a.length - 1][axis] - from) / Math.max(0.016, t - Math.max(then, p.t));
+}
+function down(x, y, target, t = now()) {
+  if (S.f) return;
+  const part = target.closest(".part"), onWidget = target.closest(".w");
+  const f = S.f = { x, y, x0: x, y0: y, dx: 0, d: 0, trail: [{ x, y, t }], kind: "?", part, onWidget,
+    grip: !!target.closest("#grip"), tool: !!target.closest(".tools"), base: S.base, from: S.w };
+  if (S.glide && Math.abs(S.w - S.glide.to) > 2) {    // a window on its way is loose already: it is caught where it is
+    f.kind = "loose"; f.caught = true; S.glide = null; S.mode = "loose"; growList();
+  } else if (S.glide) { finish(); f.from = S.w; }
+  if (S.turn) f.kind = "spent";
+  if (part && !S.ring && f.kind === "?") f.hold = setTimeout(() => { if (S.f === f && f.kind === "?") { ring(part); f.kind = "move"; startMove(f); } }, 500);
+  $("window").classList.add("held"); wake();
+}
+function startMove(f) { f.l = f.part.offsetLeft; f.t = f.part.offsetTop; f.scale = scaleOf(S.page).s; S.mode = "move"; }
+function move(x, y, t = now()) {        // `t` is when the finger moved, not when a slow frame heard of it
+  const f = S.f; if (!f) return;
+  f.x = x; f.y = y; f.dx = x - f.x0; f.d = y - f.y0;
+  f.trail.push({ x, y, t }); if (f.trail.length > 60) f.trail.shift();
+  S.fx = x;
+  const ax = Math.abs(f.dx), ay = Math.abs(f.d);
+  if (f.kind === "?") {
+    if (Math.max(ax, ay) >= SIDE) clearTimeout(f.hold);
+    if (S.ring && f.part === S.ring) { if (Math.hypot(ax, ay) >= SIDE) { f.kind = "move"; startMove(f); } }
+    else if (ax > ay && ax >= SIDE && S.base > 0) swipe(f);
+    else if (ay > ax && ay >= TAP) {
+      if (S.ring && f.onWidget && !S.opts.over) f.kind = "spent"; else { f.kind = "strain"; S.mode = "strain"; }
+    }
+  }
+  if (f.kind === "strain") {            // until it comes loose, a finger that turns sideways still turns the page
+    if (ax > ay && ax >= SIDE && S.base > 0) { swipe(f); return wake(); }
+    S.dir = Math.sign(f.d); S.end = next(S.base, S.dir) === null;
+    if (!S.end && ay >= N.T) { f.kind = "loose"; f.dir = S.dir; f.lag0 = f.d; f.tLoose = now(); f.from = S.w; S.mode = "loose"; growList(); buzz(); }
+  } else if (f.kind === "loose" && !f.caught && f.d * f.dir <= CATCH) {
+    f.kind = "strain"; S.mode = "strain"; S.dir = f.dir; f.homing = { off: S.w - heights()[S.base], t: now() }; buzz();
+  } else if (f.kind === "move") {
+    f.part.style.left = f.l + Math.round(f.dx / f.scale) + "px"; f.part.style.top = f.t + Math.round(f.d / f.scale) + "px"; f.part.style.bottom = "auto";
+  }
+  wake();
+}
+function swipe(f) { f.kind = "swipe"; f.xd = f.x; S.mode = "swipe"; }
+function up(cancelled, t = now()) {
+  const f = S.f; if (!f) return;
+  clearTimeout(f.hold); $("window").classList.remove("held");
+  const vy = speed("y", t), vx = speed("x", t);
+  S.lastSpeed = vy;
+  if (f.kind === "strain" || f.kind === "loose") glideTo(cancelled ? f.base : land(vy), vy);
+  else if (f.kind === "swipe") {
+    const on = Math.sign(f.dx) * vx, ax = Math.abs(f.dx);
+    const turned = !cancelled && on > -100 && (ax >= 44 || (ax >= 20 && on >= 100)) ? -Math.sign(f.dx) : 0;
+    turnTo(clamp(S.page + turned, 0, 2));
+  } else if (f.kind === "?" && !cancelled && Math.hypot(f.dx, f.d) < TAP) tap(f);
+  if (f.kind === "move" || f.kind === "spent") S.mode = "rest";
+  S.f = null; wake();
+}
+function tap(f) {
+  if (f.tool) return;
+  if (f.grip) return glideTo(S.base === 1 ? 0 : 1, 0);
+  if (S.base === 0) return glideTo(1, 0);
+  ring(f.part || null);
+}
+// Which size the window goes to if the finger lifts now, going `v`.
+function land(v) {
+  const f = S.f, H = heights(), way = Math.sign(v);
+  if (f.kind === "strain") {
+    const n = next(f.base, Math.sign(f.d));
+    return n !== null && Math.abs(f.d) >= FLICK && way === Math.sign(f.d) && Math.abs(v) >= N.F ? n : f.base;
+  }
+  if (f.kind !== "loose") return S.base;
+  const all = [0, 1, 2].slice(0, highest() + 1), w = clamp(S.w, H[0], H[highest()]);
+  if (Math.abs(v) >= N.F) {             // a flick: the next size its way, from where the window is
+    const past = way > 0 ? all.filter(i => H[i] > w + 1)[0] : all.filter(i => H[i] < w - 1).pop();
+    return past ?? (way > 0 ? highest() : 0);
+  }
+  let best = 0; for (const i of all) if (Math.abs(H[i] - w) < Math.abs(H[best] - w)) best = i;
+  if (f.caught) return best;
+  const goingBack = way !== f.dir && Math.abs(v) >= BACK;
+  if (best === f.base && f.d * f.dir >= N.T && !goingBack) return next(f.base, f.dir) ?? f.base;
+  return best;
+}
+function buzz() { S.buzz = now(); }
+
+// ---- the glides: the curve the size swipe has (BuilderPageGlide), from the finger's own speed, never past its end
+function curve(g, t) {
+  const s = clamp((t - g.t0) / g.secs, 0, 1), way = g.to - g.from;
+  return s >= 1 ? g.to : g.from + way * s * s * (3 - 2 * s) + g.v * g.secs * s * (1 - s) * (1 - s);
+}
+function glide(from, to, v, secs) {
+  const way = to - from, most = 3 * Math.abs(way) / secs;
+  return { from, to, secs, t0: now(), v: v * way <= 0 ? 0 : Math.min(Math.abs(v), most) * Math.sign(way) };
+}
+function glideTo(size, v) {
+  S.base = size; S.chip = "";
+  const to = heights()[size];
+  growList();
+  if (S.opts.reduce) { S.fade = Math.abs(to - S.w) > 1 ? now() : 0; S.w = to; S.glide = glide(to, to, 0, 0.2); }
+  else S.glide = glide(S.w, to, v, N.G);
+  S.mode = "glide"; wake();
+}
+function turnTo(page) {
+  const secs = S.opts.reduce ? 0.01 : 0.3;
+  S.turn = { p: glide(S.pos, page, 0, secs), h: glide(S.w, sizes[page].H[Math.min(S.base, sizes[page].big ? 2 : 1)], 0, secs) };
+  if (page !== S.page) ring(null);
+  S.next = page; S.mode = "turn"; growList(); wake();
+}
+function finish() { S.glide = null; S.w = heights()[S.base]; if (!S.f) S.mode = "rest"; settleList(); }
+// The list is laid out once when the window comes loose, as tall as it can get, and once at rest. In between it only moves.
+function growList() { $("list").style.height = $("room").clientHeight - (STRIP + GRIP) - 1 + "px"; }
+function settleList() { $("list").style.height = $("room").clientHeight - heights()[S.base] - 1 + "px"; }
+
+// ---- each frame
+function strainOf(way) {
+  if (S.end) return 0.55 * (1 - Math.exp(-Math.max(0, way - TAP) / 60));
+  return 1 - Math.pow(1 - clamp((way - TAP) / (N.T - TAP), 0, 1), N.R);
+}
+const decay = t => (1 + 28 * t) * Math.exp(-28 * t);      // closes in about 0.2 s, without a bounce
+let awake = false, last = 0, frames = [];
+function wake() { if (!awake) { awake = true; last = 0; requestAnimationFrame(frame); } }
+function frame(ts) {
+  const t = now(), dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016;
+  if (last) { frames.push(ts - last); if (frames.length > 40) frames.shift(); }
+  last = ts;
+  const f = S.f, H = heights();
+  let lit = 0, brink = 0;
+  if (f && f.kind === "strain") {
+    const way = Math.abs(f.d);
+    lit = strainOf(way); brink = S.end ? 0 : smooth(0.6, 1, (way - TAP) / (N.T - TAP));
+    S.w = H[S.base] + (f.homing ? f.homing.off * decay(t - f.homing.t) : 0);
+  } else if (f && f.kind === "loose") {
+    // Reduce Motion: the way it lagged closes with the finger, not by itself.
+    const lag = f.caught ? 0 : S.opts.reduce ? f.lag0 * clamp(1 - (f.d * f.dir - N.T) / N.T, 0, 1) : f.lag0 * decay(t - f.tLoose);
+    const want = f.from + f.d - lag, w = clamp(want, H[0], H[highest()]);
+    S.w = w; lit = 0.32; brink = 0.25;
+    S.dir = f.caught ? Math.sign(f.d) || 1 : f.dir;
+    S.end = Math.abs(want - w) > 1;
+    if (S.end) { S.dir = Math.sign(want - w); lit = Math.max(lit, strainOf(Math.abs(want - w) + TAP)); }
+    const chip = NAMES[land(0)]; if (chip !== S.chip) { if (S.chip) buzz(); S.chip = chip; }
+  } else if (f && f.kind === "swipe") {
+    const free = S.page - (f.x - f.xd) / W;
+    S.pos = free < 0 ? free / 3 : free > 2 ? 2 + (free - 2) / 3 : free;
+  }
+  if (S.glide) { S.w = curve(S.glide, t); if (t - S.glide.t0 >= S.glide.secs) finish(); }
+  if (S.turn) {
+    S.pos = curve(S.turn.p, t); S.w = curve(S.turn.h, t);
+    if (t - S.turn.p.t0 >= S.turn.p.secs) { S.page = S.pos = S.next; S.base = Math.min(S.base, highest()); S.turn = null; finish(); }
+  }
+  S.strain = lit;
+  if (!f || f.kind !== "strain") { const k = 1 - Math.exp(-dt / 0.07); lit = lerp(S.lit, lit, k); brink = lerp(S.litBrink, brink, k); }
+  S.lit = lit < 0.004 ? 0 : lit; S.litBrink = brink;
+  if (!S.f || S.f.kind !== "loose") S.chip = "";
+  render();
+  if (S.f || S.glide || S.turn || S.lit > 0 || playing) requestAnimationFrame(frame); else { awake = false; panel(); }
+}
+
+function scaleOf(i, m = S.m) {
+  const z = sizes[i], k = 36 / z.b;
+  if (m <= 1) return { s: lerp(k, 1, m), x: lerp(16, (W - z.a) / 2, m), y: TOP };
+  const s = z.big ? lerp(1, z.fit, m - 1) : 1, stage = lerp(z.H[1], z.H[2], m - 1) - REST;
+  return { s, x: (W - z.a * s) / 2, y: TOP + (stage - z.b * s) / 2 };
+}
+function render() {
+  const m = S.m = S.turn || S.mode === "swipe" ? S.base : place(S.w), w = S.w;
+  $("window").style.height = w + "px";
+  $("list").style.transform = `translate3d(0,${w + 1}px,0)`;
+  const names = smooth(0.75, 1, m), tools = smooth(0.45, 0.8, m), line = 1 - smooth(0, 0.1, m);
+  const fade = S.fade ? clamp((now() - S.fade) / 0.2, 0, 1) : 1;
+  faces.forEach((d, i) => {
+    const off = i - S.pos;
+    d.style.visibility = Math.abs(off) < 1 ? "visible" : "hidden";
+    if (Math.abs(off) >= 1) return;
+    const p = scaleOf(i);
+    d.style.opacity = fade; d.style.transform = `translate3d(${p.x + off * W}px,${p.y}px,0) scale(${p.s})`;
+  });
+  const set = (id, y, o) => { const s = $(id).style; s.transform = `translate3d(0,${y}px,0)`; s.opacity = o; s.pointerEvents = o < 0.5 ? "none" : ""; };
+  set("names", w - 120, names * fade); set("tools", w - 68, tools * fade); set("foldline", 0, line * fade);
+  const showing = clamp(Math.round(S.pos), 0, 2);
+  say("sizename", PAGES[showing]); say("foldsize", PAGES[showing]);
+  $("foldline").style.paddingLeft = 28 + sizes[showing].a * 36 / sizes[showing].b + "px";
+  [...$("dots").children].forEach((d, i) => d.classList.toggle("on", i === showing));
+  const loose = S.mode === "loose";
+  const bow = S.opts.reduce ? 0 : S.dir * 9 * S.lit * (loose ? 0.25 : 1);
+  $("bar").style.transform = `translateY(${bow * 0.75}px) scaleX(${1 + 0.34 * Math.max(S.lit, loose ? 1 : 0)})`;
+  $("bar").style.background = loose || S.litBrink > 0.5 ? "var(--accent)" : "";
+  if (S.chip) say("chip", S.chip);
+  $("chip").classList.toggle("on", !!S.chip);
+  $("grip").setAttribute("aria-valuetext", NAMES[S.base]);
+  $("light").style.transform = `translate3d(0,${w + 0.5}px,0)`;
+  light(bow);
+  panel();
+}
+
+// ---- the light, all of it in the app's own colors
+let ink = {}, drawn = "";
+function inks() {
+  const css = getComputedStyle(root), rgb = n => { const h = css.getPropertyValue("--" + n).trim(); return [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); };
+  ink = { dark: root.dataset.mode === "dark", text: rgb("text"), accent: rgb("accent"), accent2: rgb("accent2"), line: rgb("hairline"), strong: rgb("strong") };
+  drawn = "";
+}
+const mix = (a, b, t) => a.map((v, i) => Math.round(lerp(v, b[i], t)));
+const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${clamp(a, 0, 1)})`;
+function edge(g, fx, bow) {
+  g.moveTo(0, 100);
+  g.bezierCurveTo(fx * 0.45, 100, fx * 0.55, 100 + bow, fx, 100 + bow);
+  g.bezierCurveTo(fx + (W - fx) * 0.45, 100 + bow, fx + (W - fx) * 0.55, 100, W, 100);
+}
+function light(bow) {
+  const k = S.lit * N.L / 100, b = S.litBrink, fx = clamp(S.fx, W * 0.22, W * 0.78);
+  const key = [bow.toFixed(2), k.toFixed(3), b.toFixed(3), fx.toFixed(0), S.dir, S.end, S.opts.contrast].join();
+  if (key === drawn) return; drawn = key;
+  const g = $("light").getContext("2d");
+  g.clearRect(0, 0, W, 200);
+  if (k > 0) {
+    if (S.opts.contrast) {              // a solid band, no fading
+      g.beginPath(); edge(g, fx, bow); g.lineWidth = 2 + 8 * S.lit; g.strokeStyle = rgba(S.end ? ink.strong : ink.accent, 1); g.stroke(); return;
+    }
+    glow(g, fx, bow, S.dir, S.dir > 0 ? k * (ink.dark ? 0.7 : 0.85) : k, b);    // fainter over the list: its words stay readable
+    if (S.dir > 0) glow(g, fx, bow, -1, k * 0.35, b);
+  }
+  g.beginPath(); edge(g, fx, bow);
+  g.lineWidth = 1 + b; g.strokeStyle = rgba(mix(ink.line, ink.accent, b), 1); g.stroke();
+}
+function glow(g, fx, bow, side, k, b) {
+  const far = 26 + 62 * Math.min(1, k), y0 = 100 + (side < 0 ? Math.min(0, bow) : Math.max(0, bow));
+  g.save(); g.beginPath(); edge(g, fx, bow); g.lineTo(W, side < 0 ? 0 : 200); g.lineTo(0, side < 0 ? 0 : 200); g.closePath(); g.clip();
+  const lg = g.createLinearGradient(0, y0, 0, y0 + side * far);
+  const tint = mix(ink.text, ink.accent, S.end ? 0.15 : ink.dark ? 0.25 + 0.75 * b : 0.6 + 0.4 * b), warm = mix(tint, ink.accent2, b);
+  if (ink.dark) { lg.addColorStop(0, rgba(ink.text, 0.62 * k)); lg.addColorStop(0.16, rgba(mix(ink.text, tint, 0.6), 0.4 * k)); lg.addColorStop(0.36, rgba(warm, 0.14 * k)); lg.addColorStop(1, rgba(warm, 0)); }
+  else halo(lg, warm, 0.13 * k);
+  g.fillStyle = lg; g.fillRect(0, 0, W, 200);
+  // brightest where the finger pulls
+  g.translate(fx, y0); g.scale(W * 0.5 / far, 1);
+  const rg = g.createRadialGradient(0, 0, 0, 0, 0, far);
+  if (ink.dark) { rg.addColorStop(0, rgba(ink.text, 0.62 * k)); rg.addColorStop(0.3, rgba(tint, 0.24 * k)); rg.addColorStop(0.6, rgba(warm, 0.1 * k)); rg.addColorStop(1, rgba(warm, 0)); }
+  else halo(rg, warm, 0.2 * k);
+  g.fillStyle = rg; g.fillRect(-far, -100, far * 2, 300);
+  g.restore();
+}
+// A white page can't get whiter, so the color stands around the light: none at the line, most a third of the way in.
+function halo(g, c, most) {
+  for (let i = 0; i <= 16; i++) { const s = i / 16; g.addColorStop(s, rgba(c, most * Math.pow(Math.sin(Math.PI * Math.pow(s, 0.63)), 1.6))); }
+}
+
+// ---- the panel
+const say = (id, v) => { const e = $(id); if (e.textContent !== v) e.textContent = v; };
+let lastPanel = 0;
+function panel() {
+  const f = S.f, t = now(); if (awake && t - lastPanel < 0.05) return; lastPanel = t;
+  const pulling = !!f && (f.kind === "strain" || f.kind === "loose"), v = pulling ? speed("y") : 0;
+  say("nPull", `${pulling ? Math.round(Math.abs(f.d)) : 0} pt`); say("nLoose", `${N.T} pt`);
+  say("nSpeed", `${Math.round(Math.abs(v))} pt/s`); say("nStrain", `${pulling && f.kind === "strain" ? Math.round(S.strain * 100) : 0}%`);
+  say("nLand", NAMES[pulling ? land(v) : S.base]);
+  if (awake && frames.length > 8) say("nFps", `${Math.round(1000 / (frames.reduce((a, b) => a + b) / frames.length))} a second`);
+  $("meter").style.transform = `scaleX(${pulling ? clamp(Math.abs(f.d) / N.T, 0, 1) : 0})`;
+  root.classList.toggle("pulling", pulling);          // on a phone the panel is out of sight, so the heading says it
+  if (pulling) say("live", `Pull ${Math.round(Math.abs(f.d))} (loose at ${N.T}), ${Math.round(Math.abs(v))} pt/s: ${NAMES[land(v)]}`);
+  const said = !f ? (S.glide ? `Gliding to ${NAMES[S.base]}` : `At rest: ${NAMES[S.base]}`)
+    : f.kind === "strain" ? (S.end ? "Nothing further this way" : "Pulling: the page holds still")
+    : f.kind === "loose" ? (S.end ? "At its end" : "Loose: it follows you") : f.kind === "swipe" ? "Turning to another size"
+    : f.kind === "move" ? "Moving a layer" : f.kind === "spent" ? "A layer is chosen: the window stays" : "A finger is down";
+  say("state", t - S.buzz < 0.35 ? said + " · tick" : said);
+}
+function numbers() {
+  for (const k of "TRFGL") $("s" + k).value = N[k];
+  say("oT", `${N.T} pt`); say("oR", N.R === 1 ? "not at all" : `${N.R}`); say("oF", `${N.F} pt/s`); say("oG", `${N.G.toFixed(2)} s`); say("oL", `${N.L}%`);
+  say("numbers", `loose ${N.T}, resists ${N.R}, flick ${N.F}, glide ${N.G.toFixed(2)}, light ${N.L}`);
+  for (const b of $("feel").children) b.setAttribute("aria-pressed", Object.keys(N).every(k => N[k] === FEEL[b.dataset.feel][k]));
+  say("nLoose", `${N.T} pt`);
+}
+for (const k of "TRFGL") $("s" + k).addEventListener("input", e => { N[k] = +e.target.value; numbers(); });
+$("feel").addEventListener("click", e => { const f = e.target.dataset.feel; if (f) { Object.assign(N, FEEL[f]); numbers(); } });
+function look() {
+  document.querySelectorAll("[data-set]").forEach(g => { const v = g.dataset.set === "screen" ? screen : root.dataset[g.dataset.set]; for (const b of g.children) b.setAttribute("aria-pressed", b.dataset.v === v); });
+  document.querySelectorAll("[data-t]").forEach(b => b.setAttribute("aria-pressed", S.opts[b.dataset.t]));
+  root.dataset.contrast = S.opts.contrast ? "more" : "";
+  inks(); render();
+}
+document.querySelectorAll("[data-set]").forEach(g => g.addEventListener("click", e => {
+  const v = e.target.dataset.v; if (!v) return;
+  if (g.dataset.set === "screen") { screen = v; layout(); } else root.dataset[g.dataset.set] = v;
+  look();
+}));
+document.querySelectorAll("[data-t]").forEach(b => b.addEventListener("click", () => { S.opts[b.dataset.t] = !S.opts[b.dataset.t]; look(); }));
+
+// ---- a real finger or a mouse
+const win = $("window");
+const at = e => { const r = $("phone").getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+win.addEventListener("pointerdown", e => {
+  if (e.button || playing) return;
+  if (S.f) return up(true);             // a second finger lets the window go back
+  win.setPointerCapture(e.pointerId); S.id = e.pointerId; down(...at(e), e.target, e.timeStamp / 1000);
+});
+win.addEventListener("pointermove", e => {
+  if (!S.f || e.pointerId !== S.id || playing) return;
+  const all = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
+  for (const c of all.length ? all : [e]) move(...at(c), c.timeStamp / 1000);
+});
+win.addEventListener("pointerup", e => { if (e.pointerId === S.id && !playing) up(false, e.timeStamp / 1000); });
+win.addEventListener("pointercancel", e => { if (e.pointerId === S.id && !playing) up(true); });
+$("grip").addEventListener("click", e => { if (e.detail === 0) glideTo(S.base === 1 ? 0 : 1, 0); });   // the keyboard, VoiceOver
+$("grip").addEventListener("keydown", e => {
+  if (!e.key.startsWith("Arrow")) return;
+  e.preventDefault();
+  const n = e.key === "ArrowUp" ? next(S.base, 1) : e.key === "ArrowDown" ? next(S.base, -1) : null;
+  if (n !== null) glideTo(n, 0);
+});
+
+// ---- one pull, played: the size it starts from, then [seconds, points down]
+const PLAYS = {
+  small: [1, [[0, 0], [0.7, -34], [1.3, -36], [1.7, -8]]], fold: [1, [[0, 0], [0.6, -40], [0.9, -48], [1.7, -170], [1.9, -172]]],
+  back: [1, [[0, 0], [0.6, -46], [1.2, -130], [1.5, -130], [2.3, -6]]], flick: [1, [[0, 0], [0.03, 10], [0.08, 40]]], end: [0, [[0, 0], [0.7, -60], [1.6, -160], [2.2, -20]]],
+};
+function play(name) {
+  if (playing || S.f) return;
+  const [base, path] = PLAYS[name];
+  ring(null); S.base = base; S.page = S.pos = 0; S.glide = S.turn = null; finish(); render();
+  const x = W * 0.42, y = $("room").offsetTop + (base ? 90 : 26), t0 = now() + 0.35, spot = $("spot");
+  const put = d => { spot.style.transform = `translate3d(${x}px,${y + d}px,0)`; };
+  playing = true; put(0); spot.style.opacity = 1;
+  let started = false;
+  const step = () => {
+    const t = now() - t0;
+    if (t >= 0) {
+      if (!started) { started = true; down(x, y, base ? faces[0] : $("foldline"), t0); }
+      let i = 0; while (i < path.length - 1 && path[i + 1][0] <= t) i++;
+      const a = path[i], b = path[i + 1];
+      if (!b) { move(x, y + a[1], t0 + a[0]); up(false, t0 + a[0]); spot.style.opacity = 0; playing = null; return; }
+      const s = (t - a[0]) / (b[0] - a[0]), d = lerp(a[1], b[1], name === "flick" ? s : s * s * (3 - 2 * s));
+      move(x, y + d); put(d);
+    }
+    requestAnimationFrame(step);
+  };
+  step(); wake();
+}
+document.querySelectorAll("[data-play]").forEach(b => b.addEventListener("click", () => {
+  if (!wide()) $("phone").scrollIntoView({ block: "end", behavior: S.opts.reduce ? "auto" : "smooth" });   // on a phone the button is below the drawing
+  play(b.dataset.play);
+}));
+
+root.dataset.mode = matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; root.dataset.look = "swiss";
+S.opts.reduce = matchMedia("(prefers-reduced-motion:reduce)").matches; S.opts.contrast = matchMedia("(prefers-contrast:more)").matches;
+let was = innerWidth;
+addEventListener("resize", () => { if (innerWidth !== was) { was = innerWidth; layout(); look(); } });
+inks(); layout(); numbers(); look();
+</script>
+</body>
+</html>

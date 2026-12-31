@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T07:01:48.186589+00:00",
+ "at": "2026-12-31T07:04:59.675963+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,19 +101,8 @@
    "of": 3,
    "read_at": "2026-12-31T01:40:28.762816-05:00"
   },
-  "read_at": "2026-12-31T07:01:00+00:00",
+  "read_at": "2026-12-31T07:05:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-14541",
-    "k": "ops",
-    "t": "Make the slow command check fast",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T01:03:13-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-0556",
@@ -227,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T02:01:00-05:00",
+  "at": "2026-12-31T02:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -397,16 +386,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T07:01:48Z",
+  "at": "2026-12-31T07:04:59Z",
   "s": {
+   "T-14541": [
+    "mergeq",
+    "1st to merge",
+    1798700699675
+   ],
    "T-13680": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-0556": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-13894": [
@@ -416,17 +405,17 @@
    ]
   },
   "nm": {
+   "T-14541": "Make the slow command check fast",
    "T-13680": "Let a person ask the AI for a Python layer",
-   "T-0556": "Take the last missing app pictures",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T07:01:48Z",
+  "at": "2026-12-31T07:04:59Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -435,12 +424,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7673
+    "parked": 7676
    },
    "cur": [],
    "ld": [
@@ -450,12 +439,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T07:01:31Z",
-    "ld": 12.38,
+    "at": "2026-12-31T07:05:04Z",
+    "ld": 11.1,
     "c": 8,
     "sb": 1,
     "dk": [
-     26.3,
+     26.5,
      228.3
     ],
     "ss": [
@@ -509,15 +498,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T07:01:48+00:00"
+   "at": "2026-12-31T07:04:59+00:00"
   },
   "bl": {
    "n": 42,
-   "at": "2026-12-31T07:01:33+00:00"
+   "at": "2026-12-31T07:04:49+00:00"
   }
  },
  "fw": {
-  "at": 1798700439,
+  "at": 1798700694,
   "s": [
    [
     "main",
@@ -569,15 +558,6 @@
     "T-14871",
     "held",
     1798626904,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-14541",
-    "building",
-    1798696993,
     [],
     0,
     0
@@ -712,12 +692,12 @@
   "x": [
    "held",
    "T-12045",
-   3087,
+   3091,
    1
   ]
  },
  "ck": {
-  "at": 1798700508,
+  "at": 1798700699,
   "n": 5,
   "j": [
    [
@@ -750,15 +730,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-31T00:03:01-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T01:03:13-05:00"
   },
   {
    "w": "Operator",
@@ -826,12 +797,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "2:01 AM",
+  "lanes": 5,
+  "total": 5,
+  "at": "2:05 AM",
   "why": "",
-  "at_iso": "2026-12-31T07:01:00+00:00",
+  "at_iso": "2026-12-31T07:05:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:01 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:05 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T18:51:17.811693+00:00",
+ "at": "2026-12-31T18:54:19.457473+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -99,9 +99,9 @@
    "pct": 91.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T13:06:42.177821-05:00"
+   "read_at": "2026-12-31T13:25:03.943773-05:00"
   },
-  "read_at": "2026-12-31T18:51:00+00:00",
+  "read_at": "2026-12-31T18:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -160,23 +160,12 @@
    },
    {
     "lane": "a4",
-    "task": "T-11878",
-    "k": "fix",
-    "t": "Answer a script's question in the Builder",
+    "task": "T-13352",
+    "k": "ops",
+    "t": "Report how merge groups and Sloppy work",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-31T11:10:54-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a4",
-    "task": "T-12788",
-    "k": "test",
-    "t": "Leave the app's device handler in place after each test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T11:10:54-05:00",
+    "at": "2026-12-31T13:53:34-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -231,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T13:45:00-05:00",
+   "at": "2026-12-31T13:52:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T13:51:00-05:00",
+  "at": "2026-12-31T13:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -408,30 +397,30 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T18:51:10Z",
+  "at": "2026-12-31T18:54:13Z",
   "s": {
+   "T-11878": [
+    "mergeq",
+    "1st to merge",
+    1798743193049
+   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-12788": [
-    "merged",
-    "on main 10:15 AM ET",
-    1798730135000
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check",
-   "T-12788": "Leave the app's device handler in place after each test"
+   "T-11878": "Answer a script's question in the Builder",
+   "T-12106": "Merge app changes after a quick check"
   }
  },
  "ln": {
-  "at": "2026-12-31T18:51:10Z",
+  "at": "2026-12-31T18:54:13Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -440,12 +429,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8382
+    "parked": 8385
    },
    "cur": [],
    "ld": [
@@ -455,12 +444,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T18:50:22Z",
-    "ld": 2.02,
+    "at": "2026-12-31T18:53:46Z",
+    "ld": 1.38,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.7,
+     32.6,
      228.3
     ],
     "ss": [
@@ -470,17 +459,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T18:37:53Z",
-    "ld": 33.8,
+    "at": "2026-12-31T18:53:00Z",
+    "ld": 14.71,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     274.5,
+     272.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-5",
+     "itsthecompany-runner-asked"
     ]
    }
   }
@@ -511,15 +501,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T18:51:17+00:00"
+   "at": "2026-12-31T18:54:19+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T18:51:10+00:00"
+   "at": "2026-12-31T18:54:07+00:00"
   }
  },
  "fw": {
-  "at": 1798743072,
+  "at": 1798743193,
   "s": [
    [
     "main",
@@ -589,32 +579,6 @@
     "building",
     1798740419,
     [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-11878",
-    "building",
-    1798733454,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-12788",
-    "building",
-    1798733454,
-    [
-     [
-      "T-11878",
-      1,
-      1798733454,
-      1,
-      0
-     ]
-    ],
     0,
     0
    ],
@@ -830,10 +794,17 @@
   "x": null
  },
  "ck": {
-  "at": 1798743070,
+  "at": 1798743253,
   "n": 5,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-11878",
+    0,
+    null,
+    1798743162
+   ]
+  ],
+  "wn": 1
  },
  "operators": [
   {
@@ -879,7 +850,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T11:10:53-05:00"
+   "at": "2026-12-31T13:53:34-05:00"
   },
   {
    "w": "Operator",
@@ -922,10 +893,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "1:51 PM",
+  "at": "1:54 PM",
   "why": "",
-  "at_iso": "2026-12-31T18:51:00+00:00",
+  "at_iso": "2026-12-31T18:54:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:54 PM ET</p></section>"
  }
 }

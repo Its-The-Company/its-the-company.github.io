@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:12:34.315146+00:00",
+ "at": "2026-12-31T11:15:31.909025+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T05:36:29.175123-05:00"
   },
-  "read_at": "2026-12-31T11:12:00+00:00",
+  "read_at": "2026-12-31T11:15:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T06:12:00-05:00",
+  "at": "2026-12-31T06:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -238,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 14.7 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-29T15:58:48.371090-05:00"
  },
@@ -397,26 +397,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T11:12:18Z",
+  "at": "2026-12-31T11:15:31Z",
   "s": {
-   "T-14541": [
-    "mergeq",
-    "1st to merge",
-    1798714578893
-   ],
    "T-12304": [
     "mergeq",
-    "2nd to merge",
-    1798714398893
+    "1st to merge",
+    1798714411909
    ],
    "T-12722": [
     "mergeq",
-    "2nd to merge",
-    1798714398893
+    "1st to merge",
+    1798714411909
    ],
-   "T-12526": [
-    "mergetest",
-    "iPhone tests on the MacBook",
+   "T-14541": [
+    "testing",
+    "MacBook \u00b7 test",
     null
    ],
    "T-0556": [
@@ -431,20 +426,19 @@
    ]
   },
   "nm": {
-   "T-14541": "Make the slow command check fast",
    "T-12304": "Keep the number inside a point's circle at large text",
    "T-12722": "Every layer of an animation can be picked",
-   "T-12526": "Keep layers clear of the refresh button",
+   "T-14541": "Make the slow command check fast",
    "T-0556": "Take the last missing app pictures",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T11:12:18Z",
+  "at": "2026-12-31T11:15:31Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -453,12 +447,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3966
+    "parked": 3969
    },
    "cur": [],
    "ld": [
@@ -468,12 +462,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T11:12:25Z",
-    "ld": 8.12,
+    "at": "2026-12-31T11:15:37Z",
+    "ld": 5.73,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.4,
+     21.3,
      228.3
     ],
     "ss": [
@@ -483,17 +477,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T11:12:09Z",
-    "ld": 48.07,
+    "at": "2026-12-31T11:13:33Z",
+    "ld": 53.47,
     "c": 12,
     "sb": 3,
     "dk": [
-     288.4,
+     288.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -525,15 +519,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T11:12:34+00:00"
+   "at": "2026-12-31T11:15:31+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T11:12:18+00:00"
+   "at": "2026-12-31T11:15:31+00:00"
   }
  },
  "fw": {
-  "at": 1798715505,
+  "at": 1798715629,
   "s": [
    [
     "main",
@@ -600,7 +594,7 @@
       1,
       1798709812,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -782,25 +776,31 @@
   "x": [
    "held",
    "T-12045",
-   3338,
+   3340,
    2
   ]
  },
  "ck": {
-  "at": 1798715538,
+  "at": 1798715731,
   "n": 5,
   "j": [
    [
-    "T-12526",
+    "T-14871",
     2,
-    1,
-    1798714247
+    3,
+    1798715529
    ],
    [
-    "T-14871",
+    "T-14873",
+    2,
+    1,
+    1798715613
+   ],
+   [
+    "T-13680",
     0,
     null,
-    1798715051
+    1798715614
    ]
   ],
   "wn": 1
@@ -883,10 +883,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "6:12 AM",
+  "at": "6:15 AM",
   "why": "",
-  "at_iso": "2026-12-31T11:12:00+00:00",
+  "at_iso": "2026-12-31T11:15:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:12 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:15 AM ET</p></section>"
  }
 }

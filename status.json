@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:47:30.416314+00:00",
+ "at": "2026-12-31T12:04:53.667937+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 753,
+  "runnable_count": 749,
   "blocked_count": 43
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T11:47:00+00:00",
+  "read_at": "2026-12-31T12:05:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -156,6 +156,7 @@
     "e": "high",
     "at": "2026-12-31T06:05:40-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    },
    {
@@ -220,14 +221,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T06:46:00-05:00",
+   "at": "2026-12-31T07:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T06:47:00-05:00",
+  "at": "2026-12-31T07:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +311,43 @@
   ],
   "done": [
    {
-    "t": "The editor shows your own words and colors as soon as you type them.",
-    "at": "2026-12-31T06:27:00-05:00"
+    "t": "When you send a widget to a friend, you see first what goes along, in words that fit any text size.",
+    "at": "2026-12-31T06:52:00-05:00"
    },
    {
-    "t": "A test of the website's chat box no longer fails on the MacBook for a tool that Mac does not...",
-    "at": "2026-12-31T06:00:00-05:00"
+    "t": "Before you make a widget from a friend your own, you see everything in it, in words that fit any...",
+    "at": "2026-12-31T06:52:00-05:00"
    },
    {
-    "t": "The new Home page, where every widget and every Page has a card of its own, is built and stays...",
-    "at": "2026-12-31T05:56:00-05:00"
+    "t": "In the drawing where you place a shape's points, each point's number now stays inside its circle...",
+    "at": "2026-12-31T06:51:00-05:00"
    }
   ],
   "count": {
-   "next": 753,
+   "next": 749,
    "wait": 0,
    "blocked": 43,
    "you": 34
   },
   "fin": {
-   "n": 102,
+   "n": 106,
    "rows": [
+    [
+     "T-14329",
+     "Send a widget as a file"
+    ],
+    [
+     "T-14330",
+     "Show everything in a widget..."
+    ],
+    [
+     "T-12304",
+     "Keep the number inside a..."
+    ],
+    [
+     "T-12722",
+     "Every layer of an animation..."
+    ],
     [
      "T-14873",
      "Show changed settings and..."
@@ -338,22 +355,6 @@
     [
      "T-15151",
      "Fix a MacBook test job that..."
-    ],
-    [
-     "T-13369",
-     "Give every widget and Page..."
-    ],
-    [
-     "T-14719",
-     "Shorten the Builder's Add list"
-    ],
-    [
-     "T-15086",
-     "Design a Builder window that..."
-    ],
-    [
-     "T-15101",
-     "Keep the chat box's To line..."
     ]
    ]
   }
@@ -397,18 +398,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T11:47:30Z",
+  "at": "2026-12-31T12:04:38Z",
   "s": {
-   "T-12304": [
-    "mergeq",
-    "1st to merge",
-    1798714410416
-   ],
-   "T-12722": [
-    "mergeq",
-    "1st to merge",
-    1798714410416
-   ],
    "T-13680": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -426,19 +417,17 @@
    ]
   },
   "nm": {
-   "T-12304": "Keep the number inside a point's circle at large text",
-   "T-12722": "Every layer of an animation can be picked",
    "T-13680": "Let a person ask the AI for a Python layer",
    "T-0556": "Take the last missing app pictures",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T11:47:30Z",
+  "at": "2026-12-31T12:04:38Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -447,12 +436,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 54,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4001
+    "parked": 4018
    },
    "cur": [],
    "ld": [
@@ -462,49 +451,49 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T11:47:13Z",
-    "ld": 3.17,
+    "at": "2026-12-31T12:04:18Z",
+    "ld": 3.28,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.8,
+     20.3,
      228.3
     ],
     "ss": [
-     626.9,
+     626.4,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T11:44:05Z",
-    "ld": 57.31,
+    "at": "2026-12-31T12:03:54Z",
+    "ld": 34.49,
     "c": 12,
     "sb": 3,
     "dk": [
-     287.4,
+     280.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-asked"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 3,
+   "n": 1,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 0,
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T11:41:15+00:00",
+   "counted": "2026-12-31T12:01:41+00:00",
    "by": {
     "app": {
-     "n": 3,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -519,15 +508,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T11:47:30+00:00"
+   "at": "2026-12-31T12:04:53+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T11:47:30+00:00"
+   "at": "2026-12-31T12:04:38+00:00"
   }
  },
  "fw": {
-  "at": 1798717542,
+  "at": 1798718672,
   "s": [
    [
     "main",
@@ -609,23 +598,6 @@
     0
    ],
    [
-    "main",
-    "T-14329",
-    "merging",
-    1798715985,
-    [
-     [
-      "T-14330",
-      4,
-      1798715985,
-      1,
-      0
-     ]
-    ],
-    0,
-    1
-   ],
-   [
     "a",
     "T-0556",
     "building",
@@ -676,14 +648,22 @@
     1798715140,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
     "T-12788",
     "building",
     1798715140,
-    [],
+    [
+     [
+      "T-14300",
+      1,
+      1798715140,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -708,7 +688,7 @@
   ],
   "mh": [
    1,
-   1798716464,
+   1798717969,
    0
   ],
   "pr": 1,
@@ -814,17 +794,22 @@
     "T-14873",
     1798716435,
     0
+   ],
+   [
+    "T-14329",
+    1798717936,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   3372,
+   3390,
    2
   ]
  },
  "ck": {
-  "at": 1798717650,
+  "at": 1798718678,
   "n": 5,
   "j": [
    [
@@ -834,25 +819,19 @@
     1798716030
    ],
    [
-    "T-14329",
+    "T-11970",
     2,
     3,
-    1798716786
+    1798717929
    ],
    [
-    "T-14300",
+    "T-12106",
     0,
     null,
-    1798716117
-   ],
-   [
-    "T-11970",
-    0,
-    null,
-    1798716777
+    1798718612
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -932,10 +911,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "6:47 AM",
+  "at": "7:05 AM",
   "why": "",
-  "at_iso": "2026-12-31T11:47:00+00:00",
+  "at_iso": "2026-12-31T12:05:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:47 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:05 AM ET</p></section>"
  }
 }

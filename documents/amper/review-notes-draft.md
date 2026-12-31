@@ -173,14 +173,16 @@ the user's own file, so it is the list's third source; until T-11356 the notes s
 that "download,
 install, or execute code which introduces or changes features or functionality of the app". Our case: Claude's text
 changes the user's project and never the app, the user can read and edit every line of it, and Claude runs no code (its
-preview tool is off until T-7216, decision 12-04). It runs only as the user's own code does: when they run it, or when a
-widget that uses it updates. There is one exception (T-13680, `log/decisions.md`). Before Amper keeps a Python layer
-that Claude adds or changes in a widget, or new code or data for one, the app draws that widget on your device, with no
-network. It may do so several times in a request. It tells Claude only whether the layer drew and, if not, the kind of
-fault, the widget size, the type of Python error and its line. It tries the layer's settings the same way, and also tells
-Claude the names of any that do not work, and how (T-14652): the code never reads it, no other value changes the drawing,
-or a value stops it; or that the list of settings cannot be read. The older argument, that nothing is saved which the
-user has not kept, went with Keep; no reply to App Review may use it.
+preview tool is off until T-7216, decision 12-04). It runs only as the user's own code does: when they run it, when a
+widget that uses it updates, or when the app draws a widget or Page that uses it on its own screens or runs one of its
+functions again, as the editor does after a change. There is one exception (T-13680, `log/decisions.md`). Before Amper
+keeps a Python layer that Claude adds or changes in a widget, or new code or data for one, the app draws that widget on
+your device, with no network. It may do so several times in a request. It tells Claude whether the layer drew and, if
+not, the kind of fault, the widget size, the type of Python error and its line. It tries the layer's settings the same
+way, and also tells Claude the names of any that do not work, and how (T-14652): the code never reads it, no other value
+changes the drawing, or a value stops it; or that the list of settings cannot be read, and which rule it breaks. If a
+change of Claude's would take away a layer's setting, it tells Claude that setting's name. The older argument, that
+nothing is saved which the user has not kept, went with Keep; no reply to App Review may use it.
 
 Open, not decided here:
 - **5.1.2(i), third-party AI.** "You must clearly disclose where personal data will be shared with third parties,

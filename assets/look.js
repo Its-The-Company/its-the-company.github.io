@@ -525,20 +525,22 @@ S.ssBody=body;S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 document.addEventListener('DOMContentLoaded',function(){var sec=document.getElementById('lk-ss'),S=window.CompanySite;if(!sec||!sec.classList.contains('wg'))return;
 function wgm(q,h){var t=String(q).toLowerCase().split(/\s+/).filter(Boolean);h=String(h).toLowerCase();return t.length>0&&t.every(function(x){return h.indexOf(x)>=0})}
 var inp=sec.querySelector('#wg-find'),mer=sec.querySelector('#wg-m'),out=sec.querySelector('#wg-hits'),go=sec.querySelector('#wg-go'),say=sec.querySelector('#wg-ms'),src=sec.getAttribute('data-merged'),
-mb=sec.querySelector('#wg-mb'),ml=sec.querySelector('#wg-ml'),ls=[],busy=0,done=0,wait=0,SHOW=200,ps=[].slice.call(sec.querySelectorAll('.wg-ob .wg-t,.wg-ss,.wg-ls li,.wg-next li')),mt=[];
+mb=sec.querySelector('#wg-mb'),ml=sec.querySelector('#wg-ml'),ls=[],busy=0,done=0,wait=0,SHOW=200,ps=[].slice.call(sec.querySelectorAll('.wg-ob .wg-t,.wg-ss,.wg-ls li,.wg-gp li,.wg-next li')),mt=[];
 function mg(){return sec.classList.contains('mg')}
+// T-15175: what the In hand and On hold chips leave of the cards with no link, as a selector ('' for All groups)
+function chip(){var f=sec.querySelector('[name=wg-f]:checked');return{'wg-f1':':is(.c-hand,.c-claimed)','wg-f2':':is(.c-held,.c-files)'}[f&&f.id]||''}
 function run(){var q=inp.value,on=q.trim().length>0,m=mg(),ok={},n=0;
 function add(id){if(!ok.hasOwnProperty(id)){ok[id]=1;n++}}
 (m?ps.concat(mt):ps).forEach(function(e){if(e.wgT==null)e.wgT=e.textContent;var hit=on&&wgm(q,e.wgT);if(hit!=!!e.wgH){e.wgH=hit;e.classList.toggle('wg-hit',hit)}
-if(e.tagName=='LI'&&e.closest('.wg-ls'))e.hidden=on&&!hit;if(hit&&!(m&&e.closest('.wg-ob')))add((e.querySelector('b')||e).textContent)});
+if(e.tagName=='LI'&&e.closest('.wg-ls,.wg-gp'))e.hidden=on&&!hit;if(hit&&!(m&&e.closest('.wg-ob')))add((e.querySelector('b')||e).textContent)});
 sec.querySelectorAll('.wg-g').forEach(function(g){var f=on?g.querySelector('.wg-hit'):null;g.classList.toggle('wg-off',on&&!f);if(f&&io){g.wgTo=f;g.wgA=0;io.unobserve(g);io.observe(g)}});
-sec.querySelectorAll('.wg-ls:not(.wg-dn)').forEach(function(d){var any=!!d.querySelector('li:not([hidden])');d.open=on&&any;d.classList.toggle('wg-off',on&&!any)});
+var c=chip();sec.querySelectorAll('.wg-ls:not(.wg-dn),.wg-gp').forEach(function(d){var k=d.matches('.wg-gp')?c:'',f=on||!!k,any=!!d.querySelector('li:not([hidden])'+k);d.open=f&&any;d.classList.toggle('wg-off',f&&!any)});
 if(m)ls.forEach(function(x){var got=on?x.n.filter(function(t){return wgm(q,t[0]+' '+t[1]+' '+(t[2]||'MERGED'))}):[];got.forEach(function(t){add(t[0])});x.q=on;fill(x,got,on);x.d.open=on&&got.length>0;x.d.classList.toggle('wg-off',on&&!got.length)});
 out.textContent=on?(n?n+(n==1?' task found.':' tasks found.'):m?'No task matches.':'No open task matches.')+(src&&!m?' Show merged tasks searches the finished ones too.':''):'';
 marks();var f=on&&n?first():null;go.hidden=!f;go.wgE=f;if(f)go.textContent=(n==1?'Go to ':'Go to the first, ')+f.querySelector('b').textContent}
 // found is not yet seen: a hit can be 20 rows down, or in a group a phone keeps closed. The button (or Enter) goes to it
-function first(){var b=mg()?'.wg-mb':'.wg-ob';return sec.querySelector(b+' .wg-t.wg-hit')||sec.querySelector('.wg-ls li.wg-hit')||sec.querySelector('.wg-next li.wg-hit,.wg-ss.wg-hit')}
-function show(e){restore(1);var g=e.closest('.wg-g'),o=e.closest('details');if(o)o.open=true;if(g){if(g.classList.contains('fit')){g.wgFull=true;refit()}if(!g.offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true}
+function first(){var b=mg()?'.wg-mb':'.wg-ob';return sec.querySelector(b+' .wg-t.wg-hit')||sec.querySelector('.wg-gp li.wg-hit')||sec.querySelector('.wg-ls li.wg-hit')||sec.querySelector('.wg-next li.wg-hit,.wg-ss.wg-hit')}
+function show(e){restore(1);var g=e.closest('.wg-g'),o=e.closest('details');if(o)o.open=true;if(g&&g.classList.contains('fit')){g.wgFull=true;refit()}if(!(g||e).offsetParent){o=sec.querySelector('#wg-f0');if(o)o.checked=true;run()}if(g){
 o=g.querySelector('.wg-o');if(o&&!o.checked&&!g.querySelector('.wg-sc').offsetParent)o.checked=true;g.wgTo=e;g.wgA=0;aim(g)}
 if(!e.matches('a[href]'))e.tabIndex=-1;e.focus({preventScroll:true});e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'})}
 // T-13341 (friesevan #503 c8085606138): Show merged reads the merged view once (home_graph.merged_json) and draws it: every
@@ -666,7 +668,7 @@ function restore(still){if(!iso)return;var o=iso,s=o.g.querySelector('.wg-sc');i
 document.addEventListener('click',function(e){if(e.wgOn)return;var c=e.target.closest&&e.target.closest('.wg-cv .wg-t');if(c&&sec.contains(c)){pickCard(c);return}
 if(iso&&e.target.closest&&!e.target.closest('button,a,input,label,summary,select,textarea,.wg-tools'))restore()});
 document.addEventListener('keydown',function(e){if(e.key=='Escape'&&iso){restore();return}if((e.key=='Enter'||e.key==' ')&&e.target.matches&&e.target.matches('.wg-cv .wg-t')&&sec.contains(e.target)){e.preventDefault();pickCard(e.target)}});
-sec.querySelectorAll('[name=wg-f]').forEach(function(f){f.addEventListener('change',function(){restore(1)})});if(inp)inp.addEventListener('input',function(){restore(1)});
+sec.querySelectorAll('[name=wg-f]').forEach(function(f){f.addEventListener('change',function(){restore(1);run()})});if(chip())run();if(inp)inp.addEventListener('input',function(){restore(1)});
 if(fz){fz.addEventListener('change',function(){sec.querySelectorAll('.wg-g').forEach(function(g){g.wgFull=false});refit();sec.querySelectorAll('.wg-g:not(.fit)').forEach(watch1)});
 sec.querySelector('.wg-fz').hidden=false;var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(refit,150)});refit()}
 function watch1(g){if(io&&!g.wgA)io.observe(g)}

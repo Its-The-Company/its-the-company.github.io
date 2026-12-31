@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T03:34:37.293856+00:00",
+ "at": "2026-12-31T03:37:56.923692+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -99,9 +99,9 @@
    "pct": 85.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-30T22:08:24.940649-05:00"
+   "read_at": "2026-12-30T22:16:39.784058-05:00"
   },
-  "read_at": "2026-12-31T03:34:00+00:00",
+  "read_at": "2026-12-31T03:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -179,6 +179,17 @@
     "at": "2026-12-30T17:31:22-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-13548",
+    "k": "build",
+    "t": "Build the new Gallery as one owned piece",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T22:37:22-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -209,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T22:28:00-05:00",
+   "at": "2026-12-30T22:35:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T22:34:00-05:00",
+  "at": "2026-12-30T22:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -386,7 +397,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T03:34:37Z",
+  "at": "2026-12-31T03:37:56Z",
   "s": {
    "T-12927": [
     "mergetest",
@@ -423,7 +434,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T03:34:37Z",
+  "at": "2026-12-31T03:37:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -432,7 +443,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 3
+    "parked": 4
    },
    "m": {
     "checking": null,
@@ -441,7 +452,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7465
+    "parked": 4390
    },
    "cur": [],
    "ld": [
@@ -451,12 +462,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T03:34:49Z",
-    "ld": 8.5,
+    "at": "2026-12-31T03:37:34Z",
+    "ld": 12.31,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.1,
+     27.9,
      228.3
     ],
     "ss": [
@@ -509,15 +520,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T03:34:37+00:00"
+   "at": "2026-12-31T03:37:56+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T03:34:37+00:00"
+   "at": "2026-12-31T03:37:56+00:00"
   }
  },
  "fw": {
-  "at": 1798687939,
+  "at": 1798688229,
   "s": [
    [
     "main",
@@ -580,7 +591,7 @@
     1798684525,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -651,15 +662,6 @@
     ],
     0,
     1
-   ],
-   [
-    "b",
-    "T-13548",
-    "building",
-    1798686537,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1070,12 +1072,12 @@
   "x": [
    "held",
    "T-12045",
-   2878,
+   2883,
    1
   ]
  },
  "ck": {
-  "at": 1798688077,
+  "at": 1798688276,
   "n": 5,
   "j": [
    [
@@ -1107,9 +1109,15 @@
     0,
     null,
     1798687992
+   ],
+   [
+    "T-14872",
+    0,
+    null,
+    1798688114
    ]
   ],
-  "wn": 2
+  "wn": 3
  },
  "operators": [
   {
@@ -1165,6 +1173,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-30T15:30:21-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-30T22:37:21-05:00"
   }
  ],
  "reply": {
@@ -1187,12 +1204,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 4,
-  "total": 4,
-  "at": "10:34 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "10:38 PM",
   "why": "",
-  "at_iso": "2026-12-31T03:34:00+00:00",
+  "at_iso": "2026-12-31T03:38:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:34 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:38 PM ET</p></section>"
  }
 }

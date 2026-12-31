@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T22:41:35.844936+00:00",
+ "at": "2026-12-31T22:44:47.091504+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,8 +22,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 295,
-  "blocked_count": 29
+  "runnable_count": 296,
+  "blocked_count": 28
  },
  "meter": {
   "weekly": {
@@ -66,9 +66,9 @@
    "pct": 93.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T17:24:24.598180-05:00"
+   "read_at": "2026-12-31T17:24:41.317125-05:00"
   },
-  "read_at": "2026-12-31T22:41:00+00:00",
+  "read_at": "2026-12-31T22:44:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -117,7 +117,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T17:41:00-05:00",
+  "at": "2026-12-31T17:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -171,6 +171,12 @@
    },
    {
     "k": "build",
+    "t": "Keep projects with several things whole on Home",
+    "s": "next",
+    "o": "i"
+   },
+   {
+    "k": "build",
     "t": "Show everything you made on Home",
     "s": "next",
     "o": "i"
@@ -186,12 +192,6 @@
     "t": "Say Home everywhere, check it all and switch...",
     "s": "next",
     "o": "i"
-   },
-   {
-    "k": "build",
-    "t": "Make Dice really tumble on the Home Screen",
-    "s": "next",
-    "o": "c"
    }
   ],
   "done": [
@@ -209,10 +209,10 @@
    }
   ],
   "count": {
-   "next": 295,
+   "next": 296,
    "wait": 0,
-   "blocked": 29,
-   "you": 25
+   "blocked": 28,
+   "you": 24
   },
   "fin": {
    "n": 3,
@@ -271,7 +271,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T22:41:35Z",
+  "at": "2026-12-31T22:44:25Z",
   "s": {
    "T-15237": [
     "testing",
@@ -290,7 +290,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T22:41:35Z",
+  "at": "2026-12-31T22:44:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -299,7 +299,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 7
+    "parked": 3
    },
    "m": {
     "checking": null,
@@ -308,7 +308,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 41
+    "parked": 8615
    },
    "cur": [],
    "ld": [
@@ -318,27 +318,27 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T22:41:37Z",
-    "ld": 6.78,
+    "at": "2026-12-31T22:44:00Z",
+    "ld": 5.97,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.7,
+     23.2,
      228.3
     ],
     "ss": [
-     570.3,
+     570.2,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T22:41:11Z",
-    "ld": 13.79,
+    "at": "2026-12-31T22:42:08Z",
+    "ld": 13.75,
     "c": 12,
     "sb": 1,
     "dk": [
-     278.1,
+     277.7,
      926.4
     ],
     "sn": [
@@ -373,15 +373,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T22:41:35+00:00"
+   "at": "2026-12-31T22:44:47+00:00"
   },
   "bl": {
-   "n": 29,
-   "at": "2026-12-31T22:41:28+00:00"
+   "n": 28,
+   "at": "2026-12-31T22:44:25+00:00"
   }
  },
  "fw": {
-  "at": 1798756882,
+  "at": 1798757021,
   "s": [
    [
     "main",
@@ -663,7 +663,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798756895,
+  "at": 1798757065,
   "n": 5,
   "j": [
    [
@@ -671,9 +671,21 @@
     0,
     null,
     1798756164
+   ],
+   [
+    "T-15235",
+    0,
+    null,
+    1798756952
+   ],
+   [
+    "T-13375",
+    0,
+    null,
+    1798757045
    ]
   ],
-  "wn": 1
+  "wn": 3
  },
  "operators": [
   {
@@ -683,7 +695,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T17:34:12-05:00"
+   "at": "2026-12-31T16:58:41-05:00"
   },
   {
    "w": "Operator",
@@ -699,12 +711,24 @@
   "sent": "2026-12-31T22:29:16Z",
   "seconds": 283.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8267248989",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "When these are done, put the results..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -715,10 +739,10 @@
   "main": 0,
   "lanes": 1,
   "total": 1,
-  "at": "5:41 PM",
+  "at": "5:44 PM",
   "why": "",
-  "at_iso": "2026-12-31T22:41:00+00:00",
+  "at_iso": "2026-12-31T22:44:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:41 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:44 PM ET</p></section>"
  }
 }

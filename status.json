@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T22:36:50.940502+00:00",
+ "at": "2026-12-31T22:41:35.844936+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 296,
+  "runnable_count": 295,
   "blocked_count": 29
  },
  "meter": {
@@ -68,7 +68,7 @@
    "of": 3,
    "read_at": "2026-12-31T17:24:24.598180-05:00"
   },
-  "read_at": "2026-12-31T22:38:00+00:00",
+  "read_at": "2026-12-31T22:41:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -117,7 +117,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T17:38:00-05:00",
+  "at": "2026-12-31T17:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -196,27 +196,31 @@
   ],
   "done": [
    {
+    "t": "Home now shows every open task as a cell, in the graph where it is linked and by itself where it...",
+    "at": "2026-12-31T17:38:00-05:00"
+   },
+   {
     "t": "After a failed switch, the message leads you back to the value you wanted.",
     "at": "2026-12-31T17:30:00-05:00"
    },
    {
     "t": "A test on our own iPhone read the app list from one recording, but showed three wrong names...",
     "at": "2026-12-31T16:59:00-05:00"
-   },
-   {
-    "t": "The rest of the study's widgets won't be finished for version 1.0. Evan wants the Builder to be...",
-    "at": "2026-12-31T16:29:00-05:00"
    }
   ],
   "count": {
-   "next": 296,
+   "next": 295,
    "wait": 0,
    "blocked": 29,
    "you": 25
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-15221",
+     "Show every open task as a..."
+    ],
     [
      "T-14893",
      "Say what to do after a..."
@@ -267,14 +271,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T22:36:50Z",
+  "at": "2026-12-31T22:41:35Z",
   "s": {
    "T-15237": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-15229": [
+   "T-15233": [
     "testing",
     "MacBook \u00b7 test",
     null
@@ -282,11 +286,11 @@
   },
   "nm": {
    "T-15237": "Let a Builder design be larger than 256 KB",
-   "T-15229": "Home shows where both Macs' time goes, and updates itself"
+   "T-15233": "Cut the Mac mini's constant background work"
   }
  },
  "ln": {
-  "at": "2026-12-31T22:36:50Z",
+  "at": "2026-12-31T22:41:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -304,7 +308,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 36
+    "parked": 41
    },
    "cur": [],
    "ld": [
@@ -314,12 +318,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T22:37:08Z",
-    "ld": 8.23,
+    "at": "2026-12-31T22:41:37Z",
+    "ld": 6.78,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.1,
+     24.7,
      228.3
     ],
     "ss": [
@@ -329,15 +333,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T22:36:34Z",
-    "ld": 26.6,
+    "at": "2026-12-31T22:41:11Z",
+    "ld": 13.79,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     278.8,
+     278.1,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner-5"
+    ]
    }
   }
  },
@@ -367,15 +373,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T22:36:50+00:00"
+   "at": "2026-12-31T22:41:35+00:00"
   },
   "bl": {
    "n": 29,
-   "at": "2026-12-31T22:36:50+00:00"
+   "at": "2026-12-31T22:41:28+00:00"
   }
  },
  "fw": {
-  "at": 1798756438,
+  "at": 1798756882,
   "s": [
    [
     "main",
@@ -402,7 +408,16 @@
     1798754792,
     [],
     0,
-    1
+    0
+   ],
+   [
+    "b",
+    "T-14878",
+    "building",
+    1798756420,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -648,15 +663,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798756610,
+  "at": 1798756895,
   "n": 5,
   "j": [
-   [
-    "T-12106",
-    0,
-    null,
-    1798755249
-   ],
    [
     "T-15228",
     0,
@@ -664,7 +673,7 @@
     1798756164
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -706,10 +715,10 @@
   "main": 0,
   "lanes": 1,
   "total": 1,
-  "at": "5:38 PM",
+  "at": "5:41 PM",
   "why": "",
-  "at_iso": "2026-12-31T22:38:00+00:00",
+  "at_iso": "2026-12-31T22:41:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:41 PM ET</p></section>"
  }
 }

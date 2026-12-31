@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:00:16.326352+00:00",
+ "at": "2026-12-31T11:03:21.438556+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 754,
+  "runnable_count": 753,
   "blocked_count": 43
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T05:33:50.698719-05:00"
   },
-  "read_at": "2026-12-31T11:00:00+00:00",
+  "read_at": "2026-12-31T11:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -133,39 +133,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T05:58:20-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-11903",
-    "k": "fix",
-    "t": "Finish Page runs and Shortcuts files outside the app",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T02:25:35-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-14671",
-    "k": "test",
-    "t": "Find what closes the app in two tests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T02:25:35-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a4",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T02:00:04-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -211,23 +178,23 @@
   }
  ],
  "disk": {
-  "free_gb": 20,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 628
+   "free_gb": 627
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T05:55:00-05:00",
+   "at": "2026-12-31T06:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T06:00:00-05:00",
+  "at": "2026-12-31T06:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +277,31 @@
   ],
   "done": [
    {
+    "t": "A test of the website's chat box no longer fails on the MacBook for a tool that Mac does not...",
+    "at": "2026-12-31T06:00:00-05:00"
+   },
+   {
     "t": "The new Home page, where every widget and every Page has a card of its own, is built and stays...",
     "at": "2026-12-31T05:56:00-05:00"
    },
    {
     "t": "Add in the Builder now opens on six pieces, Text, Value, Image, Shape, Symbol and Button, and...",
     "at": "2026-12-31T04:55:00-05:00"
-   },
-   {
-    "t": "There is now a drawing you can pull with a finger that shows how the Builder's window could...",
-    "at": "2026-12-31T04:40:00-05:00"
    }
   ],
   "count": {
-   "next": 754,
+   "next": 753,
    "wait": 0,
    "blocked": 43,
    "you": 34
   },
   "fin": {
-   "n": 100,
+   "n": 101,
    "rows": [
+    [
+     "T-15151",
+     "Fix a MacBook test job that..."
+    ],
     [
      "T-13369",
      "Give every widget and Page..."
@@ -350,10 +321,6 @@
     [
      "T-11831",
      "Leave Day phases out of App..."
-    ],
-    [
-     "T-14478",
-     "Plan ratings and reviews for..."
     ]
    ]
   }
@@ -397,29 +364,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T10:59:59Z",
+  "at": "2026-12-31T11:01:27Z",
   "s": {
    "T-14541": [
     "mergeq",
     "1st to merge",
-    1798714559979
+    1798714587856
    ],
    "T-12304": [
     "mergeq",
     "2nd to merge",
-    1798714379979
+    1798714407856
    ],
    "T-12722": [
     "mergeq",
     "2nd to merge",
-    1798714379979
+    1798714407856
    ],
-   "T-15151": [
-    "mergeq",
-    "3rd to merge",
-    1798714619979
-   ],
-   "T-14329": [
+   "T-12526": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -428,29 +390,22 @@
     "merged",
     "on main 5:24 AM ET",
     1798712668000
-   ],
-   "T-13894": [
-    "merged",
-    "on main 11:26 PM ET",
-    1798691210000
    ]
   },
   "nm": {
    "T-14541": "Make the slow command check fast",
    "T-12304": "Keep the number inside a point's circle at large text",
    "T-12722": "Every layer of an animation can be picked",
-   "T-15151": "Fix a MacBook test job that failed",
-   "T-14329": "Send a widget as a file",
-   "T-0556": "Take the last missing app pictures",
-   "T-13894": "Make every widget possible in the Builder"
+   "T-12526": "Keep layers clear of the refresh button",
+   "T-0556": "Take the last missing app pictures"
   }
  },
  "ln": {
-  "at": "2026-12-31T10:59:59Z",
+  "at": "2026-12-31T11:01:27Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 4,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -459,12 +414,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7911
+    "parked": 7912
    },
    "cur": [],
    "ld": [
@@ -474,23 +429,25 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T11:00:06Z",
-    "ld": 2.67,
+    "at": "2026-12-31T11:03:04Z",
+    "ld": 15.8,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     22.5,
+     21.6,
      228.3
     ],
     "ss": [
      626.9,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-12-31T10:59:44Z",
-    "ld": 48.72,
+    "at": "2026-12-31T11:02:18Z",
+    "ld": 48.98,
     "c": 12,
     "sb": 3,
     "dk": [
@@ -498,8 +455,8 @@
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -531,15 +488,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T11:00:16+00:00"
+   "at": "2026-12-31T11:03:21+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T10:59:59+00:00"
+   "at": "2026-12-31T11:01:27+00:00"
   }
  },
  "fw": {
-  "at": 1798714751,
+  "at": 1798714879,
   "s": [
    [
     "main",
@@ -623,6 +580,15 @@
    ],
    [
     "a",
+    "T-0556",
+    "building",
+    1798714754,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-11895",
     "building",
     1798714700,
@@ -675,6 +641,15 @@
     0
    ],
    [
+    "a",
+    "T-11970",
+    "building",
+    1798714759,
+    [],
+    0,
+    0
+   ],
+   [
     "b",
     "T-13548",
     "building",
@@ -686,7 +661,7 @@
   ],
   "mh": [
    1,
-   1798711006,
+   1798714803,
    0
   ],
   "pr": 1,
@@ -777,25 +752,24 @@
     "T-13369",
     1798714598,
     0
+   ],
+   [
+    "T-15151",
+    1798714825,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   3325,
+   3327,
    3
   ]
  },
  "ck": {
-  "at": 1798714799,
+  "at": 1798714887,
   "n": 5,
   "j": [
-   [
-    "T-14329",
-    2,
-    0,
-    1798713891
-   ],
    [
     "T-12526",
     2,
@@ -804,12 +778,12 @@
    ],
    [
     "T-14873",
-    0,
-    null,
-    1798714346
+    2,
+    3,
+    1798714784
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -829,24 +803,6 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-31T05:58:20-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 2 tasks",
-   "at": "2026-12-31T02:25:35-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T02:00:04-05:00"
   },
   {
    "w": "Operator",
@@ -887,12 +843,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "6:00 AM",
+  "lanes": 4,
+  "total": 4,
+  "at": "6:03 AM",
   "why": "",
-  "at_iso": "2026-12-31T11:00:00+00:00",
+  "at_iso": "2026-12-31T11:03:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:00 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:03 AM ET</p></section>"
  }
 }

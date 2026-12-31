@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T17:04:24.306941+00:00",
+ "at": "2026-12-31T17:06:52.741984+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,8 +101,30 @@
    "of": 3,
    "read_at": "2026-12-31T11:40:22.462710-05:00"
   },
-  "read_at": "2026-12-31T17:04:00+00:00",
+  "read_at": "2026-12-31T17:07:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-11974",
+    "k": "test",
+    "t": "Check every test widget on the company iPhone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T12:04:56-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a",
+    "task": "T-11891",
+    "k": "build",
+    "t": "Redraw computed values after taps and over days",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T12:04:56-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-12951",
@@ -227,7 +249,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T12:04:00-05:00",
+  "at": "2026-12-31T12:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -397,17 +419,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T17:04:15Z",
+  "at": "2026-12-31T17:06:52Z",
   "s": {
    "T-13009": [
     "mergeq",
     "1st to merge",
-    1798736535212
+    1798736512741
    ],
    "T-14511": [
     "mergeq",
     "1st to merge",
-    1798736535212
+    1798736512741
    ],
    "T-12822": [
     "mergetest",
@@ -434,7 +456,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T17:04:15Z",
+  "at": "2026-12-31T17:06:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -447,12 +469,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4318
+    "parked": 4320
    },
    "cur": [],
    "ld": [
@@ -462,30 +484,31 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T17:03:29Z",
-    "ld": 1.49,
+    "at": "2026-12-31T17:06:55Z",
+    "ld": 1.99,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.6,
+     32.0,
      228.3
     ],
     "ss": [
-     614.5,
+     614.0,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T17:01:21Z",
-    "ld": 12.65,
+    "at": "2026-12-31T17:03:50Z",
+    "ld": 11.0,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     272.2,
+     271.7,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
      "itsthecompany-runner-asked"
     ]
    }
@@ -517,15 +540,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T17:04:24+00:00"
+   "at": "2026-12-31T17:06:52+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T17:04:24+00:00"
+   "at": "2026-12-31T17:06:52+00:00"
   }
  },
  "fw": {
-  "at": 1798736543,
+  "at": 1798736791,
   "s": [
    [
     "main",
@@ -598,10 +621,19 @@
     0
    ],
    [
-    "main",
-    "T-15202",
+    "a",
+    "T-11974",
     "building",
-    1798732052,
+    1798736696,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-11891",
+    "building",
+    1798736696,
     [],
     0,
     0
@@ -689,7 +721,7 @@
   ],
   "mh": [
    1,
-   1798732052,
+   1798736583,
    0
   ],
   "pr": 1,
@@ -865,12 +897,12 @@
   "x": [
    "held",
    "T-12045",
-   3688,
+   3692,
    1
   ]
  },
  "ck": {
-  "at": 1798736655,
+  "at": 1798736812,
   "n": 5,
   "j": [
    [
@@ -903,6 +935,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-31T11:01:11-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-31T12:04:56-05:00"
   },
   {
    "w": "Operator",
@@ -970,12 +1011,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "12:04 PM",
+  "lanes": 6,
+  "total": 6,
+  "at": "12:07 PM",
   "why": "",
-  "at_iso": "2026-12-31T17:04:00+00:00",
+  "at_iso": "2026-12-31T17:07:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:07 PM ET</p></section>"
  }
 }

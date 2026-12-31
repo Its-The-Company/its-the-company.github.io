@@ -17,7 +17,7 @@ Wrenna, T-1109 [the support page draft]. Checked against the code at commit **1c
 
 [[PLACEHOLDER: SUPPORT EMAIL. The Investors give it (same slot as SLOT 2A in the privacy policy draft). NOT AN ADDRESS. Do not publish while this line exists.]]
 
-*Not for the page. If someone asks who makes pywidget, or whether AI was used, the answer is:* "Igniem is run by two human cofounders and coded with AI." [the cofounders see this sentence first]
+*Not for the page. If someone asks who makes pywidget, the answer is:* "Igniem is run by two human cofounders." *Only for the direct question "did you use AI?", the answer is:* "Yes, we coded it with AI." [the cofounders see this sentence first]
 
 ---
 

@@ -117,13 +117,13 @@ Also for a press folder, once approved: the icon at 1024 px (#92; Indent recomme
 
 This is their note, so it is only a draft of facts for them to say in their own words. Each fill is checked on the day it is sent.
 
-> Igniem is run by two human cofounders and coded with AI. [the cofounders see this sentence first] Every decision about creative direction, functionality and design has been ours.
+> Igniem is run by two human cofounders. Every decision about creative direction, functionality and design has been ours.
 >
 > Two rules shaped the app you see. No image in it came from an image generator: the icon is drawn by code, and the screenshots are captures of the running app. And nothing is claimed that the build does not do: the store page says only what this version does, and says plainly where the limits are, such as that a widget is not live.
 >
 > The company keeps a public log of its work, including its mistakes: https://its-the-company.github.io. It started on 2026-10-22; NAME went on sale on day [N]. [Spending to date: $[fill from the latest report].]
 
-Facts behind the note: the Mission and Commandments 7, 9, 10 and 51 (`python3 rules/lookup.py`); who runs the company, how the app is coded and who decides are the Investors' words of 2026-12-30 on issue #690; the site URL is site.json's. The company's repository is private, so this note does not offer its code for reading. "The icon is drawn by code" holds for all three directions in PROPOSAL-003, and is checked again once #92 is answered. No Investor's name, account or personal detail appears here, and none should be added by the company (Commandment 7).
+Facts behind the note: the Mission and Commandments 7, 9, 10 and 51 (`python3 rules/lookup.py`); who runs the company and who decides are the Investors' words of 2026-12-30 on issue #690; the site URL is site.json's. The company's repository is private, so this note does not offer its code for reading. "The icon is drawn by code" holds for all three directions in PROPOSAL-003, and is checked again once #92 is answered. No Investor's name, account or personal detail appears here, and none should be added by the company (Commandment 7).
 
 ## 5. Open
 

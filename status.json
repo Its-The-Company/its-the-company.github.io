@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T16:18:47.282289+00:00",
+ "at": "2026-12-31T16:21:49.427873+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-15202 Command that joins small tasks",
    "model": "sonnet",
    "started": "2026-12-31T15:47:19.134Z",
-   "seconds": 1888,
+   "seconds": 2070,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[ops] T-15204 Free the Mac mini's own disk",
    "model": "sonnet",
    "started": "2026-12-31T16:02:57.196Z",
-   "seconds": 950,
+   "seconds": 1132,
    "finished": null,
    "effort": "high"
   }
@@ -74,7 +74,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 754,
+  "runnable_count": 753,
   "blocked_count": 40
  },
  "meter": {
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-31T11:04:39.650583-05:00"
   },
-  "read_at": "2026-12-31T16:18:00+00:00",
+  "read_at": "2026-12-31T16:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -252,23 +252,23 @@
   }
  ],
  "disk": {
-  "free_gb": 27,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 617
+   "free_gb": 615
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T11:11:00-05:00",
+   "at": "2026-12-31T11:19:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T11:18:00-05:00",
+  "at": "2026-12-31T11:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -370,27 +370,31 @@
   ],
   "done": [
    {
+    "t": "When the widget leaves your changes out of a later day's picture, its log now says which day...",
+    "at": "2026-12-31T11:21:00-05:00"
+   },
+   {
     "t": "The counter widget never shows a number its address didn't give: it says what is missing instead.",
     "at": "2026-12-31T10:53:00-05:00"
    },
    {
     "t": "Three Python tests that failed on the company's Mac now pass on both the old Python and the one...",
     "at": "2026-12-31T10:53:00-05:00"
-   },
-   {
-    "t": "A color that follows your data shows a link and the value's name in its Color row, and the app...",
-    "at": "2026-12-31T10:53:00-05:00"
    }
   ],
   "count": {
-   "next": 754,
+   "next": 753,
    "wait": 0,
    "blocked": 40,
    "you": 32
   },
   "fin": {
-   "n": 16,
+   "n": 17,
    "rows": [
+    [
+     "T-15176",
+     "Say which day a layer's..."
+    ],
     [
      "T-14300",
      "Counter from a URL says when..."
@@ -410,10 +414,6 @@
     [
      "T-14871",
      "Start Write Python with a..."
-    ],
-    [
-     "T-15190",
-     "Fix a MacBook test job that..."
     ]
    ]
   }
@@ -457,13 +457,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T16:18:47Z",
+  "at": "2026-12-31T16:21:49Z",
   "s": {
-   "T-15176": [
-    "mergeq",
-    "1st to merge",
-    1798733327282
-   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -486,7 +481,6 @@
    ]
   },
   "nm": {
-   "T-15176": "Say which day a layer's refused changes were left out",
    "T-12106": "Merge app changes after a quick check",
    "T-13894": "Make every widget possible in the Builder",
    "T-15204": "Free much more of the Mac mini's own disk",
@@ -494,25 +488,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T16:18:47Z",
+  "at": "2026-12-31T16:21:49Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 4
+    "parked": 5
    },
    "m": {
     "checking": null,
-    "inline": 10,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4272
+    "parked": 318
    },
    "cur": [],
    "ld": [
@@ -522,16 +516,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T16:18:19Z",
-    "ld": 3.17,
+    "at": "2026-12-31T16:21:16Z",
+    "ld": 2.88,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.5,
+     29.4,
      228.3
     ],
     "ss": [
-     615.7,
+     614.7,
      953.7
     ],
     "sn": []
@@ -579,15 +573,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T16:18:47+00:00"
+   "at": "2026-12-31T16:21:49+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T16:18:39+00:00"
+   "at": "2026-12-31T16:21:49+00:00"
   }
  },
  "fw": {
-  "at": 1798733833,
+  "at": 1798734087,
   "s": [
    [
     "main",
@@ -673,7 +667,15 @@
     "T-13009",
     "building",
     1798726261,
-    [],
+    [
+     [
+      "T-14511",
+      1,
+      1798726261,
+      1,
+      0
+     ]
+    ],
     0,
     1
    ],
@@ -783,7 +785,10 @@
    "",
    0,
    [],
-   null
+   [
+    "T-15176",
+    1798734091
+   ]
   ],
   "m": [
    [
@@ -935,21 +940,14 @@
   "x": [
    "held",
    "T-12045",
-   3643,
+   3647,
    1
   ]
  },
  "ck": {
-  "at": 1798733927,
+  "at": 1798734109,
   "n": 5,
-  "j": [
-   [
-    "T-15176",
-    2,
-    4,
-    1798733575
-   ]
-  ],
+  "j": [],
   "wn": 0
  },
  "operators": [
@@ -1039,10 +1037,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "11:18 AM",
+  "at": "11:21 AM",
   "why": "",
-  "at_iso": "2026-12-31T16:18:00+00:00",
+  "at_iso": "2026-12-31T16:21:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:21 AM ET</p></section>"
  }
 }

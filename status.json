@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T14:21:37.074744+00:00",
+ "at": "2026-12-31T14:24:43.374993+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Two newcomer repairs in Projects",
    "model": "sonnet",
    "started": "2026-12-31T13:49:04.086Z",
-   "seconds": 1952,
+   "seconds": 2139,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] Cards for unlinked tasks in the graph",
    "model": "opus",
    "started": "2026-12-31T13:55:19.618Z",
-   "seconds": 1577,
+   "seconds": 1763,
    "finished": null,
    "effort": "high"
   }
@@ -112,7 +112,7 @@
    "of": 3,
    "read_at": "2026-12-31T08:53:40.885658-05:00"
   },
-  "read_at": "2026-12-31T14:21:00+00:00",
+  "read_at": "2026-12-31T14:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -133,28 +133,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T09:11:01-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-11895",
-    "k": "build",
-    "t": "Draw a week of a timed value's steps",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T05:58:20-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-12314",
-    "k": "fix",
-    "t": "Keep a chosen control's tile true before first unlock",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T05:58:20-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -235,7 +213,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -244,14 +222,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T09:16:00-05:00",
+   "at": "2026-12-31T09:24:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T09:21:00-05:00",
+  "at": "2026-12-31T09:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -262,7 +240,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-31T07:29:58.043120-05:00"
  },
@@ -438,17 +416,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T14:21:19Z",
+  "at": "2026-12-31T14:24:43Z",
   "s": {
-   "T-0556": [
+   "T-11895": [
     "mergeq",
     "1st to merge",
-    1798724719588
+    1798727023374
+   ],
+   "T-0556": [
+    "mergeq",
+    "2nd to merge",
+    1798724683374
    ],
    "T-14541": [
     "mergeq",
-    "2nd to merge",
-    1798726039588
+    "3rd to merge",
+    1798726003374
+   ],
+   "T-14872": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-13894": [
     "merged",
@@ -457,17 +445,19 @@
    ]
   },
   "nm": {
+   "T-11895": "Draw a week of a timed value's steps",
    "T-0556": "Take the last missing app pictures",
    "T-14541": "Make the slow command check fast",
+   "T-14872": "Fill in the widget on a newly placed copy",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T14:21:19Z",
+  "at": "2026-12-31T14:24:43Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -476,12 +466,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 25,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8112
+    "parked": 8115
    },
    "cur": [],
    "ld": [
@@ -491,8 +481,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T14:21:21Z",
-    "ld": 5.43,
+    "at": "2026-12-31T14:24:18Z",
+    "ld": 4.05,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -544,15 +534,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T14:21:37+00:00"
+   "at": "2026-12-31T14:24:43+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T14:21:30+00:00"
+   "at": "2026-12-31T14:24:43+00:00"
   }
  },
  "fw": {
-  "at": 1798726838,
+  "at": 1798726965,
   "s": [
    [
     "main",
@@ -875,12 +865,12 @@
   "x": [
    "held",
    "T-12045",
-   3527,
+   3529,
    1
   ]
  },
  "ck": {
-  "at": 1798726879,
+  "at": 1798727083,
   "n": 5,
   "j": [
    [
@@ -906,9 +896,15 @@
     0,
     null,
     1798725925
+   ],
+   [
+    "T-11895",
+    0,
+    null,
+    1798727064
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -928,15 +924,6 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-31T09:11:01-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T05:58:20-05:00"
   },
   {
    "w": "Operator",
@@ -993,12 +980,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 6,
-  "total": 8,
-  "at": "9:21 AM",
+  "lanes": 5,
+  "total": 7,
+  "at": "9:24 AM",
   "why": "",
-  "at_iso": "2026-12-31T14:21:00+00:00",
+  "at_iso": "2026-12-31T14:24:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:21 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:24 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T04:13:43.668102+00:00",
+ "at": "2026-12-31T04:16:47.764754+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T22:16:39.784058-05:00"
   },
-  "read_at": "2026-12-31T04:13:00+00:00",
+  "read_at": "2026-12-31T04:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -215,19 +215,19 @@
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 634
+   "free_gb": 632
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T23:07:00-05:00",
+   "at": "2026-12-30T23:14:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T23:13:00-05:00",
+  "at": "2026-12-30T23:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -238,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 16.6 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-29T15:58:48.371090-05:00"
  },
@@ -397,21 +397,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T04:13:43Z",
+  "at": "2026-12-31T04:16:37Z",
   "s": {
    "T-12949": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-11831": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-13935": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-11974": [
@@ -427,14 +417,12 @@
   },
   "nm": {
    "T-12949": "Take colors from your own picture",
-   "T-11831": "Leave Day phases out of App Store builds",
-   "T-13935": "Let a short swipe on a layout come back",
    "T-11974": "Check every test widget on the company iPhone",
    "T-12731": "Make Dice really tumble on the Home Screen"
   }
  },
  "ln": {
-  "at": "2026-12-31T04:13:43Z",
+  "at": "2026-12-31T04:16:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -452,7 +440,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4426
+    "parked": 4429
    },
    "cur": [],
    "ld": [
@@ -462,12 +450,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T04:13:16Z",
-    "ld": 8.61,
+    "at": "2026-12-31T04:16:10Z",
+    "ld": 5.93,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.7,
+     27.4,
      228.3
     ],
     "ss": [
@@ -477,18 +465,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T04:04:56Z",
-    "ld": 72.38,
+    "at": "2026-12-31T04:14:17Z",
+    "ld": 70.67,
     "c": 12,
-    "sb": 4,
+    "sb": 2,
     "dk": [
-     271.5,
+     270.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5",
      "itsthecompany-runner-asked"
     ]
    }
@@ -520,15 +506,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T04:13:43+00:00"
+   "at": "2026-12-31T04:16:47+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T04:13:43+00:00"
+   "at": "2026-12-31T04:16:37+00:00"
   }
  },
  "fw": {
-  "at": 1798690365,
+  "at": 1798690485,
   "s": [
    [
     "main",
@@ -1091,12 +1077,12 @@
   "x": [
    "held",
    "T-12045",
-   2919,
+   2921,
    1
   ]
  },
  "ck": {
-  "at": 1798690423,
+  "at": 1798690597,
   "n": 5,
   "j": [
    [
@@ -1110,9 +1096,21 @@
     2,
     1,
     1798689865
+   ],
+   [
+    "T-12979",
+    2,
+    3,
+    1798690457
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798690578
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1201,10 +1199,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "11:13 PM",
+  "at": "11:16 PM",
   "why": "",
-  "at_iso": "2026-12-31T04:13:00+00:00",
+  "at_iso": "2026-12-31T04:16:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:13 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:16 PM ET</p></section>"
  }
 }

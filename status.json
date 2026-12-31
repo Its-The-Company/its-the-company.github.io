@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T06:58:35.940454+00:00",
+ "at": "2026-12-31T07:01:48.186589+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -63,7 +63,7 @@
    "pct": 96.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-31T01:23:40.068882-05:00",
+   "read_at": "2026-12-31T01:59:26.015732-05:00",
    "source": "usage",
    "left": 4.0,
    "left_words": "of your weekly allowance left"
@@ -72,10 +72,10 @@
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-31T01:23:40.068882-05:00",
+   "read_at": "2026-12-31T01:59:26.015732-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-31T01:23:40.068882-05:00"
+  "read_at": "2026-12-31T01:59:26.015732-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -99,9 +99,9 @@
    "pct": 87.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T01:23:40.068882-05:00"
+   "read_at": "2026-12-31T01:40:28.762816-05:00"
   },
-  "read_at": "2026-12-31T06:58:00+00:00",
+  "read_at": "2026-12-31T07:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -144,6 +144,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T22:17:34-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-13894",
+    "k": "build",
+    "t": "Make every widget possible in the Builder",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T02:00:04-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -209,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T01:52:00-05:00",
+   "at": "2026-12-31T01:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T01:58:00-05:00",
+  "at": "2026-12-31T02:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -227,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 10.8 a core is over 10)",
   "n": 8,
   "at": "2026-12-29T15:58:48.371090-05:00"
  },
@@ -386,7 +397,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T06:58:35Z",
+  "at": "2026-12-31T07:01:48Z",
   "s": {
    "T-13680": [
     "mergetest",
@@ -397,15 +408,21 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-13894": [
+    "merged",
+    "on main 11:26 PM ET",
+    1798691210000
    ]
   },
   "nm": {
    "T-13680": "Let a person ask the AI for a Python layer",
-   "T-0556": "Take the last missing app pictures"
+   "T-0556": "Take the last missing app pictures",
+   "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T06:58:35Z",
+  "at": "2026-12-31T07:01:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -423,7 +440,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7669
+    "parked": 7673
    },
    "cur": [],
    "ld": [
@@ -433,12 +450,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T06:58:41Z",
-    "ld": 11.99,
+    "at": "2026-12-31T07:01:31Z",
+    "ld": 12.38,
     "c": 8,
     "sb": 1,
     "dk": [
-     26.8,
+     26.3,
      228.3
     ],
     "ss": [
@@ -492,15 +509,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T06:58:35+00:00"
+   "at": "2026-12-31T07:01:48+00:00"
   },
   "bl": {
    "n": 42,
-   "at": "2026-12-31T06:58:35+00:00"
+   "at": "2026-12-31T07:01:33+00:00"
   }
  },
  "fw": {
-  "at": 1798700310,
+  "at": 1798700439,
   "s": [
    [
     "main",
@@ -617,6 +634,15 @@
    ],
    [
     "a",
+    "T-13894",
+    "building",
+    1798700404,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-12808",
     "building",
     1798690806,
@@ -686,12 +712,12 @@
   "x": [
    "held",
    "T-12045",
-   3084,
+   3087,
    1
   ]
  },
  "ck": {
-  "at": 1798700315,
+  "at": 1798700508,
   "n": 5,
   "j": [
    [
@@ -711,12 +737,6 @@
     2,
     0,
     1798699155
-   ],
-   [
-    "T-12106",
-    2,
-    3,
-    1798700095
    ]
   ],
   "wn": 0
@@ -764,6 +784,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T02:00:04-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-30T23:20:06-05:00"
   },
@@ -797,12 +826,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "1:58 AM",
+  "lanes": 6,
+  "total": 6,
+  "at": "2:01 AM",
   "why": "",
-  "at_iso": "2026-12-31T06:58:00+00:00",
+  "at_iso": "2026-12-31T07:01:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:01 AM ET</p></section>"
  }
 }

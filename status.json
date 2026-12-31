@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-31T23:26:12.159709+00:00",
+ "at": "2026-12-31T23:32:15.052105+00:00",
  "session": {
   "active": true,
-  "kind": "evening",
-  "started": "2026-12-31T17:43:12-05:00",
+  "kind": "coord",
+  "started": "2026-12-31T16:58:41-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -18,20 +18,11 @@
  },
  "workers": [],
  "who": "",
- "recent": [
-  {
-   "name": "",
-   "task": "[report] evening",
-   "model": "opus",
-   "started": "2026-12-31T22:44:10.635Z",
-   "seconds": null,
-   "finished": "2026-12-31T22:49:57.941Z"
-  }
- ],
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 299,
+  "runnable_count": 298,
   "blocked_count": 28
  },
  "meter": {
@@ -77,7 +68,7 @@
    "of": 3,
    "read_at": "2026-12-31T17:55:01.361739-05:00"
   },
-  "read_at": "2026-12-31T23:30:00+00:00",
+  "read_at": "2026-12-31T23:35:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -114,7 +105,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T18:30:00-05:00",
+  "at": "2026-12-31T18:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -128,6 +119,7 @@
  "lanes": [],
  "tasks": {
   "run": [],
+  "src": "plan",
   "open": [
    {
     "k": "test",
@@ -167,12 +159,6 @@
    },
    {
     "k": "build",
-    "t": "Make every new thing its own item",
-    "s": "next",
-    "o": "i"
-   },
-   {
-    "k": "build",
     "t": "Keep projects with several things whole on Home",
     "s": "next",
     "o": "i"
@@ -188,9 +174,19 @@
     "t": "Open one item in the Builder",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "build",
+    "t": "Say Home everywhere, check it all and switch...",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
+   {
+    "t": "When the new Home is turned on, a file that holds several widgets and Pages opens as separate items.",
+    "at": "2026-12-31T18:30:00-05:00"
+   },
    {
     "t": "Home now shows every open task as a cell, in the graph where it is linked and by itself where it...",
     "at": "2026-12-31T17:38:00-05:00"
@@ -198,21 +194,34 @@
    {
     "t": "After a failed switch, the message leads you back to the value you wanted.",
     "at": "2026-12-31T17:30:00-05:00"
-   },
-   {
-    "t": "A test on our own iPhone read the app list from one recording, but showed three wrong names...",
-    "at": "2026-12-31T16:59:00-05:00"
    }
   ],
   "count": {
-   "next": 299,
+   "next": 298,
    "wait": 0,
    "blocked": 28,
    "you": 24
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 4,
+   "rows": [
+    [
+     "T-13375",
+     "Make every new thing its own..."
+    ],
+    [
+     "T-15221",
+     "Show every open task as a..."
+    ],
+    [
+     "T-14893",
+     "Say what to do after a..."
+    ],
+    [
+     "T-14427",
+     "Bring in every app icon from..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -254,7 +263,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T23:26:12Z",
+  "at": "2026-12-31T23:32:15Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -273,7 +282,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T23:26:12Z",
+  "at": "2026-12-31T23:32:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -291,7 +300,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 46
+    "parked": 52
    },
    "cur": [],
    "ld": [
@@ -301,12 +310,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T23:21:02Z",
-    "ld": 7.21,
+    "at": "2026-12-31T23:32:04Z",
+    "ld": 9.08,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.7,
+     31.6,
      228.3
     ],
     "ss": [
@@ -316,15 +325,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T23:20:33Z",
-    "ld": 27.29,
+    "at": "2026-12-31T23:21:32Z",
+    "ld": 29.24,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     275.1,
+     275.0,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-5"
     ]
    }
@@ -338,7 +349,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T23:15:21+00:00",
+   "counted": "2026-12-31T23:28:39+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -356,15 +367,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T23:26:12+00:00"
+   "at": "2026-12-31T23:32:15+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2026-12-31T23:26:12+00:00"
+   "at": "2026-12-31T23:32:15+00:00"
   }
  },
  "fw": {
-  "at": 1798759552,
+  "at": 1798759808,
   "s": [
    [
     "main",
@@ -405,15 +416,12 @@
    1,
    1798578038
   ],
-  "q": null,
+  "q": [],
   "t": [
    "",
    0,
    [],
-   [
-    "T-13375",
-    1798759345
-   ]
+   null
   ],
   "m": [
    [
@@ -645,12 +653,17 @@
     "T-15235",
     1798759285,
     0
+   ],
+   [
+    "T-13375",
+    1798759823,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798759572,
+  "at": 1798759935,
   "n": 5,
   "j": [
    [
@@ -671,9 +684,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Evening report",
-   "at": "2026-12-31T17:43:12-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T16:58:41-05:00"
   }
  ],
  "reply": {
@@ -685,6 +701,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -695,10 +712,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "6:30 PM",
-  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-31T23:30:00+00:00",
-  "started": "5:43 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:43 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:30 PM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "at": "6:35 PM",
+  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
+  "at_iso": "2026-12-31T23:35:00+00:00",
+  "started": "4:58 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:35 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

@@ -16,7 +16,7 @@ For Evan and Jeremy. Evan, December 30, 12:27 PM ET (#688)): no individual widge
 When a newcomer trips on one of these and the cause is in the Builder, or in something every widget uses, that cause is mended as usual and isn't on this list.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:1180px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Widget | What could be better | Found by | If you keep the widget |
 |---|---|---|---|
@@ -39,6 +39,7 @@ When a newcomer trips on one of these and the cause is in the Builder, or in som
 | Dice | VoiceOver reads the result several times | Our own look | T-14560, not started |
 | Counter from a web address | Read a goal typed the French way, and say so when it can't be read | Our own look | T-15164, not started |
 | Site status | With five sites, the day's history is cut short | Our own look | T-13470, not started |
+| Quote | Its list of quotes carries a note of ours, with a name, in a file people get. It is a value in the code, so it stayed | The check that shipped files carry no notes of ours | T-14911; then take its line out of `ALLOWED` in `test_shipped_text.py` |
 
 </div>
 

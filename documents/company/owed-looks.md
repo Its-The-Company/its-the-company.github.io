@@ -182,10 +182,10 @@ Where: on the iPhone 17e Simulator with the widget <span title="One numbered pie
 
 Where: the company's iPhone SE. Pictures and films: `/Volumes/SANDISK SSD/company-scratch/T-11974-pernille/`.
 
-Stopped at 6:06 PM ET on 12-30: no UI test started on the phone, and the log names "the Developer App Certificate is not
-trusted". It was tried once, and whether the phone was online then is unknown. A person at the phone: Wi-Fi on, then
-Settings > General > VPN & Device Management > the Developer App row (Verify if it says so, else Trust); if there is no
-row, tell us.
+The 12-30 trust fault was over at 7:54 AM ET on 12-31. The 12-31 looks are on a test build installed by cable from this
+branch (main of 12:04 PM plus T-15055's change as committed in 3423a710306) with the widget's own Python turned on. It
+is not TestFlight. The "Runs in" words for a run the app made have changed twice since (c4d34ce9d19, then after review);
+today's words have not been seen on the phone.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 9: T-11974: Test widgets on the company iPhone, scrolls sideways" style="--tw:1166px" markdown="1">
@@ -193,13 +193,25 @@ row, tell us.
 | Task | What it is | What is left to see | On main at | Seen |
 |---|---|---|---|---|
 | T-5829 | Animate a widget from frames as a Pro view | All ten frames in order, the loop judged on film. The Pro part is gone; T-10025 removes its marks | see its record | 12-30, about 1:53 PM, on a film of the screen: frames 0 to 9 in order and round again, one loop each 5 s over 12 s sampled every quarter second; `stills/T-5829-loop-on-film-153pm.png`, film `export/12EB38F7-BE08-405B-B57E-4A267F35F3B7.mp4` |
-| T-5830 | Pick animation frames or take them from a video | A loop from a person's own video | 3bd17d7b17 | |
-| T-5658 | Test: Permissions | Each state of Settings; the Ask row is T-6057 | fced0ff4db | |
-| T-5660 | Test: Python in the widget | Heavy, Slow, Not allowed, Fail; the two review points on python_run.py | 7e6baafd7a | Normal only, 12-30: good at 1:32 PM, `raw/1798655549-lNGDujolqv0I.png`; at 1:32:54 PM 4 pass, 1 fail, "Runs in: the app, expected the widget", `raw/1798655586-OlY7yuJP5ld0.png`, a run the open app made (peak 197.6 MB; T-15055) |
-| T-5661 | Test: Libraries | The rows library by library to Jeremy; the totals are posted (#503 c8231586085) | 2dd900c52d | Both columns, 12-30 1:28 PM: `stills/T-5661-libraries-widget-both-columns-12-30-128pm.png` |
-| T-5662 | Test: Animation | Failed: blank on the Large size (T-14998) | 7d2ee86f04 | 12-30 1:35 to 1:46 PM, blank: `raw/1798655887-27-Lf-GFf_Iq.png` |
+| T-5830 | Pick animation frames or take them from a video | A loop from a person's own video | 3bd17d7b17 | Not run: the UI test fetches the video from a server on the Mac, a second address, which this pass did not allow |
+| T-5658 | Test: Permissions | Each state of Settings; the Ask row is T-6057 | fced0ff4db | 12-31, never-asked state only. 1:21 PM: a stale widget view; after a tap at 1:21:34 PM (the phone's tap record) 7 pass, 1 fail, 2 not here, Send test "the tap did not schedule it: not asked", no banner in 70 s, `stills/T-5658-after-send-test-12-31-123pm.png`, `stills/T-5658-no-notification-12-31-122pm.png`; 1:26 PM 8 pass, 1 fail, 1 not here, `stills/T-5658-permissions-after-refresh-12-31-126pm.png`. No prompt appeared, nothing was changed. Not seen: a notification sent, any allowed or refused state (asking is T-6057) |
+| T-5659 | Test: Taps and buttons | Each When tapped pick, and the Lock Screen | see its record | 12-31, Home Screen, Medium: +1 three taps, 0 to 1 to 2 to 3, in 1.8, 1.8 and 2.0 s with PyWidget ended first (1:29 to 1:30 PM); a tap on the rest with nothing picked left 3 and opened PyWidget on Projects (1:30:51 PM); `stills/T-5659-taps-medium-12-31-131pm.png`. No pick was tried: the test looked for the old row name "Open Projects" and stopped (the card lists "Open Amper"). Lock Screen not run |
+| T-5660 | Test: Python in the widget | Slow (T-15216); a move from the widget to the app; today's words; the two review points on python_run.py | 7e6baafd7a | 12-31, 1:12 to 1:18 PM, every button and refresh run made by the app, so no move from widget to app was seen. Normal: dash, not a cross (T-15055), in 3423a710306's words "the app; close PyWidget and refresh (opening it runs it there)"; today's words not seen, `stills/T-15055-normal-app-run-dash-12-31-113pm.png`, `stills/T-5660-normal-after-refresh-app-12-31-113pm.png`. Heavy: "the app, as Heavy should", `stills/T-5660-heavy-12-31-113pm.png`. Slow: NOT chosen; the tap's run took about 2 s, only a red mark, mode stayed Heavy, `stills/T-5660-slow-tapped-still-heavy-12-31-115pm.png` (T-15216). Not allowed: 5 pass, "the app loaded sqlite3", `stills/T-5660-not-allowed-12-31-115pm.png`. Fail: red mark, mode stayed, next refresh cleared it, `stills/T-5660-fail-tapped-nothing-changes-12-31-117pm.png`, `stills/T-5660-fail-after-refresh-12-31-117pm.png`. Normal run in the widget only on 12-30 1:32 PM, `raw/1798655549-lNGDujolqv0I.png` |
+| T-5661 | Test: Libraries | Nothing: the totals (#503 c8231586085) and the rows library by library (#503 c8262836092, 12-31) are posted to Jeremy | 2dd900c52d | Both columns, 12-30 1:28 PM: `stills/T-5661-libraries-widget-both-columns-12-30-128pm.png` |
+| T-5662 | Test: Animation | Failed: blank on the Large size (T-14998) | 7d2ee86f04 | 12-30 1:35 to 1:46 PM, blank: `raw/1798655887-27-Lf-GFf_Iq.png`. 12-31 1:39 to 1:41 PM, blank again for 2 minutes: `stills/T-14998-animation-start-12-31-139pm.png`, `stills/T-14998-animation-blank-large-12-31-140pm.png`. Cause not proven (T-14998 below) |
 
 </div>
+
+
+Not run on 12-31: the Lock Screen taps, each When tapped pick, the timed switches and both fetches (T-6739), the video
+loop (T-5830), Steps with Motion and Fitness off, Distance with no Refresh, Day of the year's title (from T-14910).
+
+T-14998, what the 12-31 look ruled out: the extension's timeline call answers (29 to 141 ms in its stage log, returned
+three times within 1 s), no crash or memory report was on the phone for it, and no tap is involved. Seen: the
+extension process that drew the Animation timeline was replaced right after the first two returns (pids 21898 and 21900,
+1:38:57 PM; the log shows nothing after the third, 21902), where other test widgets' processes served 3 to 11 calls each. So it likely ends while the Large view is
+being archived; why is not proven (memory is a guess: 323 timers at the starting 30 a second). Not tried: Small, Medium,
+or 5 a second.
 {% endraw %}
 
 </div>

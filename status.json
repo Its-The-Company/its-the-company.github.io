@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T13:50:36.559311+00:00",
+ "at": "2026-12-31T13:53:42.171675+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Two newcomer repairs in Projects",
    "model": "sonnet",
    "started": "2026-12-31T13:49:04.086Z",
-   "seconds": 92,
+   "seconds": 278,
    "finished": null,
    "effort": "high"
   }
@@ -57,7 +57,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 759,
+  "runnable_count": 760,
   "blocked_count": 40
  },
  "meter": {
@@ -101,9 +101,9 @@
    "pct": 89.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T08:05:41.084908-05:00"
+   "read_at": "2026-12-31T08:39:36.803616-05:00"
   },
-  "read_at": "2026-12-31T13:50:00+00:00",
+  "read_at": "2026-12-31T13:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -215,7 +215,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -224,14 +224,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T08:46:00-05:00",
+   "at": "2026-12-31T08:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T08:50:00-05:00",
+  "at": "2026-12-31T08:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -323,27 +323,31 @@
   ],
   "done": [
    {
+    "t": "If the refresh button covers part of your widget, the editor now tells you which part.",
+    "at": "2026-12-31T08:52:00-05:00"
+   },
+   {
     "t": "When a widget needs a picture the ordinary layers can't draw, Edit with AI can draw that part...",
     "at": "2026-12-31T08:25:00-05:00"
    },
    {
     "t": "A Python layer that Claude makes can come with settings you can change by hand, and Claude keeps...",
     "at": "2026-12-31T08:25:00-05:00"
-   },
-   {
-    "t": "The website takes updates again; a check that stopped every publish since just after midnight...",
-    "at": "2026-12-31T07:33:00-05:00"
    }
   ],
   "count": {
-   "next": 759,
+   "next": 760,
    "wait": 0,
    "blocked": 40,
    "you": 32
   },
   "fin": {
-   "n": 3,
+   "n": 4,
    "rows": [
+    [
+     "T-12283",
+     "Say when the refresh button..."
+    ],
     [
      "T-13680",
      "Let a person ask the AI for..."
@@ -398,21 +402,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T13:50:36Z",
+  "at": "2026-12-31T13:53:42Z",
   "s": {
    "T-0556": [
     "mergeq",
     "1st to merge",
-    1798724676559
+    1798724682171
    ],
    "T-13680": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-14872": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-14541": [
@@ -429,13 +428,12 @@
   "nm": {
    "T-0556": "Take the last missing app pictures",
    "T-13680": "Let a person ask the AI for a Python layer",
-   "T-14872": "Fill in the widget on a newly placed copy",
    "T-14541": "Make the slow command check fast",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T13:50:36Z",
+  "at": "2026-12-31T13:53:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -448,12 +446,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 6,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8081
+    "parked": 8084
    },
    "cur": [],
    "ld": [
@@ -463,12 +461,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T13:50:39Z",
-    "ld": 2.95,
+    "at": "2026-12-31T13:53:43Z",
+    "ld": 2.99,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.3,
+     20.1,
      228.3
     ],
     "ss": [
@@ -478,17 +476,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T13:47:01Z",
-    "ld": 50.59,
+    "at": "2026-12-31T13:53:17Z",
+    "ld": 37.73,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     279.0,
+     278.2,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
      "itsthecompany-runner-asked"
     ]
    }
@@ -520,15 +517,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T13:50:36+00:00"
+   "at": "2026-12-31T13:53:42+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T13:50:36+00:00"
+   "at": "2026-12-31T13:53:42+00:00"
   }
  },
  "fw": {
-  "at": 1798724937,
+  "at": 1798725188,
   "s": [
    [
     "main",
@@ -569,28 +566,20 @@
    [
     "main",
     "T-14346",
-    "review",
-    1798723811,
+    "merging",
+    1798724995,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
     "T-12526",
     "merging",
     1798723449,
-    [
-     [
-      "T-12283",
-      4,
-      1798723449,
-      1,
-      0
-     ]
-    ],
+    [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -724,7 +713,7 @@
   ],
   "mh": [
    1,
-   1798724902,
+   1798724995,
    0
   ],
   "pr": 1,
@@ -840,17 +829,22 @@
     "T-14652",
     1798723507,
     0
+   ],
+   [
+    "T-12526",
+    1798725171,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   3495,
+   3499,
    1
   ]
  },
  "ck": {
-  "at": 1798725036,
+  "at": 1798725222,
   "n": 5,
   "j": [
    [
@@ -864,12 +858,6 @@
     2,
     4,
     1798723345
-   ],
-   [
-    "T-12526",
-    2,
-    2,
-    1798724003
    ],
    [
     "T-0556",
@@ -893,8 +881,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 8:50 AM Message on GitHub",
-   "at": "2026-12-31T08:50:28-05:00"
+   "t": "Work session",
+   "at": "2026-12-31T08:51:19-05:00"
   },
   {
    "w": "Operator",
@@ -952,27 +940,15 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-31T13:40:09Z",
-  "seconds": 137.0
+  "sent": "2026-12-31T13:50:08Z",
+  "seconds": 69.0
  },
- "inbox": [
-  {
-   "id": "c8255765431",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "The refresh button should be treated..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -983,10 +959,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "8:50 AM",
+  "at": "8:53 AM",
   "why": "",
-  "at_iso": "2026-12-31T13:50:00+00:00",
+  "at_iso": "2026-12-31T13:53:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:50 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:53 AM ET</p></section>"
  }
 }

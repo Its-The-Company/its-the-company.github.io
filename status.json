@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T01:23:59.473295+00:00",
+ "at": "2026-12-31T01:27:04.653673+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 761,
+  "runnable_count": 760,
   "blocked_count": 37
  },
  "meter": {
@@ -101,19 +101,8 @@
    "of": 3,
    "read_at": "2026-12-30T20:05:02.082306-05:00"
   },
-  "read_at": "2026-12-31T01:24:00+00:00",
+  "read_at": "2026-12-31T01:27:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-14932",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for BuilderListWhichSeenUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T20:09:58-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-13719",
@@ -209,14 +198,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T20:19:00-05:00",
+   "at": "2026-12-30T20:26:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T20:24:00-05:00",
+  "at": "2026-12-30T20:27:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -299,27 +288,31 @@
   ],
   "done": [
    {
+    "t": "A MacBook test of the app can no longer be asked with too little time to build it: under 15...",
+    "at": "2026-12-30T20:24:00-05:00"
+   },
+   {
     "t": "Once a widget has been on an iPhone's screen, the editing screen should draw it at that iPhone's...",
     "at": "2026-12-30T20:17:00-05:00"
    },
    {
     "t": "A Python layer's panel now has a row for each setting its code names, such as a number, a color,...",
     "at": "2026-12-30T20:16:00-05:00"
-   },
-   {
-    "t": "Tapping a row in a widget's list now acts on that row, and while you edit you can pick a part in...",
-    "at": "2026-12-30T20:02:00-05:00"
    }
   ],
   "count": {
-   "next": 761,
+   "next": 760,
    "wait": 0,
    "blocked": 37,
    "you": 28
   },
   "fin": {
-   "n": 78,
+   "n": 79,
    "rows": [
+    [
+     "T-14932",
+     "Fix the failed MacBook job..."
+    ],
     [
      "T-14910",
      "Draw the preview at this..."
@@ -339,10 +332,6 @@
     [
      "T-14913",
      "Bring back Select All in code"
-    ],
-    [
-     "T-14915",
-     "Leave out brackets typed..."
     ]
    ]
   }
@@ -386,12 +375,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T01:23:59Z",
+  "at": "2026-12-31T01:27:04Z",
   "s": {
    "T-14709": [
     "mergeq",
     "1st to merge",
-    1798678919473
+    1798678924653
    ],
    "T-14873": [
     "mergetest",
@@ -403,11 +392,6 @@
     "on main 5:10 PM ET",
     1798668619000
    ],
-   "T-14932": [
-    "merged",
-    "on main 3:45 PM ET",
-    1798663557000
-   ],
    "T-13894": [
     "merged",
     "on main 2:14 PM ET",
@@ -418,12 +402,11 @@
    "T-14709": "Fit Hourly strip on a small iPhone at large text",
    "T-14873": "Show changed settings and code in the preview",
    "T-11974": "Check every test widget on the company iPhone",
-   "T-14932": "Fix the failed MacBook job for BuilderListWhichSeenUITests",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T01:23:59Z",
+  "at": "2026-12-31T01:27:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -436,12 +419,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 22,
+    "inline": 25,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4655
+    "parked": 4658
    },
    "cur": [],
    "ld": [
@@ -451,8 +434,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T01:24:02Z",
-    "ld": 2.33,
+    "at": "2026-12-31T01:26:43Z",
+    "ld": 2.22,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -490,7 +473,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T01:12:35+00:00",
+   "counted": "2026-12-31T01:25:16+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -508,15 +491,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T01:23:59+00:00"
+   "at": "2026-12-31T01:27:04+00:00"
   },
   "bl": {
    "n": 37,
-   "at": "2026-12-31T01:23:59+00:00"
+   "at": "2026-12-31T01:27:04+00:00"
   }
  },
  "fw": {
-  "at": 1798680135,
+  "at": 1798680382,
   "s": [
    [
     "main",
@@ -586,15 +569,6 @@
     "T-14871",
     "held",
     1798626904,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-14932",
-    "building",
-    1798679398,
     [],
     0,
     0
@@ -1020,12 +994,12 @@
   "x": [
    "held",
    "T-12045",
-   2748,
+   2752,
    1
   ]
  },
  "ck": {
-  "at": 1798680239,
+  "at": 1798680424,
   "n": 5,
   "j": [
    [
@@ -1045,9 +1019,15 @@
     2,
     1,
     1798680140
+   ],
+   [
+    "T-13680",
+    0,
+    null,
+    1798680296
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1058,15 +1038,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-30T19:50:17-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-30T20:09:58-05:00"
   },
   {
    "w": "Operator",
@@ -1134,12 +1105,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "8:24 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "8:27 PM",
   "why": "",
-  "at_iso": "2026-12-31T01:24:00+00:00",
+  "at_iso": "2026-12-31T01:27:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:24 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:27 PM ET</p></section>"
  }
 }

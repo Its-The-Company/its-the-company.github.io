@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T05:06:44.297612+00:00",
+ "at": "2026-12-31T05:09:47.948952+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 748,
+  "runnable_count": 747,
   "blocked_count": 42
  },
  "meter": {
@@ -99,9 +99,9 @@
    "pct": 86.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-30T23:22:09.097193-05:00"
+   "read_at": "2026-12-30T23:36:31.108629-05:00"
   },
-  "read_at": "2026-12-31T05:06:00+00:00",
+  "read_at": "2026-12-31T05:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -122,6 +122,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T21:35:25-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-0556",
+    "k": "test",
+    "t": "Take the last missing app pictures",
+    "m": "sonnet",
+    "e": "medium",
+    "at": "2026-12-31T00:08:04-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -227,7 +238,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T00:06:00-05:00",
+  "at": "2026-12-31T00:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +321,31 @@
   ],
   "done": [
    {
+    "t": "Evan and Jeremy have the question on stars and reviews as its own issue,.",
+    "at": "2026-12-31T00:07:00-05:00"
+   },
+   {
     "t": "While another program is using your project, Throw Away Changes now undoes a rename without...",
     "at": "2026-12-31T00:06:00-05:00"
    },
    {
     "t": "Every report, issue and chat message on the company's site has a Share button, and a shared chat...",
     "at": "2026-12-31T00:01:00-05:00"
-   },
-   {
-    "t": "A widget's Place can be Current Location, so the widget follows you without a town being typed.",
-    "at": "2026-12-30T23:29:00-05:00"
    }
   ],
   "count": {
-   "next": 748,
+   "next": 747,
    "wait": 0,
    "blocked": 42,
    "you": 33
   },
   "fin": {
-   "n": 94,
+   "n": 95,
    "rows": [
+    [
+     "T-14478",
+     "Plan ratings and reviews for..."
+    ],
     [
      "T-13845",
      "Give Throw Away Changes a..."
@@ -350,10 +365,6 @@
     [
      "T-14917",
      "Say where Add Widget is now"
-    ],
-    [
-     "T-12927",
-     "Draw the color a part is..."
     ]
    ]
   }
@@ -397,17 +408,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T05:06:44Z",
+  "at": "2026-12-31T05:09:47Z",
   "s": {
    "T-12731": [
     "mergeq",
     "1st to merge",
-    1798692584297
-   ],
-   "T-14478": [
-    "mergeq",
-    "2nd to merge",
-    1798693604297
+    1798692587948
    ],
    "T-13680": [
     "mergetest",
@@ -422,17 +428,16 @@
   },
   "nm": {
    "T-12731": "Make Dice really tumble on the Home Screen",
-   "T-14478": "Plan ratings and reviews for the Gallery",
    "T-13680": "Let a person ask the AI for a Python layer",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T05:06:44Z",
+  "at": "2026-12-31T05:09:47Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -441,12 +446,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 8,
+    "inline": 20,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7558
+    "parked": 7561
    },
    "cur": [],
    "ld": [
@@ -456,8 +461,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T05:06:47Z",
-    "ld": 2.48,
+    "at": "2026-12-31T05:09:50Z",
+    "ld": 1.67,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -471,19 +476,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T04:58:33Z",
-    "ld": 65.74,
+    "at": "2026-12-31T05:09:09Z",
+    "ld": 52.46,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     269.0,
+     269.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -514,15 +518,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T05:06:44+00:00"
+   "at": "2026-12-31T05:09:47+00:00"
   },
   "bl": {
    "n": 42,
-   "at": "2026-12-31T05:06:44+00:00"
+   "at": "2026-12-31T05:09:40+00:00"
   }
  },
  "fw": {
-  "at": 1798693537,
+  "at": 1798693665,
   "s": [
    [
     "main",
@@ -607,15 +611,6 @@
    ],
    [
     "a",
-    "T-14478",
-    "building",
-    1798693005,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-11831",
     "building",
     1798687054,
@@ -692,17 +687,22 @@
     "T-14979",
     1798693263,
     0
+   ],
+   [
+    "T-14478",
+    1798693665,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2972,
+   2974,
    1
   ]
  },
  "ck": {
-  "at": 1798693604,
+  "at": 1798693787,
   "n": 5,
   "j": [
    [
@@ -716,6 +716,12 @@
     2,
     3,
     1798693113
+   ],
+   [
+    "T-12106",
+    2,
+    0,
+    1798693749
    ]
   ],
   "wn": 0
@@ -738,6 +744,15 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-30T21:35:25-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T00:08:04-05:00"
   },
   {
    "w": "Operator",
@@ -796,12 +811,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "12:06 AM",
+  "lanes": 6,
+  "total": 6,
+  "at": "12:09 AM",
   "why": "",
-  "at_iso": "2026-12-31T05:06:00+00:00",
+  "at_iso": "2026-12-31T05:09:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:09 AM ET</p></section>"
  }
 }

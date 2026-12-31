@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T15:14:23.684142+00:00",
+ "at": "2026-12-31T15:17:27.323771+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,16 +19,24 @@
  "workers": [
   {
    "name": "",
-   "task": "[build] Two newcomer repairs in Projects",
-   "model": "sonnet",
-   "started": "2026-12-31T13:49:04.086Z",
-   "seconds": 5119,
+   "task": "[review] Two newcomer repairs in Projects",
+   "model": "opus",
+   "started": "2026-12-31T15:16:37.728Z",
+   "seconds": 49,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[build] Two newcomer repairs in Projects",
+   "model": "sonnet",
+   "started": "2026-12-31T13:49:04.086Z",
+   "seconds": null,
+   "finished": "2026-12-31T15:16:18.351000+00:00"
+  },
   {
    "name": "",
    "task": "[review] Unlinked task cards on Home's graph",
@@ -52,14 +60,6 @@
    "started": "2026-12-31T13:46:03.874Z",
    "seconds": null,
    "finished": "2026-12-31T13:49:08.938000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[review] Read the joined Edit with AI texts",
-   "model": "opus",
-   "started": "2026-12-31T13:30:09.304Z",
-   "seconds": null,
-   "finished": "2026-12-31T13:40:23.250000+00:00"
   }
  ],
  "queue": {
@@ -111,7 +111,7 @@
    "of": 3,
    "read_at": "2026-12-31T09:42:45.037013-05:00"
   },
-  "read_at": "2026-12-31T15:14:00+00:00",
+  "read_at": "2026-12-31T15:17:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -248,7 +248,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T10:14:00-05:00",
+  "at": "2026-12-31T10:17:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -267,11 +267,11 @@
  "tasks": {
   "run": [
    {
-    "k": "build",
+    "k": "review",
     "t": "Two newcomer repairs in Projects",
-    "m": "sonnet",
+    "m": "opus",
     "e": "high",
-    "at": "2026-12-31T13:49:04.086Z",
+    "at": "2026-12-31T15:16:37.728Z",
     "o": "c"
    }
   ],
@@ -427,18 +427,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T15:14:13Z",
+  "at": "2026-12-31T15:17:08Z",
   "s": {
-   "T-14300": [
-    "mergeq",
-    "1st to merge",
-    1798728793371
-   ],
-   "T-12788": [
-    "mergeq",
-    "1st to merge",
-    1798728793371
-   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -451,18 +441,16 @@
    ]
   },
   "nm": {
-   "T-14300": "Counter from a URL says when its address fails",
-   "T-12788": "Leave the app's device handler in place after each test",
    "T-12106": "Merge app changes after a quick check",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T15:14:13Z",
+  "at": "2026-12-31T15:17:08Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -471,12 +459,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 21,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 251
+    "parked": 253
    },
    "cur": [],
    "ld": [
@@ -486,12 +474,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T15:14:15Z",
-    "ld": 2.52,
+    "at": "2026-12-31T15:16:29Z",
+    "ld": 2.63,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.5,
+     18.9,
      228.3
     ],
     "ss": [
@@ -543,15 +531,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T15:14:23+00:00"
+   "at": "2026-12-31T15:17:27+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T15:14:13+00:00"
+   "at": "2026-12-31T15:17:27+00:00"
   }
  },
  "fw": {
-  "at": 1798729973,
+  "at": 1798730223,
   "s": [
    [
     "main",
@@ -592,9 +580,17 @@
    [
     "main",
     "T-14874",
-    "building",
-    1798724888,
-    [],
+    "review",
+    1798730201,
+    [
+     [
+      "T-13240",
+      2,
+      1798730201,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -603,7 +599,15 @@
     "T-13240",
     "building",
     1798724901,
-    [],
+    [
+     [
+      "T-14874",
+      1,
+      1798724901,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -691,7 +695,7 @@
   ],
   "mh": [
    1,
-   1798728396,
+   1798730201,
    0
   ],
   "pr": 1,
@@ -842,12 +846,12 @@
   "x": [
    "held",
    "T-12045",
-   3579,
+   3583,
    1
   ]
  },
  "ck": {
-  "at": 1798730053,
+  "at": 1798730228,
   "n": 5,
   "j": [
    [
@@ -952,10 +956,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "10:14 AM",
+  "at": "10:17 AM",
   "why": "",
-  "at_iso": "2026-12-31T15:14:00+00:00",
+  "at_iso": "2026-12-31T15:17:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:14 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:17 AM ET</p></section>"
  }
 }

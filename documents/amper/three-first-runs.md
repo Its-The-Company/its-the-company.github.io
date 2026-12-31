@@ -42,6 +42,23 @@ These repairs matter more than which first screen wins. Each run below is counte
    - The card stays in both ways, for a widget placed before PyWidget has made anything. In both, the app must remember
      which placing screen was opened last where the widget can read it, and forget it when that project is deleted. The
      location kind names a default only for a widget that uses location.
+   - *Built 2026-12-30 (T-14872), the first way, in Debug builds alone until a trial passes.* `WidgetDefault`
+     (`ios/Shared/WidgetDefault.swift`) gives the widget last got, saved or opened its steps for, else the newest,
+     else none. No code of ours can keep a placed copy as it is if iOS asks again: the widget is never told which copy
+     it draws. So release builds leave it off. **The trial, on a phone with a Debug build; open Edit Widget on no copy
+     before step 5:**
+     1. On the build the phone has before this change, add an Amper widget from iOS's list. It says Choose a widget.
+     2. Install a Debug build with this change (no other build has it). In Amper, Get Countdown. Add an Amper widget from iOS's list. It shows Countdown.
+     3. Get Dice and add another. It shows Dice, and the first two haven't changed.
+     4. In Amper, change something in Countdown and save, then restart the phone and wait a minute.
+     5. It passes only if the first copy still says Choose a widget, the second shows Countdown and the third still
+        shows Dice. Write down the iOS version. If any copy changed to another widget, set `WidgetDefault.on` to false.
+     After a pass: `on` is true in release builds too, and Maren's words for these steps go in ("Tap Done. If it isn't
+     {name}, ...", her section 7 of 12-30). Also settle first: a widget the app sends again by itself (a part behind its
+     project's files, or one never sent) counts as saved too, so it can take the place of the one the person saved.
+     Checked so far: the unit tests of the choice passed on the iPhone 17e Simulator on 12-30. None of them has been
+     run against code without the change, the two widget extensions' copy of the rule was built by that run and not
+     drawn by it, and the trial above has not been done.
 2. **Their own content goes in before placing.** Get opens the person's own copy at once, with name and date, or the city,
    on top, and the picture changes as they type. The first event of their own replaces the made-up ones, so "Concert"
    can't hide it. The fields are never in the Gallery: Evan ruled on 2026-11-30 (8:02 AM ET, #325) that the Gallery is for View

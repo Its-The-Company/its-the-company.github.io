@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T13:41:21.301743+00:00",
+ "at": "2026-12-31T13:44:30.912871+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -85,19 +85,8 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T13:41:00+00:00",
+  "read_at": "2026-12-31T13:44:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-0556",
-    "k": "test",
-    "t": "Take the last missing app pictures",
-    "m": "sonnet",
-    "e": "medium",
-    "at": "2026-12-31T05:59:14-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-11895",
@@ -212,7 +201,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T08:41:00-05:00",
+  "at": "2026-12-31T08:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -370,8 +359,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T13:41:21Z",
+  "at": "2026-12-31T13:44:30Z",
   "s": {
+   "T-0556": [
+    "mergeq",
+    "1st to merge",
+    1798724670912
+   ],
    "T-13680": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -382,11 +376,6 @@
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-0556": [
-    "merged",
-    "on main 5:24 AM ET",
-    1798712668000
-   ],
    "T-13894": [
     "merged",
     "on main 11:26 PM ET",
@@ -394,18 +383,18 @@
    ]
   },
   "nm": {
+   "T-0556": "Take the last missing app pictures",
    "T-13680": "Let a person ask the AI for a Python layer",
    "T-14872": "Fill in the widget on a newly placed copy",
-   "T-0556": "Take the last missing app pictures",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T13:41:21Z",
+  "at": "2026-12-31T13:44:30Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -414,12 +403,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8072
+    "parked": 8075
    },
    "cur": [],
    "ld": [
@@ -429,12 +418,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T13:40:58Z",
-    "ld": 2.93,
+    "at": "2026-12-31T13:43:46Z",
+    "ld": 3.27,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.4,
+     21.2,
      228.3
     ],
     "ss": [
@@ -486,15 +475,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T13:41:21+00:00"
+   "at": "2026-12-31T13:44:30+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T13:41:13+00:00"
+   "at": "2026-12-31T13:44:30+00:00"
   }
  },
  "fw": {
-  "at": 1798724437,
+  "at": 1798724564,
   "s": [
    [
     "main",
@@ -572,7 +561,15 @@
     "T-11895",
     "building",
     1798714700,
-    [],
+    [
+     [
+      "T-15176",
+      1,
+      1798714700,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -584,6 +581,13 @@
     [
      [
       "T-11895",
+      1,
+      1798714700,
+      1,
+      0
+     ],
+     [
+      "T-15176",
       1,
       1798714700,
       1,
@@ -770,12 +774,12 @@
   "x": [
    "held",
    "T-12045",
-   3487,
+   3489,
    1
   ]
  },
  "ck": {
-  "at": 1798724481,
+  "at": 1798724670,
   "n": 5,
   "j": [
    [
@@ -806,17 +810,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 8:40 AM Message on GitHub",
-   "at": "2026-12-31T08:40:32-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
    "t": "Work session",
-   "at": "2026-12-31T05:59:14-05:00"
+   "at": "2026-12-31T08:42:27-05:00"
   },
   {
    "w": "Operator",
@@ -865,27 +860,15 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-31T13:35:55Z",
-  "seconds": 88.0
+  "sent": "2026-12-31T13:40:09Z",
+  "seconds": 137.0
  },
- "inbox": [
-  {
-   "id": "c8255545617",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "How much is left from the issues..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -894,12 +877,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "8:41 AM",
+  "lanes": 5,
+  "total": 5,
+  "at": "8:44 AM",
   "why": "",
-  "at_iso": "2026-12-31T13:41:00+00:00",
+  "at_iso": "2026-12-31T13:44:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:41 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:44 AM ET</p></section>"
  }
 }

@@ -40,9 +40,9 @@ Ways 1 to 12 open as the table's third column says, except way 4 (Activity) and 
 - **A Function's row** opens Code at the function's file, not the function screen (which T-13111 took out: every function opens in Code).
 - **What is up over the app closes** as a tap lands, on every tab (`onWidgetTapLanding`, WidgetTapLanding.swift): the chat, a Gallery widget's page, a sheet, a question that takes words. A name typed there, or a list's row half typed on a widget's settings, is offered again; an unsaved API key is not kept. Some questions and messages without words to lose don't have it yet: Packages, Developer Mode, a widget's Activity and Git history are among them.
 - **A Gallery copy tapped while a Script or a Page shows** moves the Builder to that widget's Setup (`takeCopyLink`).
-- **More is a Script's only,** beside its Run. A widget's Code and a Page have none yet.
+- **More** is beside Run on a Script. A widget's Code has its More in its console's header. A Page has none yet.
 
-**Left:** T-7805's layout (decision 12: a Script still has its 180-point console above the code) and More in Code's file bar; T-11878's rest; a notification's script; the examples (T-11880).
+**Left:** T-7805's layout (decision 12: a Script still has its 180-point console above the code) and More in Code's file bar; a notification's script; the examples (T-11880).
 
 **The old editor still shows for** a bundled example, on iPhone, in a new iPad window or in one iOS restores; a tapped or failing file that is in no project here; and UI tests (`PW_START`). With the Edit with AI chat open, **Open in Code**, on Connect a data file's refused file, now stays in the Builder too: the chat's view sets `openInCode`.
 

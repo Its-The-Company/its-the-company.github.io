@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T10:35:33.573897+00:00",
+ "at": "2026-12-31T10:38:34.222939+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -16,19 +16,18 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "",
    "task": "[report] morning",
    "model": "opus",
    "started": "2026-12-31T10:32:44.997Z",
-   "seconds": 168,
-   "finished": null,
-   "effort": "medium"
+   "seconds": null,
+   "finished": "2026-12-31T10:36:07.012000+00:00"
   }
  ],
- "who": "",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -73,24 +72,13 @@
   "usage_pct": 55.3,
   "work_pct": 100.0,
   "all": {
-   "pct": 88.0,
+   "pct": 88.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T04:49:35.379470-05:00"
+   "read_at": "2026-12-31T05:33:50.698719-05:00"
   },
-  "read_at": "2026-12-31T10:35:00+00:00",
+  "read_at": "2026-12-31T10:38:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-13369",
-    "k": "build",
-    "t": "Give every widget and Page its place on Home",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T02:06:18-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-14541",
@@ -204,7 +192,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T05:35:00-05:00",
+  "at": "2026-12-31T05:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -217,16 +205,7 @@
  "pool": null,
  "lanes": [],
  "tasks": {
-  "run": [
-   {
-    "k": "report",
-    "t": "Morning",
-    "m": "opus",
-    "e": "medium",
-    "at": "2026-12-31T10:32:44.997Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "open": [
    {
     "k": "build",
@@ -353,9 +332,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T10:35:14Z",
+  "at": "2026-12-31T10:38:24Z",
   "s": {
-   "T-14873": [
+   "T-13369": [
+    "mergeq",
+    "1st to merge",
+    1798713444546
+   ],
+   "T-11903": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -365,11 +349,6 @@
     "on main 2:18 AM ET",
     1798701482000
    ],
-   "T-13369": [
-    "merged",
-    "on main 1:03 AM ET",
-    1798696997000
-   ],
    "T-13894": [
     "merged",
     "on main 11:26 PM ET",
@@ -377,18 +356,18 @@
    ]
   },
   "nm": {
-   "T-14873": "Show changed settings and code in the preview",
-   "T-14541": "Make the slow command check fast",
    "T-13369": "Give every widget and Page its place on Home",
+   "T-11903": "Finish Page runs and Shortcuts files outside the app",
+   "T-14541": "Make the slow command check fast",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T10:35:14Z",
+  "at": "2026-12-31T10:38:24Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -397,12 +376,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7886
+    "parked": 7889
    },
    "cur": [],
    "ld": [
@@ -412,12 +391,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T10:34:48Z",
-    "ld": 3.52,
+    "at": "2026-12-31T10:38:26Z",
+    "ld": 2.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.4,
+     20.1,
      228.3
     ],
     "ss": [
@@ -427,16 +406,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T10:27:47Z",
-    "ld": 22.0,
+    "at": "2026-12-31T10:38:03Z",
+    "ld": 24.04,
     "c": 12,
     "sb": 2,
     "dk": [
-     288.7,
+     288.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-4",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-asked"
     ]
    }
@@ -468,15 +447,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T10:35:33+00:00"
+   "at": "2026-12-31T10:38:34+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T10:35:26+00:00"
+   "at": "2026-12-31T10:38:24+00:00"
   }
  },
  "fw": {
-  "at": 1798713272,
+  "at": 1798713392,
   "s": [
    [
     "main",
@@ -551,23 +530,6 @@
       "T-13680",
       1,
       1798709812,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13369",
-    "building",
-    1798700778,
-    [
-     [
-      "T-13374",
-      1,
-      1798700778,
       1,
       0
      ]
@@ -756,20 +718,14 @@
   "x": [
    "held",
    "T-12045",
-   3300,
+   3302,
    2
   ]
  },
  "ck": {
-  "at": 1798713314,
+  "at": 1798713504,
   "n": 5,
   "j": [
-   [
-    "T-14873",
-    2,
-    3,
-    1798712309
-   ],
    [
     "T-11903",
     2,
@@ -781,9 +737,21 @@
     2,
     1,
     1798712867
+   ],
+   [
+    "T-13680",
+    0,
+    null,
+    1798713444
+   ],
+   [
+    "T-13369",
+    0,
+    null,
+    1798713502
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -791,15 +759,6 @@
    "a": "Main",
    "t": "Morning report",
    "at": "2026-12-31T05:32:15-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T02:06:18-05:00"
   },
   {
    "w": "Operator",
@@ -863,13 +822,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "5:35 AM",
+  "main": 0,
+  "lanes": 5,
+  "total": 5,
+  "at": "5:38 AM",
   "why": "",
-  "at_iso": "2026-12-31T10:35:00+00:00",
+  "at_iso": "2026-12-31T10:38:00+00:00",
   "started": "5:32 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:32 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:35 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:32 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:38 AM ET</p></section>"
  }
 }

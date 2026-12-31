@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T20:41:48.317742+00:00",
+ "at": "2026-12-31T20:44:54.656401+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Repair the Settings crash",
    "model": "opus",
    "started": "2026-12-31T19:51:32.926Z",
-   "seconds": 3015,
+   "seconds": 3201,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] New layer lands clear of others",
    "model": "sonnet",
    "started": "2026-12-31T20:10:12.117Z",
-   "seconds": 1896,
+   "seconds": 2082,
    "finished": null,
    "effort": "high"
   }
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-31T15:09:53.929694-05:00"
   },
-  "read_at": "2026-12-31T20:41:00+00:00",
+  "read_at": "2026-12-31T20:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -246,7 +246,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T15:41:00-05:00",
+  "at": "2026-12-31T15:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -433,38 +433,38 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T20:41:24Z",
+  "at": "2026-12-31T20:44:46Z",
   "s": {
    "T-13352": [
     "mergeq",
     "1st to merge",
-    1798748724713
+    1798748746647
    ],
-   "T-12106": [
+   "T-12951": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-15219": [
+   "T-14427": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-14427": [
+   "T-15219": [
     "testq",
     "1st for a Simulator",
-    1798749144713
+    1798749706647
    ]
   },
   "nm": {
    "T-13352": "Report how merge groups and Sloppy work",
-   "T-12106": "Merge app changes after a quick check",
-   "T-15219": "Repair the crash when Settings opens",
-   "T-14427": "Bring in every app icon from one recording"
+   "T-12951": "Keep a widget's look and use it again",
+   "T-14427": "Bring in every app icon from one recording",
+   "T-15219": "Repair the crash when Settings opens"
   }
  },
  "ln": {
-  "at": "2026-12-31T20:41:24Z",
+  "at": "2026-12-31T20:44:46Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -477,12 +477,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 16,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8492
+    "parked": 8496
    },
    "cur": [],
    "ld": [
@@ -492,12 +492,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T20:41:28Z",
-    "ld": 2.57,
+    "at": "2026-12-31T20:44:47Z",
+    "ld": 2.71,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.3,
+     32.0,
      228.3
     ],
     "ss": [
@@ -507,17 +507,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T20:41:20Z",
-    "ld": 27.93,
+    "at": "2026-12-31T20:42:53Z",
+    "ld": 31.93,
     "c": 12,
     "sb": 3,
     "dk": [
-     269.0,
+     272.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-3",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-asked"
     ]
    }
@@ -549,15 +549,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T20:41:48+00:00"
+   "at": "2026-12-31T20:44:54+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T20:41:24+00:00"
+   "at": "2026-12-31T20:44:46+00:00"
   }
  },
  "fw": {
-  "at": 1798749632,
+  "at": 1798749754,
   "s": [
    [
     "main",
@@ -616,12 +616,12 @@
     "a",
     "T-13395",
     "building",
-    0,
+    1798744868,
     [
      [
       "T-11895",
       1,
-      0,
+      1798744868,
       1,
       0
      ]
@@ -642,7 +642,7 @@
     "a",
     "T-13935",
     "building",
-    0,
+    1798727171,
     [],
     0,
     0
@@ -902,14 +902,20 @@
   "x": null
  },
  "ck": {
-  "at": 1798749684,
+  "at": 1798749886,
   "n": 5,
   "j": [
    [
     "T-14808",
+    2,
+    3,
+    1798749680
+   ],
+   [
+    "T-14872",
     0,
     null,
-    1798749420
+    1798749780
    ]
   ],
   "wn": 1
@@ -957,8 +963,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 3:36 PM Message on GitHub",
-   "at": "2026-12-31T15:41:48-05:00"
+   "t": "Inbox \u2013 Evan's 3:44 PM Message on GitHub",
+   "at": "2026-12-31T15:44:31-05:00"
   },
   {
    "w": "Operator",
@@ -980,19 +986,19 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-31T20:35:27Z",
-  "seconds": 380.0
+  "sent": "2026-12-31T20:36:42Z",
+  "seconds": 305.0
  },
  "inbox": [
   {
-   "id": "c8264858146",
+   "id": "c8265010247",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "There's no \"Trust\" option at..."
+   "title": "There is no passcode on this device...."
   }
  ],
  "trimmed": [
@@ -1013,10 +1019,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "3:41 PM",
+  "at": "3:45 PM",
   "why": "",
-  "at_iso": "2026-12-31T20:41:00+00:00",
+  "at_iso": "2026-12-31T20:45:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:41 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:45 PM ET</p></section>"
  }
 }

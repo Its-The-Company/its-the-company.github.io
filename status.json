@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T15:51:06.364688+00:00",
+ "at": "2026-12-31T15:54:03.667035+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,16 @@
    "task": "[build] T-15202 Command that joins small tasks",
    "model": "sonnet",
    "started": "2026-12-31T15:47:19.134Z",
-   "seconds": 227,
+   "seconds": 404,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[plan] T-15199 Decide the task joins",
+   "model": "sonnet",
+   "started": "2026-12-31T15:53:20.508Z",
+   "seconds": 43,
    "finished": null,
    "effort": "high"
   }
@@ -65,7 +74,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 757,
+  "runnable_count": 753,
   "blocked_count": 40
  },
  "meter": {
@@ -111,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-31T10:22:26.216469-05:00"
   },
-  "read_at": "2026-12-31T15:51:00+00:00",
+  "read_at": "2026-12-31T15:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -248,7 +257,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T10:51:00-05:00",
+  "at": "2026-12-31T10:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -274,6 +283,15 @@
     "at": "2026-12-31T15:47:19.134Z",
     "o": "c",
     "task": "T-15202"
+   },
+   {
+    "k": "plan",
+    "t": "Read every open task and close the doubles",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T15:53:20.508Z",
+    "o": "c",
+    "task": "T-15199"
    }
   ],
   "src": "plan",
@@ -341,27 +359,43 @@
   ],
   "done": [
    {
-    "t": "What a session on Jeremy's laptop finishes is posted to its issue by itself, and Jeremy has the...",
-    "at": "2026-12-31T10:49:00-05:00"
+    "t": "The counter widget never shows a number its address didn't give: it says what is missing instead.",
+    "at": "2026-12-31T10:53:00-05:00"
    },
    {
-    "t": "Writing your own Python now starts from a small widget that already draws something, so you can...",
-    "at": "2026-12-31T10:38:00-05:00"
+    "t": "Three Python tests that failed on the company's Mac now pass on both the old Python and the one...",
+    "at": "2026-12-31T10:53:00-05:00"
    },
    {
-    "t": "A test failed on the busy MacBook because it gave a background check only three seconds to...",
-    "at": "2026-12-31T10:22:00-05:00"
+    "t": "A color that follows your data shows a link and the value's name in its Color row, and the app...",
+    "at": "2026-12-31T10:53:00-05:00"
    }
   ],
   "count": {
-   "next": 757,
+   "next": 753,
    "wait": 0,
    "blocked": 40,
    "you": 32
   },
   "fin": {
-   "n": 12,
+   "n": 16,
    "rows": [
+    [
+     "T-14300",
+     "Counter from a URL says when..."
+    ],
+    [
+     "T-13140",
+     "Mend a Python import test..."
+    ],
+    [
+     "T-14656",
+     "Show what a Text's color..."
+    ],
+    [
+     "T-14709",
+     "Fit Hourly strip on a small..."
+    ],
     [
      "T-14871",
      "Start Write Python with a..."
@@ -369,22 +403,6 @@
     [
      "T-15190",
      "Fix a MacBook test job that..."
-    ],
-    [
-     "T-15174",
-     "Draw round two of Amper's look"
-    ],
-    [
-     "T-15175",
-     "Show tasks with no links as..."
-    ],
-    [
-     "T-0556",
-     "Take the last missing app..."
-    ],
-    [
-     "T-14346",
-     "Say each thing once to Edit..."
     ]
    ]
   }
@@ -428,12 +446,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T15:50:50Z",
+  "at": "2026-12-31T15:54:03Z",
   "s": {
    "T-14874": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-15199": [
+    "merged",
+    "on main 10:46 AM ET",
+    1798732015000
    ],
    "T-13894": [
     "merged",
@@ -443,11 +466,12 @@
   },
   "nm": {
    "T-14874": "Offer Put It on the Home Screen after editing",
+   "T-15199": "Read every open task and close the doubles",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T15:50:50Z",
+  "at": "2026-12-31T15:54:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -465,7 +489,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 287
+    "parked": 290
    },
    "cur": [],
    "ld": [
@@ -475,12 +499,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T15:50:05Z",
-    "ld": 1.95,
+    "at": "2026-12-31T15:54:06Z",
+    "ld": 2.24,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.9,
+     17.3,
      228.3
     ],
     "ss": [
@@ -490,17 +514,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T15:48:01Z",
-    "ld": 32.15,
+    "at": "2026-12-31T15:51:19Z",
+    "ld": 36.05,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     275.8,
+     274.3,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-4",
+     "itsthecompany-runner-asked"
     ]
    }
   }
@@ -531,15 +556,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T15:51:06+00:00"
+   "at": "2026-12-31T15:54:03+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T15:50:50+00:00"
+   "at": "2026-12-31T15:53:54+00:00"
   }
  },
  "fw": {
-  "at": 1798732207,
+  "at": 1798732335,
   "s": [
    [
     "main",
@@ -633,12 +658,12 @@
     "a",
     "T-14511",
     "building",
-    0,
+    1798726261,
     [
      [
       "T-13009",
       1,
-      0,
+      1798726261,
       1,
       1
      ]
@@ -659,7 +684,7 @@
     "a",
     "T-13935",
     "building",
-    0,
+    1798727171,
     [],
     0,
     0
@@ -695,7 +720,7 @@
     "a",
     "T-14026",
     "building",
-    0,
+    1798727871,
     [],
     0,
     0
@@ -873,12 +898,12 @@
   "x": [
    "held",
    "T-12045",
-   3616,
+   3618,
    1
   ]
  },
  "ck": {
-  "at": 1798732250,
+  "at": 1798732443,
   "n": 5,
   "j": [
    [
@@ -889,12 +914,12 @@
    ],
    [
     "T-14874",
+    2,
     0,
-    null,
-    1798732098
+    1798732279
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -980,13 +1005,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 6,
-  "total": 7,
-  "at": "10:51 AM",
+  "total": 8,
+  "at": "10:54 AM",
   "why": "",
-  "at_iso": "2026-12-31T15:51:00+00:00",
+  "at_iso": "2026-12-31T15:54:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:54 AM ET</p></section>"
  }
 }

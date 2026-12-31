@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-31T10:29:17.903123+00:00",
+ "at": "2026-12-31T10:32:23.224739+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-29T15:59:11-05:00",
+  "kind": "morning",
+  "started": "2026-12-31T05:32:15-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -18,40 +18,7 @@
  },
  "workers": [],
  "who": "",
- "recent": [
-  {
-   "name": "",
-   "task": "[build] T-14775 speed: pictures and pages",
-   "model": "opus",
-   "started": "2026-12-30T03:47:47.662Z",
-   "seconds": null,
-   "finished": "2026-12-30T22:50:45.765000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[test] T-12794 last four pictures and finishing",
-   "model": "sonnet",
-   "started": "2026-12-30T18:09:11.808Z",
-   "seconds": null,
-   "finished": "2026-12-30T21:29:57.343000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-12889 test build: a widget reads a saved key",
-   "model": "sonnet",
-   "started": "2026-12-30T18:35:31.602Z",
-   "seconds": null,
-   "finished": "2026-12-30T21:22:35.696000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[build] T-13375 every new thing its own item on Home",
-   "model": "sonnet",
-   "started": "2026-12-30T18:35:40.913Z",
-   "seconds": null,
-   "finished": "2026-12-30T21:11:45.012000+00:00"
-  }
- ],
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -101,7 +68,7 @@
    "of": 3,
    "read_at": "2026-12-31T04:49:35.379470-05:00"
   },
-  "read_at": "2026-12-31T10:29:00+00:00",
+  "read_at": "2026-12-31T10:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +194,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T05:29:00-05:00",
+  "at": "2026-12-31T05:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -237,15 +204,10 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
-  "at": "2026-12-29T15:58:48.371090-05:00"
- },
+ "pool": null,
  "lanes": [],
  "tasks": {
   "run": [],
-  "src": "plan",
   "open": [
    {
     "k": "build",
@@ -329,33 +291,8 @@
    "you": 34
   },
   "fin": {
-   "n": 99,
-   "rows": [
-    [
-     "T-14719",
-     "Shorten the Builder's Add list"
-    ],
-    [
-     "T-15086",
-     "Design a Builder window that..."
-    ],
-    [
-     "T-15101",
-     "Keep the chat box's To line..."
-    ],
-    [
-     "T-11831",
-     "Leave Day phases out of App..."
-    ],
-    [
-     "T-14478",
-     "Plan ratings and reviews for..."
-    ],
-    [
-     "T-13845",
-     "Give Throw Away Changes a..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -397,7 +334,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T10:29:17Z",
+  "at": "2026-12-31T10:32:09Z",
   "s": {
    "T-14873": [
     "mergetest",
@@ -428,7 +365,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T10:29:17Z",
+  "at": "2026-12-31T10:32:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -446,7 +383,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7880
+    "parked": 7883
    },
    "cur": [],
    "ld": [
@@ -456,12 +393,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T10:28:38Z",
-    "ld": 2.38,
+    "at": "2026-12-31T10:31:49Z",
+    "ld": 3.11,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.9,
+     20.7,
      228.3
     ],
     "ss": [
@@ -512,15 +449,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T10:29:17+00:00"
+   "at": "2026-12-31T10:32:23+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T10:29:17+00:00"
+   "at": "2026-12-31T10:32:09+00:00"
   }
  },
  "fw": {
-  "at": 1798712894,
+  "at": 1798713028,
   "s": [
    [
     "main",
@@ -800,12 +737,12 @@
   "x": [
    "held",
    "T-12045",
-   3294,
+   3296,
    2
   ]
  },
  "ck": {
-  "at": 1798712957,
+  "at": 1798713129,
   "n": 5,
   "j": [
    [
@@ -832,12 +769,9 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-31T00:03:01-05:00"
+   "a": "Main",
+   "t": "Morning report",
+   "at": "2026-12-31T05:32:15-05:00"
   },
   {
    "w": "Operator",
@@ -902,13 +836,10 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -916,10 +847,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "5:29 AM",
+  "at": "5:32 AM",
   "why": "",
-  "at_iso": "2026-12-31T10:29:00+00:00",
-  "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:29 AM ET</p></section>"
+  "at_iso": "2026-12-31T10:32:00+00:00",
+  "started": "5:32 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:32 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:32 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T17:38:05.739450+00:00",
+ "at": "2026-12-31T17:41:07.481853+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T12:03:05.092868-05:00"
   },
-  "read_at": "2026-12-31T17:38:00+00:00",
+  "read_at": "2026-12-31T17:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -249,7 +249,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T12:38:00-05:00",
+  "at": "2026-12-31T12:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -419,9 +419,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T17:37:58Z",
+  "at": "2026-12-31T17:40:54Z",
   "s": {
-   "T-12106": [
+   "T-14874": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -438,13 +438,13 @@
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check",
+   "T-14874": "Offer Put It on the Home Screen after editing",
    "T-13894": "Make every widget possible in the Builder",
    "T-12788": "Leave the app's device handler in place after each test"
   }
  },
  "ln": {
-  "at": "2026-12-31T17:37:58Z",
+  "at": "2026-12-31T17:40:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -462,7 +462,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4351
+    "parked": 4354
    },
    "cur": [],
    "ld": [
@@ -472,12 +472,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T17:37:58Z",
-    "ld": 0.81,
+    "at": "2026-12-31T17:40:54Z",
+    "ld": 0.8,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.3,
+     31.2,
      228.3
     ],
     "ss": [
@@ -487,16 +487,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T17:36:33Z",
-    "ld": 9.41,
+    "at": "2026-12-31T17:39:30Z",
+    "ld": 13.71,
     "c": 12,
     "sb": 1,
     "dk": [
-     284.3,
+     285.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-asked"
     ]
    }
   }
@@ -509,7 +509,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T17:27:57+00:00",
+   "counted": "2026-12-31T17:38:12+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -527,15 +527,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T17:38:05+00:00"
+   "at": "2026-12-31T17:41:07+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T17:37:52+00:00"
+   "at": "2026-12-31T17:40:54+00:00"
   }
  },
  "fw": {
-  "at": 1798738647,
+  "at": 1798738768,
   "s": [
    [
     "main",
@@ -570,7 +570,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -583,7 +583,7 @@
       1,
       1798724901,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -656,7 +656,15 @@
     "T-12788",
     "building",
     1798733454,
-    [],
+    [
+     [
+      "T-11878",
+      1,
+      1798733454,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -667,7 +675,7 @@
     1798727871,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -680,7 +688,7 @@
       1,
       1798727871,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -874,20 +882,20 @@
   "x": null
  },
  "ck": {
-  "at": 1798738678,
+  "at": 1798738854,
   "n": 5,
   "j": [
-   [
-    "T-14874",
-    2,
-    0,
-    1798738593
-   ],
    [
     "T-12951",
     0,
     null,
     1798737889
+   ],
+   [
+    "T-12761",
+    2,
+    1,
+    1798738770
    ]
   ],
   "wn": 1
@@ -979,10 +987,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "12:38 PM",
+  "at": "12:41 PM",
   "why": "",
-  "at_iso": "2026-12-31T17:38:00+00:00",
+  "at_iso": "2026-12-31T17:41:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:41 PM ET</p></section>"
  }
 }

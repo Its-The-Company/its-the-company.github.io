@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T04:07:09.058529+00:00",
+ "at": "2026-12-31T04:10:43.659949+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T22:16:39.784058-05:00"
   },
-  "read_at": "2026-12-31T04:07:00+00:00",
+  "read_at": "2026-12-31T04:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T23:07:00-05:00",
+  "at": "2026-12-30T23:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -238,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 16.9 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 16.6 a core is over 10)",
   "n": 8,
   "at": "2026-12-29T15:58:48.371090-05:00"
  },
@@ -397,21 +397,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T04:07:09Z",
+  "at": "2026-12-31T04:10:33Z",
   "s": {
    "T-12949": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-11831": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-13935": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-11974": [
@@ -427,14 +417,12 @@
   },
   "nm": {
    "T-12949": "Take colors from your own picture",
-   "T-11831": "Leave Day phases out of App Store builds",
-   "T-13935": "Let a short swipe on a layout come back",
    "T-11974": "Check every test widget on the company iPhone",
    "T-12731": "Make Dice really tumble on the Home Screen"
   }
  },
  "ln": {
-  "at": "2026-12-31T04:07:09Z",
+  "at": "2026-12-31T04:10:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -452,7 +440,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4419
+    "parked": 4423
    },
    "cur": [],
    "ld": [
@@ -462,10 +450,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T04:07:35Z",
-    "ld": 17.45,
+    "at": "2026-12-31T04:10:36Z",
+    "ld": 13.74,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
      27.9,
      228.3
@@ -474,9 +462,7 @@
      634.0,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-31T04:04:56Z",
@@ -522,15 +508,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T04:07:09+00:00"
+   "at": "2026-12-31T04:10:43+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T04:07:09+00:00"
+   "at": "2026-12-31T04:10:33+00:00"
   }
  },
  "fw": {
-  "at": 1798689993,
+  "at": 1798690237,
   "s": [
    [
     "main",
@@ -1093,12 +1079,12 @@
   "x": [
    "held",
    "T-12045",
-   2912,
+   2917,
    1
   ]
  },
  "ck": {
-  "at": 1798690029,
+  "at": 1798690233,
   "n": 5,
   "j": [
    [
@@ -1118,15 +1104,9 @@
     2,
     3,
     1798689411
-   ],
-   [
-    "T-12106",
-    0,
-    null,
-    1798689756
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1142,6 +1122,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-30T21:35:25-05:00"
   },
@@ -1149,6 +1131,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T20:48:02-05:00"
   },
@@ -1156,6 +1140,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-30T22:17:34-05:00"
   },
@@ -1163,15 +1149,28 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T17:31:22-05:00"
   },
   {
    "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-30T15:30:21-05:00"
+  },
+  {
+   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-30T22:37:22-05:00"
+   "at": "2026-12-30T22:37:21-05:00"
   }
  ],
  "reply": {
@@ -1196,10 +1195,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "11:07 PM",
+  "at": "11:10 PM",
   "why": "",
-  "at_iso": "2026-12-31T04:07:00+00:00",
+  "at_iso": "2026-12-31T04:10:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:10 PM ET</p></section>"
  }
 }

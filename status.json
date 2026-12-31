@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T13:56:51.646111+00:00",
+ "at": "2026-12-31T13:59:54.422636+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Two newcomer repairs in Projects",
    "model": "sonnet",
    "started": "2026-12-31T13:49:04.086Z",
-   "seconds": 467,
+   "seconds": 650,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] Cards for unlinked tasks in the graph",
    "model": "opus",
    "started": "2026-12-31T13:55:19.618Z",
-   "seconds": 92,
+   "seconds": 274,
    "finished": null,
    "effort": "high"
   }
@@ -66,7 +66,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 760,
+  "runnable_count": 759,
   "blocked_count": 40
  },
  "meter": {
@@ -112,15 +112,12 @@
    "of": 3,
    "read_at": "2026-12-31T08:39:36.803616-05:00"
   },
-  "read_at": "2026-12-31T13:56:00+00:00",
+  "read_at": "2026-12-31T13:59:00+00:00",
   "running": [
    {
     "lane": "a",
     "task": "T-14541",
-    "k": "ops",
     "t": "Make the slow command check fast",
-    "m": "opus",
-    "e": "high",
     "at": "2026-12-31T08:47:14-05:00",
     "n": "Evan",
     "src": "plan-a"
@@ -240,7 +237,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T08:56:00-05:00",
+  "at": "2026-12-31T08:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -340,27 +337,31 @@
   ],
   "done": [
    {
+    "t": "The safety check that reads every command now answers a very long one in under a second instead...",
+    "at": "2026-12-31T08:58:00-05:00"
+   },
+   {
     "t": "The words and numbers of a widget no longer sit under its refresh button.",
     "at": "2026-12-31T08:54:00-05:00"
    },
    {
     "t": "If the refresh button covers part of your widget, the editor now tells you which part.",
     "at": "2026-12-31T08:52:00-05:00"
-   },
-   {
-    "t": "When a widget needs a picture the ordinary layers can't draw, Edit with AI can draw that part...",
-    "at": "2026-12-31T08:25:00-05:00"
    }
   ],
   "count": {
-   "next": 760,
+   "next": 759,
    "wait": 0,
    "blocked": 40,
    "you": 32
   },
   "fin": {
-   "n": 5,
+   "n": 6,
    "rows": [
+    [
+     "T-14541",
+     "Make the slow command check fast"
+    ],
     [
      "T-12526",
      "Keep layers clear of the..."
@@ -423,12 +424,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T13:56:28Z",
+  "at": "2026-12-31T13:59:37Z",
   "s": {
    "T-0556": [
     "mergeq",
     "1st to merge",
-    1798724728131
+    1798724677738
    ],
    "T-13680": [
     "mergetest",
@@ -454,7 +455,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T13:56:28Z",
+  "at": "2026-12-31T13:59:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -467,12 +468,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": 15,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8087
+    "parked": 8090
    },
    "cur": [],
    "ld": [
@@ -482,8 +483,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T13:55:47Z",
-    "ld": 3.08,
+    "at": "2026-12-31T13:59:39Z",
+    "ld": 2.71,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -491,18 +492,18 @@
      228.3
     ],
     "ss": [
-     620.5,
+     616.8,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T13:53:17Z",
-    "ld": 37.73,
+    "at": "2026-12-31T13:58:13Z",
+    "ld": 26.75,
     "c": 12,
     "sb": 2,
     "dk": [
-     278.2,
+     277.6,
      926.4
     ],
     "sn": [
@@ -520,7 +521,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T13:47:37+00:00",
+   "counted": "2026-12-31T13:57:52+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -538,15 +539,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T13:56:51+00:00"
+   "at": "2026-12-31T13:59:54+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T13:56:43+00:00"
+   "at": "2026-12-31T13:59:47+00:00"
   }
  },
  "fw": {
-  "at": 1798725314,
+  "at": 1798725556,
   "s": [
    [
     "main",
@@ -860,12 +861,12 @@
   "x": [
    "held",
    "T-12045",
-   3501,
+   3505,
    1
   ]
  },
  "ck": {
-  "at": 1798725388,
+  "at": 1798725577,
   "n": 5,
   "j": [
    [
@@ -911,7 +912,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-31T08:47:14-05:00"
   },
   {
@@ -980,10 +981,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "8:56 AM",
+  "at": "8:59 AM",
   "why": "",
-  "at_iso": "2026-12-31T13:56:00+00:00",
+  "at_iso": "2026-12-31T13:59:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:56 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:59 AM ET</p></section>"
  }
 }

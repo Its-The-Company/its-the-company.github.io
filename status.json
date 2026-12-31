@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T00:59:14.728638+00:00",
+ "at": "2026-12-31T01:02:22.451886+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 763,
+  "runnable_count": 762,
   "blocked_count": 37
  },
  "meter": {
@@ -96,24 +96,13 @@
   "usage_pct": 55.3,
   "work_pct": 100.0,
   "all": {
-   "pct": 84.3,
+   "pct": 84.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-30T17:52:13.835035-05:00"
+   "read_at": "2026-12-30T19:29:54.928562-05:00"
   },
-  "read_at": "2026-12-31T00:59:00+00:00",
+  "read_at": "2026-12-31T01:02:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-14709",
-    "k": "fix",
-    "t": "Fit Hourly strip on a small iPhone at large text",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T16:21:15-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-13719",
@@ -216,7 +205,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T19:59:00-05:00",
+  "at": "2026-12-30T20:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -299,27 +288,31 @@
   ],
   "done": [
    {
+    "t": "Tapping a row in a widget's list now acts on that row, and while you edit you can pick a part in...",
+    "at": "2026-12-30T20:02:00-05:00"
+   },
+   {
     "t": "A project you got from someone can't use your shared keys or other projects until you say so.",
     "at": "2026-12-30T19:42:00-05:00"
    },
    {
     "t": "Holding a word or tapping the caret in code now brings Select, Select All and Paste, and the...",
     "at": "2026-12-30T19:19:00-05:00"
-   },
-   {
-    "t": "Typing a bracket or a quote in front of a word no longer adds its closing half and breaks the line.",
-    "at": "2026-12-30T18:59:00-05:00"
    }
   ],
   "count": {
-   "next": 763,
+   "next": 762,
    "wait": 0,
    "blocked": 37,
    "you": 28
   },
   "fin": {
-   "n": 75,
+   "n": 76,
    "rows": [
+    [
+     "T-9934",
+     "Make a tap act on the row it..."
+    ],
     [
      "T-13518",
      "Ask before a received..."
@@ -339,10 +332,6 @@
     [
      "T-14789",
      "Fix what held Edit with AI back"
-    ],
-    [
-     "T-15048",
-     "Tell claimed tasks from..."
     ]
    ]
   }
@@ -386,9 +375,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T00:59:01Z",
+  "at": "2026-12-31T01:02:00Z",
   "s": {
-   "T-13369": [
+   "T-14709": [
+    "mergeq",
+    "1st to merge",
+    1798678920763
+   ],
+   "T-14910": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -405,31 +399,32 @@
    ]
   },
   "nm": {
-   "T-13369": "Give every widget and Page its place on Home",
+   "T-14709": "Fit Hourly strip on a small iPhone at large text",
+   "T-14910": "Draw the preview at this iPhone's size",
    "T-11974": "Check every test widget on the company iPhone",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T00:59:01Z",
+  "at": "2026-12-31T01:02:00Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 5
+    "parked": 4
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1950
+    "parked": 4633
    },
    "cur": [],
    "ld": [
@@ -439,12 +434,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T00:59:06Z",
-    "ld": 1.44,
+    "at": "2026-12-31T01:02:05Z",
+    "ld": 1.58,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.3,
+     26.1,
      228.3
     ],
     "ss": [
@@ -454,17 +449,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T00:58:35Z",
-    "ld": 30.46,
+    "at": "2026-12-31T01:01:41Z",
+    "ld": 48.95,
     "c": 12,
     "sb": 4,
     "dk": [
-     276.8,
+     279.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
@@ -497,15 +492,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T00:59:14+00:00"
+   "at": "2026-12-31T01:02:22+00:00"
   },
   "bl": {
    "n": 37,
-   "at": "2026-12-31T00:59:01+00:00"
+   "at": "2026-12-31T01:02:13+00:00"
   }
  },
  "fw": {
-  "at": 1798678748,
+  "at": 1798678878,
   "s": [
    [
     "main",
@@ -581,15 +576,6 @@
    ],
    [
     "a",
-    "T-14709",
-    "building",
-    1798665675,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-13719",
     "building",
     1798666752,
@@ -604,7 +590,7 @@
     1798671174,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -999,20 +985,14 @@
   "x": [
    "held",
    "T-12045",
-   2725,
+   2727,
    1
   ]
  },
  "ck": {
-  "at": 1798678741,
+  "at": 1798678920,
   "n": 5,
   "j": [
-   [
-    "T-13369",
-    2,
-    1,
-    1798677686
-   ],
    [
     "T-14872",
     2,
@@ -1021,9 +1001,9 @@
    ],
    [
     "T-14873",
-    0,
-    null,
-    1798677893
+    2,
+    2,
+    1798678715
    ],
    [
     "T-14910",
@@ -1036,6 +1016,12 @@
     2,
     3,
     1798678637
+   ],
+   [
+    "T-13211",
+    0,
+    null,
+    1798678860
    ]
   ],
   "wn": 1
@@ -1049,15 +1035,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-30T19:50:17-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-30T16:21:14-05:00"
   },
   {
    "w": "Operator",
@@ -1125,12 +1102,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "7:59 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "8:02 PM",
   "why": "",
-  "at_iso": "2026-12-31T00:59:00+00:00",
+  "at_iso": "2026-12-31T01:02:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:59 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:02 PM ET</p></section>"
  }
 }

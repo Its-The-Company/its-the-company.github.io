@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T18:02:25.851049+00:00",
+ "at": "2026-12-31T18:05:29.412454+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -99,9 +99,9 @@
    "pct": 90.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T12:03:18.224495-05:00"
+   "read_at": "2026-12-31T12:49:55.859242-05:00"
   },
-  "read_at": "2026-12-31T18:02:00+00:00",
+  "read_at": "2026-12-31T18:05:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -148,17 +148,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a3",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T06:05:39-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "a4",
     "task": "T-11878",
     "k": "fix",
@@ -177,28 +166,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T11:10:54-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a5",
-    "task": "T-12761",
-    "k": "build",
-    "t": "Teach Edit with AI what animations cost",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T09:37:51-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a5",
-    "task": "T-14026",
-    "k": "fix",
-    "t": "Show a layer's facts whole at the largest text",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T09:37:51-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -242,14 +209,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T12:57:00-05:00",
+   "at": "2026-12-31T13:04:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T13:02:00-05:00",
+  "at": "2026-12-31T13:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -419,17 +386,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T18:02:16Z",
+  "at": "2026-12-31T18:05:09Z",
   "s": {
+   "T-13894": [
+    "mergeq",
+    "1st to merge",
+    1798740309901
+   ],
+   "T-12761": [
+    "mergeq",
+    "2nd to merge",
+    1798740309901
+   ],
    "T-12951": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-13894": [
-    "merged",
-    "on main 11:08 AM ET",
-    1798733284000
    ],
    "T-12788": [
     "merged",
@@ -438,31 +410,32 @@
    ]
   },
   "nm": {
-   "T-12951": "Keep a widget's look and use it again",
    "T-13894": "Make every widget possible in the Builder",
+   "T-12761": "Teach Edit with AI what animations cost",
+   "T-12951": "Keep a widget's look and use it again",
    "T-12788": "Leave the app's device handler in place after each test"
   }
  },
  "ln": {
-  "at": "2026-12-31T18:02:16Z",
+  "at": "2026-12-31T18:05:09Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 4
+    "parked": 3
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4376
+    "parked": 8336
    },
    "cur": [],
    "ld": [
@@ -472,8 +445,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T18:02:16Z",
-    "ld": 0.85,
+    "at": "2026-12-31T18:04:22Z",
+    "ld": 0.71,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -529,15 +502,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T18:02:25+00:00"
+   "at": "2026-12-31T18:05:29+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T18:02:16+00:00"
+   "at": "2026-12-31T18:05:29+00:00"
   }
  },
  "fw": {
-  "at": 1798740118,
+  "at": 1798740243,
   "s": [
    [
     "main",
@@ -631,15 +604,6 @@
     "T-13935",
     "building",
     1798727171,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13894",
-    "building",
-    1798715139,
     [],
     0,
     0
@@ -884,15 +848,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798740136,
+  "at": 1798740309,
   "n": 5,
   "j": [
-   [
-    "T-12951",
-    2,
-    0,
-    1798739255
-   ],
    [
     "T-12822",
     0,
@@ -910,9 +868,15 @@
     2,
     4,
     1798740058
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798740294
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -949,25 +913,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T06:05:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-31T11:10:53-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T09:37:51-05:00"
   },
   {
    "w": "Operator",
@@ -999,12 +945,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "1:02 PM",
+  "lanes": 4,
+  "total": 4,
+  "at": "1:05 PM",
   "why": "",
-  "at_iso": "2026-12-31T18:02:00+00:00",
+  "at_iso": "2026-12-31T18:05:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:02 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:05 PM ET</p></section>"
  }
 }

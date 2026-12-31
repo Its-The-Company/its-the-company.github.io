@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T07:45:13.495412+00:00",
+ "at": "2026-12-31T07:48:23.479207+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 752,
+  "runnable_count": 751,
   "blocked_count": 42
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T02:28:02.769082-05:00"
   },
-  "read_at": "2026-12-31T07:45:00+00:00",
+  "read_at": "2026-12-31T07:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T02:45:00-05:00",
+  "at": "2026-12-31T02:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +310,31 @@
   ],
   "done": [
    {
+    "t": "The app that goes to the App Store no longer carries the New York train-times widget, which...",
+    "at": "2026-12-31T02:46:00-05:00"
+   },
+   {
     "t": "The failed check came from the change that leaves Day phases out of App Store builds, before it...",
     "at": "2026-12-31T02:22:00-05:00"
    },
    {
     "t": "Evan and Jeremy have the question on stars and reviews as its own issue,.",
     "at": "2026-12-31T00:07:00-05:00"
-   },
-   {
-    "t": "While another program is using your project, Throw Away Changes now undoes a rename without...",
-    "at": "2026-12-31T00:06:00-05:00"
    }
   ],
   "count": {
-   "next": 752,
+   "next": 751,
    "wait": 0,
    "blocked": 42,
    "you": 33
   },
   "fin": {
-   "n": 95,
+   "n": 96,
    "rows": [
+    [
+     "T-11831",
+     "Leave Day phases out of App..."
+    ],
     [
      "T-14478",
      "Plan ratings and reviews for..."
@@ -350,10 +354,6 @@
     [
      "T-14822",
      "Find Amper's own visual identity"
-    ],
-    [
-     "T-14917",
-     "Say where Add Widget is now"
     ]
    ]
   }
@@ -397,16 +397,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T07:45:13Z",
+  "at": "2026-12-31T07:48:01Z",
   "s": {
-   "T-11831": [
-    "mergeq",
-    "1st to merge",
-    1798701613495
-   ],
    "T-13680": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-0556": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-13369": [
@@ -421,18 +421,18 @@
    ]
   },
   "nm": {
-   "T-11831": "Leave Day phases out of App Store builds",
    "T-13680": "Let a person ask the AI for a Python layer",
+   "T-0556": "Take the last missing app pictures",
    "T-13369": "Give every widget and Page its place on Home",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T07:45:13Z",
+  "at": "2026-12-31T07:48:01Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -441,12 +441,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 25,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7716
+    "parked": 7719
    },
    "cur": [],
    "ld": [
@@ -456,12 +456,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T07:44:49Z",
-    "ld": 1.13,
+    "at": "2026-12-31T07:48:05Z",
+    "ld": 1.3,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.7,
+     25.6,
      228.3
     ],
     "ss": [
@@ -515,15 +515,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T07:45:13+00:00"
+   "at": "2026-12-31T07:48:23+00:00"
   },
   "bl": {
    "n": 42,
-   "at": "2026-12-31T07:45:03+00:00"
+   "at": "2026-12-31T07:48:14+00:00"
   }
  },
  "fw": {
-  "at": 1798703063,
+  "at": 1798703186,
   "s": [
    [
     "main",
@@ -700,17 +700,22 @@
     "T-12808",
     1798702375,
     0
+   ],
+   [
+    "T-11831",
+    1798703162,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   3130,
+   3132,
    1
   ]
  },
  "ck": {
-  "at": 1798703113,
+  "at": 1798703281,
   "n": 5,
   "j": [
    [
@@ -718,12 +723,6 @@
     2,
     1,
     1798698448
-   ],
-   [
-    "T-11831",
-    2,
-    4,
-    1798701868
    ],
    [
     "T-14873",
@@ -833,10 +832,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "2:45 AM",
+  "at": "2:48 AM",
   "why": "",
-  "at_iso": "2026-12-31T07:45:00+00:00",
+  "at_iso": "2026-12-31T07:48:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:45 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:48 AM ET</p></section>"
  }
 }

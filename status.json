@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:28:00.968476+00:00",
+ "at": "2026-12-31T11:31:07.604492+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T11:28:00+00:00",
+  "read_at": "2026-12-31T11:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -179,17 +179,6 @@
     "at": "2026-12-31T05:59:19-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-13548",
-    "k": "build",
-    "t": "Build the new Gallery as one owned piece",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-30T22:37:22-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -227,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T06:28:00-05:00",
+  "at": "2026-12-31T06:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -397,17 +386,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T11:28:00Z",
+  "at": "2026-12-31T11:31:07Z",
   "s": {
    "T-12304": [
     "mergeq",
     "1st to merge",
-    1798714380968
+    1798714387604
    ],
    "T-12722": [
     "mergeq",
     "1st to merge",
-    1798714380968
+    1798714387604
    ],
    "T-14871": [
     "mergetest",
@@ -434,7 +423,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T11:28:00Z",
+  "at": "2026-12-31T11:31:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -447,12 +436,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 35,
+    "inline": 38,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7939
+    "parked": 7942
    },
    "cur": [],
    "ld": [
@@ -462,12 +451,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T11:27:21Z",
-    "ld": 3.11,
+    "at": "2026-12-31T11:30:26Z",
+    "ld": 2.44,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.5,
+     21.0,
      228.3
     ],
     "ss": [
@@ -518,15 +507,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T11:28:00+00:00"
+   "at": "2026-12-31T11:31:07+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T11:28:00+00:00"
+   "at": "2026-12-31T11:30:56+00:00"
   }
  },
  "fw": {
-  "at": 1798716399,
+  "at": 1798716651,
   "s": [
    [
     "main",
@@ -569,15 +558,6 @@
     "T-14346",
     "held",
     1798578416,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-15134",
-    "merging",
-    1798706099,
     [],
     0,
     0
@@ -695,20 +675,11 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-13548",
-    "building",
-    1798688242,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1798716389,
+   1798716464,
    0
   ],
   "pr": 1,
@@ -809,17 +780,22 @@
     "T-14541",
     1798715729,
     0
+   ],
+   [
+    "T-14873",
+    1798716435,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   3353,
+   3357,
    2
   ]
  },
  "ck": {
-  "at": 1798716480,
+  "at": 1798716667,
   "n": 5,
   "j": [
    [
@@ -900,15 +876,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-31T05:59:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-30T22:37:21-05:00"
   }
  ],
  "reply": {
@@ -931,12 +898,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "6:28 AM",
+  "lanes": 5,
+  "total": 5,
+  "at": "6:31 AM",
   "why": "",
-  "at_iso": "2026-12-31T11:28:00+00:00",
+  "at_iso": "2026-12-31T11:31:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:28 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:31 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T16:37:07.988681+00:00",
+ "at": "2026-12-31T16:40:11.869593+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-15202 Command that joins small tasks",
    "model": "sonnet",
    "started": "2026-12-31T15:47:19.134Z",
-   "seconds": 2988,
+   "seconds": 3172,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[plan] T-15199 Igniem decides the closings",
    "model": "sonnet",
    "started": "2026-12-31T16:35:20.431Z",
-   "seconds": 107,
+   "seconds": 291,
    "finished": null,
    "effort": "high"
   }
@@ -74,8 +74,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 751,
-  "blocked_count": 41
+  "runnable_count": 739,
+  "blocked_count": 53
  },
  "meter": {
   "weekly": {
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-31T11:04:39.650583-05:00"
   },
-  "read_at": "2026-12-31T16:37:00+00:00",
+  "read_at": "2026-12-31T16:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -261,14 +261,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T11:33:00-05:00",
+   "at": "2026-12-31T11:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T11:37:00-05:00",
+  "at": "2026-12-31T11:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -383,10 +383,10 @@
    }
   ],
   "count": {
-   "next": 751,
+   "next": 739,
    "wait": 0,
-   "blocked": 41,
-   "you": 33
+   "blocked": 53,
+   "you": 45
   },
   "fin": {
    "n": 17,
@@ -457,7 +457,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T16:36:49Z",
+  "at": "2026-12-31T16:40:11Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -466,8 +466,8 @@
    ],
    "T-15199": [
     "merged",
-    "on main 11:35 AM ET",
-    1798734946000
+    "on main 11:39 AM ET",
+    1798735159000
    ],
    "T-13894": [
     "merged",
@@ -488,7 +488,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T16:36:49Z",
+  "at": "2026-12-31T16:40:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -506,7 +506,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4290
+    "parked": 4293
    },
    "cur": [],
    "ld": [
@@ -516,12 +516,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T16:36:04Z",
-    "ld": 1.72,
+    "at": "2026-12-31T16:39:46Z",
+    "ld": 1.95,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.7,
+     32.4,
      228.3
     ],
     "ss": [
@@ -531,17 +531,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T16:23:34Z",
-    "ld": 16.15,
+    "at": "2026-12-31T16:38:39Z",
+    "ld": 14.77,
     "c": 12,
     "sb": 2,
     "dk": [
-     273.5,
+     272.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -572,15 +572,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T16:37:07+00:00"
+   "at": "2026-12-31T16:40:11+00:00"
   },
   "bl": {
-   "n": 41,
-   "at": "2026-12-31T16:37:07+00:00"
+   "n": 53,
+   "at": "2026-12-31T16:40:02+00:00"
   }
  },
  "fw": {
-  "at": 1798734950,
+  "at": 1798735196,
   "s": [
    [
     "main",
@@ -747,14 +747,22 @@
     1798727871,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
     "T-14026",
     "building",
     0,
-    [],
+    [
+     [
+      "T-12761",
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -941,28 +949,28 @@
   "x": [
    "held",
    "T-12045",
-   3662,
+   3666,
    1
   ]
  },
  "ck": {
-  "at": 1798735009,
+  "at": 1798735211,
   "n": 5,
   "j": [
-   [
-    "T-12761",
-    2,
-    0,
-    1798734183
-   ],
    [
     "T-12822",
     2,
     3,
     1798734214
+   ],
+   [
+    "T-12822",
+    0,
+    null,
+    1798735109
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1051,10 +1059,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "11:37 AM",
+  "at": "11:40 AM",
   "why": "",
-  "at_iso": "2026-12-31T16:37:00+00:00",
+  "at_iso": "2026-12-31T16:40:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:37 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:40 AM ET</p></section>"
  }
 }

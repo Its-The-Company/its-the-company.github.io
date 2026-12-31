@@ -1340,6 +1340,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-30 3:05 PM ET** ((private)): On a card, the Extra Large view shows the widget at its real size; other parts may shift smoothly to make room, an exception for Extra Large only. Every other size keeps the title and buttons in place.
 - **2026-12-30 3:07 PM ET** ((private)): For the time being the main account starts no new building, checking or drawing; that work goes to the other accounts. Main answers the Investors, posts the hourly update and merges finished work; the three pieces already under way on main finish there.
 - **2026-12-30 7:49 PM ET** ((private)): Answering the drawings of 6:19 PM: on an iPhone's Gallery page Extra Large shows at its real size and the row of sizes slides down beside Get (version A); the iPad's one version is as drawn. Built after the Builder repairs from the newcomer tests.
+- **2026-12-30 9:13 PM ET** ((private)): The hourly updates stop repeating information from the previous ones, and are more concise: each says only what changed since the last one.
 {% endraw %}
 
 </div>

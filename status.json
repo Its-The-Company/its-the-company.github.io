@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T20:04:49.307766+00:00",
+ "at": "2026-12-31T20:07:57.037968+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Repair the Settings crash",
    "model": "opus",
    "started": "2026-12-31T19:51:32.926Z",
-   "seconds": 796,
+   "seconds": 984,
    "finished": null,
    "effort": "high"
   }
@@ -65,7 +65,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 277,
+  "runnable_count": 276,
   "blocked_count": 44
  },
  "meter": {
@@ -111,7 +111,7 @@
    "of": 3,
    "read_at": "2026-12-31T14:29:27.341487-05:00"
   },
-  "read_at": "2026-12-31T20:04:00+00:00",
+  "read_at": "2026-12-31T20:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -237,7 +237,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T15:04:00-05:00",
+  "at": "2026-12-31T15:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -329,27 +329,35 @@
   ],
   "done": [
    {
+    "t": "Your own Python is the first choice under Connect, and its code opens from there.",
+    "at": "2026-12-31T15:06:00-05:00"
+   },
+   {
+    "t": "Ready-made data now fits a widget that is nearly full, or tells you why it can't, and your own...",
+    "at": "2026-12-31T15:05:00-05:00"
+   },
+   {
     "t": "When you open a ready-made widget's code, its comments now speak to you, without our own task...",
     "at": "2026-12-31T14:53:00-05:00"
-   },
-   {
-    "t": "The note of which widget to fill in next is kept by its own small file.",
-    "at": "2026-12-31T14:28:00-05:00"
-   },
-   {
-    "t": "When a script in the Builder asks a question you can type the answer under it, and a warning...",
-    "at": "2026-12-31T14:09:00-05:00"
    }
   ],
   "count": {
-   "next": 277,
+   "next": 276,
    "wait": 0,
    "blocked": 44,
    "you": 40
   },
   "fin": {
-   "n": 29,
+   "n": 31,
    "rows": [
+    [
+     "T-14919",
+     "Reach your own Python from..."
+    ],
+    [
+     "T-14909",
+     "Add ready-made data to a..."
+    ],
     [
      "T-14911",
      "Take our notes out of..."
@@ -365,14 +373,6 @@
     [
      "T-12761",
      "Teach Edit with AI what..."
-    ],
-    [
-     "T-14874",
-     "Offer Put It on the Home..."
-    ],
-    [
-     "T-13240",
-     "Show the new project while..."
     ]
    ]
   }
@@ -416,7 +416,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T20:04:49Z",
+  "at": "2026-12-31T20:07:50Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -424,9 +424,9 @@
     null
    ],
    "T-15219": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    "merged",
+    "on main 2:51 PM ET",
+    1798746665000
    ]
   },
   "nm": {
@@ -435,7 +435,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T20:04:49Z",
+  "at": "2026-12-31T20:07:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -453,7 +453,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8456
+    "parked": 8459
    },
    "cur": [],
    "ld": [
@@ -463,12 +463,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T20:04:44Z",
-    "ld": 2.75,
+    "at": "2026-12-31T20:07:24Z",
+    "ld": 2.12,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.1,
+     29.6,
      228.3
     ],
     "ss": [
@@ -501,7 +501,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T19:54:34+00:00",
+   "counted": "2026-12-31T20:04:48+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -519,15 +519,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T20:04:49+00:00"
+   "at": "2026-12-31T20:07:57+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T20:04:49+00:00"
+   "at": "2026-12-31T20:07:57+00:00"
   }
  },
  "fw": {
-  "at": 1798747400,
+  "at": 1798747651,
   "s": [
    [
     "main",
@@ -610,6 +610,15 @@
    ],
    [
     "a",
+    "T-15219",
+    "building",
+    1798747449,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-13352",
     "building",
     1798743214,
@@ -638,7 +647,7 @@
   ],
   "mh": [
    1,
-   1798746802,
+   1798747584,
    0
   ],
   "pr": 1,
@@ -652,10 +661,7 @@
    "",
    0,
    [],
-   [
-    "T-14914",
-    1798747405
-   ]
+   null
   ],
   "m": [
    [
@@ -842,12 +848,22 @@
     "T-14911",
     1798746784,
     0
+   ],
+   [
+    "T-14914",
+    1798747410,
+    0
+   ],
+   [
+    "T-12822",
+    1798747552,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798747489,
+  "at": 1798747670,
   "n": 5,
   "j": [
    [
@@ -946,10 +962,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "3:04 PM",
+  "at": "3:07 PM",
   "why": "",
-  "at_iso": "2026-12-31T20:04:00+00:00",
+  "at_iso": "2026-12-31T20:07:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:07 PM ET</p></section>"
  }
 }

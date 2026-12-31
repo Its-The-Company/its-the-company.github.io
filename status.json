@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T15:35:45.661984+00:00",
+ "at": "2026-12-31T15:38:50.346709+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,16 +19,60 @@
  "workers": [
   {
    "name": "",
-   "task": "[review] Re-read the mended first send",
-   "model": "opus",
-   "started": "2026-12-31T15:31:45.335Z",
-   "seconds": 240,
+   "task": "[ops] T-15199 Read open tasks, Builder part 1",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:47.684Z",
+   "seconds": 122,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[ops] T-15199 Read open tasks, Builder part 2",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:49.984Z",
+   "seconds": 120,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[ops] T-15199 Read open tasks, app part 1",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:52.330Z",
+   "seconds": 118,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[ops] T-15199 Read open tasks, app part 2",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:54.723Z",
+   "seconds": 115,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "",
+   "task": "[ops] T-15199 Read open tasks, tests and tools",
+   "model": "sonnet",
+   "started": "2026-12-31T15:36:57.831Z",
+   "seconds": 112,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[review] Re-read the mended first send",
+   "model": "opus",
+   "started": "2026-12-31T15:31:45.335Z",
+   "seconds": null,
+   "finished": "2026-12-31T15:36:32.498000+00:00"
+  },
   {
    "name": "",
    "task": "[build] Send a widget only after the person's Add",
@@ -52,14 +96,6 @@
    "started": "2026-12-31T13:49:04.086Z",
    "seconds": null,
    "finished": "2026-12-31T15:16:18.351000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[review] Unlinked task cards on Home's graph",
-   "model": "opus",
-   "started": "2026-12-31T14:26:28.989Z",
-   "seconds": null,
-   "finished": "2026-12-31T14:42:39.095000+00:00"
   }
  ],
  "queue": {
@@ -111,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-31T10:22:26.216469-05:00"
   },
-  "read_at": "2026-12-31T15:35:00+00:00",
+  "read_at": "2026-12-31T15:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -232,7 +268,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -241,14 +277,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T10:28:00-05:00",
+   "at": "2026-12-31T10:36:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T10:35:00-05:00",
+  "at": "2026-12-31T10:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -267,12 +303,49 @@
  "tasks": {
   "run": [
    {
-    "k": "review",
-    "t": "Re-read the mended first send",
-    "m": "opus",
+    "k": "ops",
+    "t": "Read every open task and close the doubles",
+    "m": "sonnet",
     "e": "high",
-    "at": "2026-12-31T15:31:45.335Z",
-    "o": "c"
+    "at": "2026-12-31T15:36:47.684Z",
+    "o": "c",
+    "task": "T-15199"
+   },
+   {
+    "k": "ops",
+    "t": "Read every open task and close the doubles",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T15:36:49.984Z",
+    "o": "c",
+    "task": "T-15199"
+   },
+   {
+    "k": "ops",
+    "t": "Read every open task and close the doubles",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T15:36:52.330Z",
+    "o": "c",
+    "task": "T-15199"
+   },
+   {
+    "k": "ops",
+    "t": "Read every open task and close the doubles",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T15:36:54.723Z",
+    "o": "c",
+    "task": "T-15199"
+   },
+   {
+    "k": "ops",
+    "t": "Read every open task and close the doubles",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T15:36:57.831Z",
+    "o": "c",
+    "task": "T-15199"
    }
   ],
   "src": "plan",
@@ -340,16 +413,16 @@
   ],
   "done": [
    {
+    "t": "Writing your own Python now starts from a small widget that already draws something, so you can...",
+    "at": "2026-12-31T10:38:00-05:00"
+   },
+   {
     "t": "A test failed on the busy MacBook because it gave a background check only three seconds to...",
     "at": "2026-12-31T10:22:00-05:00"
    },
    {
     "t": "Evan's three favorite looks for Amper came back in nine new versions, with three new punk and...",
     "at": "2026-12-31T10:12:00-05:00"
-   },
-   {
-    "t": "Every open app task now shows as a card on Home's task graph, also one that isn't linked to...",
-    "at": "2026-12-31T09:44:00-05:00"
    }
   ],
   "count": {
@@ -359,8 +432,12 @@
    "you": 32
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-14871",
+     "Start Write Python with a..."
+    ],
     [
      "T-15190",
      "Fix a MacBook test job that..."
@@ -380,10 +457,6 @@
     [
      "T-14346",
      "Say each thing once to Edit..."
-    ],
-    [
-     "T-14541",
-     "Make the slow command check fast"
     ]
    ]
   }
@@ -427,8 +500,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T15:35:45Z",
+  "at": "2026-12-31T15:38:41Z",
   "s": {
+   "T-15199": [
+    "merged",
+    "on main 10:37 AM ET",
+    1798731449000
+   ],
    "T-13894": [
     "merged",
     "on main 11:26 PM ET",
@@ -436,11 +514,12 @@
    ]
   },
   "nm": {
+   "T-15199": "Read every open task and close the doubles",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T15:35:45Z",
+  "at": "2026-12-31T15:38:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -458,7 +537,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 272
+    "parked": 275
    },
    "cur": [],
    "ld": [
@@ -468,12 +547,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T15:35:19Z",
-    "ld": 2.71,
+    "at": "2026-12-31T15:38:03Z",
+    "ld": 2.36,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.4,
+     18.0,
      228.3
     ],
     "ss": [
@@ -524,15 +603,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T15:35:45+00:00"
+   "at": "2026-12-31T15:38:50+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T15:35:33+00:00"
+   "at": "2026-12-31T15:38:41+00:00"
   }
  },
  "fw": {
-  "at": 1798731340,
+  "at": 1798731464,
   "s": [
    [
     "main",
@@ -611,13 +690,13 @@
     1798730565,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
     "T-13009",
     "building",
-    1798726261,
+    0,
     [],
     0,
     1
@@ -626,7 +705,7 @@
     "a",
     "T-14511",
     "building",
-    1798726261,
+    0,
     [],
     0,
     0
@@ -635,7 +714,7 @@
     "a",
     "T-12951",
     "building",
-    1798727171,
+    0,
     [],
     0,
     1
@@ -644,7 +723,7 @@
     "a",
     "T-13935",
     "building",
-    1798727171,
+    0,
     [],
     0,
     0
@@ -653,7 +732,7 @@
     "a",
     "T-13894",
     "building",
-    1798715139,
+    0,
     [],
     0,
     0
@@ -662,7 +741,7 @@
     "a",
     "T-15176",
     "building",
-    1798730603,
+    0,
     [],
     0,
     0
@@ -671,7 +750,7 @@
     "a",
     "T-12761",
     "building",
-    1798727871,
+    0,
     [],
     0,
     0
@@ -680,7 +759,7 @@
     "a",
     "T-14026",
     "building",
-    1798727871,
+    0,
     [],
     0,
     0
@@ -689,7 +768,7 @@
     "b",
     "T-13548",
     "building",
-    1798716763,
+    0,
     [],
     0,
     0
@@ -853,12 +932,12 @@
   "x": [
    "held",
    "T-12045",
-   3602,
+   3604,
    1
   ]
  },
  "ck": {
-  "at": 1798731345,
+  "at": 1798731521,
   "n": 5,
   "j": [
    [
@@ -866,12 +945,6 @@
     2,
     2,
     1798730462
-   ],
-   [
-    "T-14871",
-    2,
-    4,
-    1798730622
    ],
    [
     "T-12951",
@@ -972,13 +1045,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 5,
   "lanes": 6,
-  "total": 7,
-  "at": "10:35 AM",
+  "total": 11,
+  "at": "10:38 AM",
   "why": "",
-  "at_iso": "2026-12-31T15:35:00+00:00",
+  "at_iso": "2026-12-31T15:38:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:35 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:38 AM ET</p></section>"
  }
 }

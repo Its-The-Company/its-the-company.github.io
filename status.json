@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T16:46:22.428793+00:00",
+ "at": "2026-12-31T16:49:31.776723+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,25 +19,24 @@
  "workers": [
   {
    "name": "",
-   "task": "[build] T-15202 Command that joins small tasks",
-   "model": "sonnet",
-   "started": "2026-12-31T15:47:19.134Z",
-   "seconds": 3543,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "",
    "task": "[plan] T-15199 Igniem sorts the single-widget tasks",
    "model": "sonnet",
    "started": "2026-12-31T16:44:50.254Z",
-   "seconds": 92,
+   "seconds": 281,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[build] T-15202 Command that joins small tasks",
+   "model": "sonnet",
+   "started": "2026-12-31T15:47:19.134Z",
+   "seconds": null,
+   "finished": "2026-12-31T16:49:16.118000+00:00"
+  },
   {
    "name": "",
    "task": "[plan] T-15199 Igniem decides the closings",
@@ -61,14 +60,6 @@
    "started": "2026-12-31T16:03:26.477Z",
    "seconds": null,
    "finished": "2026-12-31T16:12:27.742000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[plan] T-15199 Decide the task joins",
-   "model": "sonnet",
-   "started": "2026-12-31T15:53:20.508Z",
-   "seconds": null,
-   "finished": "2026-12-31T16:07:09.186000+00:00"
   }
  ],
  "queue": {
@@ -120,7 +111,7 @@
    "of": 3,
    "read_at": "2026-12-31T11:09:35.560557-05:00"
   },
-  "read_at": "2026-12-31T16:46:00+00:00",
+  "read_at": "2026-12-31T16:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -252,7 +243,7 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 33,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -261,14 +252,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T11:40:00-05:00",
+   "at": "2026-12-31T11:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T11:46:00-05:00",
+  "at": "2026-12-31T11:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -286,15 +277,6 @@
  "lanes": [],
  "tasks": {
   "run": [
-   {
-    "k": "build",
-    "t": "Join small tasks into one without losing words",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-31T15:47:19.134Z",
-    "o": "c",
-    "task": "T-15202"
-   },
    {
     "k": "plan",
     "t": "Read every open task and close the doubles",
@@ -457,7 +439,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T16:46:22Z",
+  "at": "2026-12-31T16:49:12Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -488,7 +470,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T16:46:22Z",
+  "at": "2026-12-31T16:49:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -506,7 +488,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4300
+    "parked": 4303
    },
    "cur": [],
    "ld": [
@@ -516,12 +498,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T16:45:35Z",
-    "ld": 1.89,
+    "at": "2026-12-31T16:48:43Z",
+    "ld": 1.78,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.5,
+     32.6,
      228.3
     ],
     "ss": [
@@ -554,7 +536,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T16:36:27+00:00",
+   "counted": "2026-12-31T16:46:54+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -572,15 +554,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T16:46:22+00:00"
+   "at": "2026-12-31T16:49:31+00:00"
   },
   "bl": {
    "n": 53,
-   "at": "2026-12-31T16:46:22+00:00"
+   "at": "2026-12-31T16:49:31+00:00"
   }
  },
  "fw": {
-  "at": 1798735570,
+  "at": 1798735698,
   "s": [
    [
     "main",
@@ -949,12 +931,12 @@
   "x": [
    "held",
    "T-12045",
-   3672,
+   3674,
    1
   ]
  },
  "ck": {
-  "at": 1798735582,
+  "at": 1798735752,
   "n": 5,
   "j": [
    [
@@ -1056,13 +1038,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 6,
-  "total": 8,
-  "at": "11:46 AM",
+  "total": 7,
+  "at": "11:49 AM",
   "why": "",
-  "at_iso": "2026-12-31T16:46:00+00:00",
+  "at_iso": "2026-12-31T16:49:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:49 AM ET</p></section>"
  }
 }

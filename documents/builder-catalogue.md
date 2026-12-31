@@ -75,7 +75,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 | | Every widget size on the canvas | being built |
 | | The Theme button | works in the Simulator |
 | | Light or dark on the stage | works in the Simulator |
-| | Add, in groups | works in the Simulator |
+| | Add, a short list and More | works in the Simulator |
 | The canvas | Pieces on the live widget: choose, drag, snap, corners | works in the Simulator |
 | | Size, place, resize handles, Keep proportions, zoom | works in the Simulator |
 | | A free canvas of loose blocks | ruled out |
@@ -393,23 +393,28 @@ until close to release. Every Builder status below therefore stops at the Simula
 - **Evidence:** documents/app/builder-canvas.md, "Light or dark on the stage".
 - **Board lines:** T-7472 (done).
 
-### Add, in groups
+### Add, a short list and More
 
 - **What it holds:** the tool row's **+** opens a popover: a line saying where the new layer goes ("after Value:
-  definition", "in Row: Pronunciation"), then **Content** (Text, Value), **Layout** (Layers, Row, Column, Line),
-  **Controls** (Button, Refresh button), **Also** (Space, Symbol, Animation with its Pro mark), then **Ready-made data**
-  and **Components**. A tap adds, chooses the new layer and opens its row. With no data on the widget, Value opens
-  Connect a data file first.
-- **Solutions considered:** L17's palette sheet; a flat menu (the first build); the grouped popover (chosen, frame 27).
+  definition", "in Row: Pronunciation"), a search field and two tabs. **Layers** shows Text, Value, Image, Shape, Symbol
+  and Button, two across, then a **More** row. More holds Row, Column, Layers, List, Line and Space; then **Also**
+  (Python, Refresh button, Map where the phone offers it, Pattern); then the **Components**. **Connect** holds the
+  ready-made data. A tap adds, chooses the new layer and opens its row. With no data on the widget, a new Value draws
+  "--" and its settings offer **Choose data** (T-12794).
+- **Solutions considered:** L17's palette sheet; a flat menu (the first build); the grouped popover (frame 27); the
+  short list with More (chosen 29 December, `pywidget/docs/design/builder-short-lists.md`).
   L17 also listed recipe blocks (Ring, Sparkline, Bars) through a public recipe module; ADR-008 section 5 keeps them out
   until such a module exists, and the chart block (below) is the line that took the need.
 - **Status:** **works in the Simulator.** BuilderAddConnectUITests passed on the MacBook runner's Simulator (12-08),
   a layer added from each group; BuilderValueFormatUITests (T-7802) passed there on 12-11
   (J-20261211-0800-land-chk-a5ab71-3-295319): Add's Value, set to Number with a unit, drawn by the widget in Setup.
-  Its screenshots were not looked at (the runner keeps only a failing test's).
-- **Evidence:** documents/app/builder-canvas.md, "Add, in groups"; documents/app/builder-blocks.md, "A Value's data,
-  format and unit"; ADR-008 section 5.
-- **Board lines:** T-7800 (merged; its review Lows closed by T-7889), T-7802, T-7109.
+  Its screenshots were not looked at (the runner keeps only a failing test's). Both runs were of the grouped list.
+  The short list and More (T-14719) passed on the iPhone 18 Pro Simulator on 12-31, in light and dark, with search
+  (BuilderAddAndCodeBarPicturesUITests, J-20261231-0035-land-chk-a5ab71-2-10ca27); BuilderAddConnectUITests hasn't
+  run on them yet.
+- **Evidence:** documents/app/builder-canvas.md, "Add, a short list and More"; documents/app/builder-blocks.md, "A
+  Value's data, format and unit"; ADR-008 section 5.
+- **Board lines:** T-7800 (merged; its review Lows closed by T-7889), T-7802, T-7109, T-14719.
 
 ## The canvas
 
@@ -461,7 +466,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ### Animation on the canvas
 
-- **What it holds:** the Pro **Animation** block (from Add's Also group) with its frames, rate and loop; on the canvas
+- **What it holds:** the Pro **Animation** block (from Add's Components) with its frames, rate and loop; on the canvas
   it is to play at its own rate with a pause control, Reduce Motion showing its still frame.
 - **Solutions considered:** the block's frames picked or taken from a video (T-5830); playing on the canvas (ADR-008
   section 22.5); starting a drawn animation on a tap (T-8025).

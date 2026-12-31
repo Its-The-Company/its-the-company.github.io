@@ -11,8 +11,8 @@ description: "Show what most widgets need first, and keep the rest one tap away 
 <div class="doc-body" markdown="1">
 
 {% raw %}
-*Maren, 2026-12-29, T-14718 (part of T-4477), for #688. A drawing, not yet built. T-14719 builds Add and T-14720
-builds the button's choices; "Ask Edit with AI" is drawn in T-14664 and built by T-14721.*
+*Maren, 2026-12-29, T-14718 (part of T-4477), for #688. Add is built (T-14719, 12-31);
+the button's choices are not built yet (T-14720); "Ask Edit with AI" is drawn in T-14664 and built by T-14721.*
 
 ## The rule
 
@@ -135,7 +135,7 @@ The Value's data menu shows the same words. The small "In code" line is for Pyth
 
 Checked against `log/rulings.md`: the two-across Add, its search and tabs, the grouped cards and the row that reads
 "Saved Value" are as approved on #664 (an Investor, 27 December); only places inside them move. The stopped If and
-Add a Step (#721) are not drawn. Accessibility checks wait until near launch (Evan, 29 December). Not built, and not tried on a phone.
+Add a Step (#721) are not drawn. Accessibility checks wait until near launch (Evan, 29 December). Add has not been tried on a phone; the button's choices are not built.
 {% endraw %}
 
 </div>

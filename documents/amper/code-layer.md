@@ -19,7 +19,7 @@ Reviewed by Pernille, 2026-12-22, and widened that night by an Investor's word t
 
 ## 1. What a person sees
 
-- Add, then **Python**, the last in Content ("Code" is taken by the Builder's Code tab).
+- Add, then More, then **Python**, the first under Also ("Code" is taken by the Builder's Code tab).
 - The row **Draws** opens a list of the project's own widgets and drawing functions. Choosing one draws it in the preview, where the layer sits.
 - Layers go over and under it. It takes the same place and size rows as any layer, plus padding, background, corners and opacity.
 - A tap on it in the preview chooses the whole layer. Nothing inside it can be chosen or changed here: the Builder never reads the code back.

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T20:23:10.691406+00:00",
+ "at": "2026-12-31T20:26:17.348611+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] Repair the Settings crash",
    "model": "opus",
    "started": "2026-12-31T19:51:32.926Z",
-   "seconds": 1897,
+   "seconds": 2084,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] New layer lands clear of others",
    "model": "sonnet",
    "started": "2026-12-31T20:10:12.117Z",
-   "seconds": 778,
+   "seconds": 965,
    "finished": null,
    "effort": "high"
   }
@@ -118,9 +118,9 @@
    "pct": 91.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T15:03:08.977405-05:00"
+   "read_at": "2026-12-31T15:09:53.929694-05:00"
   },
-  "read_at": "2026-12-31T20:23:00+00:00",
+  "read_at": "2026-12-31T20:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -178,17 +178,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a4",
-    "task": "T-13352",
-    "k": "ops",
-    "t": "Report how merge groups and Sloppy work",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T13:53:34-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "a5",
     "task": "T-12693",
     "k": "build",
@@ -239,14 +228,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T15:16:00-05:00",
+   "at": "2026-12-31T15:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T15:23:00-05:00",
+  "at": "2026-12-31T15:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -433,8 +422,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T20:22:54Z",
+  "at": "2026-12-31T20:25:54Z",
   "s": {
+   "T-13352": [
+    "mergeq",
+    "1st to merge",
+    1798748754397
+   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -447,16 +441,17 @@
    ]
   },
   "nm": {
+   "T-13352": "Report how merge groups and Sloppy work",
    "T-12106": "Merge app changes after a quick check",
    "T-15219": "Repair the crash when Settings opens"
   }
  },
  "ln": {
-  "at": "2026-12-31T20:22:54Z",
+  "at": "2026-12-31T20:25:54Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -465,12 +460,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8474
+    "parked": 8477
    },
    "cur": [],
    "ld": [
@@ -480,12 +475,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T20:22:30Z",
-    "ld": 2.68,
+    "at": "2026-12-31T20:25:56Z",
+    "ld": 3.8,
     "c": 8,
     "sb": 0,
     "dk": [
-     33.2,
+     33.1,
      228.3
     ],
     "ss": [
@@ -495,16 +490,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T20:11:02Z",
-    "ld": 10.57,
+    "at": "2026-12-31T20:25:38Z",
+    "ld": 18.54,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     276.2,
+     274.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-asked"
     ]
    }
@@ -512,13 +508,13 @@
  },
  "hc": {
   "wait": {
-   "n": 1,
+   "n": 2,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T20:14:54+00:00",
+   "counted": "2026-12-31T20:25:22+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -526,7 +522,7 @@
      "open": true
     },
     "other": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -536,15 +532,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T20:23:10+00:00"
+   "at": "2026-12-31T20:26:17+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T20:23:04+00:00"
+   "at": "2026-12-31T20:26:17+00:00"
   }
  },
  "fw": {
-  "at": 1798748518,
+  "at": 1798748761,
   "s": [
    [
     "main",
@@ -639,15 +635,6 @@
     "T-15219",
     "building",
     1798747449,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13352",
-    "building",
-    1798743214,
     [],
     0,
     0
@@ -889,16 +876,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798748574,
+  "at": 1798748754,
   "n": 5,
-  "j": [
-   [
-    "T-14808",
-    2,
-    3,
-    1798747862
-   ]
-  ],
+  "j": [],
   "wn": 0
  },
  "operators": [
@@ -945,15 +925,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T13:53:34-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-31T13:07:22-05:00"
   },
   {
@@ -986,12 +957,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 6,
-  "total": 8,
-  "at": "3:23 PM",
+  "lanes": 5,
+  "total": 7,
+  "at": "3:26 PM",
   "why": "",
-  "at_iso": "2026-12-31T20:23:00+00:00",
+  "at_iso": "2026-12-31T20:26:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:26 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T19:34:05.760994+00:00",
+ "at": "2026-12-31T19:37:12.155931+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,19 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "",
    "task": "[review] Sign T-12822's one-line mend",
    "model": "opus",
    "started": "2026-12-31T19:32:33.499Z",
-   "seconds": 92,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-31T19:34:27.248000+00:00"
+  },
   {
    "name": "",
    "task": "[review] Read T-14874's last commit",
@@ -52,14 +50,6 @@
    "started": "2026-12-31T15:47:19.134Z",
    "seconds": null,
    "finished": "2026-12-31T16:49:16.118000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[plan] T-15199 Igniem decides the closings",
-   "model": "sonnet",
-   "started": "2026-12-31T16:35:20.431Z",
-   "seconds": null,
-   "finished": "2026-12-31T16:41:40.824000+00:00"
   }
  ],
  "queue": {
@@ -111,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T14:20:21.466454-05:00"
   },
-  "read_at": "2026-12-31T19:34:00+00:00",
+  "read_at": "2026-12-31T19:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -237,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T14:34:00-05:00",
+  "at": "2026-12-31T14:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -254,17 +244,7 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [
-   {
-    "k": "review",
-    "t": "Add a value first and copy the next one",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T19:32:33.499Z",
-    "o": "c",
-    "task": "T-12822"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -417,26 +397,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T19:33:55Z",
+  "at": "2026-12-31T19:37:12Z",
   "s": {
    "T-11974": [
     "mergeq",
     "1st to merge",
-    1798744795786
+    1798744812155
    ],
-   "T-12106": [
-    "testing",
-    "MacBook \u00b7 test",
+   "T-12693": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
    "T-11974": "Check every test widget on the company iPhone",
-   "T-12106": "Merge app changes after a quick check"
+   "T-12693": "Add photos, costs, handoffs and queued messages to AI chats"
   }
  },
  "ln": {
-  "at": "2026-12-31T19:33:55Z",
+  "at": "2026-12-31T19:37:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -449,12 +429,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 14,
+    "inline": 17,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8425
+    "parked": 8428
    },
    "cur": [],
    "ld": [
@@ -464,12 +444,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T19:33:56Z",
-    "ld": 0.88,
+    "at": "2026-12-31T19:36:46Z",
+    "ld": 1.34,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.4,
+     32.5,
      228.3
     ],
     "ss": [
@@ -479,15 +459,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T19:27:38Z",
-    "ld": 24.03,
+    "at": "2026-12-31T19:35:00Z",
+    "ld": 24.96,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     280.4,
+     279.3,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
      "itsthecompany-runner-asked"
     ]
    }
@@ -501,7 +482,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T19:21:49+00:00",
+   "counted": "2026-12-31T19:34:12+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -519,15 +500,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T19:34:05+00:00"
+   "at": "2026-12-31T19:37:12+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T19:33:55+00:00"
+   "at": "2026-12-31T19:36:59+00:00"
   }
  },
  "fw": {
-  "at": 1798745534,
+  "at": 1798745780,
   "s": [
    [
     "main",
@@ -827,7 +808,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798745635,
+  "at": 1798745832,
   "n": 5,
   "j": [
    [
@@ -859,9 +840,15 @@
     0,
     null,
     1798745511
+   ],
+   [
+    "T-12822",
+    0,
+    null,
+    1798745703
    ]
   ],
-  "wn": 3
+  "wn": 5
  },
  "operators": [
   {
@@ -947,13 +934,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "2:34 PM",
+  "total": 6,
+  "at": "2:37 PM",
   "why": "",
-  "at_iso": "2026-12-31T19:34:00+00:00",
+  "at_iso": "2026-12-31T19:37:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:34 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:37 PM ET</p></section>"
  }
 }

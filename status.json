@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T22:26:15.691502+00:00",
+ "at": "2026-12-31T22:30:23.768905+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 297,
+  "runnable_count": 296,
   "blocked_count": 29
  },
  "meter": {
@@ -66,33 +66,10 @@
    "pct": 93.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T17:21:41.736028-05:00"
+   "read_at": "2026-12-31T17:24:24.598180-05:00"
   },
-  "read_at": "2026-12-31T22:28:00+00:00",
-  "running": [
-   {
-    "lane": "a2",
-    "task": "T-14696",
-    "k": "tools",
-    "t": "Run browser and site tests on the MacBook",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T17:24:22-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-11014",
-    "k": "process",
-    "t": "Re-apply the approved P1 guard change",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T17:24:23-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   }
-  ]
+  "read_at": "2026-12-31T22:31:00+00:00",
+  "running": []
  },
  "api_credits": [
   {
@@ -128,7 +105,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T17:28:00-05:00",
+  "at": "2026-12-31T17:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -220,7 +197,7 @@
    }
   ],
   "count": {
-   "next": 297,
+   "next": 296,
    "wait": 0,
    "blocked": 29,
    "you": 25
@@ -274,20 +251,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T22:26:15Z",
+  "at": "2026-12-31T22:30:23Z",
   "s": {
-   "T-12808": [
+   "T-13375": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-15237": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ]
   },
   "nm": {
-   "T-12808": "Take the theme button out of the Builder"
+   "T-13375": "Make every new thing its own item",
+   "T-15237": "Let a Builder design be larger than 256 KB"
   }
  },
  "ln": {
-  "at": "2026-12-31T22:26:15Z",
+  "at": "2026-12-31T22:30:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -305,7 +288,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 26
+    "parked": 30
    },
    "cur": [],
    "ld": [
@@ -315,12 +298,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T22:25:32Z",
-    "ld": 11.8,
+    "at": "2026-12-31T22:30:37Z",
+    "ld": 8.99,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.1,
+     25.6,
      228.3
     ],
     "ss": [
@@ -330,18 +313,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T22:25:08Z",
-    "ld": 42.41,
+    "at": "2026-12-31T22:29:33Z",
+    "ld": 46.11,
     "c": 12,
-    "sb": 3,
+    "sb": 1,
     "dk": [
-     279.1,
+     277.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5",
-     "itsthecompany-runner-asked"
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -372,15 +353,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T22:26:15+00:00"
+   "at": "2026-12-31T22:30:23+00:00"
   },
   "bl": {
    "n": 29,
-   "at": "2026-12-31T22:26:15+00:00"
+   "at": "2026-12-31T22:30:23+00:00"
   }
  },
  "fw": {
-  "at": 1798755884,
+  "at": 1798756203,
   "s": [
    [
     "main",
@@ -666,27 +647,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798755975,
+  "at": 1798756223,
   "n": 5,
   "j": [
-   [
-    "T-12808",
-    2,
-    1,
-    1798752950
-   ],
-   [
-    "T-15234",
-    0,
-    null,
-    1798754274
-   ],
-   [
-    "T-14892",
-    2,
-    3,
-    1798754783
-   ],
    [
     "T-13375",
     2,
@@ -698,6 +661,12 @@
     0,
     null,
     1798755249
+   ],
+   [
+    "T-15228",
+    0,
+    null,
+    1798756164
    ]
   ],
   "wn": 2
@@ -709,33 +678,26 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T17:25:14-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T17:24:22-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T17:24:22-05:00"
+   "t": "Inbox \u2013 Evan's 5:29 PM Message on GitHub",
+   "at": "2026-12-31T17:30:12-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-31T22:23:06Z",
   "seconds": 124.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8266982282",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Any update here?"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -749,12 +711,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "5:28 PM",
-  "why": "",
-  "at_iso": "2026-12-31T22:28:00+00:00",
+  "lanes": 0,
+  "total": 0,
+  "at": "5:31 PM",
+  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
+  "at_iso": "2026-12-31T22:31:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:31 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

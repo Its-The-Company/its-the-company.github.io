@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T19:28:00.483088+00:00",
+ "at": "2026-12-31T19:31:02.274215+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 278,
+  "runnable_count": 277,
   "blocked_count": 44
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T14:05:02.373698-05:00"
   },
-  "read_at": "2026-12-31T19:28:00+00:00",
+  "read_at": "2026-12-31T19:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -187,7 +187,7 @@
     "t": "Build the new Gallery as one owned piece",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-31T06:32:43-05:00",
+    "at": "2026-12-31T14:29:57-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T14:28:00-05:00",
+  "at": "2026-12-31T14:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +310,31 @@
   ],
   "done": [
    {
+    "t": "The note of which widget to fill in next is kept by its own small file.",
+    "at": "2026-12-31T14:28:00-05:00"
+   },
+   {
     "t": "When a script in the Builder asks a question you can type the answer under it, and a warning...",
     "at": "2026-12-31T14:09:00-05:00"
    },
    {
     "t": "Commits the merge gate blocked per day stayed within its limit of 1 commits for a full day, so...",
     "at": "2026-12-31T13:48:00-05:00"
-   },
-   {
-    "t": "Edit with AI is now told how to make a tap's move really move, and to keep a drawn loop to a...",
-    "at": "2026-12-31T13:37:00-05:00"
    }
   ],
   "count": {
-   "next": 278,
+   "next": 277,
    "wait": 0,
    "blocked": 44,
    "you": 40
   },
   "fin": {
-   "n": 27,
+   "n": 28,
    "rows": [
+    [
+     "T-14872",
+     "Fill in the widget on a..."
+    ],
     [
      "T-11878",
      "Answer a script's question..."
@@ -350,10 +354,6 @@
     [
      "T-13894",
      "Make every widget possible..."
-    ],
-    [
-     "T-15209",
-     "Draw round three of Amper's look"
     ]
    ]
   }
@@ -397,12 +397,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T19:28:00Z",
+  "at": "2026-12-31T19:30:53Z",
   "s": {
    "T-11974": [
     "mergeq",
     "1st to merge",
-    1798744800483
+    1798744793571
    ],
    "T-12106": [
     "testing",
@@ -416,7 +416,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T19:28:00Z",
+  "at": "2026-12-31T19:30:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -425,16 +425,16 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 3
+    "parked": 4
    },
    "m": {
     "checking": null,
-    "inline": 8,
+    "inline": 11,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8419
+    "parked": 4343
    },
    "cur": [],
    "ld": [
@@ -444,8 +444,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T19:28:01Z",
-    "ld": 0.79,
+    "at": "2026-12-31T19:30:11Z",
+    "ld": 0.71,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -499,15 +499,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T19:28:00+00:00"
+   "at": "2026-12-31T19:31:02+00:00"
   },
   "bl": {
    "n": 44,
-   "at": "2026-12-31T19:27:48+00:00"
+   "at": "2026-12-31T19:31:02+00:00"
   }
  },
  "fw": {
-  "at": 1798745164,
+  "at": 1798745412,
   "s": [
    [
     "main",
@@ -529,29 +529,12 @@
    ],
    [
     "main",
-    "T-12822",
-    "merging",
-    1798743746,
-    [
-     [
-      "T-14909",
-      4,
-      1798743746,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-14911",
     "merging",
     1798744818,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -620,7 +603,7 @@
     "b",
     "T-13548",
     "building",
-    1798716763,
+    1798745397,
     [],
     0,
     0
@@ -628,7 +611,7 @@
   ],
   "mh": [
    1,
-   1798744818,
+   1798745304,
    0
   ],
   "pr": 1,
@@ -824,7 +807,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798745280,
+  "at": 1798745453,
   "n": 5,
   "j": [
    [
@@ -850,15 +833,9 @@
     2,
     1,
     1798745254
-   ],
-   [
-    "T-14911",
-    0,
-    null,
-    1798744842
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -922,7 +899,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T06:32:43-05:00"
+   "at": "2026-12-31T14:29:57-05:00"
   }
  ],
  "reply": {
@@ -947,10 +924,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "2:28 PM",
+  "at": "2:31 PM",
   "why": "",
-  "at_iso": "2026-12-31T19:28:00+00:00",
+  "at_iso": "2026-12-31T19:31:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:31 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T13:29:07.591693+00:00",
+ "at": "2026-12-31T13:32:17.548869+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,7 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
+ "workers": [
+  {
+   "name": "",
+   "task": "[review] Read the joined Edit with AI texts",
+   "model": "opus",
+   "started": "2026-12-31T13:30:09.304Z",
+   "seconds": 128,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
  "who": "",
  "recent": [
   {
@@ -31,7 +41,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 753,
+  "runnable_count": 754,
   "blocked_count": 40
  },
  "meter": {
@@ -77,7 +87,7 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T13:29:00+00:00",
+  "read_at": "2026-12-31T13:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -204,7 +214,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T08:29:00-05:00",
+  "at": "2026-12-31T08:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -221,7 +231,16 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "k": "review",
+    "t": "Read the joined Edit with AI texts",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T13:30:09.304Z",
+    "o": "c"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -300,7 +319,7 @@
    }
   ],
   "count": {
-   "next": 753,
+   "next": 754,
    "wait": 0,
    "blocked": 40,
    "you": 32
@@ -362,7 +381,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T13:29:07Z",
+  "at": "2026-12-31T13:32:17Z",
   "s": {
    "T-13680": [
     "mergetest",
@@ -393,7 +412,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T13:29:07Z",
+  "at": "2026-12-31T13:32:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -411,7 +430,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8060
+    "parked": 8063
    },
    "cur": [],
    "ld": [
@@ -421,8 +440,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T13:29:09Z",
-    "ld": 3.55,
+    "at": "2026-12-31T13:31:33Z",
+    "ld": 3.92,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -478,15 +497,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T13:29:07+00:00"
+   "at": "2026-12-31T13:32:17+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T13:29:07+00:00"
+   "at": "2026-12-31T13:32:17+00:00"
   }
  },
  "fw": {
-  "at": 1798723697,
+  "at": 1798723818,
   "s": [
    [
     "main",
@@ -527,8 +546,8 @@
    [
     "main",
     "T-14346",
-    "held",
-    1798578416,
+    "review",
+    1798723811,
     [],
     0,
     0
@@ -641,7 +660,7 @@
   ],
   "mh": [
    1,
-   1798723539,
+   1798723811,
    0
   ],
   "pr": 1,
@@ -762,12 +781,12 @@
   "x": [
    "held",
    "T-12045",
-   3474,
-   2
+   3476,
+   1
   ]
  },
  "ck": {
-  "at": 1798723747,
+  "at": 1798723937,
   "n": 5,
   "j": [
    [
@@ -787,9 +806,15 @@
     0,
     null,
     1798723486
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798723854
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -873,13 +898,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 6,
-  "total": 6,
-  "at": "8:29 AM",
+  "total": 7,
+  "at": "8:32 AM",
   "why": "",
-  "at_iso": "2026-12-31T13:29:00+00:00",
+  "at_iso": "2026-12-31T13:32:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:32 AM ET</p></section>"
  }
 }

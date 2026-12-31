@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T03:22:08.716800+00:00",
+ "at": "2026-12-31T03:25:16.218467+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 753,
+  "runnable_count": 752,
   "blocked_count": 40
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T21:52:59.194993-05:00"
   },
-  "read_at": "2026-12-31T03:22:00+00:00",
+  "read_at": "2026-12-31T03:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T22:22:00-05:00",
+  "at": "2026-12-30T22:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,27 +310,31 @@
   ],
   "done": [
    {
+    "t": "Messages asking 167 companies and Apple for permission to use the real icons of 245 apps are...",
+    "at": "2026-12-30T22:22:00-05:00"
+   },
+   {
     "t": "The Weather Crayon widget in the Gallery is now the version Evan drew, which shows the sky as it...",
     "at": "2026-12-30T22:14:00-05:00"
    },
    {
     "t": "The Neon sign widget, one of four new looks (chalk, fogged window, neon and cross-stitch), was...",
     "at": "2026-12-30T22:14:00-05:00"
-   },
-   {
-    "t": "In internal builds, if you leave the Builder and send a widget right away, the newest design...",
-    "at": "2026-12-30T22:06:00-05:00"
    }
   ],
   "count": {
-   "next": 753,
+   "next": 752,
    "wait": 0,
    "blocked": 40,
    "you": 31
   },
   "fin": {
-   "n": 87,
+   "n": 88,
    "rows": [
+    [
+     "T-14423",
+     "Draft requests to use real..."
+    ],
     [
      "T-14813",
      "Put Evan's Crayon into the..."
@@ -350,10 +354,6 @@
     [
      "T-14651",
      "Say when a Python layer's..."
-    ],
-    [
-     "T-15025",
-     "Put the chosen store name in..."
     ]
    ]
   }
@@ -397,13 +397,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T03:22:08Z",
+  "at": "2026-12-31T03:25:05Z",
   "s": {
-   "T-14423": [
-    "mergeq",
-    "1st to merge",
-    1798686908716
-   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -421,18 +416,17 @@
    ]
   },
   "nm": {
-   "T-14423": "Draft requests to use real app icons",
    "T-12106": "Merge app changes after a quick check",
    "T-11974": "Check every test widget on the company iPhone",
    "T-12731": "Make Dice really tumble on the Home Screen"
   }
  },
  "ln": {
-  "at": "2026-12-31T03:22:08Z",
+  "at": "2026-12-31T03:25:05Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -441,12 +435,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 7,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4374
+    "parked": 4377
    },
    "cur": [],
    "ld": [
@@ -456,12 +450,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T03:21:45Z",
-    "ld": 2.74,
+    "at": "2026-12-31T03:24:47Z",
+    "ld": 3.33,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.1,
+     27.9,
      228.3
     ],
     "ss": [
@@ -473,12 +467,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-31T03:20:36Z",
-    "ld": 29.79,
+    "at": "2026-12-31T03:22:54Z",
+    "ld": 26.65,
     "c": 12,
     "sb": 3,
     "dk": [
-     270.4,
+     270.3,
      926.4
     ],
     "sn": [
@@ -515,15 +509,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T03:22:08+00:00"
+   "at": "2026-12-31T03:25:16+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T03:22:08+00:00"
+   "at": "2026-12-31T03:25:05+00:00"
   }
  },
  "fw": {
-  "at": 1798687310,
+  "at": 1798687435,
   "s": [
    [
     "main",
@@ -1066,17 +1060,22 @@
     "T-13211",
     1798686888,
     0
+   ],
+   [
+    "T-14423",
+    1798687370,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2868,
+   2870,
    1
   ]
  },
  "ck": {
-  "at": 1798687328,
+  "at": 1798687505,
   "n": 5,
   "j": [
    [
@@ -1193,10 +1192,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "10:22 PM",
+  "at": "10:25 PM",
   "why": "",
-  "at_iso": "2026-12-31T03:22:00+00:00",
+  "at_iso": "2026-12-31T03:25:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:25 PM ET</p></section>"
  }
 }

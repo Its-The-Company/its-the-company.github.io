@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T13:38:22.511733+00:00",
+ "at": "2026-12-31T13:41:21.301743+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,19 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "",
    "task": "[review] Read the joined Edit with AI texts",
    "model": "opus",
    "started": "2026-12-31T13:30:09.304Z",
-   "seconds": 493,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-31T13:40:23.250000+00:00"
+  },
   {
    "name": "",
    "task": "[review] T-14652 settle diff",
@@ -41,16 +39,16 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 754,
+  "runnable_count": 757,
   "blocked_count": 40
  },
  "meter": {
   "weekly": {
    "pct": 96.0,
-   "resets_at": "2027-01-03T02:00:00-05:00",
+   "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-31T08:11:26.547758-05:00",
-   "source": "live",
+   "read_at": "2026-12-31T08:39:36.803616-05:00",
+   "source": "usage",
    "left": 4.0,
    "left_words": "of your weekly allowance left"
   },
@@ -58,10 +56,10 @@
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-31T08:04:17.441445-05:00",
+   "read_at": "2026-12-31T08:39:36.803616-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-31T08:11:26.547758-05:00"
+  "read_at": "2026-12-31T08:39:36.803616-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -87,7 +85,7 @@
    "of": 3,
    "read_at": "2026-12-31T06:04:50.418016-05:00"
   },
-  "read_at": "2026-12-31T13:38:00+00:00",
+  "read_at": "2026-12-31T13:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -198,7 +196,7 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -207,14 +205,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T08:32:00-05:00",
+   "at": "2026-12-31T08:39:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T08:38:00-05:00",
+  "at": "2026-12-31T08:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -231,16 +229,7 @@
  },
  "lanes": [],
  "tasks": {
-  "run": [
-   {
-    "k": "review",
-    "t": "Read the joined Edit with AI texts",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T13:30:09.304Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -319,7 +308,7 @@
    }
   ],
   "count": {
-   "next": 754,
+   "next": 757,
    "wait": 0,
    "blocked": 40,
    "you": 32
@@ -381,7 +370,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T13:38:05Z",
+  "at": "2026-12-31T13:41:21Z",
   "s": {
    "T-13680": [
     "mergetest",
@@ -412,7 +401,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T13:38:05Z",
+  "at": "2026-12-31T13:41:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -430,7 +419,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8069
+    "parked": 8072
    },
    "cur": [],
    "ld": [
@@ -440,12 +429,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T13:37:43Z",
-    "ld": 2.89,
+    "at": "2026-12-31T13:40:58Z",
+    "ld": 2.93,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.0,
+     21.4,
      228.3
     ],
     "ss": [
@@ -497,15 +486,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T13:38:22+00:00"
+   "at": "2026-12-31T13:41:21+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T13:38:22+00:00"
+   "at": "2026-12-31T13:41:13+00:00"
   }
  },
  "fw": {
-  "at": 1798724189,
+  "at": 1798724437,
   "s": [
    [
     "main",
@@ -781,12 +770,12 @@
   "x": [
    "held",
    "T-12045",
-   3482,
+   3487,
    1
   ]
  },
  "ck": {
-  "at": 1798724285,
+  "at": 1798724481,
   "n": 5,
   "j": [
    [
@@ -817,8 +806,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-31T08:37:24-05:00"
+   "t": "Inbox \u2013 Evan's 8:40 AM Message on GitHub",
+   "at": "2026-12-31T08:40:32-05:00"
   },
   {
    "w": "Operator",
@@ -835,7 +824,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 2 tasks",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-31T05:58:20-05:00"
   },
   {
@@ -879,12 +868,24 @@
   "sent": "2026-12-31T13:35:55Z",
   "seconds": 88.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8255545617",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "How much is left from the issues..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -892,13 +893,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "8:38 AM",
+  "total": 6,
+  "at": "8:41 AM",
   "why": "",
-  "at_iso": "2026-12-31T13:38:00+00:00",
+  "at_iso": "2026-12-31T13:41:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:41 AM ET</p></section>"
  }
 }

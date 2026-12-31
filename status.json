@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T02:26:16.689572+00:00",
+ "at": "2026-12-31T02:29:19.155212+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 756,
+  "runnable_count": 755,
   "blocked_count": 39
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T21:08:36.825248-05:00"
   },
-  "read_at": "2026-12-31T02:26:00+00:00",
+  "read_at": "2026-12-31T02:29:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -216,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T21:26:00-05:00",
+  "at": "2026-12-30T21:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -299,27 +299,31 @@
   ],
   "done": [
    {
+    "t": "Amper tells you when a Python layer's setting changes nothing, and takes back a value that stops...",
+    "at": "2026-12-30T21:26:00-05:00"
+   },
+   {
     "t": "Our App Store page draft and the page about the name now carry the store name Jeremy picked,...",
     "at": "2026-12-30T21:06:00-05:00"
    },
    {
     "t": "When you write a widget yourself in a project made with Write Python, its options now show in...",
     "at": "2026-12-30T21:02:00-05:00"
-   },
-   {
-    "t": "The two private-site tests that failed on the MacBook now leave the parts that need a network, a...",
-    "at": "2026-12-30T20:51:00-05:00"
    }
   ],
   "count": {
-   "next": 756,
+   "next": 755,
    "wait": 0,
    "blocked": 39,
    "you": 30
   },
   "fin": {
-   "n": 82,
+   "n": 83,
    "rows": [
+    [
+     "T-14651",
+     "Say when a Python layer's..."
+    ],
     [
      "T-15025",
      "Put the chosen store name in..."
@@ -339,10 +343,6 @@
     [
      "T-14910",
      "Draw the preview at this..."
-    ],
-    [
-     "T-14650",
-     "Show a Python layer's..."
     ]
    ]
   }
@@ -386,12 +386,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T02:26:05Z",
+  "at": "2026-12-31T02:28:59Z",
   "s": {
    "T-14403": [
     "mergeq",
     "1st to merge",
-    1798683845252
+    1798683839629
    ],
    "T-13680": [
     "mergetest",
@@ -423,7 +423,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T02:26:05Z",
+  "at": "2026-12-31T02:28:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -436,12 +436,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7397
+    "parked": 7400
    },
    "cur": [],
    "ld": [
@@ -451,12 +451,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T02:25:53Z",
+    "at": "2026-12-31T02:29:03Z",
     "ld": 1.19,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.4,
+     24.3,
      228.3
     ],
     "ss": [
@@ -466,40 +466,38 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T02:21:48Z",
-    "ld": 34.74,
+    "at": "2026-12-31T02:28:14Z",
+    "ld": 32.22,
     "c": 12,
-    "sb": 4,
+    "sb": 2,
     "dk": [
-     270.1,
+     270.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 0,
+   "n": 1,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 0,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T02:18:09+00:00",
+   "counted": "2026-12-31T02:28:24+00:00",
    "by": {
     "app": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -509,15 +507,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T02:26:16+00:00"
+   "at": "2026-12-31T02:29:19+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-31T02:26:16+00:00"
+   "at": "2026-12-31T02:29:10+00:00"
   }
  },
  "fw": {
-  "at": 1798683903,
+  "at": 1798684153,
   "s": [
    [
     "main",
@@ -587,6 +585,15 @@
     "T-14871",
     "held",
     1798626904,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-14427",
+    "building",
+    1798683903,
     [],
     0,
     0
@@ -1032,17 +1039,22 @@
     "T-15025",
     1798682736,
     0
+   ],
+   [
+    "T-14651",
+    1798683996,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2811,
+   2815,
    1
   ]
  },
  "ck": {
-  "at": 1798683965,
+  "at": 1798684139,
   "n": 5,
   "j": [
    [
@@ -1052,13 +1064,13 @@
     1798680523
    ],
    [
-    "T-13369",
-    2,
+    "T-14775",
     0,
-    1798681828
+    null,
+    1798684097
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1147,10 +1159,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "9:26 PM",
+  "at": "9:29 PM",
   "why": "",
-  "at_iso": "2026-12-31T02:26:00+00:00",
+  "at_iso": "2026-12-31T02:29:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:26 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:29 PM ET</p></section>"
  }
 }

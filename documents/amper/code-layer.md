@@ -241,6 +241,8 @@ Inline sizes read "face() error"; the circle reads "Error". The returned tree is
 - *"Uses the web"* is said when the run has no network and the file asked for it at any time before it failed, by `net` or by a socket: as it loaded, as it planned or as it drew, and also when it caught the refusal and then had no widget, no view or no picture to show. Code that draws without the answer is drawn.
 - *A whole widget's `ui.set_link`* only opens its address, and the log says so. Left as it was, the app would have applied the design's own rule of that name.
 
+**Said to the app as well (T-13680).** A preview can be asked whether each layer drew, and is told the sizes and the kind of fault, with none of these words: [`bridge-contract.md`](bridge-contract.html) section 7, "Which layers drew". No screen asks yet.
+
 **No time limit of the layer's own.** A drawing that came back is always shown. The 1 second share this note first proposed would have put "took too long" over good drawings: on a tester's iPhone, 12 of 21 widget runs PyWidget made in the background took over 1 second (the slowest 1.46) and every one drew. Nor could it stop code that never returns; only the run's own limit can: 2 seconds in the widget, 5 when PyWidget runs it. The one clock the layer shares is the timeline's: later dates stop being drawn at 0.8 seconds.
 
 ## 7. Old designs, older apps, places it can't go

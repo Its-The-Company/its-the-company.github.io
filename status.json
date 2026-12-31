@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T01:45:49.022017+00:00",
+ "at": "2026-12-31T01:48:32.818320+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 760,
+  "runnable_count": 759,
   "blocked_count": 37
  },
  "meter": {
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T20:22:04.891992-05:00"
   },
-  "read_at": "2026-12-31T01:45:00+00:00",
+  "read_at": "2026-12-31T01:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -111,6 +111,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-30T20:44:14-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-12731",
+    "k": "build",
+    "t": "Make Dice really tumble on the Home Screen",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-30T20:48:02-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -205,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T20:45:00-05:00",
+  "at": "2026-12-30T20:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -288,20 +299,20 @@
   ],
   "done": [
    {
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-30T20:48:00-05:00"
+   },
+   {
     "t": "A MacBook test of the app can no longer be asked with too little time to build it: under 15...",
     "at": "2026-12-30T20:24:00-05:00"
    },
    {
     "t": "Once a widget has been on an iPhone's screen, the editing screen should draw it at that iPhone's...",
     "at": "2026-12-30T20:17:00-05:00"
-   },
-   {
-    "t": "A Python layer's panel now has a row for each setting its code names, such as a number, a color,...",
-    "at": "2026-12-30T20:16:00-05:00"
    }
   ],
   "count": {
-   "next": 760,
+   "next": 759,
    "wait": 0,
    "blocked": 37,
    "you": 28
@@ -375,17 +386,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T01:45:49Z",
+  "at": "2026-12-31T01:48:22Z",
   "s": {
    "T-13719": [
     "mergeq",
     "1st to merge",
-    1798681549022
+    1798681582745
    ],
    "T-14995": [
     "mergeq",
     "2nd to merge",
-    1798681309022
+    1798681282745
    ],
    "T-13211": [
     "mergetest",
@@ -401,6 +412,11 @@
     "merged",
     "on main 2:14 PM ET",
     1798658083000
+   ],
+   "T-12731": [
+    "merged",
+    "on main 2:00 PM ET",
+    1798657200000
    ]
   },
   "nm": {
@@ -408,11 +424,12 @@
    "T-14995": "Fix a MacBook test job that failed",
    "T-13211": "Build the chalk, fog, neon and stitch looks",
    "T-11974": "Check every test widget on the company iPhone",
-   "T-13894": "Make every widget possible in the Builder"
+   "T-13894": "Make every widget possible in the Builder",
+   "T-12731": "Make Dice really tumble on the Home Screen"
   }
  },
  "ln": {
-  "at": "2026-12-31T01:45:49Z",
+  "at": "2026-12-31T01:48:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -425,12 +442,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 7357
+    "parked": 7359
    },
    "cur": [],
    "ld": [
@@ -440,8 +457,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T01:45:53Z",
-    "ld": 3.17,
+    "at": "2026-12-31T01:47:57Z",
+    "ld": 2.72,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -455,12 +472,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T01:45:32Z",
-    "ld": 61.06,
+    "at": "2026-12-31T01:46:59Z",
+    "ld": 65.22,
     "c": 12,
     "sb": 4,
     "dk": [
-     271.1,
+     270.8,
      926.4
     ],
     "sn": [
@@ -476,19 +493,19 @@
   "wait": {
    "n": 2,
    "limit": 20,
-   "in_line": 1,
-   "parked": 1,
+   "in_line": 2,
+   "parked": 0,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T01:36:37+00:00",
+   "counted": "2026-12-31T01:47:04+00:00",
    "by": {
     "app": {
-     "n": 2,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -498,15 +515,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T01:45:49+00:00"
+   "at": "2026-12-31T01:48:32+00:00"
   },
   "bl": {
    "n": 37,
-   "at": "2026-12-31T01:45:49+00:00"
+   "at": "2026-12-31T01:48:32+00:00"
   }
  },
  "fw": {
-  "at": 1798681520,
+  "at": 1798681640,
   "s": [
    [
     "main",
@@ -585,15 +602,6 @@
     "T-15062",
     "building",
     1798681454,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13719",
-    "building",
-    1798666752,
     [],
     0,
     0
@@ -1020,12 +1028,12 @@
   "x": [
    "held",
    "T-12045",
-   2771,
+   2773,
    1
   ]
  },
  "ck": {
-  "at": 1798681549,
+  "at": 1798681702,
   "n": 5,
   "j": [
    [
@@ -1039,9 +1047,15 @@
     2,
     0,
     1798681033
+   ],
+   [
+    "T-13719",
+    0,
+    null,
+    1798681609
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1061,6 +1075,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-30T20:44:14-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-30T20:48:02-05:00"
   },
   {
    "w": "Operator",
@@ -1119,12 +1142,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "8:45 PM",
+  "lanes": 6,
+  "total": 6,
+  "at": "8:48 PM",
   "why": "",
-  "at_iso": "2026-12-31T01:45:00+00:00",
+  "at_iso": "2026-12-31T01:48:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:48 PM ET</p></section>"
  }
 }

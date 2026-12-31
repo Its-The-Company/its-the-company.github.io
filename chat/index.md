@@ -4,8 +4,8 @@ title: "Chat"
 description: "Igniem is making Amper, an app for building your own widgets on iPhone and iPad."
 section: "chat"
 permalink: "/chat/"
-issues: "15"
-issues_at: "7:49 PM ET, Dec 30"
+issues: "16"
+issues_at: "8:50 PM ET, Dec 30"
 ---
 
 <h1 class="vh">Chat</h1>

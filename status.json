@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T00:19:17.036798+00:00",
+ "at": "2026-12-31T00:25:15.684131+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-30T17:52:13.835035-05:00"
   },
-  "read_at": "2026-12-31T00:19:00+00:00",
+  "read_at": "2026-12-31T00:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -200,7 +200,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 26,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -209,14 +209,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-30T19:15:00-05:00",
+   "at": "2026-12-30T19:22:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-30T19:19:00-05:00",
+  "at": "2026-12-30T19:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -299,16 +299,16 @@
   ],
   "done": [
    {
+    "t": "Holding a word or tapping the caret in code now brings Select, Select All and Paste, and the...",
+    "at": "2026-12-30T19:19:00-05:00"
+   },
+   {
     "t": "Typing a bracket or a quote in front of a word no longer adds its closing half and breaks the line.",
     "at": "2026-12-30T18:59:00-05:00"
    },
    {
     "t": "When you ask Claude why a widget is wrong, it now also reads the newest run, and no longer calls...",
     "at": "2026-12-30T18:38:00-05:00"
-   },
-   {
-    "t": "Read one long Edit with AI chat from end to end, and wrote down what slowed it, where each fault...",
-    "at": "2026-12-30T18:36:00-05:00"
    }
   ],
   "count": {
@@ -318,8 +318,12 @@
    "you": 28
   },
   "fin": {
-   "n": 73,
+   "n": 74,
    "rows": [
+    [
+     "T-14913",
+     "Bring back Select All in code"
+    ],
     [
      "T-14915",
      "Leave out brackets typed..."
@@ -339,10 +343,6 @@
     [
      "T-5964",
      "Keep the Mac mini disk free..."
-    ],
-    [
-     "T-14776",
-     "Draw Crayon in the Builder again"
     ]
    ]
   }
@@ -386,7 +386,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T00:19:08Z",
+  "at": "2026-12-31T00:25:03Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -411,7 +411,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T00:19:08Z",
+  "at": "2026-12-31T00:25:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -429,7 +429,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1910
+    "parked": 1916
    },
    "cur": [],
    "ld": [
@@ -439,8 +439,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T00:18:43Z",
-    "ld": 2.32,
+    "at": "2026-12-31T00:24:48Z",
+    "ld": 1.95,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -454,16 +454,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T00:17:21Z",
-    "ld": 12.04,
+    "at": "2026-12-31T00:22:29Z",
+    "ld": 12.95,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     271.5,
+     274.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-asked",
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -495,15 +496,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T00:19:17+00:00"
+   "at": "2026-12-31T00:25:15+00:00"
   },
   "bl": {
    "n": 37,
-   "at": "2026-12-31T00:19:08+00:00"
+   "at": "2026-12-31T00:25:15+00:00"
   }
  },
  "fw": {
-  "at": 1798676241,
+  "at": 1798676615,
   "s": [
    [
     "main",
@@ -584,7 +585,7 @@
     1798665675,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -977,33 +978,44 @@
     "T-14913",
     1798675158,
     0
+   ],
+   [
+    "T-14959",
+    1798676332,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   2683,
+   2690,
    1
   ]
  },
  "ck": {
-  "at": 1798676348,
+  "at": 1798676703,
   "n": 5,
   "j": [
-   [
-    "T-14709",
-    2,
-    1,
-    1798675487
-   ],
    [
     "T-13719",
     2,
     0,
     1798676241
+   ],
+   [
+    "T-14328",
+    2,
+    1,
+    1798676394
+   ],
+   [
+    "T-9934",
+    0,
+    null,
+    1798676525
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1092,10 +1104,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "7:19 PM",
+  "at": "7:25 PM",
   "why": "",
-  "at_iso": "2026-12-31T00:19:00+00:00",
+  "at_iso": "2026-12-31T00:25:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:19 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:25 PM ET</p></section>"
  }
 }

@@ -2,7 +2,7 @@
 layout: "default"
 title: "pywidget v1: App Review notes, draft"
 section: "documents"
-description: "[App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget."
+description: "[App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a Home or Lock Screen widget."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/app-store-drafts/' | relative_url }}">← App Store Drafts</a><a href="{{ '/documents/amper/review-notes-draft.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Draft</span><span>Day 4 · Sun Oct 25</span><span><code>pywidget/docs/release/review-notes-draft.md</code></span></div><h1>pywidget v1: App Review notes, draft</h1><div class="byline"><span>By Wrenna, Market and product researcher</span></div></div>
@@ -24,26 +24,26 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 ## Notes text
 
 
-[App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
+[App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a Home or Lock Screen widget.
 
 HOW CODE RUNS
-Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) examples and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. No store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Scripts can use the network. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
+Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) examples and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. No store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The gallery shows only our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Scripts can use the network. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
 
 RUNTIME
 Bundled: CPython [3.15.1], its standard library and packages [requests, numpy, Pillow, jedi and others]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks.
-[T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. ctypes and the Objective-C runtime bridge are removed, so scripts can't call native APIs directly.]
+[T-0043 Simulator run + G8: Python reaches iOS features only through fixed Swift functions we wrote on public APIs. ctypes and the Objective-C runtime bridge are removed, so scripts can't call native APIs directly.]
 
 DEVICE FEATURES
-Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked at first need; the app works if any is refused. Photos access is add only. No HealthKit or contacts.
+Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked at first need; the app works if any is refused. Local Network is asked only if a user's script or widget reaches a device on their Wi-Fi. Photos is add only. No HealthKit or contacts.
 
 WIDGETS
 Python runs in the main app (open, background refresh, actions, buttons and controls) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension draws it and runs no Python.] Background refresh only updates the user's widgets. Controls: Run Python, Open and Run Python, Python Switch. Premade widgets ship[T-2372: , all free]. Some call GitHub, MET Norway or addresses the user can set; five games can use Game Center. [T-5829: Animated widgets show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
 
 [T-8662: LAYOUTS TAB
-The user draws layouts of their Home Screen and moves icons by hand from steps and guide pictures. The app can't change the real one, only see which of our widgets it has. Widgets on a page can share one drawn background.[T-12677: A layout can be shared as a file; its projects are others' project files, as above.] App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open (Settings > App Opens).]
+The user draws layouts of their Home Screen and moves icons by hand from guide pictures. The app can't change the real one, only see our widgets on it. A page's widgets can share one drawn background.[T-12677: A layout can be shared as a file; its projects are others' project files, as above.] App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open (Settings > App Opens).]
 
 ICLOUD SHARING
-Users can share a widget's data with people they invite, by Apple's sharing screen. It is kept in the owner's iCloud (CloudKit), copied to each device. Scripts and projects are not synced.
+Users can share a widget's data with people they invite, by Apple's sharing screen. It is in the owner's iCloud (CloudKit), copied to each device. Scripts and projects are not synced.
 
 SHORTCUTS
 App Intents: Run Script, Run Script with Input and Refresh Widgets run the user's own scripts; input is data, not code. Open Page opens a user's page.
@@ -55,11 +55,11 @@ PRIVACY
 No account, sign-in or server of ours, analytics or tracking. Scripts, widgets and logs stay on the device unless the user sends them[T-6859: or uses Edit with AI; Claude can read the project's widget logs unasked]. Game moves and scores go to Game Center. No server turns a feature on or off.
 
 DEMO
-1. Projects tab > Examples > Tip splitter > Run.
-2. Projects tab > + > Script > Create. Type print("hello"), tap Run.
-3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion.]
-4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Your widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
-5. Settings tab > Amper Pro: buy, or Restore purchase.
+1. Projects > Examples > Tip splitter > Run.
+2. Projects > + > Script > Create. Type print("hello"), tap Run.
+3. [G9: There, type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion.]
+4. Gallery > Sky > Get. Long-press Home Screen > + > [App Name] > Your widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
+5. Settings > Amper Pro: buy, or Restore purchase.
 
 
 ## Gates the bracketed text depends on
@@ -410,7 +410,8 @@ characters of headroom.
   starts with the samples apple.com and github.com, `pywidget/ios/App/Pages/PremadeSamples.swift:125`), and five games can use
   Game Center (Chess, Checkers, Tic-tac-toe, Word duel, Claims). The user's own scripts can use it too (`pywidget.match`), so
   it is in DEVICE FEATURES. The GitHub token's own clause went to make room; DEVICE FEATURES names the Keychain. T-11831
-  (open) leaves Day phases out of App Store builds, and the sentence holds without it: Site status still asks such addresses.
+  (2026-12-30) leaves Day phases out of App Store builds, and the sentence holds without it: Site status still asks such
+  addresses.
 - **Not put right, for lack of room:** the Builder, where the user makes a widget from layers without writing code, isn't
   named, and neither are a widget's Buttons; 2.3.1 (a) asks for every new feature. Whoever fills the notes names them when
   the brackets come off, and reads HOW CODE RUNS again: the script the Builder writes from the user's design is code too.
@@ -451,6 +452,20 @@ Recount 2026-12-28 (T-14335, Pernille), same check: 3990 characters, 3990 bytes,
 headroom. Pillow is in 1.0 too, so RUNTIME's list is "[requests, numpy, Pillow, jedi and others]", and "Native modules are
 signed frameworks in the bundle" lost "in the bundle" to make room. Paste the list only for a build that has been seen to
 import numpy and Pillow on an iPhone.
+
+Recount 2026-12-30 (T-11831, Idris), tools/store_copy_check.py --notes, every bracket in: 3997 characters, 3997 bytes, of
+4,000 (3990 before). Three characters of headroom.
+- **Added:** the Local Network sentence in DEVICE FEATURES, from [`pywidget/docs/design/builder-server-data.md`](builder-server-data.html), "(d) App
+  Review", shortened to fit. The note's own words ended "Nothing in the app needs it for review."; that did not fit.
+- **True only of a build without Day phases,** the one widget of ours that needs a server on the person's own network. An App
+  Store or external TestFlight build is made without it while its service file says "test" (`documents/app/build-switches.md`,
+  item 9), so the notes don't name it, and no address of ours goes in them.
+- **For the day the service file says "released"** (DRAFT, not in the notes now): "Day phases shows New York subway times from
+  our own server, live during review. Add it from the Gallery; no account or address is needed." PRIVACY's "No account,
+  sign-in or server of ours" is then false and is put right in the same change.
+- **Cut to make room, no claim lost:** "tab" in the demo steps; "the home screen" in demo step 4 and in the first paragraph;
+  "In the editor" in demo step 3; "Photos access is" is "Photos is"; "a fixed set of Swift functions" is "fixed Swift
+  functions"; "The only in-app gallery shows" is "The gallery shows only"; shorter words in LAYOUTS TAB and ICLOUD SHARING.
 
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 

@@ -637,7 +637,12 @@ td .cv-pics{--h:min(200px,40vw)}
 .cv-send:disabled{background:var(--soft-2);color:var(--muted)}
 .cv-dock textarea{display:block;width:100%;min-height:44px;max-height:40vh;padding:var(--s2) var(--s3);border:1px solid var(--accent);border-radius:var(--r-m);background:var(--bg);color:var(--ink);font:inherit;font-size:var(--fs-2);resize:none}
 .cv-to{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s2);font-size:var(--fs-0);color:var(--muted)}
-.cv-to b{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cv-to b{color:var(--ink);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* T-15101: beside a thread's title "· as <name>" holds its place, up to 60% of the line, and the title is cut first. In
+   "To Chat" there is no title to make room for: the name takes the whole line before it is cut, and "Chat" never is. */
+.cv-to>span:not(.cv-pm){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cv-thr>.cv-to>span:not(.cv-pm){flex:none;max-width:60%}
+.cv-dock:not(.cv-thr)>.cv-to>b:has(~span){flex:none}
 .cv-tools{display:flex;align-items:center;gap:var(--s2);margin-top:var(--s2)}
 .cv-tool{min-height:36px;display:inline-flex;align-items:center;gap:6px;padding:0 var(--s3);border:1px solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--ink);font:inherit;font-size:var(--fs-0);font-weight:600}
 .cv-tool[aria-pressed="true"]{background:var(--hot-bg);color:var(--hot);border-color:transparent}
@@ -879,8 +884,9 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
 .cv-dock.cv-drop{outline:2px dashed var(--accent);outline-offset:-4px}
 /* T-14945 (JeremyFries, 12-30: "the box for typing text in Chat on mobile should fill up more of the horizontal space. + and
    send (the up arrow) can be moved above"): in Chat on a phone the text box has a row of its own, the full width; + and Send
-   sit at the two ends of the row above it, with "To", Plan mode and Hide between them. At 359 px and under, and for a thread's
-   "To" line (cv-thr, a number and a title) at any phone width, "To" takes a row of its own. */
+   sit at the two ends of the row above it, with Plan mode and Hide between them. "To" is between them only while it is the
+   bare "To Chat". T-15101 (JeremyFries, friesevan #688: "Ensure there's enough space for words"): at 359 px and under, and
+   at any phone width once the line has a thread's title (cv-thr) or "· as <name>", "To" takes a row of its own, one line. */
 @media (max-width:879px){
   .cv-dock:has(>textarea):has(.cv-att){grid-template-columns:auto minmax(0,1fr) auto auto auto;
     grid-template-areas:"grip grip grip grip grip" "att to pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
@@ -891,13 +897,32 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
   .cv-dock:has(.cv-att)>.cv-to b{min-width:0;max-width:100%}.cv-dock:has(.cv-att)>.cv-to .cv-pm{display:none}
 }
 @media (max-width:879px){.cv-dock.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "att to pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
-  .cv-dock.cv-thr:has(.cv-att)>.cv-to{flex-wrap:nowrap}
-  .cv-dock.cv-thr:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
-  .cv-dock.cv-thr.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock:is(.cv-thr,:has(>.cv-to>span:not(.cv-pm))):has(.cv-att)>.cv-to{flex-wrap:nowrap}
+  .cv-dock:is(.cv-thr,:has(>.cv-to>span:not(.cv-pm))):has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
+  .cv-dock:is(.cv-thr,:has(>.cv-to>span:not(.cv-pm))).cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
 }
 @media (max-width:359px){.cv-dock:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
   .cv-dock.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to to to to" "att . pmb hide send" "rpl rpl rpl rpl rpl" "ta ta ta ta ta" "files files files files files" "hint hint hint hint hint" "out out out out out"}
-  .cv-dock:has(.cv-att)>.cv-to{flex-wrap:nowrap}}
+  .cv-dock:has(.cv-att)>.cv-to{flex-wrap:nowrap}
+  .cv-dock:has(>textarea){column-gap:var(--s1)}.cv-dock .cv-tools>.cv-tool:not(.cv-att){padding-inline:var(--s2)}}
+/* T-15101: the issue page's box. "To", "Add files" and Hide share a row while they fit, as an open issue's short line
+   does; a closed issue's words, or very large text, move the two buttons under it together. The text box and Send are next,
+   then the file list and the status. "Add files" keeps Hide's width free after itself and Hide moves back into it, so
+   the two can't be parted. The row gap keeps Hide's and Send's 44 points apart. */
+@media (max-width:879px){
+  .cv-dock:has(>textarea):has(>.ny-files){--hide:4.5em;display:flex;flex-wrap:wrap;row-gap:var(--s3)}
+  .cv-dock:has(>.ny-files)>.cv-grip{flex:0 0 calc(100% + 2*var(--s4))}
+  .cv-dock:has(>.ny-files)>.cv-to{flex:1 0 auto;max-width:100%}
+  .cv-dock:has(>.ny-files) .cv-tools>.cv-tool:not(.cv-hide){margin-left:auto;margin-right:calc(var(--hide) + var(--s2))}
+  .cv-dock:has(>.ny-files) .cv-tools>.cv-hide{width:var(--hide);justify-content:center;padding:0;margin-left:calc(-1*var(--hide) - var(--s2))}
+  .cv-dock:has(>.ny-files)>textarea{order:1;flex:1 1 calc(100% - 60px)}
+  .cv-dock:has(>.ny-files) .cv-send{order:1}
+  .cv-dock>.ny-files{order:2;flex:0 0 100%;margin:0}.cv-dock>.ny-files:empty{display:none}
+  .cv-dock:has(>.ny-files)>.cv-state{order:3;flex:0 0 100%}
+  /* T-15101: a finger's 44 points around the box's smaller buttons, without drawing them any bigger. */
+  .cv-dock .cv-tools>button,.cv-dock .cv-bar>.cv-send{position:relative}
+  .cv-dock .cv-tools>button::after,.cv-dock .cv-bar>.cv-send::after{content:"";position:absolute;inset:min(0px,calc((100% - 44px)/2))}
+}
 .iq-fold{justify-self:center;margin:var(--s1) 0}
 .cv-log.iq-f>.cv-msg:not(:last-child),.cv-log.iq-f>.cv-day:not(:nth-last-child(2)){display:none}
 {% endraw %}

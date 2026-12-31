@@ -86,16 +86,21 @@ task. A session that finishes everything except a look adds its row here before 
 
 Where: the company's iPhone SE. Pictures and films: `/Volumes/SANDISK SSD/company-scratch/T-11974-pernille/`.
 
+Stopped at 6:06 PM ET on 12-30: no UI test started on the phone, and the log names "the Developer App Certificate is not
+trusted". It was tried once, and whether the phone was online then is unknown. A person at the phone: Wi-Fi on, then
+Settings > General > VPN & Device Management > the Developer App row (Verify if it says so, else Trust); if there is no
+row, tell us.
+
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 5: T-11974: Test widgets on the company iPhone, scrolls sideways" style="--tw:1166px" markdown="1">
 
 | Task | What it is | What is left to see | On main at | Seen |
 |---|---|---|---|---|
-| T-5829 | Animate a widget from frames as a Pro view | All ten frames in order, the loop judged on film. The Pro part is gone; T-10025 removes its marks | see its record | Partly, 12-30 1:53 to 1:54 PM: the stills show frames 0 to 7 and 9, not 8; the loop is not judged; `export/`, `stills/D-*` |
+| T-5829 | Animate a widget from frames as a Pro view | All ten frames in order, the loop judged on film. The Pro part is gone; T-10025 removes its marks | see its record | 12-30, about 1:53 PM, on a film of the screen: frames 0 to 9 in order and round again, one loop each 5 s over 12 s sampled every quarter second; `stills/T-5829-loop-on-film-153pm.png`, film `export/12EB38F7-BE08-405B-B57E-4A267F35F3B7.mp4` |
 | T-5830 | Pick animation frames or take them from a video | A loop from a person's own video | 3bd17d7b17 | |
 | T-5658 | Test: Permissions | Each state of Settings; the Ask row is T-6057 | fced0ff4db | |
-| T-5660 | Test: Python in the widget | Heavy, Slow, Not allowed, Fail; the two review points on python_run.py | 7e6baafd7a | Normal only, 12-30: good at 1:32 PM, `raw/1798655549-lNGDujolqv0I.png`; at 1:32:54 PM 4 pass, 1 fail, "Runs in: the app, expected the widget", `raw/1798655586-OlY7yuJP5ld0.png` |
-| T-5661 | Test: Libraries | Posting the rows to Jeremy | 2dd900c52d | Both columns, 12-30 1:28 PM: `stills/T-5661-libraries-widget-both-columns-12-30-128pm.png` |
+| T-5660 | Test: Python in the widget | Heavy, Slow, Not allowed, Fail; the two review points on python_run.py | 7e6baafd7a | Normal only, 12-30: good at 1:32 PM, `raw/1798655549-lNGDujolqv0I.png`; at 1:32:54 PM 4 pass, 1 fail, "Runs in: the app, expected the widget", `raw/1798655586-OlY7yuJP5ld0.png`, a run the open app made (peak 197.6 MB; T-15055) |
+| T-5661 | Test: Libraries | The rows library by library to Jeremy; the totals are posted (#503 c8231586085) | 2dd900c52d | Both columns, 12-30 1:28 PM: `stills/T-5661-libraries-widget-both-columns-12-30-128pm.png` |
 | T-5662 | Test: Animation | Failed: blank on the Large size (T-14998) | 7d2ee86f04 | 12-30 1:35 to 1:46 PM, blank: `raw/1798655887-27-Lf-GFf_Iq.png` |
 
 </div>

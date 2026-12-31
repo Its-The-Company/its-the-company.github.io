@@ -81,7 +81,8 @@ Each decision gives what I chose and why. Where the cards left a choice open, th
    them. Each row's line names who uses the file ("Helper · used by word_of_day"), and a helper two or more parts
    import carries the **Shared** tag, by the rule the Code list already follows (`BuilderProjectFiles` decision 2). The
    same file then has the same name and tag on both screens. *(Open item B.)*
-5. **A tap on a widget, a Page or a script opens the Builder on that part, on Setup.** A tap on a function opens the function
+5. **A tap on a widget, a Page or a script opens the Builder on that part, on Setup** (a widget with no settings on
+   Layers: T-14875, Maren 2026-12-30). A tap on a function opens the function
    screen ([`builder-code-and-parts.md`](builder-code-and-parts.html) frame 05, unchanged). A tap on a file opens Code with that file open. Each kind's
    rule is in "What a tap on each kind does".
 6. **The Builder has three tabs, chosen with the view button that holds Layers and Code today: Setup, Layers, Code.** On
@@ -91,7 +92,8 @@ Each decision gives what I chose and why. Where the cards left a choice open, th
    no Layers, so its menu lists only Setup and Code. A Page's Layers is greyed with its reason until Pages get blocks
    (T-4478). *(Open item C.)*
 7. **The Builder is always editing. The pencil and the Setup mode go.** Opening a part opens it in editing, on the tab
-   the way in names: Setup from the parts list, Layers for a widget just made (as [`builder-layout-2.md`](builder-layout-2.html) frame 31 opens
+   the way in names: Setup from the parts list (Layers when the widget has no settings and its Layers can be opened:
+   T-14875), Layers for a widget just made (as [`builder-layout-2.md`](builder-layout-2.html) frame 31 opens
    it), and the tab that was showing when the person comes back from the function screen. Switching parts in the picker keeps
    the tab if the new part has it, and otherwise goes to Setup.
 8. **A change on Setup joins the part's draft, with the Layers and Code changes.** Today a Setup change is written at

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T15:20:33.651634+00:00",
+ "at": "2026-12-31T15:23:27.702239+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,16 +19,24 @@
  "workers": [
   {
    "name": "",
-   "task": "[review] Two newcomer repairs in Projects",
-   "model": "opus",
-   "started": "2026-12-31T15:16:37.728Z",
-   "seconds": 235,
+   "task": "[build] Send a widget only after the person's Add",
+   "model": "sonnet",
+   "started": "2026-12-31T15:22:35.400Z",
+   "seconds": 52,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "",
  "recent": [
+  {
+   "name": "",
+   "task": "[review] Two newcomer repairs in Projects",
+   "model": "opus",
+   "started": "2026-12-31T15:16:37.728Z",
+   "seconds": null,
+   "finished": "2026-12-31T15:22:00.717000+00:00"
+  },
   {
    "name": "",
    "task": "[build] Two newcomer repairs in Projects",
@@ -52,20 +60,12 @@
    "started": "2026-12-31T13:55:19.618Z",
    "seconds": null,
    "finished": "2026-12-31T14:26:06.027000+00:00"
-  },
-  {
-   "name": "",
-   "task": "[review] Sign two mended sentences",
-   "model": "opus",
-   "started": "2026-12-31T13:46:03.874Z",
-   "seconds": null,
-   "finished": "2026-12-31T13:49:08.938000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 757,
+  "runnable_count": 756,
   "blocked_count": 40
  },
  "meter": {
@@ -111,7 +111,7 @@
    "of": 3,
    "read_at": "2026-12-31T09:42:45.037013-05:00"
   },
-  "read_at": "2026-12-31T15:20:00+00:00",
+  "read_at": "2026-12-31T15:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -170,12 +170,12 @@
    },
    {
     "lane": "a4",
-    "task": "T-15190",
+    "task": "T-15176",
     "k": "fix",
-    "t": "Fix a MacBook test job that failed",
+    "t": "Say which day a layer's refused changes were left out",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-31T09:55:10-05:00",
+    "at": "2026-12-31T10:23:23-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -241,14 +241,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T10:14:00-05:00",
+   "at": "2026-12-31T10:21:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T10:20:00-05:00",
+  "at": "2026-12-31T10:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -267,11 +267,11 @@
  "tasks": {
   "run": [
    {
-    "k": "review",
-    "t": "Two newcomer repairs in Projects",
-    "m": "opus",
+    "k": "build",
+    "t": "Send a widget only after the person's Add",
+    "m": "sonnet",
     "e": "high",
-    "at": "2026-12-31T15:16:37.728Z",
+    "at": "2026-12-31T15:22:35.400Z",
     "o": "c"
    }
   ],
@@ -340,27 +340,31 @@
   ],
   "done": [
    {
+    "t": "A test failed on the busy MacBook because it gave a background check only three seconds to...",
+    "at": "2026-12-31T10:22:00-05:00"
+   },
+   {
     "t": "Evan's three favorite looks for Amper came back in nine new versions, with three new punk and...",
     "at": "2026-12-31T10:12:00-05:00"
    },
    {
     "t": "Every open app task now shows as a card on Home's task graph, also one that isn't linked to...",
     "at": "2026-12-31T09:44:00-05:00"
-   },
-   {
-    "t": "The last missing guide picture, the dark version of the Motion and Fitness question, is in; it...",
-    "at": "2026-12-31T09:32:00-05:00"
    }
   ],
   "count": {
-   "next": 757,
+   "next": 756,
    "wait": 0,
    "blocked": 40,
    "you": 32
   },
   "fin": {
-   "n": 10,
+   "n": 11,
    "rows": [
+    [
+     "T-15190",
+     "Fix a MacBook test job that..."
+    ],
     [
      "T-15174",
      "Draw round two of Amper's look"
@@ -380,10 +384,6 @@
     [
      "T-14541",
      "Make the slow command check fast"
-    ],
-    [
-     "T-12526",
-     "Keep layers clear of the..."
     ]
    ]
   }
@@ -427,7 +427,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T15:20:33Z",
+  "at": "2026-12-31T15:23:27Z",
   "s": {
    "T-13894": [
     "merged",
@@ -440,7 +440,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T15:20:33Z",
+  "at": "2026-12-31T15:23:27Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -458,7 +458,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 257
+    "parked": 260
    },
    "cur": [],
    "ld": [
@@ -468,12 +468,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T15:20:34Z",
-    "ld": 2.28,
+    "at": "2026-12-31T15:23:32Z",
+    "ld": 2.13,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.1,
+     19.0,
      228.3
     ],
     "ss": [
@@ -483,12 +483,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T15:20:04Z",
-    "ld": 8.58,
+    "at": "2026-12-31T15:21:02Z",
+    "ld": 7.99,
     "c": 12,
     "sb": 1,
     "dk": [
-     281.0,
+     280.6,
      926.4
     ],
     "sn": [
@@ -523,15 +523,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T15:20:33+00:00"
+   "at": "2026-12-31T15:23:27+00:00"
   },
   "bl": {
    "n": 40,
-   "at": "2026-12-31T15:20:33+00:00"
+   "at": "2026-12-31T15:23:27+00:00"
   }
  },
  "fw": {
-  "at": 1798730349,
+  "at": 1798730601,
   "s": [
    [
     "main",
@@ -584,7 +584,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -597,11 +597,20 @@
       1,
       1798724901,
       1,
-      0
+      1
      ]
     ],
     0,
     0
+   ],
+   [
+    "main",
+    "T-14871",
+    "merging",
+    1798730565,
+    [],
+    0,
+    1
    ],
    [
     "a",
@@ -650,15 +659,6 @@
    ],
    [
     "a",
-    "T-15190",
-    "building",
-    1798728910,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-12761",
     "building",
     1798727871,
@@ -687,7 +687,7 @@
   ],
   "mh": [
    1,
-   1798730201,
+   1798730565,
    0
   ],
   "pr": 1,
@@ -833,17 +833,22 @@
     "T-11970",
     1798729197,
     0
+   ],
+   [
+    "T-15190",
+    1798730552,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045",
-   3585,
+   3589,
    1
   ]
  },
  "ck": {
-  "at": 1798730433,
+  "at": 1798730607,
   "n": 5,
   "j": [
    [
@@ -854,15 +859,21 @@
    ],
    [
     "T-13009",
-    0,
-    null,
-    1798730290
+    2,
+    2,
+    1798730462
    ],
    [
     "T-14874",
     0,
     null,
     1798730405
+   ],
+   [
+    "T-14871",
+    0,
+    null,
+    1798730586
    ]
   ],
   "wn": 2
@@ -910,8 +921,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-31T09:55:10-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T10:23:23-05:00"
   },
   {
    "w": "Operator",
@@ -954,10 +965,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "10:20 AM",
+  "at": "10:23 AM",
   "why": "",
-  "at_iso": "2026-12-31T15:20:00+00:00",
+  "at_iso": "2026-12-31T15:23:00+00:00",
   "started": "7:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:23 AM ET</p></section>"
  }
 }

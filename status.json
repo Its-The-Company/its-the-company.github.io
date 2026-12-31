@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:06:31.438882+00:00",
+ "at": "2026-12-31T11:09:34.746088+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T05:33:50.698719-05:00"
   },
-  "read_at": "2026-12-31T11:06:00+00:00",
+  "read_at": "2026-12-31T11:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T06:06:00-05:00",
+  "at": "2026-12-31T06:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -238,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 15.4 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 14.7 a core is over 10)",
   "n": 8,
   "at": "2026-12-29T15:58:48.371090-05:00"
  },
@@ -397,22 +397,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T11:06:31Z",
+  "at": "2026-12-31T11:09:12Z",
   "s": {
    "T-14541": [
     "mergeq",
     "1st to merge",
-    1798714591438
+    1798714572980
    ],
    "T-12304": [
     "mergeq",
     "2nd to merge",
-    1798714411438
+    1798714392980
    ],
    "T-12722": [
     "mergeq",
     "2nd to merge",
-    1798714411438
+    1798714392980
    ],
    "T-12526": [
     "mergetest",
@@ -440,7 +440,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T11:06:31Z",
+  "at": "2026-12-31T11:09:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -453,12 +453,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 13,
+    "inline": 16,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3960
+    "parked": 3963
    },
    "cur": [],
    "ld": [
@@ -468,34 +468,33 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T11:06:35Z",
-    "ld": 20.59,
+    "at": "2026-12-31T11:09:17Z",
+    "ld": 12.9,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     21.6,
+     21.4,
      228.3
     ],
     "ss": [
      626.9,
      953.7
     ],
-    "sn": [
-     "iPhone 17"
-    ]
+    "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T11:06:31Z",
-    "ld": 39.04,
+    "at": "2026-12-31T11:07:37Z",
+    "ld": 37.39,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     288.8,
+     288.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-4",
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -526,15 +525,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T11:06:31+00:00"
+   "at": "2026-12-31T11:09:34+00:00"
   },
   "bl": {
    "n": 43,
-   "at": "2026-12-31T11:06:20+00:00"
+   "at": "2026-12-31T11:09:34+00:00"
   }
  },
  "fw": {
-  "at": 1798715132,
+  "at": 1798715254,
   "s": [
    [
     "main",
@@ -639,6 +638,33 @@
     "T-12314",
     "building",
     1798714700,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-13894",
+    "building",
+    1798715139,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-14300",
+    "building",
+    1798715140,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-12788",
+    "building",
+    1798715140,
     [],
     0,
     0
@@ -765,12 +791,12 @@
   "x": [
    "held",
    "T-12045",
-   3331,
+   3334,
    3
   ]
  },
  "ck": {
-  "at": 1798715191,
+  "at": 1798715352,
   "n": 5,
   "j": [
    [
@@ -786,19 +812,13 @@
     1798714784
    ],
    [
-    "T-12106",
-    0,
-    null,
-    1798714990
-   ],
-   [
     "T-14871",
     0,
     null,
     1798715051
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -878,10 +898,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "6:06 AM",
+  "at": "6:09 AM",
   "why": "",
-  "at_iso": "2026-12-31T11:06:00+00:00",
+  "at_iso": "2026-12-31T11:09:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:09 AM ET</p></section>"
  }
 }

@@ -12,9 +12,9 @@ description: "Go on from /Volumes/SANDISK SSD/company-scratch/builder-owner/stat
 
 {% raw %}
 Go on from `/Volumes/SANDISK SSD/company-scratch/builder-owner/state.md`; the rules are in `/Volumes/SANDISK SSD/company-scratch/builder-owner/session-prompt.md` (`<LINE>` there is T-13894).
-Posting on #688, never on #503 (an Investor, 6:50 PM ET, December 28): "Builder update" at each merged part and at least every two hours; the last one was at 1:38 PM ET, December 30, so the next is due by 3:38 PM. Taking the steps in `order.md` beyond this one line: yes.
+Posting on #688, never on #503 (an Investor, 6:50 PM ET, December 28): "Builder update" at each merged part and at least every two hours, only what changed since the last one and short (an Investor, #688, 9:13 PM ET, December 30); the last one was at 10:56 PM ET, December 30, so the next is due by 12:55 AM, December 31. Taking the steps in `order.md` beyond this one line: yes.
 
-Written at 2:00 PM ET, December 30, at the end of the fourteenth session (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a4, since 6:13 AM ET). It held T-13680, T-9934, T-14656, T-14650, T-14651, T-14652, T-14719, T-12979 and T-12927. T-14656 and T-13680 part 1 are on main; the security guard refused a release at 11:10 AM, so the claims may still stand under this session's name. The last looks at T-9934's rows, T-12979 part 1, T-14719 and T-14651 found no must-mend (1:57 PM), and the notes for their records are written. Every step in hand is built and mended, and all of them wait for one thing: an app run on the MacBook, whose line is long. Start at "START HERE" in `state.md`: run C goes in six parts now, because a job ends after 90 minutes. Copies, heads and what each step owes: `state.md`, "In hand". The week's usage is at 83%. The count of 416 study widgets isn't reported any more, in no post (an Investor, #688, 10:41 PM ET, December 29).
+Written at 11:20 PM ET, December 30, by the fifteenth session (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a5, since 3:30 PM ET). It holds T-13894 only. Start at "NOW" in `state.md`; copies, heads and what each step owes: `state.md`, "In hand".
 
 **On main**
 - T-12926, the widget's own fading background; T-11849 with T-13515 and part of T-11846, one set of Animation pictures for every copy of a component (linked components stay switched off until T-9995); T-14007, a List that repeats for each day (all December 27).
@@ -36,29 +36,30 @@ Written at 2:00 PM ET, December 30, at the end of the fourteenth session (<span 
 - T-14264, four small points in a Text's look (688a01d6859, December 30). In its done note: the color stands at least 12 points from Remove.
 - T-14649, each copy of a Python layer keeps its own settings (3c8b8839f2d, December 30), catalog number 65.
 - T-14656, a Text's Color row says what it follows (e2915c2ab4, 11:00 AM ET, December 30).
-- T-13680 part 1, one Undo for a whole request to the AI (4a6cf9aee64, 11:20 AM ET, December 30); the line stays open for parts 2 and 3.
+- T-13680 part 1, one Undo for a whole request to the AI (4a6cf9aee64, 11:20 AM ET, December 30), and part 2, a run says whether each Python layer drew (f56bd98294a, 7:52 PM); the line stays open for part 3.
+- T-9934's rows repair, a tap in a List finds its own row (a2f70b06d2, 7:45 PM ET, December 30); ticked, cut to the repair.
+- T-14650, a Python layer's settings on its panel (6e2cba669b, 8:16 PM ET, December 30).
+- T-12927, a color you give a gauge, a bar or a refresh button is used with no theme too (6013903669d, 10:45 PM ET, December 30); ticked.
+- T-14651, Amper says when a layer's setting changes nothing and takes back a value that stops the drawing (f4940ee2d0, 9:26 PM ET, December 30).
 
 **Next to merge** (main's coordinator starts each one; copies under `/Volumes/SANDISK SSD/company-scratch/`; leave the copies as they are)
-- Nothing is ready yet. After run C's parts: T-14650, T-13680 parts 2 and 3, T-9934 rows, T-14719, T-14651, T-12927, T-12979 parts 1 and 2, T-14652. The conflicts with main and how to end them are in `state.md`, "Ready to merge".
-- `tests/swift_strings_catalog_test.py` is red on main by 73 missing texts, mostly of `BuilderFunctionCard.swift` and `NeedsSetupForm`, none from these. It has no board line yet; main is told in `state.md`.
+- T-12979, a widget's Place can be Current Location: main is merging it since 10:21 PM ET, not in yet at 11:17 PM. `T-12979-2-idris-own/wt`, Wrenna's record 93cbdeaf909, pass. `LocationRefresh.swift` was read by its changes only, as the guard stopped the reader's command; main says that doesn't hold the merge.
+- Then T-13680 part 3 and T-14719, each when it has its record.
+- `tests/swift_strings_catalog_test.py` is red on plain main too (T-14835); it holds nobody's merge.
 
-**In hand** (the table with copies and heads is in `state.md`)
+**In hand** (the table with branches and heads is in `state.md`)
+- One MacBook run of ours goes at a time, at one joined commit that is never merged: e6ef0572f1a (branch `keep/T-13894-stack-2155`), from `T-14656-idris-own/wt`. Run 3 (`tests-c3b.txt`) has the job J-20261230-2246-land-chk-a5ab71-2-37503a since 10:46 PM and had not started at 11:17 PM: read it first. After it `tests-c4.txt`, `tests-c5b.txt` and `tests-c6.txt`, then the planted faults F1 to F6; the commands are in `state.md`, "NOW".
+- T-13680 part 3, the AI adds a Python layer: `keep/T-13680-3-land`. Owed: run 3, Maren's look at its pictures, the finishing commit, Odalys's record.
+- T-14652, the AI writes a layer's settings: `keep/T-14652-land`, on part 3. Owed: the same, and one line of the review notes for Apple that the guard refused here.
+- T-14719, the short Add list: `keep/T-14719-land`. Owed: the same; the finishing commit also carries a paragraph of `documents/app/builder.md` (`finishing-lines.md`); the record isn't Idris's.
+- The planted faults of all these steps compile and have not run.
+- Looks on an iPhone 17e owed for T-12386, T-14261, T-11779 and T-11892 part 2: after our runs, one small run by itself.
 - "Several steps in one tap" is stopped by the Investors (#688, 4:50 and 4:54 PM ET, December 29): T-12060's commits 2 to 5, T-12061, T-12062 and T-12063 aren't built. The unfinished text is on branch `keep/T-12060-2-mend`, not to be merged.
-- One MacBook run of ours goes at a time, and joins several steps; the joined commit is never merged, each step merges from its own copy. Run AB was cut off at the 90-minute limit; its eight red tests are explained and mended, and no mend has run in the app yet. Run C holds all of AB's tests and more, in six parts (`tests-c1.txt` to `tests-c6.txt`, from `T-14656-idris-own/wt`; the commands are in `state.md`). After it: the planted faults (six commits ready, `steps/planted-faults.md`) and the owed iPhone 17e pictures. After each comes a record, by somebody who wrote none of the step.
-- T-13680 part 2: `T-13680-2-pernille-own/wt` at 489f6b885b3, on contract v5.62 (a new number at the merge if that is taken). Owed: its mended test in run C, the record by someone other than Pernille, and at the merge the three AI scripts that are refused here.
-- T-13680 part 3, the AI adds a Python layer: commit 44170e2b651, read by Odalys: fits. Owed: run C, planted faults, Maren's look, the finishing commit, the record.
-- T-14652, the AI writes a layer's settings: `T-13680-3-idris-own/wt` at a0d61573edc; only its own commits go over. All of Odalys's findings from three looks are mended; the record is after the run. Owed: run C parts 1 and 2 on the join cda515fd4d3 (branch `keep/T-13894-run-c`), planted faults, Maren's look, one line of the review notes for Apple that the guard refused here (`state.md`).
-- T-14650, a layer's settings on its panel: `T-14650-idris-main/wt` at 1a01dc51264. Owed: run C, Maren's second look, the finishing commit, Wrenna's record.
-- T-14651, say when a layer's setting does nothing: `T-14651-pernille-own/wt` at fede1a649aa. Owed: run C, Odalys's record, Maren's look, the finishing commit.
-- T-9934, the rows repair: `T-9934-rows-main/wt` at 728708ec464, with a second fault mended (two canvases shared one store while Edit with AI fades out). Owed: run C, the finishing commit, the record.
-- T-14719, the short Add list: `T-14719-idris-own/wt` at 9bb5c917fc8. Owed: its mended test in run C, red runs, Maren's look, the record.
-- T-12927, only its fault: a given color isn't used in a design with no theme. `T-12927-pernille-own/wt` at c8d6f4c8bfd, read. Owed: run C, Maren's look, the record.
-- T-12979 part 1, Current Location inside a Place (no screen yet): `T-12979-idris-own/wt` at 6e8d19bdf00. Run AB found that the widget's file lost the offer; mended. Owed: run C, planted faults, Wrenna's record. Part 2, the screens: `T-12979-2-idris-own/wt` at 98602b89278, read by Wrenna: fits. Owed: run C, planted faults, Maren's look, the record. Sky's old switch and its Place as one row in Setup is cut (an Investor, #688, 12:27 PM ET, December 30: single widgets aren't changed); its done note names it as an idea for that widget.
-- Looks on an iPhone 17e owed for T-12386, T-14261, T-11779 and T-11892 part 2: after run C (`run_joined.sh a83ed02688c looks`, with the joined copy back on that commit), or sooner if main asks.
-- The security guard refuses some commands here, and nobody tries them another way: `edit_with_ai_reads.py`, `test_ai_edit_builder.py`, `test_ai_edit_reads.py`, four page tests for T-14264, and for T-14652 the three files `test_ai_edit_guide.py`, `test_prompts.py`, `feature_place_test.py` and one edit of the review notes. The merge's own checks hold the tests.
+- The security guard refuses some commands here, and nobody tries them another way; the list is in `state.md`, "In hand". The merge's own checks hold the tests.
+- With main, on lines of their own: the app stopped answering once for 150 seconds after Send in Edit with AI, cause not proved (`steps/freeze-1230.md`; T-15078); three older screen tests are red in our run 2 (T-15079).
 
 **Next**
-- The half-started ones first (#712), as above. Then T-14430 and T-14653, the simpler Builder (T-14719 a shorter Add list, T-14720 the everyday button choices, T-14721 ask the AI about one layer: approved 2:11 AM), T-12979 (#715: "A"), and T-12927, only its fault: a given color isn't used in a design with no theme, no setting.
+- The ones in hand first (#712). Then T-14430 and T-14653, the simpler Builder's T-14720 and T-14721 (approved 2:11 AM): from another account, as this one starts no new step.
 - Ready-made actions a Python function should do (Add 1, On and Off, Next, Set to…) leave the choices, and widgets that use them keep working. Main gives the Investors the full list by noon ET, December 30: remove nothing before that. T-14734, T-12819, T-11480 and T-11482 are judged against this first: no new ready-made action on a saved value.
 - Components (T-11846, T-11847, T-9995, T-13395) wait for the Investors' answer on #725.
 - The Builder's finish line (an Investor, #688, 1:09 and 1:10 AM ET, December 30): it is finished when any conceivable widget can be built in the app, by hand, in Python layers or with AI, with all the user-friendly Layers that needs. What is left for that, with hours, is at the end of `state.md`; main may split T-13894 (T-14815).

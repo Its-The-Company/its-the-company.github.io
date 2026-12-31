@@ -67,6 +67,11 @@ m.setAttribute('data-mid', mid(x.id));
 var cp = m.querySelector('.cv-copy'), acts = el('div', 'cv-acts'), rp = btn(acts, 'cv-copy cv-rp', 'Reply', 'Reply to this message');
 if (cp) { m.insertBefore(acts, cp); acts.appendChild(cp); } else m.appendChild(acts);
 rp.onclick = () => { shut(); c.reply(x); };
+function share(b) {
+var S = window.CompanyShare;
+return S.send(b, S.quote(c.name(x), x.at, excerpt(x.body)), 's/chat.html#m=' + mid(x.id));
+}
+var sh = btn(acts, 'cv-copy cv-sh', 'Share', 'Share a link to this message'); sh.onclick = () => { share(sh); };
 function shut(k) {
 if (!menu) return;
 var f = k && menu.contains(D.activeElement); menu.remove(); menu = null; openM = null;
@@ -93,6 +98,7 @@ rxRow(row, x);
 first = pick.firstChild;
 }
 var rr = btn(menu, 'cv-rpb', 'Reply'); rr.onclick = () => { shut(); c.reply(x); };
+var sr = btn(menu, 'cv-shm', 'Share'), mine = menu; sr.onclick = () => { share(sr).then(() => setTimeout(() => { if (menu === mine) shut(); }, 1200)); };
 if (kb && first) first.focus(); else { menu.tabIndex = -1; menu.focus(); }
 }
 if (num) {

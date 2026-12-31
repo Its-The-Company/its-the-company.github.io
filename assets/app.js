@@ -221,7 +221,7 @@ show();
 };
 show();
 }
-window.CompanySite = { API: API, KEY: KEY, NAME: NAME, ALLOW: ALLOW, NO_TOKEN: NO_TOKEN, el: el, byId: byId, on: on, later: later, stop: stop,
+window.CompanySite = { API: API, KEY: KEY, NAME: NAME, ALLOW: ALLOW, NO_TOKEN: NO_TOKEN, back: back, el: el, byId: byId, on: on, later: later, stop: stop,
 clock: clock, getToken: getToken, setToken: setToken, tokenStore: tokenStore, hdrs: hdrs, gh: gh, said: said, ago: ago, checkAuth: checkAuth, parseAllow: parseAllow,
 onDrawn: onDrawn, onReject: onReject, rejected: function () { return rejected; },
 status: function () { return lastSt; }, onStatus: onStatus, tiles: tiles, added: added, feed: function () { window.CompanySite.fed = arguments; } };
@@ -230,7 +230,10 @@ var c = byId('chat-root'), t = byId('token-root');
 function load(src, q) { var s = document.createElement('script'); s.src = src; if (q) s.async = false; (document.head || document.body).appendChild(s); }
 var js = c && c.getAttribute('data-js'), wiz = (c || t) && (c || t).getAttribute('data-setup'), wizOn = false;
 var cj = c && c.getAttribute('data-compose'), aj = c && c.getAttribute('data-attach'), rj = c && c.getAttribute('data-reply'), mj = c && c.getAttribute('data-md');
-if (js && getToken()) { if (mj) load(mj, 1); if (cj) load(cj, 1); if (aj) load(aj, 1); if (rj) load(rj, 1); load(js, 1); }
+var sj = c && c.getAttribute('data-sharejs');   // T-14979: Share (share.js), for the Share button under a message
+if (js && getToken()) { if (sj) load(sj, 1); if (mj) load(mj, 1); if (cj) load(cj, 1); if (aj) load(aj, 1); if (rj) load(rj, 1); load(js, 1); }
+if (!getToken() && /^#(m=[ci])?\d+$/.test(location.hash || '')) try { sessionStorage.setItem('company.back', location.pathname + location.hash); } catch (e) { /* no storage: Home after connecting */ }
+function back() { var u = sessionStorage.getItem('company.back'); sessionStorage.removeItem('company.back'); return u && location.origin + u; }   // always this site
 function setup() { if (wiz && !wizOn) { wizOn = true; load(wiz); } }
 function hashSetup() { if (/^#(setup|name)/.test(location.hash || '')) setup(); }
 var first = byId('first-run');
@@ -239,7 +242,7 @@ on(document, 'click', function (ev) {
 var b = ev.target && ev.target.closest ? ev.target.closest('[data-start],[data-visit]') : null;
 if (!b) return;
 if (b.hasAttribute('data-visit')) { localStorage.setItem('company.visitor', '1'); if (first) first.hidden = true; return; }
-if (wiz) { ev.preventDefault(); if (location.hash !== '#setup') location.hash = '#setup'; setup(); }
+if (wiz && (first || t)) { ev.preventDefault(); if (location.hash !== '#setup') location.hash = '#setup'; setup(); }
 });
 on(window, 'hashchange', hashSetup); hashSetup();
 if (t) tokenBox(t);

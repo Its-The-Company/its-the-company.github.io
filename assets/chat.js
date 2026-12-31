@@ -131,15 +131,25 @@ function allComments() { var by = {}; comments.concat(flat(threads)).forEach((c)
 function markSeen(n) { var l = msgsOf(n); if (typeof n === 'number' && l.length) { LS.setItem('company.seen.' + n, l[l.length - 1].created_at); if (W.ReadMarks) W.ReadMarks.soon(); } }
 function parse() { var m = /^#t=(\w+)/.exec((W.location && W.location.hash) || ''); return m ? m[1] : 'main'; }
 function go(k) { if (k === 'main') k = mainN() || k; var h = '#t=' + k; if (W.location && W.location.hash !== h) W.location.hash = h; if (String(k) !== String(cur)) select(k); }
+var want = null;
+function route() {
+var h = (W.location && W.location.hash) || '', m = /^#m=([ci])(\d{1,12})$/.exec(h);
+if (!m) { want = null; var k = parse(); if (String(k) !== String(cur)) select(k); return; }
+var open = (n) => { if (W.location.hash === h) { want = { n: n, id: m[1] === 'c' ? m[2] : 'i' + n, seek: true }; select(n); } };
+var lost = () => { if (cur === null) select('main'); status.textContent = 'That message could not be opened.'; };
+var thread = (n) => { if (issue(n)) open(n); else get(RI + '/' + n).then((i) => { extra[n] = i; open(n); }, lost); };
+if (m[1] === 'i') thread(+m[2]); else get(RI + '/comments/' + m[2]).then((c) => thread(numOf(c)), lost);
+}
 function select(k) {
 if (k === 'main') k = mainN() || k;
 if (k !== 'main') { k = +k; if (!(k > 0)) k = 'main'; }
+if (want && want.n !== k) want = null;
 saveDraft(); cur = k; limit = 30; jump.hidden = true; C.open = isDesk || (isMain(k) && composerOn); drawTabs(); drawView(true); drawDock();
-bottom();
+if (!want) bottom();
 if (isDesk && composerOn && isMain(k) && C.ta.focus) C.ta.focus();
 }
 function drawTabs() {}
-on(W, 'hashchange', () => { var k = parse(); if (String(k) !== String(cur)) select(k); });
+on(W, 'hashchange', route);
 function hue(l) { var h = 0, k; for (k = 0; k < l.length; k++) h = (h * 31 + l.charCodeAt(k)) >>> 0; return 'c' + (h % 6); }
 function sender(l, body) {
 var m = AS.exec(body || ''), inv = isInv(l);
@@ -169,7 +179,8 @@ return m;
 }
 var R = S.reply, RB = R.bar(() => { C.open = true; drawDock(); ta.focus(); });
 var RC = { post: (id, c) => post('/repos/' + repo + '/issues/comments/' + id + '/reactions', { content: c }),
-find: (id) => allComments().filter((k) => k.id === id)[0], reply: (x) => { RB.set(x, sender(x.l, x.body).textContent, target()); } };
+find: (id) => allComments().filter((k) => k.id === id)[0], reply: (x) => { RB.set(x, RC.name(x), target()); },
+name: (x) => sender(x.l, x.body).textContent };
 function copyText(t) {
 var nav = W.navigator, fb = () => {
 var a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
@@ -213,6 +224,8 @@ if (d) put(head, d.t ? due(d) : el('span', 'cv-due', d.text));
 pin = mk(head, 'button', 'cv-pin'); pin.type = 'button'; pin.hidden = true;
 log = mk(view, 'div', 'cv-log'); shown = {}; lastDay = ''; waitEl = null; anchor = null;
 var all = items(n), start = Math.max(0, all.length - limit), q = -1, j;
+var at = want ? all.findIndex((x) => String(x.id) === want.id) : -1, lm = null;
+if (at >= 0) start = Math.min(start, Math.max(0, at - 10));
 for (j = all.length - 1; j >= 0; j--) if (isInv(all[j].l)) { q = j; break; }
 var answered = q >= 0 && all.slice(q + 1).some((x) => !isInv(x.l) && !isReceipt(x.body));
 if (q >= 0 && start > q) start = q;
@@ -222,14 +235,17 @@ eb = mk(log, 'button', 'cv-earlier', busy === n ? 'Loading earlier messages...' 
 eb.onclick = () => { if (busy) return; limit = all.length - start + 30; if (start < 30 && low[n] > 1 && !oerr[n]) older(n); else keep(); };
 }
 all.slice(0, start).forEach((x) => { shown[x.id] = 1; });
-all.slice(start).forEach((x, j2) => { var m = add(x, answered && j2 + start === q); if (j2 + start === q) anchor = m; });
+all.slice(start).forEach((x, j2) => { var m = add(x, answered && j2 + start === q); if (j2 + start === q) anchor = m; if (j2 + start === at) lm = m; });
+if (lm) { lm.classList.add('cv-linked'); lm.insertBefore(el('span', 'cv-tag', 'Linked message'), lm.firstChild); lm.tabIndex = -1; }
 waitLine();
-if (open) position();
+if (open && !want) position();
+else if (lm && (open || want.seek)) { want.seek = !threads[n]; lm.focus({ preventScroll: true }); toMsg(lm); }
 if (!threads[n] || !i) readThread(n);
+else if (want && !lm) { if (low[n] > 1) { if (!oerr[n]) older(n); } else status.textContent = 'That message could not be opened.'; }
 }
 function headH() { return head ? head.offsetHeight || 0 : 0; }
 function bottom() { if (W.scrollTo && DE) W.scrollTo(0, DE.scrollHeight); }
-function toMsg(a) { W.scrollTo(0, a.getBoundingClientRect().top + W.scrollY - headH() - 8); }
+function toMsg(a) { var under = head && W.getComputedStyle ? parseFloat(W.getComputedStyle(head).top) || 0 : 0; W.scrollTo(0, a.getBoundingClientRect().top + W.scrollY - under - headH() - 8); }
 function nearBottom() { var de = DE; return !de || !W.innerHeight || de.scrollHeight - (W.scrollY + W.innerHeight) < 200; }
 function position() {
 bottom();
@@ -262,7 +278,10 @@ var at = nearBottom() && !box();
 nw.forEach((x) => { add(x); }); waitLine();
 if (at) { bottom(); markSeen(cur); } else { jump.textContent = 'Latest · ' + nw.length + ' new'; jump.hidden = false; }
 }
-function keep() { var below = DE.scrollHeight - W.scrollY; drawView(false); W.scrollTo(0, DE.scrollHeight - below); }
+function keep() {
+var below = DE.scrollHeight - W.scrollY, sought = want && want.seek; drawView(false);
+if (!sought || want.seek) W.scrollTo(0, DE.scrollHeight - below);   // else the draw found the linked message and went to it
+}
 function merge(n, l) { var by = {}; (threads[n] || []).concat(l).forEach((c) => { by[c.id] = c; }); threads[n] = Object.keys(by).map((k) => by[k]).sort(byAt); }
 function older(n) {
 var p = low[n] - 1;
@@ -387,7 +406,7 @@ Promise.all([cached ? (names = cached.names) : allow(), get(RI + '?state=all&per
 var same = lastDraw && lastDraw[1] === res[1] && lastDraw[2] === res[2] && String(lastDraw[0]) === String(res[0]);
 names = res[0]; issues = res[1].filter((i) => !i.pull_request && labelsOf(i).indexOf('site-state') < 0);
 comments = (res[2] || []).filter((c) => String(c.body || '').trim().indexOf('<!-- site-state') !== 0);
-if (!lastDraw) { lastDraw = res; select(parse()); } else if (!same) { lastDraw = res; refresh(); }
+if (!lastDraw) { lastDraw = res; route(); } else if (!same) { lastDraw = res; refresh(); }
 onDrawn.splice(0).forEach((f) => { f(); });
 S.feed(issues, allComments(), names, deadlineOf, kindOf, (k, t) => { go(k); if (t && !C.ta.value.trim()) { C.ta.value = t; saveDraft(); } C.open = true; drawDock(); });
 if (cached) allow().then((a) => { if (String(a) !== String(cached.names)) refresh(); }, () => {});

@@ -11,4 +11,4 @@ sitemap: false
 <p class="meta" id="issue-anon"><a class="iq-back" href="{{ '/issues/' | relative_url }}">&larr; Issues</a><br>Save your GitHub token (<a href="{{ '/connect.html' | relative_url }}">Connect</a>) to open an issue here.</p>
 <div id="issue-root" data-repo="Its-The-Company/itsthecompany" data-list="{{ '/issues/' | relative_url }}"></div>
 
-<script defer src="{{ '/assets/issuecore.js' | relative_url }}"></script><script defer src="{{ '/assets/compose.js' | relative_url }}"></script><script defer src="{{ '/assets/issue.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/issuecore.js' | relative_url }}"></script><script defer src="{{ '/assets/compose.js' | relative_url }}"></script><script defer src="{{ '/assets/issue.js' | relative_url }}"></script><script defer src="{{ '/assets/share.js' | relative_url }}"></script>

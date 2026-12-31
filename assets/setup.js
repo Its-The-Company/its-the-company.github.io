@@ -122,7 +122,8 @@ f.value = localStorage.getItem(S.NAME) || login;
 btn(act, 'Open the conversations', () => {
 localStorage.setItem(S.NAME, f.value.replace(/[^A-Za-z0-9 _.-]/g, '').trim().slice(0, 40));
 sessionStorage.removeItem(STEP);
-location.href = home + '?k=' + Date.now() + '#t=home';
+var k = '?k=' + Date.now(), u = S.back();
+location.href = u ? u.replace('#', k + '#') : home + k + '#t=home';
 }, 'btn primary');
 }
 ];

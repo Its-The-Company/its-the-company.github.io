@@ -156,7 +156,13 @@ footer a{color:inherit}
 .lead{font-size:var(--fs-3);color:var(--muted);margin:0 0 var(--s4)}
 .agents-now{margin:var(--s4) 0 var(--s3)}.agents-now p{margin:0}.an-n{font-size:var(--fs-4);font-weight:600}.an-n b{font-size:var(--fs-5);font-weight:800;letter-spacing:-.02em}.an-sub{font-size:var(--fs-1);color:var(--muted)}.agents-now .an-why{font-size:var(--fs-2);margin-top:var(--s1)}
 .crumbs{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px var(--s4);margin:var(--s5) 0 0;font-size:var(--fs-1)}
-.crumbs a{text-decoration:none;font-weight:600}.crumbs a:hover{text-decoration:underline}.crumbs .step{display:flex;gap:var(--s4)}
+.crumbs a{text-decoration:none;font-weight:600}.crumbs a:hover{text-decoration:underline}.crumbs .step{display:flex;align-items:center;gap:var(--s4)}
+/* T-14979 (JeremyFries #730): Share at the top of a report and an issue (assets/share.js). */
+.sh{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:0 var(--s4);border:1px solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--accent);font:inherit;font-size:var(--fs-0);font-weight:600;cursor:pointer}
+.sh[hidden]{display:none}.sh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sh.sh-ok{border-color:transparent;background:var(--ok-bg);color:var(--ok)}
+.iq-hd>.sh{float:right;position:relative}.iq-hd>h1{clear:both}
+.sh-said{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .page-head{flex:1;min-width:0;margin:6px 0 var(--s4)}.page-head h1{margin:var(--s2) 0 6px}.page-head .people{margin-top:var(--s3)}
 .kicker{display:flex;flex-wrap:wrap;align-items:center;gap:6px var(--s3);font-size:var(--fs-0);color:var(--muted)}.kicker .num{font-weight:700;color:var(--ink)}
 .kind{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 9px;border-radius:var(--r-pill);white-space:nowrap}
@@ -560,16 +566,21 @@ nav.subtabs.hometabs .num{font-weight:400}
 /* T-8282, T-8357 (JeremyFries #503 c7642807086, c7652082268): Reply and the double-tap menu (assets/reply.js). No new colour or face.
    Copy and Reply share a row; Reply shows on hover on a desktop and is clipped on a touch screen (the double tap opens it there;
    the keyboard and screen readers still reach it). Bubble text stays selectable: a long press or a drag selects it to copy. */
-.cv-acts{display:flex;justify-content:flex-end;gap:var(--s1)}
+.cv-acts{display:flex;justify-content:flex-end;gap:var(--s3)}
 @media (hover:none){.cv-rp:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 .cv-menu{display:grid;gap:var(--s1);justify-self:start;animation:cv-pop .12s ease-out}
 .cv-menu:focus{outline:0}
 .cv-msg.cv-inv .cv-menu{justify-self:end}
 @keyframes cv-pop{from{opacity:0}}
 .cv-menu .cv-rxp{justify-self:stretch;box-shadow:0 6px 20px rgba(20,24,40,.12)}
-.cv-rpb{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:44px;padding:0 var(--s4);border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg);color:var(--ink);font:inherit;font-size:var(--fs-1);font-weight:600;cursor:pointer;box-shadow:0 6px 20px rgba(20,24,40,.12)}
-.cv-rpb::after{content:"\21A9\FE0E";color:var(--muted)}
-.cv-rpb:hover,.cv-rpb:focus-visible{background:var(--line)}
+.cv-rpb,.cv-shm{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:44px;padding:0 var(--s4);border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg);color:var(--ink);font:inherit;font-size:var(--fs-1);font-weight:600;cursor:pointer;box-shadow:0 6px 20px rgba(20,24,40,.12)}
+.cv-rpb::after{content:"\21A9\FE0E";color:var(--muted)}.cv-shm::after{content:"";flex:none;width:18px;height:18px;background:var(--muted);--sh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V3L8 7m4-4 4 4M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2'/%3E%3C/svg%3E") center/contain no-repeat;-webkit-mask:var(--sh);mask:var(--sh)}
+.cv-rpb:hover,.cv-rpb:focus-visible,.cv-shm:hover,.cv-shm:focus-visible{background:var(--line)}
+.cv-shm.sh-ok,.cv-copy.sh-ok{color:var(--ok);opacity:1}
+/* T-14979: the message a shared link opened. */
+.cv-msg.cv-linked{justify-self:stretch;max-width:100%;scroll-margin:var(--s5);padding:var(--s2);border:2px solid var(--accent);border-radius:var(--r-l);background:var(--accent-soft)}
+.cv-linked:focus{outline:0}.cv-linked>.cv-body{justify-self:start}.cv-linked.cv-inv>.cv-body{justify-self:end}
+.cv-tag{justify-self:end;color:var(--accent);font-size:var(--fs-0);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
 /* The quote inside a bubble: one line of the original, muted, a tap scrolls to it and lights it for a moment. */
 .cv-q{display:block;width:100%;margin:0 0 var(--s2);padding:var(--s1) var(--s2);border:0;border-left:2px solid currentColor;border-radius:var(--r-s);background:var(--soft-2);color:inherit;font:inherit;font-size:var(--fs-0);line-height:1.35;text-align:left;cursor:pointer}
 .cv-inv .cv-q{background:var(--inv-code)}

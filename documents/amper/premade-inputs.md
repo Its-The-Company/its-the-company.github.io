@@ -1292,7 +1292,7 @@ mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can�
 | `page.place.empty` | Search 7,342 cities stored on this iPhone. What you type never leaves it. | empty search |
 | `page.place.none` | No city starts with “{q}”. Try its English name. | no hits |
 | `page.place.nozone` | No time zone known | dimmed hit, Clocks |
-| `page.place.current` | Use Current Location | Distance's search screen |
+| `page.place.current` | Use Where I Am Now (T-12979; Use Current Location before) | Distance's search screen |
 | `page.loc.off` | Location is off for PyWidget. | footer, with Open Settings |
 | `page.cd.foot` | Medium shows the next three. Small and the Lock Screen show the one you choose. | Countdown footer |
 | `page.cd.add` | Add Event | add row; sheet title |

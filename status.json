@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T06:15:09.056056+00:00",
+ "at": "2026-12-31T06:18:14.487081+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "of": 3,
    "read_at": "2026-12-31T00:48:01.878058-05:00"
   },
-  "read_at": "2026-12-31T06:15:00+00:00",
+  "read_at": "2026-12-31T06:18:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -220,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T01:09:00-05:00",
+   "at": "2026-12-31T01:16:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T01:15:00-05:00",
+  "at": "2026-12-31T01:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -397,11 +397,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T06:14:56Z",
+  "at": "2026-12-31T06:18:01Z",
   "s": {
-   "T-12106": [
-    "mergetest",
-    "iPhone tests on the MacBook",
+   "T-0556": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-5262": [
+    "testing",
+    "MacBook \u00b7 test",
     null
    ],
    "T-13894": [
@@ -411,12 +416,13 @@
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check",
+   "T-0556": "Take the last missing app pictures",
+   "T-5262": "Trim step 9, merge checks agree on every run",
    "T-13894": "Make every widget possible in the Builder"
   }
  },
  "ln": {
-  "at": "2026-12-31T06:14:56Z",
+  "at": "2026-12-31T06:18:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -434,7 +440,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4547
+    "parked": 4550
    },
    "cur": [],
    "ld": [
@@ -444,12 +450,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T06:14:14Z",
-    "ld": 2.76,
+    "at": "2026-12-31T06:18:06Z",
+    "ld": 3.77,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.3,
+     28.5,
      228.3
     ],
     "ss": [
@@ -461,12 +467,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-31T06:11:53Z",
-    "ld": 10.56,
+    "at": "2026-12-31T06:16:28Z",
+    "ld": 7.28,
     "c": 12,
     "sb": 1,
     "dk": [
-     285.8,
+     285.5,
      926.4
     ],
     "sn": [
@@ -501,15 +507,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T06:15:09+00:00"
+   "at": "2026-12-31T06:18:14+00:00"
   },
   "bl": {
    "n": 42,
-   "at": "2026-12-31T06:14:56+00:00"
+   "at": "2026-12-31T06:18:14+00:00"
   }
  },
  "fw": {
-  "at": 1798697691,
+  "at": 1798697821,
   "s": [
    [
     "main",
@@ -689,12 +695,12 @@
   "x": [
    "held",
    "T-12045",
-   3041,
+   3043,
    1
   ]
  },
  "ck": {
-  "at": 1798697696,
+  "at": 1798697881,
   "n": 5,
   "j": [
    [
@@ -711,12 +717,18 @@
    ],
    [
     "T-12808",
+    2,
     0,
-    null,
-    1798697640
+    1798697665
+   ],
+   [
+    "T-12106",
+    2,
+    3,
+    1798697788
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -805,10 +817,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "1:15 AM",
+  "at": "1:18 AM",
   "why": "",
-  "at_iso": "2026-12-31T06:15:00+00:00",
+  "at_iso": "2026-12-31T06:18:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:15 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:18 AM ET</p></section>"
  }
 }

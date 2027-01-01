@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-5891 (2026-11-26); boxes 2 and 3 brought up to date for T-5915 (2026-11-29). No generated image. -->
+  <title id="t">What happens to a project opened from a file</title>
+  <desc id="d">You open trip.zip. Its Python files, and its pywidget.json under a new ID with where it says it came from, are unpacked to one side, moved into place and marked as from someone else; if the mark can't be kept the project is removed. While marked, the project is shown, never run, with who it says it is from and one row for each thing it says it uses: Run, a widget, a Shortcut, a widget button and a refresh are refused, and a saved copy goes to a new project marked the same way. After you read it and tap Make It Mine, past a warning about access, it is your own project: its code can run, Amper asks you before it uses shared keys or your other projects, and its widgets get their code at once.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .box { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .shown { fill: #fff6e5; stroke: #b7791f; stroke-width: 2; }
+    .mine { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .no { fill: #fdecec; stroke: #c53030; stroke-width: 1.5; }
+    .line { stroke: #4a4f57; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #c53030; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  </style>
+  <rect x="0" y="0" width="760" height="700" fill="#f7f7f8"/>
+
+  <!-- 1. the file -->
+  <rect class="box" x="200" y="24" width="240" height="44" rx="22"/>
+  <text class="h" x="320" y="51" text-anchor="middle">You open trip.zip</text>
+  <path class="line" d="M320,68 V98" marker-end="url(#a)"/>
+
+  <!-- 2. unpack and mark -->
+  <rect class="box" x="120" y="100" width="400" height="86" rx="10"/>
+  <text class="b" x="320" y="122" text-anchor="middle">Its .py files and its pywidget.json (a new ID,</text>
+  <text class="b" x="320" y="139" text-anchor="middle">its origin and each file's fingerprint kept)</text>
+  <text class="b" x="320" y="156" text-anchor="middle">are unpacked to one side, moved into place,</text>
+  <text class="h" x="320" y="176" text-anchor="middle">then marked “from someone else”</text>
+
+  <path class="dash" d="M520,145 H560 V186" marker-end="url(#a)"/>
+  <text class="s" x="566" y="134">the mark can't be kept?</text>
+  <rect class="no" x="530" y="188" width="210" height="58" rx="10"/>
+  <text class="b" x="635" y="212" text-anchor="middle">The project is removed:</text>
+  <text class="b" x="635" y="231" text-anchor="middle">none is left unmarked</text>
+
+  <path class="line" d="M320,184 V242" marker-end="url(#a)"/>
+
+  <!-- 3. shown, never run -->
+  <rect class="shown" x="110" y="244" width="420" height="132" rx="12"/>
+  <text class="h" x="320" y="272" text-anchor="middle">SHOWN, NEVER RUN</text>
+  <text class="b" x="320" y="294" text-anchor="middle">its name, the file it came from, “Says it's from: …”,</text>
+  <text class="b" x="320" y="313" text-anchor="middle">every file's code, and one row for each thing</text>
+  <text class="b" x="320" y="332" text-anchor="middle">it says it uses (“Your location while you use the app”)</text>
+  <text class="s" x="320" y="358" text-anchor="middle">Your saved keys and other projects: not reachable, nothing runs</text>
+
+  <!-- refused run paths, left -->
+  <rect class="no" x="20" y="404" width="250" height="96" rx="10"/>
+  <text class="b" x="145" y="428" text-anchor="middle">Run, a widget, a Shortcut,</text>
+  <text class="b" x="145" y="447" text-anchor="middle">a widget button, a refresh:</text>
+  <text class="h" x="145" y="470" text-anchor="middle">refused, with why</text>
+  <text class="s" x="145" y="489" text-anchor="middle">nothing reaches its widget</text>
+  <path class="dash" d="M200,378 V402" marker-end="url(#a)"/>
+
+  <!-- a copy stays marked, right -->
+  <rect class="box" x="490" y="404" width="250" height="96" rx="10"/>
+  <text class="b" x="615" y="428" text-anchor="middle">“Save a copy” when its</text>
+  <text class="b" x="615" y="447" text-anchor="middle">folder has gone: a new project,</text>
+  <text class="h" x="615" y="470" text-anchor="middle">marked the same way</text>
+  <text class="s" x="615" y="489" text-anchor="middle">never into Recovered</text>
+  <path class="line" d="M500,376 Q560,390 580,402" marker-end="url(#a)"/>
+
+  <!-- 4. make it mine -->
+  <path class="line" d="M320,376 V560" marker-end="url(#a)"/>
+  <rect x="330" y="506" width="150" height="40" fill="#f7f7f8"/>
+  <text class="s" x="338" y="522">you read it and tap</text>
+  <text class="h" x="338" y="540">Make It Mine</text>
+  <text class="s" x="338" y="556">after the warning</text>
+
+  <!-- 5. your own -->
+  <rect class="mine" x="110" y="562" width="420" height="110" rx="12"/>
+  <text class="h" x="320" y="590" text-anchor="middle">YOUR OWN PROJECT</text>
+  <text class="b" x="320" y="614" text-anchor="middle">its code can run; Amper asks you before it uses</text>
+  <text class="b" x="320" y="633" text-anchor="middle">shared keys or your other widgets and Pages</text>
+  <text class="s" x="320" y="657" text-anchor="middle">its widgets get its code at once; no file is changed</text>
+</svg>

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2027-01-01T01:22:37.668862+00:00",
+ "at": "2027-01-01T01:31:12.980101+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,27 +22,27 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 300,
+  "runnable_count": 299,
   "blocked_count": 28
  },
  "meter": {
   "weekly": {
-   "pct": 99.0,
+   "pct": 100.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-31T19:41:48.518803-05:00",
+   "read_at": "2026-12-31T20:23:03.349464-05:00",
    "source": "usage",
-   "left": 1.0,
+   "left": 0.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-31T19:41:48.518803-05:00",
+   "read_at": "2026-12-31T20:23:03.349464-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-31T19:41:48.518803-05:00"
+  "read_at": "2026-12-31T20:23:03.349464-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -59,17 +59,62 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 119.51,
+  "week_pct": 120.71,
   "usage_pct": 54.7,
   "work_pct": 100.0,
   "all": {
-   "pct": 94.7,
+   "pct": 95.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T19:41:48.518803-05:00"
+   "read_at": "2026-12-31T20:21:26.482181-05:00"
   },
-  "read_at": "2027-01-01T01:28:00+00:00",
-  "running": []
+  "read_at": "2027-01-01T01:31:00+00:00",
+  "running": [
+   {
+    "lane": "a",
+    "task": "T-11974",
+    "k": "test",
+    "t": "Check every test widget on the company iPhone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:29:28-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a",
+    "task": "T-13134",
+    "k": "fix",
+    "t": "Keep the Claude key from following a redirect",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:29:28-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-11981",
+    "k": "fix",
+    "t": "Finish the Home Screen widget picker's cards and list",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:29:38-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-13685",
+    "k": "build",
+    "t": "Mend the code editor's typing and keyboards",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:29:38-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   }
+  ]
  },
  "api_credits": [
   {
@@ -105,7 +150,7 @@
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-12-31T20:28:00-05:00",
+  "at": "2026-12-31T20:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -184,27 +229,31 @@
   ],
   "done": [
    {
+    "t": "A layer you add in the Builder lands beside what is there, not on top of it.",
+    "at": "2026-12-31T20:28:00-05:00"
+   },
+   {
     "t": "Share of the MacBook runner's job slots in use stayed within its limit of 0.85 share for a full...",
     "at": "2026-12-31T20:06:00-05:00"
    },
    {
     "t": "When the new Home is turned on, a file that holds several widgets and Pages opens as separate items.",
     "at": "2026-12-31T18:30:00-05:00"
-   },
-   {
-    "t": "Home now shows every open task as a cell, in the graph where it is linked and by itself where it...",
-    "at": "2026-12-31T17:38:00-05:00"
    }
   ],
   "count": {
-   "next": 300,
+   "next": 299,
    "wait": 0,
    "blocked": 28,
    "you": 24
   },
   "fin": {
-   "n": 4,
+   "n": 5,
    "rows": [
+    [
+     "T-12438",
+     "Place an added layer clear..."
+    ],
     [
      "T-13375",
      "Make every new thing its own..."
@@ -262,8 +311,27 @@
    "ok"
   ]
  ],
+ "stg": {
+  "at": "2027-01-01T01:30:34Z",
+  "s": {
+   "T-15233": [
+    "testing",
+    "MacBook \u00b7 test",
+    null
+   ],
+   "T-11974": [
+    "merged",
+    "on main 2:42 PM ET",
+    1798746123000
+   ]
+  },
+  "nm": {
+   "T-15233": "Cut the Mac mini's constant background work",
+   "T-11974": "Check every test widget on the company iPhone"
+  }
+ },
  "ln": {
-  "at": "2027-01-01T01:22:37Z",
+  "at": "2027-01-01T01:30:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -272,7 +340,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 5
+    "parked": 6
    },
    "m": {
     "checking": null,
@@ -281,7 +349,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 183
+    "parked": 110
    },
    "cur": [],
    "ld": [
@@ -291,12 +359,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2027-01-01T01:23:07Z",
-    "ld": 9.93,
+    "at": "2027-01-01T01:30:42Z",
+    "ld": 12.17,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.0,
+     28.9,
      228.3
     ],
     "ss": [
@@ -304,18 +372,31 @@
      953.7
     ],
     "sn": []
+   },
+   "macbook": {
+    "at": "2027-01-01T01:28:34Z",
+    "ld": 10.14,
+    "c": 12,
+    "sb": 1,
+    "dk": [
+     271.3,
+     926.4
+    ],
+    "sn": [
+     "itsthecompany-runner-5"
+    ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 1,
+   "n": 2,
    "limit": 20,
    "in_line": 0,
-   "parked": 1,
+   "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2027-01-01T01:14:23+00:00",
+   "counted": "2027-01-01T01:29:25+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -323,7 +404,7 @@
      "open": true
     },
     "other": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -333,15 +414,15 @@
      "open": true
     }
    },
-   "at": "2027-01-01T01:22:37+00:00"
+   "at": "2027-01-01T01:31:12+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2027-01-01T01:22:37+00:00"
+   "at": "2027-01-01T01:30:34+00:00"
   }
  },
  "fw": {
-  "at": 1798766534,
+  "at": 1798767009,
   "s": [
    [
     "main",
@@ -363,18 +444,18 @@
    ],
    [
     "a",
-    "T-15241",
+    "T-11902",
     "building",
-    1798764742,
+    1798766967,
     [],
     0,
     0
    ],
    [
-    "b",
-    "T-13548",
+    "a",
+    "T-13935",
     "building",
-    1798764360,
+    1798766967,
     [],
     0,
     0
@@ -391,7 +472,7 @@
    1,
    1798578038
   ],
-  "q": null,
+  "q": [],
   "t": [
    "",
    0,
@@ -648,22 +729,25 @@
     "T-15233",
     1798766372,
     0
+   ],
+   [
+    "T-12438",
+    1798766719,
+    0
+   ],
+   [
+    "T-15219",
+    1798766861,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798766557,
+  "at": 1798767034,
   "n": 5,
-  "j": [
-   [
-    "T-12808",
-    0,
-    null,
-    1798761700
-   ]
-  ],
-  "wn": 1
+  "j": [],
+  "wn": 0
  },
  "operators": [
   {
@@ -674,6 +758,24 @@
    "e": "high",
    "t": "Work session \u2013 9 tasks",
    "at": "2026-12-31T19:15:30-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-31T20:29:27-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-31T20:29:35-05:00"
   }
  ],
  "reply": {
@@ -694,12 +796,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 0,
-  "total": 0,
-  "at": "8:28 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2027-01-01T01:28:00+00:00",
+  "lanes": 2,
+  "total": 2,
+  "at": "8:31 PM",
+  "why": "",
+  "at_iso": "2027-01-01T01:31:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:28 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:31 PM ET</p></section>"
  }
 }

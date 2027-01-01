@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2027-01-01T00:42:05.504966+00:00",
+ "at": "2027-01-01T00:45:42.949272+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -68,8 +68,20 @@
    "of": 3,
    "read_at": "2026-12-31T19:37:50.490523-05:00"
   },
-  "read_at": "2027-01-01T00:42:00+00:00",
-  "running": []
+  "read_at": "2027-01-01T00:46:00+00:00",
+  "running": [
+   {
+    "lane": "b",
+    "task": "T-13548",
+    "k": "build",
+    "t": "Build the new Gallery as one owned piece",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T19:46:00-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   }
+  ]
  },
  "api_credits": [
   {
@@ -105,7 +117,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T19:42:00-05:00",
+  "at": "2026-12-31T19:46:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -263,7 +275,7 @@
   ]
  ],
  "stg": {
-  "at": "2027-01-01T00:42:05Z",
+  "at": "2027-01-01T00:45:42Z",
   "s": {
    "T-15222": [
     "testing",
@@ -276,7 +288,7 @@
   }
  },
  "ln": {
-  "at": "2027-01-01T00:42:05Z",
+  "at": "2027-01-01T00:45:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -294,7 +306,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4438
+    "parked": 4441
    },
    "cur": [],
    "ld": [
@@ -304,12 +316,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2027-01-01T00:41:33Z",
-    "ld": 7.96,
+    "at": "2027-01-01T00:45:15Z",
+    "ld": 6.82,
     "c": 8,
     "sb": 0,
     "dk": [
-     28.4,
+     28.2,
      228.3
     ],
     "ss": [
@@ -319,12 +331,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2027-01-01T00:37:43Z",
-    "ld": 1.24,
+    "at": "2027-01-01T00:44:33Z",
+    "ld": 2.09,
     "c": 12,
     "sb": 0,
     "dk": [
-     272.5,
+     274.7,
      926.4
     ],
     "sn": []
@@ -357,15 +369,15 @@
      "open": true
     }
    },
-   "at": "2027-01-01T00:42:05+00:00"
+   "at": "2027-01-01T00:45:42+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2027-01-01T00:42:05+00:00"
+   "at": "2027-01-01T00:45:42+00:00"
   }
  },
  "fw": {
-  "at": 1798764048,
+  "at": 1798764213,
   "s": [
    [
     "main",
@@ -644,7 +656,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798764125,
+  "at": 1798764342,
   "n": 5,
   "j": [
    [
@@ -703,12 +715,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 0,
-  "total": 0,
-  "at": "7:42 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2027-01-01T00:42:00+00:00",
+  "lanes": 1,
+  "total": 1,
+  "at": "7:46 PM",
+  "why": "",
+  "at_iso": "2027-01-01T00:46:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:42 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:46 PM ET</p></section>"
  }
 }

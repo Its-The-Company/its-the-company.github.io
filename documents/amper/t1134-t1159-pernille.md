@@ -94,8 +94,7 @@ Narrow the `except` to `ViewTreeError`, and add P1 to P3 to `escape_mutants.json
 
 "The app router shows outside URLs instead of opening them ... The router half is unchanged." At 1e317410 the app has
 no URL handler at all: no `onOpenURL`, no `CFBundleURLSchemes`. A widget tap opens the app and its url goes unread.
-That is safe, but item 5 reads as two layers when there is one. Fix: write it as a duty for whoever builds the router,
-and point to F5's note.
+That is safe, but item 5 reads as two layers when there is one. Fix: write it as a duty for whoever builds the router.
 
 ## Spec items, held to each
 

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-31T23:46:11.859478+00:00",
+ "at": "2027-01-01T00:17:10.856458+00:00",
  "session": {
   "active": true,
-  "kind": "evening",
-  "started": "2026-12-31T17:43:12-05:00",
+  "kind": "coord",
+  "started": "2026-12-31T16:58:41-05:00",
   "coord": {
    "active": true,
    "started": 1798578038,
@@ -18,16 +18,7 @@
  },
  "workers": [],
  "who": "",
- "recent": [
-  {
-   "name": "",
-   "task": "[report] evening",
-   "model": "opus",
-   "started": "2026-12-31T22:44:10.635Z",
-   "seconds": null,
-   "finished": "2026-12-31T22:49:57.941Z"
-  }
- ],
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -39,7 +30,7 @@
    "pct": 99.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-31T17:55:01.361739-05:00",
+   "read_at": "2026-12-31T19:01:11.209590-05:00",
    "source": "usage",
    "left": 1.0,
    "left_words": "of your weekly allowance left"
@@ -48,10 +39,10 @@
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-31T17:55:01.361739-05:00",
+   "read_at": "2026-12-31T19:01:11.209590-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-31T17:55:01.361739-05:00"
+  "read_at": "2026-12-31T19:01:11.209590-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -72,13 +63,25 @@
   "usage_pct": 54.7,
   "work_pct": 100.0,
   "all": {
-   "pct": 94.0,
+   "pct": 94.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-31T17:55:01.361739-05:00"
+   "read_at": "2026-12-31T19:01:11.209590-05:00"
   },
-  "read_at": "2026-12-31T23:49:00+00:00",
-  "running": []
+  "read_at": "2027-01-01T00:18:00+00:00",
+  "running": [
+   {
+    "lane": "a5",
+    "task": "T-14662",
+    "k": "fix",
+    "t": "Stop the Builder losing a saved or waiting edit",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T19:16:33-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   }
+  ]
  },
  "api_credits": [
   {
@@ -98,23 +101,23 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 29,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 566
+   "free_gb": 562
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-31T18:47:00-05:00",
+   "at": "2026-12-31T19:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T18:49:00-05:00",
+  "at": "2026-12-31T19:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -128,6 +131,7 @@
  "lanes": [],
  "tasks": {
   "run": [],
+  "src": "plan",
   "open": [
    {
     "k": "test",
@@ -211,11 +215,23 @@
    "you": 24
   },
   "fin": {
-   "n": 1,
+   "n": 4,
    "rows": [
     [
      "T-13375",
      "Make every new thing its own..."
+    ],
+    [
+     "T-15221",
+     "Show every open task as a..."
+    ],
+    [
+     "T-14893",
+     "Say what to do after a..."
+    ],
+    [
+     "T-14427",
+     "Bring in every app icon from..."
     ]
    ]
   }
@@ -259,11 +275,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-31T23:46:11Z",
+  "at": "2027-01-01T00:17:10Z",
   "s": {
    "T-12106": [
-    "mergetest",
-    "iPhone tests on the MacBook",
+    "testing",
+    "MacBook \u00b7 test",
     null
    ]
   },
@@ -272,7 +288,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-31T23:46:11Z",
+  "at": "2027-01-01T00:17:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -290,7 +306,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4382
+    "parked": 4413
    },
    "cur": [],
    "ld": [
@@ -300,33 +316,32 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-31T23:46:41Z",
-    "ld": 9.01,
+    "at": "2027-01-01T00:17:40Z",
+    "ld": 8.74,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.7,
+     29.7,
      228.3
     ],
     "ss": [
-     565.8,
+     562.1,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-31T23:42:43Z",
-    "ld": 47.61,
+    "at": "2026-12-31T23:57:17Z",
+    "ld": 25.07,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     271.7,
+     273.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5",
-     "itsthecompany-runner-asked"
+     "itsthecompany-runner",
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -339,7 +354,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-31T23:41:53+00:00",
+   "counted": "2027-01-01T00:15:14+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -357,15 +372,15 @@
      "open": true
     }
    },
-   "at": "2026-12-31T23:46:11+00:00"
+   "at": "2027-01-01T00:17:10+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2026-12-31T23:46:11+00:00"
+   "at": "2027-01-01T00:17:10+00:00"
   }
  },
  "fw": {
-  "at": 1798760652,
+  "at": 1798762584,
   "s": [
    [
     "main",
@@ -644,29 +659,59 @@
   "x": null
  },
  "ck": {
-  "at": 1798760771,
+  "at": 1798762630,
   "n": 5,
   "j": [
+   [
+    "T-12808",
+    0,
+    null,
+    1798760953
+   ],
+   [
+    "T-12808",
+    0,
+    null,
+    1798761700
+   ],
    [
     "T-12438",
     0,
     null,
-    1798760859
+    1798761954
+   ],
+   [
+    "T-15219",
+    0,
+    null,
+    1798761958
    ]
   ],
-  "wn": 1
+  "wn": 4
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Evening report",
-   "at": "2026-12-31T17:43:12-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T19:15:30-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-31T19:16:33-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-31T23:08:42Z",
-  "seconds": 288.0
+  "sent": "2027-01-01T00:10:27Z",
+  "seconds": 296.0
  },
  "inbox": [],
  "trimmed": [
@@ -682,12 +727,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 0,
-  "total": 0,
-  "at": "6:49 PM",
-  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-31T23:49:00+00:00",
-  "started": "5:43 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:43 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:49 PM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "lanes": 1,
+  "total": 1,
+  "at": "7:18 PM",
+  "why": "",
+  "at_iso": "2027-01-01T00:18:00+00:00",
+  "started": "4:58 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:18 PM ET</p></section>"
  }
 }

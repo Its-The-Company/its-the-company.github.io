@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2027-01-01T01:37:08.054445+00:00",
+ "at": "2027-01-01T01:40:52.430223+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -68,8 +68,52 @@
    "of": 3,
    "read_at": "2026-12-31T20:32:04.681478-05:00"
   },
-  "read_at": "2027-01-01T01:37:00+00:00",
+  "read_at": "2027-01-01T01:41:00+00:00",
   "running": [
+   {
+    "lane": "a2",
+    "task": "T-15234",
+    "k": "tools",
+    "t": "Stop warming a new iPhone Simulator for every job",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:41:04-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-14892",
+    "k": "fix",
+    "t": "Show a run's error once and whole",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-31T20:41:06-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a5",
+    "task": "T-11902",
+    "k": "fix",
+    "t": "Finish script runs, their files and stopping",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:41:06-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a5",
+    "task": "T-13935",
+    "k": "fix",
+    "t": "Let a short swipe on a layout come back",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-31T20:41:06-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b2",
     "task": "T-13548",
@@ -117,7 +161,7 @@
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-12-31T20:37:00-05:00",
+  "at": "2026-12-31T20:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -196,16 +240,16 @@
   ],
   "done": [
    {
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-31T20:37:00-05:00"
+   },
+   {
     "t": "A layer you add in the Builder lands beside what is there, not on top of it.",
     "at": "2026-12-31T20:28:00-05:00"
    },
    {
     "t": "Share of the MacBook runner's job slots in use stayed within its limit of 0.85 share for a full...",
     "at": "2026-12-31T20:06:00-05:00"
-   },
-   {
-    "t": "When the new Home is turned on, a file that holds several widgets and Pages opens as separate items.",
-    "at": "2026-12-31T18:30:00-05:00"
    }
   ],
   "count": {
@@ -279,20 +323,20 @@
   ]
  ],
  "stg": {
-  "at": "2027-01-01T01:37:08Z",
+  "at": "2027-01-01T01:40:52Z",
   "s": {
-   "T-15234": [
-    "testing",
-    "MacBook \u00b7 test",
+   "T-12808": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
-   "T-15234": "Stop warming a new iPhone Simulator for every job"
+   "T-12808": "Take the theme button out of the Builder"
   }
  },
  "ln": {
-  "at": "2027-01-01T01:37:08Z",
+  "at": "2027-01-01T01:40:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -301,7 +345,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 4
+    "parked": 5
    },
    "m": {
     "checking": null,
@@ -310,7 +354,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4493
+    "parked": 201
    },
    "cur": [],
    "ld": [
@@ -320,12 +364,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2027-01-01T01:37:27Z",
-    "ld": 8.32,
+    "at": "2027-01-01T01:40:56Z",
+    "ld": 6.17,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.3,
+     28.3,
      228.3
     ],
     "ss": [
@@ -335,16 +379,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2027-01-01T01:36:21Z",
-    "ld": 16.72,
+    "at": "2027-01-01T01:40:41Z",
+    "ld": 18.58,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
      269.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-5",
      "itsthecompany-runner-asked"
     ]
    }
@@ -376,15 +419,15 @@
      "open": true
     }
    },
-   "at": "2027-01-01T01:37:08+00:00"
+   "at": "2027-01-01T01:40:52+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2027-01-01T01:37:08+00:00"
+   "at": "2027-01-01T01:40:52+00:00"
   }
  },
  "fw": {
-  "at": 1798767276,
+  "at": 1798767540,
   "s": [
    [
     "main",
@@ -405,37 +448,10 @@
     0
    ],
    [
-    "a",
-    "T-11974",
+    "b",
+    "T-13548",
     "building",
-    1798766968,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13134",
-    "building",
-    1798766968,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-11981",
-    "building",
-    1798766978,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13685",
-    "building",
-    1798766978,
+    1798767325,
     [],
     0,
     0
@@ -719,15 +735,27 @@
     "T-15219",
     1798766861,
     0
+   ],
+   [
+    "T-15234",
+    1798767406,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798767428,
+  "at": 1798767652,
   "n": 5,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-15236",
+    0,
+    null,
+    1798767652
+   ]
+  ],
+  "wn": 1
  },
  "operators": [
   {
@@ -767,12 +795,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 1,
-  "total": 1,
-  "at": "8:37 PM",
+  "lanes": 4,
+  "total": 4,
+  "at": "8:41 PM",
   "why": "",
-  "at_iso": "2027-01-01T01:37:00+00:00",
+  "at_iso": "2027-01-01T01:41:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:41 PM ET</p></section>"
  }
 }

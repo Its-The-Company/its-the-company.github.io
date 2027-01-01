@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2027-01-01T00:55:15.068288+00:00",
+ "at": "2027-01-01T00:58:35.563652+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -68,7 +68,7 @@
    "of": 3,
    "read_at": "2026-12-31T19:41:48.518803-05:00"
   },
-  "read_at": "2027-01-01T00:55:00+00:00",
+  "read_at": "2027-01-01T00:59:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -78,17 +78,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-31T19:52:23-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-14892",
-    "k": "fix",
-    "t": "Show a run's error once and whole",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-31T19:52:31-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -150,7 +139,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-31T19:55:00-05:00",
+  "at": "2026-12-31T19:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -308,26 +297,20 @@
   ]
  ],
  "stg": {
-  "at": "2027-01-01T00:55:15Z",
+  "at": "2027-01-01T00:58:35Z",
   "s": {
    "T-15222": [
     "testing",
     "MacBook \u00b7 test",
     null
-   ],
-   "T-14892": [
-    "merged",
-    "on main 5:30 PM ET",
-    1798756231000
    ]
   },
   "nm": {
-   "T-15222": "Replace Features with Themes in our tools",
-   "T-14892": "Show a run's error once and whole"
+   "T-15222": "Replace Features with Themes in our tools"
   }
  },
  "ln": {
-  "at": "2027-01-01T00:55:15Z",
+  "at": "2027-01-01T00:58:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -345,7 +328,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4451
+    "parked": 4454
    },
    "cur": [],
    "ld": [
@@ -355,8 +338,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2027-01-01T00:54:33Z",
-    "ld": 5.86,
+    "at": "2027-01-01T00:57:53Z",
+    "ld": 6.23,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -364,18 +347,18 @@
      228.3
     ],
     "ss": [
-     554.7,
+     551.0,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2027-01-01T00:44:33Z",
-    "ld": 2.09,
+    "at": "2027-01-01T00:55:48Z",
+    "ld": 2.77,
     "c": 12,
     "sb": 0,
     "dk": [
-     274.7,
+     273.9,
      926.4
     ],
     "sn": []
@@ -408,15 +391,15 @@
      "open": true
     }
    },
-   "at": "2027-01-01T00:55:15+00:00"
+   "at": "2027-01-01T00:58:35+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2027-01-01T00:55:15+00:00"
+   "at": "2027-01-01T00:58:35+00:00"
   }
  },
  "fw": {
-  "at": 1798764740,
+  "at": 1798765040,
   "s": [
    [
     "main",
@@ -432,6 +415,33 @@
     "T-12789",
     "building",
     1798131948,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-15234",
+    "building",
+    1798764743,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-14892",
+    "building",
+    1798764751,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-15241",
+    "building",
+    1798764742,
     [],
     0,
     0
@@ -704,8 +714,8 @@
   "x": null
  },
  "ck": {
-  "at": 1798764915,
-  "n": 5,
+  "at": 1798765115,
+  "n": 7,
   "j": [
    [
     "T-12808",
@@ -721,18 +731,18 @@
    ],
    [
     "T-12438",
-    0,
-    null,
-    1798761954
+    2,
+    6,
+    1798764948
    ],
    [
     "T-15219",
+    2,
     0,
-    null,
-    1798761958
+    1798764946
    ]
   ],
-  "wn": 4
+  "wn": 2
  },
  "operators": [
   {
@@ -741,7 +751,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session \u2013 9 tasks",
    "at": "2026-12-31T19:15:30-05:00"
   },
   {
@@ -752,15 +762,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-31T19:52:23-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T19:52:31-05:00"
   },
   {
    "w": "Operator",
@@ -799,12 +800,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 4,
-  "total": 4,
-  "at": "7:55 PM",
+  "lanes": 3,
+  "total": 3,
+  "at": "7:59 PM",
   "why": "",
-  "at_iso": "2027-01-01T00:55:00+00:00",
+  "at_iso": "2027-01-01T00:59:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:59 PM ET</p></section>"
  }
 }

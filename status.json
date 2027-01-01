@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2027-01-01T01:20:59.451802+00:00",
+ "at": "2027-01-01T01:22:37.668862+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -68,31 +68,8 @@
    "of": 3,
    "read_at": "2026-12-31T19:41:48.518803-05:00"
   },
-  "read_at": "2027-01-01T01:22:00+00:00",
-  "running": [
-   {
-    "lane": "a4",
-    "task": "T-15241",
-    "k": "tools",
-    "t": "Find why account b took no work",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T19:52:22-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-13548",
-    "k": "build",
-    "t": "Build the new Gallery as one owned piece",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-31T19:46:00-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   }
-  ]
+  "read_at": "2027-01-01T01:28:00+00:00",
+  "running": []
  },
  "api_credits": [
   {
@@ -127,8 +104,8 @@
  },
  "lock_in": {
   "on": false,
-  "pool": 12,
-  "at": "2026-12-31T20:22:00-05:00",
+  "pool": 1,
+  "at": "2026-12-31T20:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -285,21 +262,8 @@
    "ok"
   ]
  ],
- "stg": {
-  "at": "2027-01-01T01:20:59Z",
-  "s": {
-   "T-15233": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ]
-  },
-  "nm": {
-   "T-15233": "Cut the Mac mini's constant background work"
-  }
- },
  "ln": {
-  "at": "2027-01-01T01:20:59Z",
+  "at": "2027-01-01T01:22:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -308,7 +272,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 4
+    "parked": 5
    },
    "m": {
     "checking": null,
@@ -317,7 +281,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4477
+    "parked": 183
    },
    "cur": [],
    "ld": [
@@ -327,12 +291,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2027-01-01T01:21:28Z",
-    "ld": 8.51,
+    "at": "2027-01-01T01:23:07Z",
+    "ld": 9.93,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.3,
+     29.0,
      228.3
     ],
     "ss": [
@@ -340,19 +304,6 @@
      953.7
     ],
     "sn": []
-   },
-   "macbook": {
-    "at": "2027-01-01T01:21:13Z",
-    "ld": 15.14,
-    "c": 12,
-    "sb": 1,
-    "dk": [
-     270.6,
-     926.4
-    ],
-    "sn": [
-     "itsthecompany-runner-7"
-    ]
    }
   }
  },
@@ -382,15 +333,15 @@
      "open": true
     }
    },
-   "at": "2027-01-01T01:20:59+00:00"
+   "at": "2027-01-01T01:22:37+00:00"
   },
   "bl": {
    "n": 28,
-   "at": "2027-01-01T01:20:59+00:00"
+   "at": "2027-01-01T01:22:37+00:00"
   }
  },
  "fw": {
-  "at": 1798766398,
+  "at": 1798766534,
   "s": [
    [
     "main",
@@ -440,7 +391,7 @@
    1,
    1798578038
   ],
-  "q": [],
+  "q": null,
   "t": [
    "",
    0,
@@ -702,7 +653,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798766459,
+  "at": 1798766557,
   "n": 5,
   "j": [
    [
@@ -710,21 +661,9 @@
     0,
     null,
     1798761700
-   ],
-   [
-    "T-12438",
-    2,
-    6,
-    1798764948
-   ],
-   [
-    "T-15219",
-    0,
-    null,
-    1798766162
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -735,24 +674,6 @@
    "e": "high",
    "t": "Work session \u2013 9 tasks",
    "at": "2026-12-31T19:15:30-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T19:52:22-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-31T19:46:00-05:00"
   }
  ],
  "reply": {
@@ -773,12 +694,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "8:22 PM",
-  "why": "",
-  "at_iso": "2027-01-01T01:22:00+00:00",
+  "lanes": 0,
+  "total": 0,
+  "at": "8:28 PM",
+  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
+  "at_iso": "2027-01-01T01:28:00+00:00",
   "started": "4:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:28 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

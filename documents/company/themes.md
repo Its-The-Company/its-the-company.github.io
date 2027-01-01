@@ -736,7 +736,6 @@ Each line's priority is as it stands today; step 2 changes them.
 - T-10125 P0: Fix the failed MacBook job for AcknowledgementsUITests
 - T-10306 P0: Fix the failed MacBook job for BuilderColumnsUITests
 - T-10439 P0: Fix the failed MacBook job for BuilderAnimationProUITests
-- T-1181 P2: Fix a held finding from the Pernille review
 - T-1290 P2: Stop test runs rewriting time-based snapshot images
 - T-8698 P2: Stop UI tests leaving the Pro switch on
 - T-8727 P2: Keep the guide look's reveal goal inside its band

@@ -158,7 +158,6 @@ area. A session takes a feature's open steps P0 first, then in the order listed.
 - T-0590 [test] Idris, P3, held: Test the widget extension's default widget choice
 - T-1925 [build] Idris, P2, open: Run the renderer tests and add a snapshot test
 - T-1284 [test] Idris, P2, open: Test that unsafe links in tree views draw no link
-- T-1181 [fix] Idris, P2, open: Fix a held finding from the Pernille review
 - T-0245 [build] Pernille, P3, open: <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span> the size of widget view trees
 - T-1290 [build] Idris, P2, open: Stop test runs rewriting time-based snapshot images
 - T-4043 [review] Pernille, P1, open: Check finished work before it ships
@@ -670,7 +669,7 @@ changes today.
 ## 4. Lines left outside a feature, and why
 
 - T-3877: merge work, active in Idris's copy: recutting <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> tasks onto main. Each recut task sits in its own feature.
-- T-2538: merge work: five parked fixes. Four of them are open lines inside features (T-0273, T-1972, T-1181, T-0198); the fifth is a tool fix.
+- T-2538: merge work: five parked fixes. Four of them are open lines inside features (T-0273, T-1972, T-0198 and one more); the fifth is a tool fix.
 - T-3773: a process decision of mine (how review findings reach the board), not app building.
 - T-3370: a site file (tools/site/assets/issuecount.js); the inventory files it under the app by its kind tag.
 - T-0449: version 1.1 by my ruling on its line; T-4101 moves it out of the 1.0 queue.

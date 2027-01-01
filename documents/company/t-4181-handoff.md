@@ -1279,8 +1279,6 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   tests at a tree without it (the baseline below) before T-5008 can be committed.
 - Not taken: steps 1-4, 7-13 as before; 5, 6, 21, 29 are Pernille's or Maren's. T-6887, T-6888, T-6889 (new
   builds), T-1011, T-0590, T-1290, T-4590, T-5500 not started (the four drafts used the session's runner slots).
-  T-1181: the parked commit 4078d265ea (printable-ASCII % escapes in a link's host part) applies to TreeRules.swift
-  and the schema but conflicts in pywidget_ui/__init__.py; copy in scratch t1181-parked-4078d265.patch.
 
 ## Session 2026-12-05 01:5x-04:3x ET (Idris, lane a, from main b351519ad8 + d3181b8b8b, 19a5c71561, 4df07a7183)
 

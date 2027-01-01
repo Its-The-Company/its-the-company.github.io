@@ -22,7 +22,7 @@ I could not get a widget tap out of the app. Both halves refuse every url in E5 
 the prefix is compared byte for byte, so the scheme is `pywidget` to any parser. What broke first was not the rule but
 a gallery widget the rule now refuses (F1), and the renderer's wiring has no test that can see it go (F2). F1 and F2
 should land before TestFlight. Six findings: two Medium, three Low, one held.
-Fix lines for Idris: F1 T-1177, F2 T-1178, F3 T-1179, F4 T-1180, finding 5 T-1181, F6 T-1182.
+Fix lines for Idris: F1 T-1177, F2 T-1178, F3 T-1179, F4 T-1180, F6 T-1182.
 
 ## What I ran
 
@@ -88,7 +88,7 @@ this OS, but the clause is untested on its own. Fix: add `pywidget://x\ty`, `pyw
 to `urls_refused`. Add `test_E5_link_builder_refuses`: `ui.Link(url)` raises `ViewTreeError` naming the test file and line.
 Narrow the `except` to `ViewTreeError`, and add P1 to P3 to `escape_mutants.json`.
 
-**F5. Held.** Detail in the scratch folder for Idris (Commandment 42). It does not let a tap leave the app today.
+**F5. Held.** Detail in the scratch folder for Idris (Commandment 42).
 
 **F6. L12 item 5 describes a router that is not there.** `pywidget/docs/research/L12-security.md:220`.
 

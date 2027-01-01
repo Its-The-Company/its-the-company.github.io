@@ -623,7 +623,7 @@ priority changes.
 Ours to move (no Investor citation):
 
       python3 tools/board_tick.py move T-7274 --before T-7927 --prio 1
-      python3 tools/board_tick.py move T-0678 --before T-1181 --prio 1
+      python3 tools/board_tick.py move T-0678 --before (another task) --prio 1
       python3 tools/board_tick.py move T-8415 --before T-8417 --prio 1
 
 For the Investors (each cites you; to P1 on your yes):

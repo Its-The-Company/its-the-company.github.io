@@ -120,7 +120,6 @@ checks its Done when and ticks it, or does what is left.
 | T-1117 | Make the app's spoken labels read correctly for VoiceOver | none | done hold lifted; still held by feature |
 | T-1119 | Investors answer two App Store Connect questions | c204bd38ca | done hold lifted; still held by feature |
 | T-1154 | Ask the Investors to approve PyWidget's voice | d533d31d76 | done hold lifted; still held by feature |
-| T-1181 | Fix a held finding from the Pernille review | none | done hold lifted; still held by feature |
 | T-1652 | Fix two UI tests that fail only in full runs | 5711108623 | done hold lifted; still held by feature |
 | T-1677 | Finish recording the last run report at launch | 91ea35ab2a | done hold lifted; still held by feature |
 | T-2097 | Read free memory in the widget extension on a device | 926ae182e3 | done hold lifted; still held by feature |
